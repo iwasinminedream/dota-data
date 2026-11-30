@@ -1,13 +1,13 @@
-ClientVersion=6997
-ServerVersion=6997
+ClientVersion=6998
+ServerVersion=6998
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11278692
-VersionDate=Nov 25 2026
-VersionTime=17:52:45
+SourceRevision=11284646
+VersionDate=Nov 30 2026
+VersionTime=00:15:40
 $> script_reload
 Initializing script VM...
 ...done
@@ -31757,11 +31757,11 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST3_STATUE",
-    "value":1793
+    "value":1794
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST4_STATUE",
-    "value":1796
+    "value":1797
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST5_STATUE",
@@ -32001,7 +32001,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CHANNEL_STATUE",
-    "value":1795
+    "value":1796
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CHILLING_TOUCH",
@@ -32041,7 +32041,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CYCLONE",
-    "value":1811
+    "value":1804
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DAGON",
@@ -32061,7 +32061,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DEFEAT_STATUE",
-    "value":1794
+    "value":1795
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DIE",
@@ -32077,7 +32077,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DISABLED_END",
-    "value":1797
+    "value":1792
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DP_SPIRIT_SIPHON",
@@ -32217,7 +32217,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_IMPALE",
-    "value":1812
+    "value":1805
   },{
     "kind":"constant",
     "name":"ACT_DOTA_INTRO",
@@ -32341,7 +32341,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_LOADOUT_STATUE",
-    "value":1808
+    "value":1812
   },{
     "kind":"constant",
     "name":"ACT_DOTA_LOOK_AROUND",
@@ -32557,7 +32557,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RUN_ALT",
-    "value":1809
+    "value":1811
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RUN_RARE",
@@ -32642,10 +32642,6 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"constant",
     "name":"ACT_DOTA_SPIRIT_BREAKER_CHARGE_POSE",
     "value":1593
-  },{
-    "kind":"constant",
-    "name":"ACT_DOTA_SPWN",
-    "value":1804
   },{
     "kind":"constant",
     "name":"ACT_DOTA_STARTLE",
@@ -32748,6 +32744,10 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "value":1557
   },{
     "kind":"constant",
+    "name":"ACT_DOTA_TORRENT",
+    "value":1806
+  },{
+    "kind":"constant",
     "name":"ACT_DOTA_TRANSITION",
     "value":1731
   },{
@@ -32809,7 +32809,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_VOODOO_REST",
-    "value":1810
+    "value":1807
   },{
     "kind":"constant",
     "name":"ACT_DOTA_WAIT_IDLE",
@@ -42520,7 +42520,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"battlemaiden_debut_truncated",
-    "value":1792
+    "value":1793
   },{
     "enum":"DOTACustomCameraEventFlags_t",
     "kind":"constant",
@@ -42589,15 +42589,15 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_a",
-    "value":1805
+    "value":1808
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_b",
-    "value":1806
+    "value":1809
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_c",
-    "value":1807
+    "value":1810
   },{
     "kind":"constant",
     "name":"radiant_melee_mars_shieldbash",
@@ -50147,6 +50147,7 @@ modifier_invoker_sun_strike_cataclysm
 modifier_invoker_ice_wall_thinker
 modifier_invoker_ice_wall_vectortarget_thinker
 modifier_invoker_ice_wall_slow_debuff
+modifier_invoker_ghost_walk_ice_wall_debuff
 modifier_invoker_ice_wall_ally_buff_aura
 modifier_invoker_ice_wall_ally_buff
 modifier_invoker_ghost_walk_self
@@ -52544,7 +52545,7 @@ modifier_dark_carnival_firework
 modifier_dark_carnival_pied
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.358377
+Time: 0.438093
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list

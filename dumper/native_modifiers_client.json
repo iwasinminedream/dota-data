@@ -1,5 +1,5 @@
 {
- "version": "6997",
+ "version": "6998",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -19449,6 +19449,23 @@
     }
    ]
   },
+  "modifier_invoker_ghost_walk_ice_wall_debuff": {
+   "class": "CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff",
+   "bases": [
+    "CDOTA_Modifier_Invoker_IceWall_SlowDebuff"
+   ],
+   "functions": [
+    {
+     "function": "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE",
+     "handler": "GetModifierMoveSpeedBonus_Percentage",
+     "formula": "kv.slow",
+     "status": "formula",
+     "kv": [
+      "slow"
+     ]
+    }
+   ]
+  },
   "modifier_invoker_ghost_walk_self": {
    "class": "CDOTA_Modifier_Invoker_GhostWalk_Self",
    "bases": [
@@ -27519,7 +27536,7 @@
     {
      "function": "MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE_POST_CRIT",
      "handler": "GetModifierPreAttack_BonusDamagePostCrit",
-     "formula": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6539202840 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
+     "formula": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6539207080 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
      "status": "partial",
      "specials": [
       "windwalk_bonus_damage"
@@ -60726,7 +60743,7 @@
     {
      "function": "MODIFIER_PROPERTY_PROCATTACK_BONUS_DAMAGE_PHYSICAL",
      "handler": "GetModifierProcAttack_BonusDamage_Physical",
-     "formula": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6539202840 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
+     "formula": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6539207080 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
      "status": "partial",
      "specials": [
       "bonus_damage_distance",

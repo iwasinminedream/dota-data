@@ -6527,6 +6527,7 @@
 {"name":"CDOTA_Modifier_Invoker_GhostWalk_Enemy","size":6912,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"enemy_slow","type":"int32","offset":6904,"metadata":[]},
  {"name":"apply_ice_wall_debuff","type":"int32","offset":6908,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Modifier_Invoker_IceWall_SlowDebuff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Invoker_GhostWalk_Self","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Modifier_Invisible","offset":0}],"metadata":[],"fields":[
  {"name":"self_slow","type":"int32","offset":6920,"metadata":[]},
  {"name":"apply_ice_wall_debuff","type":"int32","offset":6924,"metadata":[]},

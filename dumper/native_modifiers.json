@@ -1,5 +1,5 @@
 {
- "version": "6997",
+ "version": "6998",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -20504,6 +20504,23 @@
      "status": "formula",
      "specials": [
       "enemy_slow"
+     ]
+    }
+   ]
+  },
+  "modifier_invoker_ghost_walk_ice_wall_debuff": {
+   "class": "CDOTA_Modifier_Invoker_GhostWalk_IceWall_Debuff",
+   "bases": [
+    "CDOTA_Modifier_Invoker_IceWall_SlowDebuff"
+   ],
+   "functions": [
+    {
+     "function": "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE",
+     "handler": "GetModifierMoveSpeedBonus_Percentage",
+     "formula": "state(parent, MODIFIER_STATE_MAGIC_IMMUNE) ? 0 : kv.slow",
+     "status": "formula",
+     "kv": [
+      "slow"
      ]
     }
    ]
