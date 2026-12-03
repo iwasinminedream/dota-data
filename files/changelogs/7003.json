@@ -1,0 +1,108 @@
+{
+  "version": "7003",
+  "date": "Dec 02 2026",
+  "time": "17:35:41",
+  "changes": {
+    "Lua Enums": {
+      "added": [
+        {
+          "type": "enum_member",
+          "enum": "GameActivity_t",
+          "name": "ACT_DOTA_CAST5_STATUE",
+          "value": 1798
+        }
+      ],
+      "removed": [],
+      "changed": []
+    },
+    "Native Modifier Functions": {
+      "added": [],
+      "removed": [
+        {
+          "type": "modifier_state",
+          "name": "modifier_item_dark_carnival_relic_gummy_vitamin_zombie.MODIFIER_STATE_NO_HEALTH_BAR",
+          "value": "true"
+        }
+      ],
+      "changed": []
+    },
+    "Abilities": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "type": "ability",
+          "name": "seasonal_dark_carnival_balloon",
+          "changes": {
+            "AbilityBehavior": {
+              "old": "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE",
+              "new": "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE"
+            }
+          }
+        },
+        {
+          "type": "ability",
+          "name": "seasonal_dark_carnival_firework",
+          "changes": {
+            "AbilityBehavior": {
+              "old": "DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE",
+              "new": "DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE"
+            }
+          }
+        },
+        {
+          "type": "ability",
+          "name": "seasonal_dark_carnival_pie",
+          "changes": {
+            "AbilityBehavior": {
+              "old": "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE",
+              "new": "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE"
+            }
+          }
+        }
+      ]
+    },
+    "Localization": {
+      "added": [
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_Ability_item_dark_carnival_health_potion",
+          "value": "Health Potion"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Style_Windranger_Dark_Carnival_Head_0",
+          "value": "Harlequin Hawk Feathers"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Style_Windranger_Dark_Carnival_Head_1",
+          "value": "Harlequin Headpiece"
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "type": "localization",
+          "name": "DarkCarnival_ReceivedRandomAffix",
+          "changes": {
+            "value": {
+              "old": "{s:player_name} recieved a random augment!",
+              "new": "{s:player_name} received a random augment!"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_crystal_maiden_brilliance_aura_dc_Description",
+          "changes": {
+            "value": {
+              "old": "Gives mana regeneration to all friendly units on the map.<br><br>Crystal Maiden passively gains mana regen amplification. <span class='DarkCarnivalChange'>Can be casted to restore mana.</span>",
+              "new": "Gives mana regeneration to all friendly units on the map.<br><br>Crystal Maiden passively gains mana regen amplification. <span class='DarkCarnivalChange'>Can be casted on yourself or allies to restore mana.</span>"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

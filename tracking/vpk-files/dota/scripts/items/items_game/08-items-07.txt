@@ -1,3 +1,73 @@
+		"15933"
+		{
+			"name"		"Dota 2 QC"
+			"prefab"		"league"
+			"creation_date"		"2014-06-16"
+			"hide_in_store"		"1"
+			"item_description"		"#DOTA_Item_Desc_Dota_2_QC"
+			"item_name"		"#DOTA_Item_Dota_2_QC"
+			"item_type_name"		"#DOTA_WearableType_Ticket"
+			"tool"
+			{
+				"type"		"league_view_pass"
+				"use_string"		"#ConsumeItem"
+				"usage"
+				{
+					"league_id"		"1325"
+					"order"		"448"
+					"tier"		"amateur"
+					"location"		"northamerica"
+				}
+			}
+			"tournament_url"		"http://www.dota2quebec.com/"
+			"used_by_heroes"		"1"
+		}
+		"15934"
+		{
+			"name"		"Japan Dota Cup"
+			"prefab"		"league"
+			"creation_date"		"2014-06-16"
+			"hide_in_store"		"1"
+			"item_description"		"#DOTA_Item_Desc_Japan_Dota_Cup"
+			"item_name"		"#DOTA_Item_Japan_Dota_Cup"
+			"item_type_name"		"#DOTA_WearableType_Ticket"
+			"tool"
+			{
+				"type"		"league_view_pass"
+				"use_string"		"#ConsumeItem"
+				"usage"
+				{
+					"league_id"		"1528"
+					"order"		"449"
+					"tier"		"amateur"
+					"location"		"southeastasia"
+				}
+			}
+			"used_by_heroes"		"1"
+		}
+		"15935"
+		{
+			"name"		"Spanish Dota 2 Pro Series Finals"
+			"prefab"		"league"
+			"creation_date"		"2014-06-16"
+			"hide_in_store"		"1"
+			"item_description"		"#DOTA_Item_Desc_Spanish_Dota_2_Pro_Series_Finals"
+			"item_name"		"#DOTA_Item_Spanish_Dota_2_Pro_Series_Finals"
+			"item_type_name"		"#DOTA_WearableType_Ticket"
+			"tool"
+			{
+				"type"		"league_view_pass"
+				"use_string"		"#ConsumeItem"
+				"usage"
+				{
+					"league_id"		"1489"
+					"order"		"450"
+					"tier"		"professional"
+				}
+			}
+			"tournament_url"		"http://www.proleague.es/"
+			"used_by_heroes"		"1"
+		}
 		"15936"
 		{
 			"name"		"Dota 2 Cup Season 3"

@@ -42085,6 +42085,38 @@
 				}
 				"asset_modifier"
 				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_ti7_sword/sven_ti7_sword_ambient_refit.vpcf"
+					"control_point_number"		"1"
+					"cp_position"		"58 118 255"
+					"style"		"0"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_ti7_sword/sven_ti7_sword_ambient_refit.vpcf"
+					"control_point_number"		"2"
+					"cp_position"		"0 0 0"
+					"style"		"0"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_ti7_sword/sven_ti7_sword_ambient_refit.vpcf"
+					"control_point_number"		"1"
+					"cp_position"		"255 50 10"
+					"style"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_ti7_sword/sven_ti7_sword_ambient_refit.vpcf"
+					"control_point_number"		"2"
+					"cp_position"		"1 0 0"
+					"style"		"1"
+				}
+				"asset_modifier"
+				{
 					"type"		"sound"
 					"asset"		"Hero_Sven.GreatCleave"
 					"modifier"		"Hero_Sven.GreatCleave.ti7"
@@ -133274,44 +133306,6 @@
 					"type"		"loading_screen"
 					"asset"		"loadingscreens/avarice_rider_loading_screen/loadingscreen"
 					"modifier"		"loadingscreens/avarice_rider_loading_screen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10922"
-		{
-			"name"		"Scorched Fletcher Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2015-03-17"
-			"image_inventory"		"econ/loading_screens/bone_fletcher_loading_screen"
-			"item_name"		"#DOTA_Item_Scorched_Fletcher_Loading_Screen"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/bone_fletcher_loading_screen/loadingscreen"
-					"modifier"		"loadingscreens/bone_fletcher_loading_screen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10923"
-		{
-			"name"		"Echoes of the Eyrie Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2015-06-03"
-			"image_inventory"		"econ/loading_screens/echoes_eyrie_loading_screen"
-			"item_description"		"#DOTA_Item_Desc_Echoes_of_the_Eyrie_Loading_Screen"
-			"item_name"		"#DOTA_Item_Echoes_of_the_Eyrie_Loading_Screen"
-			"item_rarity"		"uncommon"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/echoes_eyrie_loading_screen/loadingscreen"
-					"modifier"		"loadingscreens/echoes_eyrie_loading_screen/loadingscreen"
 					"frequency"		"1"
 				}
 			}

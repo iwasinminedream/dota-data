@@ -1,3 +1,62 @@
+		"13112"
+		{
+			"name"		"TI9 Cache Gyro Airborne Machete Back"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-14"
+			"image_inventory"		"econ/items/gyrocopter/ti9_cache_gyro_airborne_machete_back/ti9_cache_gyro_airborne_machete_back"
+			"item_name"		"#DOTA_Item_Vote_Only_TI9_Cache_Gyro_Airborne_Machete_Back"
+			"item_slot"		"back"
+			"item_type_name"		"#DOTA_WearableType_Back"
+			"model_player"		"models/items/gyrocopter/ti9_cache_gyro_airborne_machete_back/ti9_cache_gyro_airborne_machete_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"49.680000 -59.250000 346.690002"
+					"PortraitLightAngles"		"110.059998 332.649994 0.000000"
+					"PortraitLightFOV"		"67"
+					"PortraitLightDistance"		"300"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"86.060 83.640 -38.760"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-207.821182 151.460815 323.539368"
+							"PortraitAngles"		"29.597168 319.114380 0.000000"
+							"PortraitFOV"		"67"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_gyrocopter"		"1"
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"0"
+			}
+		}
 		"13113"
 		{
 			"name"		"TI9 Cache Gyro Airborne Machete Head"
@@ -136780,75 +136839,5 @@
 				}
 			}
 			"tournament_url"		"http://lives-cheat.ru/blog"
-			"used_by_heroes"		"1"
-		}
-		"15933"
-		{
-			"name"		"Dota 2 QC"
-			"prefab"		"league"
-			"creation_date"		"2014-06-16"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Dota_2_QC"
-			"item_name"		"#DOTA_Item_Dota_2_QC"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1325"
-					"order"		"448"
-					"tier"		"amateur"
-					"location"		"northamerica"
-				}
-			}
-			"tournament_url"		"http://www.dota2quebec.com/"
-			"used_by_heroes"		"1"
-		}
-		"15934"
-		{
-			"name"		"Japan Dota Cup"
-			"prefab"		"league"
-			"creation_date"		"2014-06-16"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Japan_Dota_Cup"
-			"item_name"		"#DOTA_Item_Japan_Dota_Cup"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1528"
-					"order"		"449"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"used_by_heroes"		"1"
-		}
-		"15935"
-		{
-			"name"		"Spanish Dota 2 Pro Series Finals"
-			"prefab"		"league"
-			"creation_date"		"2014-06-16"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Spanish_Dota_2_Pro_Series_Finals"
-			"item_name"		"#DOTA_Item_Spanish_Dota_2_Pro_Series_Finals"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1489"
-					"order"		"450"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://www.proleague.es/"
 			"used_by_heroes"		"1"
 		}
