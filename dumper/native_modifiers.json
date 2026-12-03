@@ -1,5 +1,5 @@
 {
- "version": "7004",
+ "version": "7005",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -68057,8 +68057,11 @@
     {
      "function": "MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE",
      "handler": "GetModifierSpellAmplify_Percentage",
-     "formula": "self:GetStackCount()",
-     "status": "formula"
+     "formula": "self:GetStackCount() * %spell_amp_per_round%",
+     "status": "formula",
+     "specials": [
+      "spell_amp_per_round"
+     ]
     },
     {
      "function": "MODIFIER_EVENT_ON_DEATH",

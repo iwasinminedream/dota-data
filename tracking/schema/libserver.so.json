@@ -21956,7 +21956,8 @@
  {"name":"stack_collection_range","type":"int32","offset":6936,"metadata":[]},
  {"name":"spell_amp_per_stack","type":"float32","offset":6940,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Muerta_Supernatural_DC","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
- {"name":"m_bDiedThisRound","type":"bool","offset":6936,"metadata":[]}]},
+ {"name":"spell_amp_per_round","type":"float32","offset":6936,"metadata":[]},
+ {"name":"m_bDiedThisRound","type":"bool","offset":6940,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Muerta_TheCallingAuraSlow","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"aura_movespeed_slow","type":"int32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Muerta_TheCalling_Aura_HPRegen","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
