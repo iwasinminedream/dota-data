@@ -8164,6 +8164,7 @@
  {"name":"m_hIntroCameraPosition","type":"CHandle< CBaseEntity >","offset":2136,"metadata":[]},
  {"name":"m_bCreatedDoorPrize","type":"bool","offset":2140,"metadata":[]},
  {"name":"m_bIntroCurtainsClosed","type":"bool","offset":2141,"metadata":[]},
+ {"name":"m_bQueueAnnouncerFirstSaferoom","type":"bool","offset":2142,"metadata":[]},
  {"name":"m_hDoorPrize","type":"CHandle< CDOTA_DarkCarnival_FunhouseEventNPC >","offset":2144,"metadata":[]},
  {"name":"m_nDoorPrizeStageObjective","type":"int32","offset":2148,"metadata":[]},
  {"name":"m_nPressurePlateStageObjective","type":"int32","offset":2152,"metadata":[]},
@@ -11854,7 +11855,7 @@
  {"name":"m_nFXIndex","type":"ParticleIndex_t","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_DC_Trickster_Cloak_Fade","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"active_movement_speed","type":"int32","offset":6936,"metadata":[]},
- {"name":"target_armor","type":"int32","offset":6940,"metadata":[]},
+ {"name":"target_armor","type":"float32","offset":6940,"metadata":[]},
  {"name":"target_attack_speed","type":"int32","offset":6944,"metadata":[]},
  {"name":"target_movement_speed","type":"int32","offset":6948,"metadata":[]},
  {"name":"barrier_block","type":"int32","offset":6952,"metadata":[]},

@@ -3063,7 +3063,8 @@
  {"name":"m_hIntroCurtains","type":"CHandle< C_BaseEntity >","offset":2124,"metadata":[]},
  {"name":"m_hIntroCameraPosition","type":"CHandle< C_BaseEntity >","offset":2128,"metadata":[]},
  {"name":"m_bCreatedDoorPrize","type":"bool","offset":2132,"metadata":[]},
- {"name":"m_bIntroCurtainsClosed","type":"bool","offset":2133,"metadata":[]}]},
+ {"name":"m_bIntroCurtainsClosed","type":"bool","offset":2133,"metadata":[]},
+ {"name":"m_bQueueAnnouncerFirstSaferoom","type":"bool","offset":2134,"metadata":[]}]},
 {"name":"CDOTA_DarkCarnival_MurderOfCrows","size":2176,"align":8,"flags":[353,0],"bases":[{"name":"C_BaseEntity","offset":0}],"metadata":[{"name":"MEntityAllowsPortraitWorldSpawn"}],"fields":[
  {"name":"m_hCrowModel","type":"CStrongHandle< InfoForResourceTypeCModel >","offset":1904,"metadata":[]},
  {"name":"m_sCrowExplodeVFX","type":"CUtlSymbolLarge","offset":1912,"metadata":[]},
@@ -5723,7 +5724,7 @@
  {"name":"m_nFXIndex","type":"ParticleIndex_t","offset":6952,"metadata":[]}]},
 {"name":"CDOTA_Modifier_DC_Trickster_Cloak_Fade","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"active_movement_speed","type":"int32","offset":6936,"metadata":[]},
- {"name":"target_armor","type":"int32","offset":6940,"metadata":[]},
+ {"name":"target_armor","type":"float32","offset":6940,"metadata":[]},
  {"name":"target_attack_speed","type":"int32","offset":6944,"metadata":[]},
  {"name":"target_movement_speed","type":"int32","offset":6948,"metadata":[]},
  {"name":"barrier_block","type":"int32","offset":6952,"metadata":[]},
