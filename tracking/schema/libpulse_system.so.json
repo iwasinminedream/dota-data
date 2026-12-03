@@ -208,13 +208,14 @@
  {"name":"m_BlackboardReferences","type":"CUtlVector< CPulse_BlackboardReference >","offset":296,"metadata":[]},
  {"name":"m_LambdaDefs","type":"CUtlVector< CPulse_LambdaDef >","offset":320,"metadata":[]},
  {"name":"m_OutputConnections","type":"CUtlVector< CPulse_OutputConnection* >","offset":344,"metadata":[]}]},
-{"name":"CPulseGraphExecutionHistory","size":168,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
+{"name":"CPulseGraphExecutionHistory","size":192,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nInstanceID","type":"PulseGraphInstanceID_t","offset":0,"metadata":[]},
  {"name":"m_strFileName","type":"CUtlString","offset":8,"metadata":[]},
  {"name":"m_mapCellDesc","type":"CUtlOrderedMap< PulseDocNodeID_t, PulseGraphExecutionHistoryNodeDesc_t* >","offset":16,"metadata":[]},
  {"name":"m_mapCursorDesc","type":"CUtlOrderedMap< PulseCursorID_t, PulseGraphExecutionHistoryCursorDesc_t* >","offset":56,"metadata":[]},
  {"name":"m_mapNodeToNewCursorCount","type":"CUtlOrderedMap< PulseDocNodeID_t, CUtlVector< int32 > >","offset":96,"metadata":[]},
- {"name":"m_nCulledCursorCount","type":"int32","offset":160,"metadata":[]}]},
+ {"name":"m_vecHighCursorLoadNodes","type":"CUtlVector< PulseDocNodeID_t >","offset":136,"metadata":[]},
+ {"name":"m_nCulledCursorCount","type":"int32","offset":184,"metadata":[]}]},
 {"name":"CPulseGraphInstance_TestDomain","size":216,"align":255,"flags":[97,0],"bases":[{"name":"CBasePulseGraphInstance","offset":0}],"metadata":[],"fields":[
  {"name":"m_bIsRunningUnitTests","type":"bool","offset":168,"metadata":[]},
  {"name":"m_bExplicitTimeStepping","type":"bool","offset":169,"metadata":[]},
@@ -359,19 +360,20 @@
  {"name":"m_vecHistory","type":"CUtlVector< PulseGraphExecutionHistoryEntry_t* >","offset":48,"metadata":[]},
  {"name":"flLastReferenced","type":"float32","offset":72,"metadata":[]},
  {"name":"bWasAnObservableComputation","type":"bool","offset":76,"metadata":[]},
- {"name":"bOverflowedInstructionHistoryLimit","type":"bool","offset":77,"metadata":[]}]},
+ {"name":"bOverflowedInstructionHistoryLimit","type":"bool","offset":77,"metadata":[]},
+ {"name":"bCausedHighLoadNode","type":"bool","offset":78,"metadata":[]}]},
 {"name":"PulseGraphExecutionHistoryEntry_t","size":56,"align":8,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"nEditorID","type":"PulseDocNodeID_t","offset":0,"metadata":[]},
  {"name":"seqPoint","type":"PulseSymbol_t","offset":8,"metadata":[]},
  {"name":"flExecTime","type":"float32","offset":24,"metadata":[]},
- {"name":"unFlags","type":"?","offset":28,"metadata":[]},
+ {"name":"unFlags","type":"uint32","offset":28,"metadata":[]},
  {"name":"tagName","type":"PulseSymbol_t","offset":32,"metadata":[]},
  {"name":"childID","type":"PulseCursorID_t","offset":48,"metadata":[]}]},
 {"name":"PulseGraphExecutionHistoryNodeDesc_t","size":32,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"strCellDesc","type":"CBufferString","offset":0,"metadata":[]},
  {"name":"strBindingName","type":"PulseSymbol_t","offset":16,"metadata":[]}]},
 {"name":"PulseGraphInstanceID_t","size":4,"align":255,"flags":[168,0],"bases":[],"metadata":[{"name":"MIsBoxedIntegerType"}],"fields":[
- {"name":"m_Value","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_Value","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"PulseNodeDynamicOutflows_t","size":24,"align":8,"flags":[352,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_Outflows","type":"CUtlVector< PulseNodeDynamicOutflows_t::DynamicOutflow_t >","offset":0,"metadata":[]}]},
 {"name":"PulseNodeDynamicOutflows_t::DynamicOutflow_t","size":80,"align":8,"flags":[352,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[

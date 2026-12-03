@@ -150,4 +150,26 @@
 			"plus_high_five"					"2"
 		}
 	}
+
+	"dark_carnival"
+	{
+		"event_game_name"					"#DOTA_EventGameName_DarkCarnivalGameMode"
+		"event_game_desc"					"#DOTA_EventGameName_DarkCarnivalGameMode_Desc"
+		"event_game_allows_live_spectating" "1"
+		"event_game_mode"					"dark_carnival"
+		"event_game_map_1"					"camp"
+		"event_game_map_2"					"camp"
+		"event_game_team_size"				"4"
+		"event_game_match_teams"			"1"
+		"event_play_button_label"			"#DOTA_EventPlayButtonLabel_DarkCarnivalGameMode"
+
+		"event_game_secondary_abilities"
+		{
+			"seasonal_dark_carnival_balloon" "1"
+			"seasonal_dark_carnival_firework" "1"
+			"seasonal_dark_carnival_pie" "1"
+			"plus_high_five" "2"
+			"plus_guild_banner" "2"
+		}
+	}
 }

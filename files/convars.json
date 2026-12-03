@@ -453,15 +453,6 @@
     ],
     "description": ""
   },
-  "animgraph2_serialize_pose_recipe_in_pre_pack_entities": {
-    "default": "true",
-    "flags": [
-      "sv",
-      "cl",
-      "rep"
-    ],
-    "description": ""
-  },
   "animgraph_debug": {
     "default": "false",
     "flags": [
@@ -761,6 +752,11 @@
     ],
     "description": ""
   },
+  "asset_thumbnails_old_fingerprint_style": {
+    "default": "false",
+    "flags": [],
+    "description": "Thumbnail fingerprints don't follow strong references and leave out the preview model"
+  },
   "assetbrowser": {
     "default": "cmd",
     "flags": [
@@ -867,11 +863,6 @@
       "linked"
     ],
     "description": "(Dev command - regenerate the asset sort indicies)"
-  },
-  "assetthumbnail_old_fingerprint_style": {
-    "default": "false",
-    "flags": [],
-    "description": "Set to true to revert to old behavior"
   },
   "attached_output_stall_ms": {
     "default": "250",
@@ -3335,6 +3326,14 @@
     ],
     "description": "Enable raw keyboard input"
   },
+  "cl_input_enable_rumble": {
+    "default": "false",
+    "flags": [
+      "a",
+      "release"
+    ],
+    "description": ""
+  },
   "cl_interp": {
     "default": "cmd",
     "flags": [
@@ -3889,14 +3888,6 @@
       "cheat"
     ],
     "description": "Toggle prop debug mode. If on, props will show colorcoded bounding boxes. Red means ignore all damage. White means respond physically to damage but never break. Green maps health in the range of 100 down to 1."
-  },
-  "cl_querycache_stats": {
-    "default": "cmd",
-    "flags": [
-      "cl",
-      "cheat"
-    ],
-    "description": "Display status of the query cache (client only)"
   },
   "cl_ragdoll_limit": {
     "default": "20",
@@ -9075,12 +9066,221 @@
     ],
     "description": "Flash when enemies take damage from the player"
   },
+  "dota_dark_carnival_blessing_tutorials_dismissed": {
+    "default": "0",
+    "flags": [
+      "cl",
+      "a",
+      "per_user"
+    ],
+    "description": "Space separated names of the Dark Carnival Blessings page tutorial tooltips the player has dismissed."
+  },
+  "dota_dark_carnival_cogliacci_death_delay": {
+    "default": "3",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Seconds Cogliacci lingers at 1 HP delivering his defeat line before he explodes and dies."
+  },
+  "dota_dark_carnival_cogliacci_next_phase": {
+    "default": "cmd",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Deals Cogliacci his max health in damage, pushing him into his next phase."
+  },
+  "dota_dark_carnival_event_npc_interact_range": {
+    "default": "350",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "2D distance at which a hero ordered to an event NPC starts the interaction."
+  },
   "dota_dark_carnival_fortune_teller_time_between_welcome_backs": {
     "default": "10",
     "flags": [
       "cl"
     ],
     "description": ""
+  },
+  "dota_dark_carnival_game_mode_arcana_cards_enable": {
+    "default": "false",
+    "flags": [
+      "sv",
+      "cl",
+      "rep",
+      "cheat"
+    ],
+    "description": ""
+  },
+  "dota_dark_carnival_game_mode_show_tutorial": {
+    "default": "true",
+    "flags": [
+      "cl",
+      "a",
+      "per_user"
+    ],
+    "description": "Show tutorial tooltips in the Dark Carnival game mode."
+  },
+  "dota_dark_carnival_game_mode_tutorial_dump": {
+    "default": "cmd",
+    "flags": [
+      "cl"
+    ],
+    "description": "Print the state of every Dark Carnival tutorial tooltip."
+  },
+  "dota_dark_carnival_game_mode_tutorials_dismissed": {
+    "default": "0",
+    "flags": [
+      "cl",
+      "a",
+      "per_user"
+    ],
+    "description": "Space separated names of the Dark Carnival tutorial tooltips the player has dismissed."
+  },
+  "dota_dark_carnival_music_battle_duration": {
+    "default": "10",
+    "flags": [
+      "sv"
+    ],
+    "description": ""
+  },
+  "dota_dark_carnival_music_battle_rest_time": {
+    "default": "5",
+    "flags": [
+      "sv"
+    ],
+    "description": ""
+  },
+  "dota_dark_carnival_overlaymap_curtain_open": {
+    "default": "-1",
+    "flags": [
+      "cl"
+    ],
+    "description": ""
+  },
+  "dota_dark_carnival_pickup_attract_radius": {
+    "default": "300",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Distance at which a Dark Carnival pickup starts flying towards a hero."
+  },
+  "dota_dark_carnival_pickup_bob_amplitude": {
+    "default": "4",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Vertical bob of an idle Dark Carnival pickup."
+  },
+  "dota_dark_carnival_pickup_carry_height": {
+    "default": "200",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Height above a carrying unit's origin that a carried Dark Carnival pickup rides at."
+  },
+  "dota_dark_carnival_pickup_hover_height": {
+    "default": "24",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Height above the ground a landed Dark Carnival pickup rests at."
+  },
+  "dota_dark_carnival_pickup_launch_duration": {
+    "default": "0.3",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Seconds a Dark Carnival pickup spends in the air after spawning."
+  },
+  "dota_dark_carnival_pickup_launch_height": {
+    "default": "100",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Apex height above the start point for a spawning Dark Carnival pickup."
+  },
+  "dota_dark_carnival_pickup_launch_scatter": {
+    "default": "250",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Max horizontal distance a Dark Carnival pickup lands from its spawn point."
+  },
+  "dota_dark_carnival_pickup_seek_duration": {
+    "default": "0.3",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Seconds a Dark Carnival pickup takes to reach the hero once attracted."
+  },
+  "dota_dark_carnival_pickup_seek_lift": {
+    "default": "60",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "How far above the hero's head a Dark Carnival pickup peaks while flying in."
+  },
+  "dota_dark_carnival_pickup_seek_snap": {
+    "default": "4",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Exponent of the Dark Carnival pickup flight curve. 1 is linear, higher values start slow and snap into the hero."
+  },
+  "dota_dark_carnival_show_blessing_tutorials": {
+    "default": "true",
+    "flags": [
+      "cl",
+      "a",
+      "per_user"
+    ],
+    "description": "Show tutorial tooltips on the Dark Carnival Blessings page."
+  },
+  "dota_dark_carnival_show_how_to_play": {
+    "default": "cmd",
+    "flags": [
+      "cl"
+    ],
+    "description": "Show the Dark Carnival how to play popup."
+  },
+  "dota_dark_carnival_spawn_capture_point": {
+    "default": "cmd",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": ""
+  },
+  "dota_dark_carnival_spawn_escort": {
+    "default": "cmd",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": ""
+  },
+  "dota_dark_carnival_spawn_optional_objective": {
+    "default": "cmd",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Spawns an optional objective in the current room, or around your hero in the gym. <capture|escort|rescue|retrieval|channel|press>"
   },
   "dota_dark_carnival_visual_novel_enable_auto_advance": {
     "default": "true",
@@ -9165,6 +9365,16 @@
     ],
     "description": "<control_num> <stream_name> [t1_wins] [t2_wins] Overrides an entry in the list to have specific match data."
   },
+  "dota_dc_windrunner_focus_fire_fx_threshold": {
+    "default": "1",
+    "flags": [
+      "sv",
+      "cl",
+      "rep",
+      "cheat"
+    ],
+    "description": ""
+  },
   "dota_dead_unit_delete_time": {
     "default": "1",
     "flags": [
@@ -9237,6 +9447,13 @@
     "default": "false",
     "flags": [
       "cl"
+    ],
+    "description": ""
+  },
+  "dota_debug_pet_always_follows_illusion": {
+    "default": "false",
+    "flags": [
+      "sv"
     ],
     "description": ""
   },
@@ -10942,27 +11159,6 @@
     ],
     "description": ""
   },
-  "dota_health_bar_madness": {
-    "default": "false",
-    "flags": [
-      "cl"
-    ],
-    "description": ""
-  },
-  "dota_health_bar_madness_vertical_scale": {
-    "default": "0.8",
-    "flags": [
-      "cl"
-    ],
-    "description": ""
-  },
-  "dota_health_bar_max_health_cap": {
-    "default": "true",
-    "flags": [
-      "cl"
-    ],
-    "description": ""
-  },
   "dota_health_bar_pips": {
     "default": "true",
     "flags": [
@@ -11114,13 +11310,6 @@
       "cl"
     ],
     "description": "[adjective] [value] Dumps out which heroes have which adjectives"
-  },
-  "dota_hero_auto_graball": {
-    "default": "false",
-    "flags": [
-      "cl"
-    ],
-    "description": ""
   },
   "dota_hero_demo_allow_connections": {
     "default": "false",
@@ -11818,6 +12007,13 @@
     "description": ""
   },
   "dota_hud_hide_topbar": {
+    "default": "false",
+    "flags": [
+      "cl"
+    ],
+    "description": ""
+  },
+  "dota_hud_ingame_predictions_hide": {
     "default": "false",
     "flags": [
       "cl"
@@ -21305,20 +21501,6 @@
     ],
     "description": "Number of users in chat channel."
   },
-  "fake_event_game_active": {
-    "default": "-1",
-    "flags": [
-      "cl"
-    ],
-    "description": ""
-  },
-  "fake_event_game_countdown": {
-    "default": "-1",
-    "flags": [
-      "cl"
-    ],
-    "description": ""
-  },
   "fantasy_craft_decode_title_awards": {
     "default": "cmd",
     "flags": [
@@ -22387,6 +22569,14 @@
       "vconsole_fuzzy"
     ],
     "description": "Give item to player.  Arguments: <item_name>"
+  },
+  "give_bots": {
+    "default": "cmd",
+    "flags": [
+      "sv",
+      "vconsole_fuzzy"
+    ],
+    "description": "Give item to all bots.  Arguments: <item_name>"
   },
   "give_oriented": {
     "default": "cmd",
@@ -25467,6 +25657,14 @@
     ],
     "description": "Vertical offset for drawing the mesh (useful for flat planes where the mesh is often a fixed offset from the physical ground"
   },
+  "nav_draw_proc_links": {
+    "default": "false",
+    "flags": [
+      "sv",
+      "cheat"
+    ],
+    "description": "Draw procedural nav link volumes regardless of tags; detail follows nav_proclinks_debug."
+  },
   "nav_edit": {
     "default": "0",
     "flags": [
@@ -25658,14 +25856,6 @@
       "cheat"
     ],
     "description": ""
-  },
-  "nav_gen_freeway_split_vertical_extent": {
-    "default": "0",
-    "flags": [
-      "sv",
-      "cheat"
-    ],
-    "description": "Half height of the freeway split slab, 0 uses the freeway half width"
   },
   "nav_gen_island_removal": {
     "default": "false",
@@ -28033,16 +28223,6 @@
     "flags": [],
     "description": "Print internal panorama refcounts for every file"
   },
-  "panorama_show_fps": {
-    "default": "false",
-    "flags": [],
-    "description": ""
-  },
-  "panorama_show_fps_scale": {
-    "default": "1",
-    "flags": [],
-    "description": ""
-  },
   "panorama_streaming_load_local_images": {
     "default": "false",
     "flags": [
@@ -28246,21 +28426,6 @@
     "flags": [
       "cl"
     ],
-    "description": ""
-  },
-  "pet_preview_gravity": {
-    "default": "0 0 -800",
-    "flags": [],
-    "description": ""
-  },
-  "pet_preview_underwater": {
-    "default": "false",
-    "flags": [],
-    "description": ""
-  },
-  "pet_preview_wind": {
-    "default": "0 0 0",
-    "flags": [],
     "description": ""
   },
   "phonemedelay": {
@@ -29542,13 +29707,6 @@
     ],
     "description": ""
   },
-  "r_dota_force_dynamic_worldspace_texcoords": {
-    "default": "false",
-    "flags": [
-      "cl"
-    ],
-    "description": ""
-  },
   "r_dota_framebuffer_refraction": {
     "default": "true",
     "flags": [
@@ -30426,24 +30584,6 @@
     "flags": [],
     "description": "Use compute shader for mipgen."
   },
-  "r_mixed_shadows_fade_in_time": {
-    "default": "0.5",
-    "flags": [
-      "sv",
-      "cl",
-      "rep"
-    ],
-    "description": ""
-  },
-  "r_mixed_shadows_fade_out_time": {
-    "default": "0.5",
-    "flags": [
-      "sv",
-      "cl",
-      "rep"
-    ],
-    "description": ""
-  },
   "r_morphing_enabled": {
     "default": "true",
     "flags": [
@@ -30574,18 +30714,6 @@
     "flags": [],
     "description": "A minimum on particle simulation time, particle simulation happening more frequently than this will lerp."
   },
-  "r_particle_multiplier": {
-    "default": "1",
-    "flags": [
-      "cheat"
-    ],
-    "description": "Render each particle system N times for perf testing"
-  },
-  "r_particle_render_test": {
-    "default": "false",
-    "flags": [],
-    "description": "render particles 100 times and show perf"
-  },
   "r_particle_timescale": {
     "default": "1",
     "flags": [],
@@ -30629,6 +30757,16 @@
       "cheat"
     ],
     "description": ""
+  },
+  "r_pooled_buffer_sparse": {
+    "default": "true",
+    "flags": [],
+    "description": "Reserve the VB/IBPool as a sparse buffer and commit memory to it as it grows, rather than reallocating and copying it.  Can be toggled live, which moves each pool into a new buffer."
+  },
+  "r_pooled_buffer_sparse_block_mb": {
+    "default": "128",
+    "flags": [],
+    "description": "Size in MB of each block of memory committed to a sparse VB/IBPool."
   },
   "r_prefer_loop_unrolling": {
     "default": "true",
@@ -32024,6 +32162,11 @@
     ],
     "description": ""
   },
+  "sc_force_dynamic_world_texcoords_in_hammer_aggregates": {
+    "default": "false",
+    "flags": [],
+    "description": ""
+  },
   "sc_force_lod_level": {
     "default": "-1",
     "flags": [
@@ -33249,7 +33392,7 @@
     "flags": [
       "cheat"
     ],
-    "description": ""
+    "description": "Don't start voices whose vsnd doesn't contain this (sound filter, start stage solo; ' ' AND, '|' OR, '-' NOT). Replaces other mute / solo rules."
   },
   "snd_foliage_db_loss": {
     "default": "0",
@@ -33705,6 +33848,16 @@
     ],
     "description": ""
   },
+  "snd_sos_filter_clear": {
+    "default": "cmd",
+    "flags": [],
+    "description": "Clear every sound filter (mute / solo) rule, whichever front end set it: console, snd_filter, snd_sos_soundevent_filter or VConsole Filter Audio"
+  },
+  "snd_sos_filter_list": {
+    "default": "cmd",
+    "flags": [],
+    "description": "List the sound filter (mute / solo) rules and the front end that set them"
+  },
   "snd_sos_flush_operators": {
     "default": "cmd",
     "flags": [
@@ -33752,6 +33905,13 @@
     "default": "4",
     "flags": [],
     "description": ""
+  },
+  "snd_sos_mute": {
+    "default": "cmd",
+    "flags": [
+      "cheat"
+    ],
+    "description": "Mute (they keep running, silently): snd_sos_mute <entry> ...: name (exact sound event), ~text (sound event contains), vsnd:path, vsnd:~text, #guid (one sound event instance). Replaces another front end's rules (snd_filter, snd_sos_soundevent_filter, VConsole Filter Audio). No arguments: list."
   },
   "snd_sos_opvar_debug": {
     "default": "false",
@@ -34066,6 +34226,13 @@
     "flags": [],
     "description": ""
   },
+  "snd_sos_solo": {
+    "default": "cmd",
+    "flags": [
+      "cheat"
+    ],
+    "description": "Solo (while anything is soloed only that is heard; mute wins): snd_sos_solo <entry> ...: name (exact sound event), ~text (sound event contains), vsnd:path, vsnd:~text, #guid (one sound event instance). Replaces another front end's rules (snd_filter, snd_sos_soundevent_filter, VConsole Filter Audio). No arguments: list."
+  },
   "snd_sos_soundevent_deferred_interval_time": {
     "default": "0.1",
     "flags": [],
@@ -34076,7 +34243,7 @@
     "flags": [
       "cheat"
     ],
-    "description": ""
+    "description": "Don't start sound events whose name doesn't contain this (sound filter, start stage solo; ' ' AND, '|' OR, '-' NOT). Replaces other mute / solo rules. '' clears."
   },
   "snd_sos_soundevent_max_deferred_time": {
     "default": "5",
@@ -34186,12 +34353,26 @@
     ],
     "description": "test"
   },
+  "snd_sos_unmute": {
+    "default": "cmd",
+    "flags": [
+      "cheat"
+    ],
+    "description": "Unmute: snd_sos_unmute <entry> ... (as given to snd_sos_mute). No arguments: unmute all."
+  },
   "snd_sos_unpause_soundevent": {
     "default": "cmd",
     "flags": [
       "cheat"
     ],
     "description": "UnPause the first soundevent in the list"
+  },
+  "snd_sos_unsolo": {
+    "default": "cmd",
+    "flags": [
+      "cheat"
+    ],
+    "description": "Unsolo: snd_sos_unsolo <entry> ... (as given to snd_sos_solo). No arguments: unsolo all."
   },
   "snd_sound_areas_debug": {
     "default": "false",
@@ -34330,6 +34511,11 @@
     ],
     "description": "Ambient noise energy to serve as a floor for reflection energy."
   },
+  "snd_steamaudio_baked_occlusion_viz_source_probe_scale": {
+    "default": "1",
+    "flags": [],
+    "description": "Hammer only. Scales the size of the source probe when visualizing baked occlusion."
+  },
   "snd_steamaudio_custombake_dimensions_outsidefield_bake_enabled": {
     "default": "true",
     "flags": [],
@@ -34374,6 +34560,11 @@
     "default": "false",
     "flags": [],
     "description": "Run simulation from both source and listner and average the results. Potential way to reduce noise."
+  },
+  "snd_steamaudio_custombake_occlusion_log_gpu_timing": {
+    "default": "false",
+    "flags": [],
+    "description": "Log the GPU time of the reflection rays, shadow rays and energy gather of each occlusion bake pass. OptiX only."
   },
   "snd_steamaudio_custombake_occlusion_numsimulations": {
     "default": "1",
@@ -34434,6 +34625,26 @@
     "default": "true",
     "flags": [],
     "description": "When visualizing dimensions data at runtime, draw the size of the space."
+  },
+  "snd_steamaudio_display_occlusion_filter": {
+    "default": "0",
+    "flags": [],
+    "description": "When visualizing occlusion data at runtime, only label sounds whose event name matches this filter (case insensitive; space for AND, '|' for OR, '-' for NOT). Empty labels every sound."
+  },
+  "snd_steamaudio_display_occlusion_mode": {
+    "default": "0",
+    "flags": [],
+    "description": "When visualizing occlusion data at runtime, which of the sounds passing the filter are labeled. 0: every sound. 1: only the latest started sound at each location, showing its value without the event name."
+  },
+  "snd_steamaudio_display_occlusion_source_probes_only": {
+    "default": "false",
+    "flags": [],
+    "description": "When visualizing occlusion data at runtime, draw only the source probes of labeled sounds, not every occlusion probe."
+  },
+  "snd_steamaudio_display_occlusion_value": {
+    "default": "0",
+    "flags": [],
+    "description": "When visualizing occlusion data at runtime, which value is labeled. 0: the baked value. 1: the calc_occlusion_info output, for sounds whose stack has that operator. Display only; it doesn't change what is heard."
   },
   "snd_steamaudio_display_probes": {
     "default": "cmd",
@@ -36489,13 +36700,6 @@
     ],
     "description": ""
   },
-  "sv_querycache_stats": {
-    "default": "cmd",
-    "flags": [
-      "sv"
-    ],
-    "description": "Display status of the query cache (client only)"
-  },
   "sv_ragdoll_lru_debug": {
     "default": "false",
     "flags": [
@@ -36965,13 +37169,6 @@
       "release"
     ],
     "description": "Lines of crash dump console spew to keep."
-  },
-  "target_scan_use_query_cache": {
-    "default": "true",
-    "flags": [
-      "sv"
-    ],
-    "description": ""
   },
   "telemetry_message": {
     "default": "cmd",

@@ -44238,9 +44238,568 @@
 				"skip_model_combine"		"0"
 			}
 		}
+		"831"
+		{
+			"name"		"Lifestealer's Persona"
+			"prefab"		"default_item"
+			"creation_date"		"2025-02-05"
+			"image_inventory"		"econ/heroes/life_stealer/life_stealer_persona"
+			"item_description"		"#DOTA_Item_Desc_Lifestealers_Persona"
+			"item_name"		"#DOTA_Item_Lifestealers_Persona"
+			"item_quality"		"unique"
+			"item_slot"		"persona_selector"
+			"item_type_name"		"#DOTA_WearableType_Persona"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"155.429993 -42.270000 111.809998"
+					"PortraitLightAngles"		"28.080000 151.470001 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"134"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 0.500000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 0.600000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.100000 0.100000"
+					"PortraitBackgroundColor4"		"0.000000 0.610000 0.600000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_ATTACK"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"12.700 112.810 29.670"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"407.131989 -154.978348 152.538483"
+							"PortraitAngles"		"14.227295 155.159912 0.000000"
+							"PortraitFOV"		"40"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_life_stealer"		"1"
+			}
+		}
+		"832"
+		{
+			"name"		"Tidehunter's Persona"
+			"prefab"		"default_item"
+			"creation_date"		"2025-02-21"
+			"image_inventory"		"econ/heroes/tidehunter/tidehunter_persona"
+			"item_description"		"#DOTA_Item_Desc_Tidehunterrs_Persona"
+			"item_name"		"#DOTA_Item_Tidehunters_Persona"
+			"item_quality"		"unique"
+			"item_slot"		"persona_selector"
+			"item_type_name"		"#DOTA_WearableType_Persona"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 403.187500"
+							"PortraitAngles"		"28.490007 212.830048 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_tidehunter"		"1"
+			}
+		}
+		"836"
+		{
+			"name"		"Automaton Tidehunter's Back"
+			"prefab"		"default_item"
+			"creation_date"		"2024-11-25"
+			"image_inventory"		"econ/items/tidehunter/tidehunter_dark_carnival/tidehunter_dark_carnival_back"
+			"item_description"		"#DOTA_Item_Desc_Copy_of_Tidehunters_Back"
+			"item_name"		"#DOTA_Item_Automaton_Tidehunters_Back"
+			"item_slot"		"back_persona_1"
+			"item_type_name"		"#DOTA_WearableType_Back"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/tidehunter/tidehunter_carnival/tidehunter_carnival_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-199.076538 76.633003 281.137695"
+					"PortraitLightAngles"		"40.847168 336.615601 0.000000"
+					"PortraitLightFOV"		"52"
+					"PortraitLightDistance"		"377"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor2"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.500000 0.800000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_tidehunter/tidehunter_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.208333"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-200.909958 -141.411758 201.615936"
+							"PortraitAngles"		"8.206787 38.441162 344.454346"
+							"PortraitFOV"		"59"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_tidehunter"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"tidehunter_ravage"
+					"modifier"		"tidehunter/carnival/tidehunter_dark_carnival_ravage"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_tidehunter/tidehunter_spell_ravage.vpcf"
+					"modifier"		"particles/econ/items/tidehunter/dark_carnival/tidehunter_carnival_ravage.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_tidehunter/tidehunter_spell_ravage_hit.vpcf"
+					"modifier"		"particles/econ/items/tidehunter/dark_carnival/tidehunter_carnival_ravage_hit.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+			}
+		}
+		"837"
+		{
+			"name"		"Automaton Tidehunter's Weapon"
+			"prefab"		"default_item"
+			"creation_date"		"2025-02-21"
+			"image_inventory"		"econ/items/tidehunter/tidehunter_dark_carnival/tidehunter_dark_carnival_weapon"
+			"item_description"		"#DOTA_Item_Desc_Copy_of_Tidehunters_Dark_Carnival_CostumeLunch"
+			"item_name"		"#DOTA_Item_Automaton_Tidehunters_Weapon"
+			"item_slot"		"weapon_persona_1"
+			"item_type_name"		"#DOTA_WearableType_Weapon"
+			"model_player"		"models/items/tidehunter/tidehunter_carnival/tidehunter_carnival_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-2.795189 -194.211121 252.127441"
+					"PortraitLightAngles"		"56.420288 102.189331 0.000000"
+					"PortraitLightFOV"		"80"
+					"PortraitLightDistance"		"259"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor2"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.500000 0.800000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_tidehunter/tidehunter_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.117100"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"231.626648 1.572929 -27.405863"
+							"PortraitAngles"		"329.107147 218.964752 -10.986328"
+							"PortraitFOV"		"61"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_tidehunter"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/tidehunter/tidehunter_carnival/tidehunter_carnival_ambient__keyweapon.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"entity_model"
+					"asset"		"npc_dota_unit_tidehunter_anchor"
+					"modifier"		"particles/models/heroes/tidehunter/tidehunter_carnival_chain_model.vmdl"
+				}
+			}
+		}
+		"839"
+		{
+			"name"		"Automaton Lifestealer's Back"
+			"prefab"		"default_item"
+			"creation_date"		"2025-02-25"
+			"image_inventory"		"econ/items/lifestealer/lifestealer_dark_carnival/lifestealer_dark_carnival_back"
+			"item_name"		"#DOTA_Item_Automaton_Lifestealers_Back"
+			"item_slot"		"back_persona_1"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/lifestealer/ls_carnival/ls_carnival_gears.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"155.429993 -42.270000 111.809998"
+					"PortraitLightAngles"		"28.080000 151.470001 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"134"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 0.500000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 0.600000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.100000 0.100000"
+					"PortraitBackgroundColor4"		"0.000000 0.610000 0.600000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.142373"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"12.700 112.810 29.670"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-85.096603 -265.396149 273.898254"
+							"PortraitAngles"		"28.130493 70.350952 0.000000"
+							"PortraitFOV"		"22"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_life_stealer"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"life_stealer_rage"
+					"modifier"		"life_stealer/dark_carnival/life_stealer_rage_dark_carnival"
+					"style"		"0"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/status_fx/status_effect_life_stealer_rage.vpcf"
+					"modifier"		"particles/econ/items/lifestealer/dark_carnival/abilities/lifestealer_dark_carnival_status_effect_rage.vpcf"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_life_stealer/life_stealer_rage.vpcf"
+					"modifier"		"particles/econ/items/lifestealer/dark_carnival/abilities/lifestealer_dark_carnival_rage.vpcf"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"1"
+				}
+			}
+		}
+		"840"
+		{
+			"name"		"Automaton Lifestealer's Claws"
+			"prefab"		"default_item"
+			"creation_date"		"2025-02-25"
+			"image_inventory"		"econ/items/lifestealer/lifestealer_dark_carnival/lifestealer_dark_carnival_claws"
+			"item_name"		"#DOTA_Item_Automaton_Lifestealers_Claws"
+			"item_slot"		"arms_persona_1"
+			"model_player"		"models/items/lifestealer/ls_carnival/ls_carnival_arms.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"155.429993 -42.270000 111.809998"
+					"PortraitLightAngles"		"28.080000 151.470001 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"134"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 0.500000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 0.600000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.100000 0.100000"
+					"PortraitBackgroundColor4"		"0.000000 0.610000 0.600000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"12.700 112.810 29.670"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"315.466553 83.097939 262.930847"
+							"PortraitAngles"		"49.719624 198.632355 0.000000"
+							"PortraitFOV"		"25"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_life_stealer"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"life_stealer_open_wounds"
+					"modifier"		"life_stealer/dark_carnival/life_stealer_open_wounds_dark_carnival"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"3"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_life_stealer/life_stealer_open_wounds_impact.vpcf"
+					"modifier"		"particles/econ/items/lifestealer/dark_carnival/abilities/lifestealer_dark_carnival_open_wounds_impact.vpcf"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"3"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/status_fx/status_effect_life_stealer_open_wounds.vpcf"
+					"modifier"		"particles/econ/items/lifestealer/dark_carnival/abilities/lifestealer_dark_carnival_status_effect_open_wounds.vpcf"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"3"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_life_stealer/life_stealer_open_wounds.vpcf"
+					"modifier"		"particles/econ/items/lifestealer/dark_carnival/abilities/lifestealer_dark_carnival_open_wounds.vpcf"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"3"
+				}
+				"asset_modifier"
+				{
+					"type"		"sound"
+					"asset"		"Hero_LifeStealer.OpenWounds"
+					"modifier"		"Hero_LifeStealer.OpenWounds.TI9"
+					"apply_when_equipped_in_ability_effects_slot"		"3"
+				}
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/lifestealer/ls_carnival/ls_carnival_body.vmdl"
+					"modifier"		"hand_r"
+					"value"		"0"
+				}
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/lifestealer/ls_carnival/ls_carnival_body.vmdl"
+					"modifier"		"hand_l"
+					"value"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/lifestealer/ls_carnival/ls_carnival_body_alt.vmdl"
+					"modifier"		"hand_r"
+					"value"		"0"
+				}
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/lifestealer/ls_carnival/ls_carnival_body_alt.vmdl"
+					"modifier"		"hand_l"
+					"value"		"1"
+				}
+			}
+		}
 		"842"
 		{
-			"name"		"Oracle's Dark Carnival Weapon"
+			"name"		"Automaton Oracle's Weapon"
 			"prefab"		"default_item"
 			"capabilities"
 			{
@@ -44252,7 +44811,7 @@
 			"creation_date"		"2024-11-20"
 			"event_id"		"EVENT_ID_NONE"
 			"image_inventory"		"econ/items/oracle/oracle_carnival/oracle_carnival_weapon"
-			"item_name"		"#DOTA_Item_Oracles_Dark_Carnival_Weapon"
+			"item_name"		"#DOTA_Item_Automaton_Oracles_Weapon"
 			"item_rarity"		"legendary"
 			"item_slot"		"weapon_persona_1"
 			"item_type_name"		"#DOTA_WearableType_New_Item"
@@ -44375,7 +44934,7 @@
 		}
 		"844"
 		{
-			"name"		"Oracle's Dark Carnival Back Item"
+			"name"		"Automaton Oracle's Back"
 			"prefab"		"default_item"
 			"capabilities"
 			{
@@ -44387,7 +44946,7 @@
 			"creation_date"		"2024-11-20"
 			"event_id"		"EVENT_ID_NONE"
 			"image_inventory"		"econ/items/oracle/oracle_carnival/oracle_carnival_back"
-			"item_name"		"#DOTA_Item_Oracles_Dark_Carnival_Back_Item"
+			"item_name"		"#DOTA_Item_Automaton_Oracles_Back"
 			"item_rarity"		"legendary"
 			"item_slot"		"back_persona_1"
 			"item_type_name"		"#DOTA_WearableType_New_Item"
@@ -44475,13 +45034,33 @@
 				"skip_model_combine"		"0"
 			}
 		}
+		"848"
+		{
+			"name"		"Lich's Persona"
+			"prefab"		"default_item"
+			"creation_date"		"2025-10-11"
+			"image_inventory"		"econ/testitem_slot_empty"
+			"item_description"		"#DOTA_Item_Desc_Copy_of_Legion_Commanders_Persona"
+			"item_name"		"#DOTA_Item_Lichs_Persona"
+			"item_quality"		"unique"
+			"item_slot"		"persona_selector"
+			"item_type_name"		"#DOTA_WearableType_Persona"
+			"used_by_heroes"
+			{
+				"npc_dota_hero_lich"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"0"
+			}
+		}
 		"850"
 		{
-			"name"		"Legion Commander Persona  Back"
+			"name"		"Automaton Legion Commander's Back"
 			"prefab"		"default_item"
 			"creation_date"		"2026-01-11"
 			"image_inventory"		"econ/items/legion_commander/dark_carnival_legion_commander/dark_carnival_legion_commander_back"
-			"item_name"		"#DOTA_Item_Legion_Commander_Persona__Back"
+			"item_name"		"#DOTA_Item_Automaton_Legion_Commanders_Back"
 			"item_slot"		"back_persona_1"
 			"item_type_name"		"#DOTA_WearableType_Wearable"
 			"match_cycle_to_parent"		"0"
@@ -44550,6 +45129,40 @@
 			"visuals"
 			{
 				"skip_model_combine"		"1"
+			}
+		}
+		"851"
+		{
+			"name"		"Sven's Persona"
+			"prefab"		"default_item"
+			"creation_date"		"2026-01-12"
+			"image_inventory"		"econ/testitem_slot_empty"
+			"item_description"		"#DOTA_Item_Desc_Copy_of_Bristlebacks_Persona"
+			"item_name"		"#DOTA_Item_Svens_Persona"
+			"item_quality"		"unique"
+			"item_slot"		"persona_selector"
+			"item_type_name"		"#DOTA_WearableType_Persona"
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sven"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"0"
+			}
+		}
+		"852"
+		{
+			"name"		"Pugna's Persona"
+			"prefab"		"default_item"
+			"creation_date"		"2025-05-20"
+			"image_inventory"		"econ/testitem_slot_empty"
+			"item_name"		"#DOTA_Item_Pugnas_Persona"
+			"item_quality"		"unique"
+			"item_slot"		"persona_selector"
+			"used_by_heroes"
+			{
+				"npc_dota_hero_pugna"		"1"
 			}
 		}
 		"853"
@@ -45083,14 +45696,210 @@
 				}
 			}
 		}
+		"865"
+		{
+			"name"		"Automaton Sven's Back"
+			"prefab"		"default_item"
+			"creation_date"		"2026-09-14"
+			"image_inventory"		"econ/items/sven/sven_dark_carnival/sven_dark_carnival_back"
+			"item_description"		"#DOTA_Item_Desc_Copy_of_Svens_Dark_Carnival_Belt"
+			"item_name"		"#DOTA_Item_Automaton_Svens_Back"
+			"item_quality"		"unique"
+			"item_slot"		"back_persona_1"
+			"item_type_name"		"#DOTA_WearableType_Back"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/sven/dark_carnival_sven/dark_carnival_sven_back_gears.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"69"
+					"PortraitLightDistance"		"377"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor3"		"0.600000 0.200000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.100000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"195.629822 -151.114487 114.770355"
+							"PortraitAngles"		"13.699951 141.663208 0.000000"
+							"PortraitFOV"		"49"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sven"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+			}
+		}
+		"866"
+		{
+			"name"		"Automaton Sven's Weapon"
+			"prefab"		"default_item"
+			"creation_date"		"2026-02-06"
+			"image_inventory"		"econ/items/sven/sven_dark_carnival/sven_dark_carnival_sword"
+			"item_description"		"#DOTA_Item_Desc_Svens_Persona_Weapon"
+			"item_name"		"#DOTA_Item_Automaton_Svens_Weapon"
+			"item_quality"		"unique"
+			"item_slot"		"weapon_persona_1"
+			"model_player"		"models/items/sven/dark_carnival_sven/dark_carnival_sven_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"182.928757 1.692963 838.288086"
+							"PortraitAngles"		"74.799934 210.029968 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.433333"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"1"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sven"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"sven_great_cleave"
+					"modifier"		"sven/dark_carnival/sven_great_cleave_dark_carnival"
+					"apply_when_equipped_in_ability_effects_slot"		"2"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_sven/sven_attack_blur.vpcf"
+					"modifier"		"particles/econ/items/sven/dark_carnival/sven_carnival_attack_blur.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"2"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_sven/sven_attack_blur_2.vpcf"
+					"modifier"		"particles/econ/items/sven/dark_carnival/sven_carnival_attack_blur_2.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"2"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_sven/sven_spell_great_cleave.vpcf"
+					"modifier"		"particles/econ/items/sven/dark_carnival/sven_carnival_great_cleave.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"2"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_sven/sven_spell_great_cleave_crit.vpcf"
+					"modifier"		"particles/econ/items/sven/dark_carnival/sven_carnival_great_cleave_crit.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"2"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_sven/sven_spell_great_cleave_gods_strength.vpcf"
+					"modifier"		"particles/econ/items/sven/dark_carnival/sven_carnival_great_cleave_gods_strength.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"2"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_sven/sven_spell_great_cleave_gods_strength_crit.vpcf"
+					"modifier"		"particles/econ/items/sven/dark_carnival/sven_carnival_great_cleave_gods_strength_crit.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"2"
+				}
+				"asset_modifier"
+				{
+					"type"		"sound"
+					"asset"		"Hero_Sven.GreatCleave"
+					"modifier"		"Hero_Sven.GreatCleave.ti7"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"2"
+				}
+			}
+		}
 		"868"
 		{
-			"name"		"Morphling Persona Arms"
+			"name"		"Automaton Morphling's Arms"
 			"prefab"		"default_item"
 			"creation_date"		"2026-02-18"
 			"image_inventory"		"econ/items/morphling/morphling_dark_carnival/morphling_dark_carnival_arms"
 			"item_description"		"#DOTA_Item_Desc_Copy_of_Morphling_Persona_Head"
-			"item_name"		"#DOTA_Item_Morphling_Persona_Arms"
+			"item_name"		"#DOTA_Item_Automaton_Morphlings_Arms"
 			"item_quality"		"unique"
 			"item_slot"		"arms_persona_1"
 			"item_type_name"		"#DOTA_WearableType_Head"
@@ -45158,12 +45967,12 @@
 		}
 		"870"
 		{
-			"name"		"Morphling Persona Neck"
+			"name"		"Automaton Morphling's Neck"
 			"prefab"		"default_item"
 			"creation_date"		"2026-02-18"
 			"image_inventory"		"econ/items/morphling/morphling_automaton/morphling_automaton_back"
 			"item_description"		"#DOTA_Item_Desc_Copy_of_Morphling_Persona_Misc"
-			"item_name"		"#DOTA_Item_Morphling_Persona_Neck"
+			"item_name"		"#DOTA_Item_Automaton_Morphlings_Neck"
 			"item_quality"		"unique"
 			"item_slot"		"neck_persona_1"
 			"item_type_name"		"#DOTA_WearableType_Head"
@@ -45237,11 +46046,11 @@
 		}
 		"872"
 		{
-			"name"		"Legion Commander Persona  Weapon"
+			"name"		"Automaton Legion Commander's Weapon"
 			"prefab"		"default_item"
 			"creation_date"		"2026-02-20"
 			"image_inventory"		"econ/items/legion_commander/dark_carnival_legion_commander/dark_carnival_legion_commander_weapon"
-			"item_name"		"#DOTA_Item_Legion_Commander_Persona__Weapon"
+			"item_name"		"#DOTA_Item_Automaton_Legion_Commanders_Weapon"
 			"item_quality"		"unique"
 			"item_slot"		"weapon_persona_1"
 			"item_type_name"		"#DOTA_WearableType_Wearable"
@@ -45313,13 +46122,405 @@
 				"skip_model_combine"		"1"
 			}
 		}
+		"876"
+		{
+			"name"		"Automaton Lich's Neck"
+			"prefab"		"default_item"
+			"creation_date"		"2026-09-08"
+			"image_inventory"		"econ/items/lich/lich_dark_carnival/lich_dark_carnival_neck"
+			"item_name"		"#DOTA_Item_Automaton_Lichs_Neck"
+			"item_quality"		"unique"
+			"item_slot"		"neck_persona_1"
+			"model_player"		"models/items/lich/dark_carnival_lich/dark_carnival_lich_neck.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-57.849998 36.470001 305.260010"
+					"PortraitLightAngles"		"64.589996 332.829987 0.000000"
+					"PortraitLightFOV"		"72"
+					"PortraitLightDistance"		"168"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.500000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.200000 0.400000"
+					"PortraitBackgroundColor2"		"0.200000 0.400000 1.000000"
+					"PortraitBackgroundColor3"		"0.200000 0.400000 1.000000"
+					"PortraitBackgroundColor4"		"0.100000 0.300000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.960630"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"16.680 31.210 9.210"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"429.932343 -175.743561 262.613495"
+							"PortraitAngles"		"6.037317 158.746613 0.000000"
+							"PortraitFOV"		"22.139999"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitVignetteItem"		"0"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_lich"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"0"
+				"asset_modifier3"
+				{
+					"type"		"ability_icon"
+					"asset"		"lich_frost_nova"
+					"modifier"		"lich/dark_carnival/lich_frost_nova_dark_carnival"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"1"
+				}
+				"asset_modifier0"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_lich/lich_frost_nova.vpcf"
+					"modifier"		"particles/econ/items/lich/lich_carnival/abilities/lich_carnival_frostnova.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"1"
+				}
+				"asset_modifier2"
+				{
+					"type"		"sound"
+					"asset"		"Ability.FrostNova"
+					"modifier"		"Hero_Lich.FrostBlast.Immortal"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"1"
+				}
+			}
+		}
+		"877"
+		{
+			"name"		"Automaton Lich's Arms"
+			"prefab"		"default_item"
+			"creation_date"		"2026-09-03"
+			"image_inventory"		"econ/items/lich/lich_dark_carnival/lich_dark_carnival_arms"
+			"item_name"		"#DOTA_Item_Automaton_Lichs_Arms"
+			"item_quality"		"unique"
+			"item_slot"		"arms_persona_1"
+			"model_player"		"models/items/lich/dark_carnival_lich/dark_carnival_lich_arms.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-57.849998 36.470001 305.260010"
+					"PortraitLightAngles"		"64.589996 332.829987 0.000000"
+					"PortraitLightFOV"		"72"
+					"PortraitLightDistance"		"168"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.500000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.200000 0.400000"
+					"PortraitBackgroundColor2"		"0.200000 0.400000 1.000000"
+					"PortraitBackgroundColor3"		"0.200000 0.400000 1.000000"
+					"PortraitBackgroundColor4"		"0.100000 0.300000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.963158"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"16.680 31.210 9.210"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"429.932343 -175.743561 262.613495"
+							"PortraitAngles"		"6.037317 158.746613 0.000000"
+							"PortraitFOV"		"22.139999"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitVignetteItem"		"0"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_lich"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"0"
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"lich_chain_frost"
+					"modifier"		"lich/dark_carnival/lich_chain_frost_dark_carnival"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_lich/lich_chain_frost.vpcf"
+					"modifier"		"particles/econ/items/lich/lich_carnival/abilities/lich_carnival_chain_frost.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_lich/lich_chain_frost_frostbound.vpcf"
+					"modifier"		"particles/econ/items/lich/lich_carnival/abilities/lich_carnival_chain_frost_frostbound.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"sound"
+					"asset"		"Hero_Lich.ChainFrost"
+					"modifier"		"Hero_Lich.ChainFrost.TI8"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"sound"
+					"asset"		"Hero_Lich.ChainFrostLoop"
+					"modifier"		"Hero_Lich.ChainFrostLoop.TI8"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+			}
+		}
+		"879"
+		{
+			"name"		"Automaton Lich's Head"
+			"prefab"		"default_item"
+			"creation_date"		"2026-02-21"
+			"image_inventory"		"econ/items/lich/lich_dark_carnival/lich_dark_carnival_head"
+			"item_name"		"#DOTA_Item_Automaton_Lichs_Head"
+			"item_quality"		"unique"
+			"item_slot"		"head_persona_1"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"249.914871 -7.972966 286.449738"
+							"PortraitAngles"		"10.890014 177.630051 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_lich"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"lich_sinister_gaze"
+					"modifier"		"lich/dark_carnival/lich_sinister_gaze_dark_carnival"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_lich/lich_gaze.vpcf"
+					"modifier"		"particles/econ/items/lich/lich_carnival/abilities/lich_carnival_immortal_gaze.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/status_fx/status_effect_lich_gaze.vpcf"
+					"modifier"		"particles/econ/items/lich/lich_carnival/abilities/lich_carnival_immortal_gaze_status_effect.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"sound"
+					"asset"		"Hero_Lich.SinisterGaze.Cast"
+					"modifier"		"Hero_Lich.SinisterGaze.Cast.TI10"
+				}
+				"asset_modifier"
+				{
+					"type"		"sound"
+					"asset"		"Hero_Lich.SinisterGaze.Target"
+					"modifier"		"Hero_Lich.SinisterGaze.Target.TI10"
+				}
+			}
+		}
+		"881"
+		{
+			"name"		"Automaton Tidehunter's Arms"
+			"prefab"		"default_item"
+			"creation_date"		"2026-09-09"
+			"image_inventory"		"econ/items/tidehunter/tidehunter_dark_carnival/tidehunter_dark_carnival_arms"
+			"item_description"		"#DOTA_Item_Desc_Copy_of_Tidehunters_Dark_Carnival_Head"
+			"item_name"		"#DOTA_Item_Automaton_Tidehunters_Arms"
+			"item_quality"		"unique"
+			"item_slot"		"arms_persona_1"
+			"item_type_name"		"#DOTA_WearableType_Arms"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-121.407394 232.807175 112.336136"
+					"PortraitLightAngles"		"31.129761 343.476562 0.000000"
+					"PortraitLightFOV"		"80"
+					"PortraitLightDistance"		"377"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor2"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.500000 0.800000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_tidehunter/tidehunter_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_RUN"
+					"PortraitAnimationCycle"		"0.848485"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"5.077015 222.097427 195.073654"
+							"PortraitAngles"		"37.034100 272.909363 0.000000"
+							"PortraitFOV"		"52"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"1"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_tidehunter"		"1"
+			}
+		}
 		"882"
 		{
-			"name"		"Legion Commander Persona Misc"
+			"name"		"Automaton Legion Commander's Misc"
 			"prefab"		"default_item"
 			"creation_date"		"2026-02-25"
 			"image_inventory"		"econ/items/legion_commander/dark_carnival_legion_commander/dark_carnival_legion_commander_misc_gears"
-			"item_name"		"#DOTA_Item_Legion_Commander_Persona_Misc"
+			"item_name"		"#DOTA_Item_Automaton_Legion_Commanders_Misc"
 			"item_quality"		"unique"
 			"item_slot"		"misc_persona_1"
 			"item_type_name"		"#DOTA_WearableType_Wearable"
@@ -45393,11 +46594,11 @@
 		}
 		"883"
 		{
-			"name"		"Bristleback's Dark Carnival Weapon Default"
+			"name"		"Automaton Bristleback's Weapon"
 			"prefab"		"default_item"
 			"creation_date"		"2026-03-08"
 			"image_inventory"		"econ/items/bristleback/bristlebot/bristlebot_weapon"
-			"item_name"		"#DOTA_Item_Bristlebacks_Dark_Carnival_Weapon_Default"
+			"item_name"		"#DOTA_Item_Automaton_Bristlebacks_Weapon"
 			"item_quality"		"unique"
 			"item_slot"		"weapon_persona_1"
 			"match_cycle_to_parent"		"0"
@@ -45475,11 +46676,11 @@
 		}
 		"885"
 		{
-			"name"		"Bristleback's Dark Carnival Back"
+			"name"		"Automaton Bristleback's Back"
 			"prefab"		"default_item"
 			"creation_date"		"2026-03-08"
 			"image_inventory"		"econ/items/bristleback/bristlebot/bristlebot_back"
-			"item_name"		"#DOTA_Item_Bristlebacks_Dark_Carnival_Back"
+			"item_name"		"#DOTA_Item_Automaton_Bristlebacks_Back"
 			"item_quality"		"unique"
 			"item_slot"		"back_persona_1"
 			"match_cycle_to_parent"		"0"
@@ -45550,13 +46751,111 @@
 				"skip_model_combine"		"1"
 			}
 		}
+		"894"
+		{
+			"name"		"Automaton Tidehunter's Head"
+			"prefab"		"default_item"
+			"creation_date"		"2026-03-08"
+			"image_inventory"		"econ/items/tidehunter/tidehunter_dark_carnival/tidehunter_dark_carnival_head"
+			"item_description"		"#DOTA_Item_Desc_Tidehunters_Dark_Carnival_Head"
+			"item_name"		"#DOTA_Item_Automaton_Tidehunters_Head"
+			"item_slot"		"head_persona_1"
+			"item_type_name"		"#DOTA_WearableType_Head"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"69"
+					"PortraitLightDistance"		"377"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor2"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.500000 0.800000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_tidehunter/tidehunter_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.119444"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"223.674911 -160.416290 207.870560"
+							"PortraitAngles"		"7.619019 132.182007 0.000000"
+							"PortraitFOV"		"45"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_tidehunter"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier2"
+				{
+					"type"		"ability_icon"
+					"asset"		"tidehunter_gush"
+					"modifier"		"tidehunter/carnival/tidehunter_dark_carnival_gush"
+					"apply_when_equipped_in_ability_effects_slot"		"1"
+				}
+				"asset_modifier1"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_tidehunter/tidehunter_gush.vpcf"
+					"modifier"		"particles/econ/items/tidehunter/dark_carnival/tidehunter_carnival_gush.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"1"
+				}
+				"asset_modifier1"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade.vpcf"
+					"modifier"		"particles/econ/items/tidehunter/dark_carnival/tidehunter_carnival_gush_agh.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"1"
+				}
+			}
+		}
 		"896"
 		{
-			"name"		"Axe's Dark Carnival Weapon"
+			"name"		"Automaton Axe's Weapon"
 			"prefab"		"default_item"
 			"creation_date"		"2026-03-08"
 			"image_inventory"		"econ/items/axe/axe_carnival/axe_carnival_weapon"
-			"item_name"		"#DOTA_Item_Axes_Dark_Carnival_Weapon"
+			"item_name"		"#DOTA_Item_Automaton_Axes_Weapon"
 			"item_quality"		"unique"
 			"item_slot"		"weapon_persona_1"
 			"model_player"		"models/items/axe/axe_carnival/axe_carnival_weapon.vmdl"
@@ -45623,7 +46922,7 @@
 			}
 			"visuals"
 			{
-				"skip_model_combine"		"0"
+				"skip_model_combine"		"1"
 				"asset_modifier"
 				{
 					"type"		"particle"
@@ -45635,11 +46934,11 @@
 		}
 		"898"
 		{
-			"name"		"Axe's Dark Carnival Back"
+			"name"		"Automaton Axe's Back"
 			"prefab"		"default_item"
 			"creation_date"		"2026-03-08"
 			"image_inventory"		"econ/items/axe/axe_carnival/axe_carnival_back"
-			"item_name"		"#DOTA_Item_Axes_Dark_Carnival_Back"
+			"item_name"		"#DOTA_Item_Automaton_Axes_Back"
 			"item_quality"		"unique"
 			"item_slot"		"back_persona_1"
 			"match_cycle_to_parent"		"0"
@@ -45710,6 +47009,26 @@
 				"skip_model_combine"		"1"
 			}
 		}
+		"900"
+		{
+			"name"		"Automaton Lich's Misc"
+			"prefab"		"default_item"
+			"creation_date"		"2026-03-08"
+			"image_inventory"		"econ/testitem_slot_empty"
+			"item_name"		"#DOTA_Item_Automaton_Lichs_Misc"
+			"item_quality"		"unique"
+			"item_slot"		"misc_persona_1"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/lich/dark_carnival_lich/dark_carnival_lich_gears.vmdl"
+			"used_by_heroes"
+			{
+				"npc_dota_hero_lich"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+			}
+		}
 		"902"
 		{
 			"name"		"Nyx's Base"
@@ -45750,6 +47069,601 @@
 			"used_by_heroes"
 			{
 				"npc_dota_hero_drow_ranger"		"1"
+			}
+		}
+		"906"
+		{
+			"name"		"Automaton Lich's Weapon"
+			"prefab"		"default_item"
+			"creation_date"		"2026-09-03"
+			"image_inventory"		"econ/items/lich/lich_dark_carnival/lich_dark_carnival_weapon"
+			"item_name"		"#DOTA_Item_Automaton_Lichs_Weapon"
+			"item_quality"		"unique"
+			"item_slot"		"weapon_persona_1"
+			"model_player"		"models/items/lich/dark_carnival_lich/dark_carnival_lich_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-57.849998 36.470001 305.260010"
+					"PortraitLightAngles"		"64.589996 332.829987 0.000000"
+					"PortraitLightFOV"		"72"
+					"PortraitLightDistance"		"168"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.500000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.200000 0.400000"
+					"PortraitBackgroundColor2"		"0.200000 0.400000 1.000000"
+					"PortraitBackgroundColor3"		"0.200000 0.400000 1.000000"
+					"PortraitBackgroundColor4"		"0.100000 0.300000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.960630"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"16.680 31.210 9.210"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"429.932343 -175.743561 262.613495"
+							"PortraitAngles"		"6.037317 158.746613 0.000000"
+							"PortraitFOV"		"22.139999"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitVignetteItem"		"0"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_lich"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/lich/lich_carnival/lich_carnival_ambient_hand_orb.vpcf"
+				}
+			}
+		}
+		"907"
+		{
+			"name"		"Automaton Lifestealer's Head"
+			"prefab"		"default_item"
+			"creation_date"		"2026-09-10"
+			"image_inventory"		"econ/items/lifestealer/lifestealer_dark_carnival/lifestealer_dark_carnival_head"
+			"item_name"		"#DOTA_Item_Automaton_Lifestealers_Head"
+			"item_quality"		"unique"
+			"item_slot"		"head_persona_1"
+			"item_type_name"		"#DOTA_WearableType_Wearable"
+			"match_cycle_to_parent"		"0"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"155.429993 -42.270000 111.809998"
+					"PortraitLightAngles"		"28.080000 151.470001 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"134"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 0.500000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 0.600000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.100000 0.100000"
+					"PortraitBackgroundColor4"		"0.000000 0.610000 0.600000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.271186"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"12.700 112.810 29.670"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"343.275452 -91.330322 223.205887"
+							"PortraitAngles"		"26.036612 162.336807 0.000000"
+							"PortraitFOV"		"18"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_life_stealer"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"life_stealer_infest"
+					"modifier"		"life_stealer/dark_carnival/life_stealer_infest_dark_carnival"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"life_stealer_consume"
+					"modifier"		"life_stealer/dark_carnival/life_stealer_assimilate_eject_dark_carnival"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_life_stealer/life_stealer_infested_unit.vpcf"
+					"modifier"		"particles/econ/items/lifestealer/dark_carnival/abilities/lifestealer_dark_carnival_infest_icon_glow.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_life_stealer/life_stealer_infest_emerge_bloody.vpcf"
+					"modifier"		"particles/econ/items/lifestealer/dark_carnival/abilities/lifestealer_dark_carnival_infest.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"sound"
+					"asset"		"Hero_LifeStealer.Consume"
+					"modifier"		"Hero_LifeStealer.Consume.TI10"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+			}
+		}
+		"908"
+		{
+			"name"		"Automaton Sven's Head"
+			"prefab"		"default_item"
+			"creation_date"		"2026-09-10"
+			"image_inventory"		"econ/items/sven/sven_dark_carnival/sven_dark_carnival_head"
+			"item_description"		"#DOTA_Item_Desc_Copy_of_Svens_Dark_Carnival_Weapon"
+			"item_name"		"#DOTA_Item_Automaton_Svens_Head"
+			"item_quality"		"unique"
+			"item_slot"		"head_persona_1"
+			"model_player"		"models/items/sven/dark_carnival_sven/dark_carnival_sven_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"69"
+					"PortraitLightDistance"		"377"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor3"		"0.600000 0.200000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.100000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"234.822693 51.597408 107.094978"
+							"PortraitAngles"		"343.992920 195.292969 0.000000"
+							"PortraitFOV"		"24"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sven"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"0"
+				"asset_modifier"
+				{
+					"type"		"activity"
+					"asset"		"ALL"
+					"modifier"		"head_juggle"
+				}
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"sven_gods_strength"
+					"modifier"		"sven/dark_carnival/sven_gods_strength_dark_carnival"
+					"style"		"0"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_sven/sven_spell_gods_strength.vpcf"
+					"modifier"		"particles/econ/items/sven/dark_carnival/sven_carnival_helmet_gods_strength.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_sven/sven_loadout.vpcf"
+					"modifier"		"particles/econ/items/sven/dark_carnival/sven_carnival_loadout.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_sven/sven_spell_gods_strength_ambient.vpcf"
+					"modifier"		"particles/econ/items/sven/dark_carnival/sven_carnival_gods_strength_ambient.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+			}
+		}
+		"909"
+		{
+			"name"		"Automaton Sven's Belt"
+			"prefab"		"default_item"
+			"creation_date"		"2026-09-10"
+			"image_inventory"		"econ/items/sven/sven_dark_carnival/sven_dark_carnival_belt"
+			"item_description"		"#DOTA_Item_Desc_Copy_of_Svens_Dark_Carnival__Back"
+			"item_name"		"#DOTA_Item_Automaton_Svens_Belt"
+			"item_quality"		"unique"
+			"item_slot"		"belt_persona_1"
+			"item_type_name"		"#DOTA_WearableType_Belt"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/sven/dark_carnival_sven/dark_carnival_sven_belt.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"69"
+					"PortraitLightDistance"		"377"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor3"		"0.600000 0.200000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.100000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"195.629822 -151.114487 114.770355"
+							"PortraitAngles"		"13.699951 141.663208 0.000000"
+							"PortraitFOV"		"49"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sven"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+			}
+		}
+		"910"
+		{
+			"name"		"Automaton Sven's Shoulders"
+			"prefab"		"default_item"
+			"creation_date"		"2026-09-10"
+			"image_inventory"		"econ/items/sven/sven_dark_carnival/sven_dark_carnival_shoulders"
+			"item_name"		"#DOTA_Item_Automaton_Svens_Shoulders"
+			"item_quality"		"unique"
+			"item_slot"		"shoulder_persona_1"
+			"item_type_name"		"#DOTA_WearableType_Shoulders"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/sven/dark_carnival_sven/dark_carnival_sven_shoulders.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"69"
+					"PortraitLightDistance"		"377"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor3"		"0.600000 0.200000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.100000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"143.377808 30.610006 131.733826"
+							"PortraitAngles"		"353.605957 189.651489 0.000000"
+							"PortraitFOV"		"39"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sven"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+			}
+		}
+		"911"
+		{
+			"name"		"Automaton Pugna's Claw"
+			"prefab"		"default_item"
+			"creation_date"		"2026-09-15"
+			"image_inventory"		"econ/items/pugna/pugna_dark_carnival/pugna_dark_carnival_claw"
+			"item_name"		"#DOTA_Item_Automaton_Pugnas_Claw"
+			"item_quality"		"unique"
+			"item_slot"		"arms_persona_1"
+			"model_player"		"models/items/pugna/pugna_carnival/pugna_carnival_arms.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"70.206467 -84.976051 359.859100"
+					"PortraitLightAngles"		"39.644165 124.909058 0.000000"
+					"PortraitLightFOV"		"69"
+					"PortraitLightDistance"		"138"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.300000 0.600000 1.000000"
+					"PortraitBackgroundColor2"		"0.700000 0.900000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-3.140 9.860 1.520"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"69.701935 -205.080475 135.043793"
+							"PortraitAngles"		"16.490479 112.686768 0.000000"
+							"PortraitFOV"		"34"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_pugna"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"0"
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/pugna/pugna_carnival/pugna_carnival_base.vmdl"
+					"modifier"		"hands"
+					"value"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/pugna/pugna_dark_carnival/pugna_dark_carnival_claw_zap.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/pugna/pugna_dark_carnival/pugna_carnival_ambient_cannon.vpcf"
+				}
+			}
+		}
+		"912"
+		{
+			"name"		"Automaton Pugna's Horns"
+			"prefab"		"default_item"
+			"creation_date"		"2026-09-15"
+			"image_inventory"		"econ/items/pugna/pugna_carnival/pugna_carnival_head"
+			"item_name"		"#DOTA_Item_Automaton_Pugnas_Horns"
+			"item_quality"		"unique"
+			"item_slot"		"head_persona_1"
+			"model_player"		"models/items/pugna/pugna_carnival/pugna_carnival_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"122.000000 11.780000 166.339996"
+					"PortraitLightAngles"		"164.229996 5.660000 0.000000"
+					"PortraitLightFOV"		"76"
+					"PortraitLightDistance"		"124"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.125000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"1.225000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 0.000000 1.000000"
+					"PortraitBackgroundColor2"		"0.500000 0.000000 0.500000"
+					"PortraitBackgroundColor3"		"0.500000 0.000000 0.500000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.093023"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-197.530 -68.960 164.870"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"180.234543 -117.369339 159.582489"
+							"PortraitAngles"		"1.878662 146.535645 0.000000"
+							"PortraitFOV"		"24"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_pugna"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"0"
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"pugna_life_drain"
+					"modifier"		"pugna/dark_carnival/pugna_life_drain_carnival"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_pugna/pugna_life_drain.vpcf"
+					"modifier"		"particles/econ/items/pugna/dark_carnival/pugna_carnival_life_drain.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_pugna/pugna_shard_life_drain.vpcf"
+					"modifier"		"particles/econ/items/pugna/dark_carnival/pugna_carnival_life_drain_shard.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_pugna/pugna_life_give.vpcf"
+					"modifier"		"particles/econ/items/pugna/dark_carnival/pugna_carnival_life_give.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_pugna/pugna_shard_life_give.vpcf"
+					"modifier"		"particles/econ/items/pugna/dark_carnival/pugna_carnival_life_give_shard.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
 			}
 		}
 		"913"
@@ -45970,6 +47884,249 @@
 					"value"		"9"
 				}
 				"is inspectable"		"0"
+			}
+		}
+		"924"
+		{
+			"name"		"Automaton Oracle's Head"
+			"prefab"		"default_item"
+			"capabilities"
+			{
+				"nameable"		"1"
+				"can_have_sockets"		"1"
+				"gems_can_be_extracted"		"1"
+				"can_gift_wrap"		"1"
+			}
+			"creation_date"		"2026-10-19"
+			"event_id"		"EVENT_ID_NONE"
+			"image_inventory"		"econ/items/oracle/oracle_carnival/oracle_carnival_head"
+			"item_name"		"#DOTA_Item_Automaton_Oracles_Head"
+			"item_quality"		"unique"
+			"item_rarity"		"legendary"
+			"item_slot"		"head_persona_1"
+			"item_type_name"		"#DOTA_WearableType_New_Item"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/oracle/oracle_carnival/oracle_carnival_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"69.050003 104.889999 292.140015"
+					"PortraitLightAngles"		"49.180000 238.860001 0.000000"
+					"PortraitLightFOV"		"41"
+					"PortraitLightDistance"		"267"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.525000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"12.500000"
+					"PortraitSpecularColor"		"251 231 123"
+					"PortraitSpecularDirection"		"0.000000 -1.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"6.450 88.720 91.570"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"171.905823 -57.996552 255.948868"
+							"PortraitAngles"		"12.545847 163.440674 0.000000"
+							"PortraitFOV"		"21"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"1"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_oracle"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+			}
+		}
+		"925"
+		{
+			"name"		"Automaton Bristleback's Head"
+			"prefab"		"default_item"
+			"creation_date"		"2026-10-19"
+			"image_inventory"		"econ/items/bristleback/bristlebot/bristlebot_head"
+			"item_name"		"#DOTA_Item_Automaton_Bristlebacks_Head"
+			"item_quality"		"unique"
+			"item_slot"		"head_persona_1"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/bristleback/bristlebot/bristlebot_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"54.318752 -134.263016 170.358459"
+					"PortraitLightAngles"		"27.048340 103.496704 0.000000"
+					"PortraitLightFOV"		"48"
+					"PortraitLightDistance"		"200"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 0.500000 0.300000"
+					"PortraitBackgroundColor2"		"0.000000 0.100000 0.000000"
+					"PortraitBackgroundColor3"		"1.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-14.090 -6.340 8.790"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"466.036224 -339.185333 100.193779"
+							"PortraitAngles"		"359.483643 144.162598 0.845947"
+							"PortraitFOV"		"10"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_bristleback"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+			}
+		}
+		"926"
+		{
+			"name"		"Automaton Legion Commander's Head"
+			"prefab"		"default_item"
+			"creation_date"		"2026-10-19"
+			"image_inventory"		"econ/items/legion_commander/dark_carnival_legion_commander/dark_carnival_legion_commander_head"
+			"item_name"		"#DOTA_Item_Automaton_Legion_Commanders_Head"
+			"item_quality"		"unique"
+			"item_slot"		"head_persona_1"
+			"item_type_name"		"#DOTA_WearableType_Wearable"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/legion_commander/dark_carnival_legion_commander/dark_carnival_legion_commander_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"157.049393 -77.693619 220.276001"
+					"PortraitLightAngles"		"22.933960 160.142212 0.000000"
+					"PortraitLightFOV"		"22"
+					"PortraitLightDistance"		"283"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_juggernaut/juggernaut_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.757062"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-31.670 34.840 37.060"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"334.045685 111.485519 209.742645"
+							"PortraitAngles"		"10.546875 197.622070 0.000000"
+							"PortraitFOV"		"12"
+							"PortraitFar"		"585"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_legion_commander"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
 			}
 		}
 		"4000"
@@ -123900,2174 +126057,5 @@
 			"used_by_heroes"
 			{
 				"npc_dota_hero_crystal_maiden"		"1"
-			}
-		}
-		"5217"
-		{
-			"name"		"Claddish Voyager's Second Chance"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/kunkka/second_chance_of_the_kunkkistadore/second_chance_of_the_kunkkistadore"
-			"item_description"		"#DOTA_Item_Desc_Claddish_Voyagers_Second_Chance"
-			"item_name"		"#DOTA_Item_Claddish_Voyagers_Second_Chance"
-			"item_slot"		"belt"
-			"item_type_name"		"#DOTA_WearableType_Pistol"
-			"model_player"		"models/items/kunkka/second_chance_of_the_kunkkistadore/second_chance_of_the_kunkkistadore.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"73.134377 23.326252 204.436188"
-					"PortraitLightAngles"		"56.430000 203.419998 359.079987"
-					"PortraitLightFOV"		"58.000000"
-					"PortraitLightDistance"		"226.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"4.525000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor2"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.500000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.196000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-17.980 -22.490 -1.490"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"125.475769 -109.490112 121.703484"
-							"PortraitAngles"		"13.150635 134.022217 0.000000"
-							"PortraitFOV"		"34.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_kunkka"		"1"
-			}
-		}
-		"5218"
-		{
-			"name"		"Claddish Voyager's First Chance"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/kunkka/first_chance_of_the_kunkkistadore/first_chance_of_the_kunkkistadore"
-			"item_description"		"#DOTA_Item_Desc_Claddish_Voyagers_First_Chance"
-			"item_name"		"#DOTA_Item_Claddish_Voyagers_First_Chance"
-			"item_rarity"		"uncommon"
-			"item_slot"		"back"
-			"item_type_name"		"#DOTA_WearableType_Pistol"
-			"model_player"		"models/items/kunkka/first_chance_of_the_kunkkistadore/first_chance_of_the_kunkkistadore.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"26.170437 56.724640 139.963943"
-					"PortraitLightAngles"		"56.430000 203.419998 359.079987"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"80.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"4.525000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor2"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.500000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_RUN"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-17.980 -22.490 -1.490"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"105.705353 78.357033 147.898712"
-							"PortraitAngles"		"25.109253 216.875610 0.000000"
-							"PortraitFOV"		"45.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_kunkka"		"1"
-			}
-		}
-		"5219"
-		{
-			"name"		"Claddish Voyager's Gloves"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/kunkka/kunkkistadores_gloves/kunkkistadores_gloves"
-			"item_description"		"#DOTA_Item_Desc_Claddish_Voyagers_Gloves"
-			"item_name"		"#DOTA_Item_Claddish_Voyagers_Gloves"
-			"item_slot"		"gloves"
-			"item_type_name"		"#DOTA_WearableType_Gloves"
-			"model_player"		"models/items/kunkka/kunkkistadores_gloves/kunkkistadores_gloves.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"45.529533 -40.789009 179.154999"
-					"PortraitLightAngles"		"56.430000 203.419998 359.079987"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"80.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"4.525000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor2"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.500000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-17.980 -22.490 -1.490"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"136.092056 20.428078 103.577484"
-							"PortraitAngles"		"2.103882 172.155762 0.000000"
-							"PortraitFOV"		"39.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_kunkka"		"1"
-			}
-		}
-		"5220"
-		{
-			"name"		"Claddish Voyager's Helm"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/kunkka/kunkkistadores_helm/kunkkistadores_helm"
-			"item_description"		"#DOTA_Item_Desc_Claddish_Voyagers_Helm"
-			"item_name"		"#DOTA_Item_Claddish_Voyagers_Helm"
-			"item_rarity"		"rare"
-			"item_slot"		"head"
-			"item_type_name"		"#DOTA_WearableType_Helmet"
-			"model_player"		"models/items/kunkka/kunkkistadores_helm/kunkkistadores_helm.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"31.558674 -0.232055 209.625870"
-					"PortraitLightAngles"		"49.378052 170.266113 359.077148"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"80.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"4.525000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor2"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.500000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-17.980 -22.490 -1.490"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"139.829224 -117.942711 196.621323"
-							"PortraitAngles"		"7.800293 139.339600 0.000000"
-							"PortraitFOV"		"20.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_kunkka"		"1"
-			}
-		}
-		"5221"
-		{
-			"name"		"Claddish Voyager's Treads"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/kunkka/treds_of_the_kunkkistadore/treds_of_the_kunkkistadore"
-			"item_description"		"#DOTA_Item_Desc_Claddish_Voyagers_Treads"
-			"item_name"		"#DOTA_Item_Claddish_Voyagers_Treads"
-			"item_slot"		"legs"
-			"item_type_name"		"#DOTA_WearableType_Boots"
-			"model_player"		"models/items/kunkka/treds_of_the_kunkkistadore/treds_of_the_kunkkistadore.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"35.959999 12.100000 191.929993"
-					"PortraitLightAngles"		"56.430000 203.419998 359.079987"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"80.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"4.525000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor2"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.500000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-17.980 -22.490 -1.490"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"-44.539280 -125.880875 29.300915"
-							"PortraitAngles"		"6.031494 69.537964 0.000000"
-							"PortraitFOV"		"34.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_kunkka"		"1"
-			}
-		}
-		"5222"
-		{
-			"name"		"Claddish Voyager's Chestplate"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/kunkka/chestplate_of_the_kunkkistadore/chestplate_of_the_kunkkistadore"
-			"item_description"		"#DOTA_Item_Desc_Claddish_Voyagers_Chestplate"
-			"item_name"		"#DOTA_Item_Claddish_Voyagers_Chestplate"
-			"item_slot"		"neck"
-			"item_type_name"		"#DOTA_WearableType_Armor"
-			"model_player"		"models/items/kunkka/chestplate_of_the_kunkkistadore/chestplate_of_the_kunkkistadore.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"44.922672 -32.110210 179.155014"
-					"PortraitLightAngles"		"56.430000 203.419998 359.079987"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"80.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"4.525000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor2"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.500000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-17.980 -22.490 -1.490"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"193.785202 -56.800629 235.501297"
-							"PortraitAngles"		"27.542725 163.278809 0.000000"
-							"PortraitFOV"		"34.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_kunkka"		"1"
-			}
-		}
-		"5223"
-		{
-			"name"		"Claddish Voyager's Elegant Pauldron"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/kunkka/elegant_shoulders_of_the_kunkkistadore/elegant_shoulders_of_the_kunkkistadore"
-			"item_description"		"#DOTA_Item_Desc_Claddish_Voyagers_Elegant_Pauldron"
-			"item_name"		"#DOTA_Item_Claddish_Voyagers_Elegant_Pauldron"
-			"item_rarity"		"uncommon"
-			"item_slot"		"shoulder"
-			"item_type_name"		"#DOTA_WearableType_Pauldron"
-			"model_player"		"models/items/kunkka/elegant_shoulders_of_the_kunkkistadore/elegant_shoulders_of_the_kunkkistadore.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"47.963802 26.556429 187.345078"
-					"PortraitLightAngles"		"56.430000 203.419998 359.079987"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"185.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"4.525000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor2"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.500000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-17.980 -22.490 -1.490"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"142.070099 -113.600883 167.238144"
-							"PortraitAngles"		"8.690186 139.026489 0.000000"
-							"PortraitFOV"		"30.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_kunkka"		"1"
-			}
-		}
-		"5224"
-		{
-			"name"		"Claddish Voyager's True North"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/kunkka/kunkkistadores_true_north/kunkkistadores_true_north"
-			"item_description"		"#DOTA_Item_Desc_Kunkkistadores_True_North"
-			"item_name"		"#DOTA_Item_Claddish_Voyagers_True_North"
-			"item_rarity"		"uncommon"
-			"item_type_name"		"#DOTA_WearableType_Sword"
-			"model_player"		"models/items/kunkka/kunkkistadores_true_north/kunkkistadores_true_north.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"113.365486 -45.496368 140.160706"
-					"PortraitLightAngles"		"56.430000 203.419998 359.079987"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"80.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"4.525000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor2"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.500000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_RUN"
-					"PortraitAnimationCycle"		"0.240000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"1"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-17.980 -22.490 -1.490"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"52.312447 -170.048538 147.179977"
-							"PortraitAngles"		"32.305298 92.982788 43.093872"
-							"PortraitFOV"		"49.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_kunkka"		"1"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"particle_snapshot"
-					"asset"		"particles/models/heroes/kunkka/kunkka_sword_default.vsnap"
-					"modifier"		"particles/models/items/kunkka/kunkkistadores_true_north/kunkkistadores_true_north.vsnap"
-				}
-				"asset_modifier1"
-				{
-					"type"		"particle_create"
-					"modifier"		"particles/units/heroes/hero_kunkka/kunkka_weapon_glow_ambient.vpcf"
-				}
-			}
-		}
-		"5227"
-		{
-			"name"		"Ol' Chopper's Grizzled Face"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-13"
-			"image_inventory"		"econ/items/pudge/the_ol_choppers_head/the_ol_choppers_head"
-			"item_description"		"#DOTA_Item_Desc_The_Ol_Choppers_Grizzled_Face"
-			"item_name"		"#DOTA_Item_Ol_Choppers_Grizzled_Face"
-			"item_rarity"		"rare"
-			"item_slot"		"head"
-			"item_type_name"		"#DOTA_WearableType_Head"
-			"model_player"		"models/items/pudge/the_ol_choppers_head/the_ol_choppers_head.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"176.179993 96.470001 260.750000"
-					"PortraitLightAngles"		"49.610001 263.390015 0.000000"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"195.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"2.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor2"		"0.600000 1.000000 0.200000"
-					"PortraitBackgroundColor3"		"0.800000 1.000000 0.000000"
-					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-80.370 -163.950 25.750"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"163.389481 61.720078 142.881729"
-							"PortraitAngles"		"358.544312 200.945435 0.000000"
-							"PortraitFOV"		"33.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_pudge"		"1"
-			}
-		}
-		"5228"
-		{
-			"name"		"Sacred Orb Carapace"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-13"
-			"image_inventory"		"econ/items/nerubian_assassin/nyx_back_carapace/nyx_back_carapace"
-			"item_description"		"#DOTA_Item_Desc_Sacred_Orb_Carapace"
-			"item_name"		"#DOTA_Item_Sacred_Orb_Carapace"
-			"item_rarity"		"rare"
-			"item_slot"		"back"
-			"item_type_name"		"#DOTA_WearableType_Armor"
-			"model_player"		"models/items/nerubian_assassin/nyx_back_carapace/nyx_back_carapace.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"199.203339 -23.235662 145.041473"
-					"PortraitLightAngles"		"26.367188 168.947754 0.000000"
-					"PortraitLightFOV"		"56.000000"
-					"PortraitLightDistance"		"721.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.200000 0.600000 1.000000"
-					"PortraitBackgroundColor2"		"0.300000 0.500000 1.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"1"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"65.890 197.190 -59.720"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"52.318214 130.439636 202.105789"
-							"PortraitAngles"		"44.763794 237.875977 9.926147"
-							"PortraitFOV"		"73.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_nyx_assassin"		"1"
-			}
-		}
-		"5229"
-		{
-			"name"		"Whispering Dead Armor"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/lanaya/whispering_dead_armor/whispering_dead_armor"
-			"item_description"		"#DOTA_Item_Desc_Whispering_Dead_Armor"
-			"item_name"		"#DOTA_Item_Whispering_Dead_Armor"
-			"item_slot"		"armor"
-			"item_type_name"		"#DOTA_WearableType_Cloth_Armor"
-			"model_player"		"models/items/lanaya/whispering_dead_armor/whispering_dead_armor.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"53.389999 26.850000 164.369995"
-					"PortraitLightAngles"		"138.202515 12.804565 0.000000"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"142.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"4.350000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor2"		"1.000000 0.200000 1.000000"
-					"PortraitBackgroundColor3"		"1.000000 0.200000 1.000000"
-					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-215.720 -16.230 4.660"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"-0.768928 177.404434 160.343842"
-							"PortraitAngles"		"17.292480 270.395508 349.996948"
-							"PortraitFOV"		"37.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_templar_assassin"		"1"
-			}
-		}
-		"5230"
-		{
-			"name"		"Whispering Dead Mask"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/lanaya/whispering_dead_mask/whispering_dead_mask"
-			"item_description"		"#DOTA_Item_Desc_Whispering_Dead_Mask"
-			"item_name"		"#DOTA_Item_Whispering_Dead_Mask"
-			"item_rarity"		"rare"
-			"item_slot"		"head"
-			"item_type_name"		"#DOTA_WearableType_Mask"
-			"model_player"		"models/items/lanaya/whispering_dead_mask/whispering_dead_mask.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"68.626457 -38.650085 185.124176"
-					"PortraitLightAngles"		"32.184448 149.880981 0.000000"
-					"PortraitLightFOV"		"47.000000"
-					"PortraitLightDistance"		"105.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"78 78 78"
-					"PortraitShadowScale"		"3.925000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"112 112 112"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor2"		"1.000000 0.200000 1.000000"
-					"PortraitBackgroundColor3"		"1.000000 0.200000 1.000000"
-					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.965685"
-					"PortraitAmbientDirection"		"-213.082 -15.886 -1.047"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"104.448395 -83.062828 150.552628"
-							"PortraitAngles"		"358.434448 143.926392 349.996948"
-							"PortraitFOV"		"30.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_templar_assassin"		"1"
-			}
-		}
-		"5231"
-		{
-			"name"		"Whispering Dead Mantle"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/lanaya/whispering_dead_drapes/whispering_dead_drapes"
-			"item_description"		"#DOTA_Item_Desc_Whispering_Dead_Mantle"
-			"item_name"		"#DOTA_Item_Whispering_Dead_Mantle"
-			"item_rarity"		"uncommon"
-			"item_slot"		"shoulder"
-			"item_type_name"		"#DOTA_WearableType_Shoulders"
-			"model_player"		"models/items/lanaya/whispering_dead_drapes/whispering_dead_drapes.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"40.747154 -88.023537 156.233170"
-					"PortraitLightAngles"		"160.697021 324.871216 0.000000"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"216.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"4.350000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor2"		"1.000000 0.200000 1.000000"
-					"PortraitBackgroundColor3"		"1.000000 0.200000 1.000000"
-					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-215.720 -16.230 4.660"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"111.030632 -194.606201 167.502670"
-							"PortraitAngles"		"10.074463 121.624146 349.996948"
-							"PortraitFOV"		"23.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_templar_assassin"		"1"
-			}
-		}
-		"5232"
-		{
-			"name"		"Ataxia"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/chaos_knight/ataxia/ataxia"
-			"item_description"		"#DOTA_Item_Desc_Ataxia"
-			"item_name"		"#DOTA_Item_Ataxia"
-			"item_rarity"		"rare"
-			"item_slot"		"mount"
-			"item_type_name"		"#DOTA_WearableType_Warhorse"
-			"model_player"		"models/items/chaos_knight/ataxia/ataxia.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"111.512398 -130.388794 286.392731"
-					"PortraitLightAngles"		"40.177002 134.906616 0.000000"
-					"PortraitLightFOV"		"69.000000"
-					"PortraitLightDistance"		"377.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"1.000000 0.500000 0.000000"
-					"PortraitBackgroundColor2"		"1.000000 0.600000 0.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.100000 0.100000"
-					"PortraitBackgroundColor4"		"0.000000 0.610000 0.600000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.044000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"1"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"40.100 -86.250 -34.010"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"263.836304 -556.530090 296.902679"
-							"PortraitAngles"		"17.281494 114.032593 0.000000"
-							"PortraitFOV"		"35.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_chaos_knight"		"1"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"particle_create"
-					"modifier"		"particles/units/heroes/hero_chaos_knight/chaos_knight_ambient_tail.vpcf"
-				}
-				"asset_modifier1"
-				{
-					"type"		"particle_create"
-					"modifier"		"particles/units/heroes/hero_chaos_knight/chaos_knight_horse_ambient.vpcf"
-				}
-				"asset_modifier2"
-				{
-					"type"		"particle_create"
-					"modifier"		"particles/units/heroes/hero_chaos_knight/chaos_knight_feet_effects.vpcf"
-				}
-			}
-		}
-		"5233"
-		{
-			"name"		"Blade of Endless Havoc"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/chaos_knight/blade_of_entropy/blade_of_entropy"
-			"item_description"		"#DOTA_Item_Desc_Blade_of_Endless_Havoc"
-			"item_name"		"#DOTA_Item_Blade_of_Endless_Havoc"
-			"item_rarity"		"uncommon"
-			"item_type_name"		"#DOTA_WearableType_Sword"
-			"model_player"		"models/items/chaos_knight/blade_of_entropy/blade_of_entropy.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"-9.039167 -117.021362 231.058548"
-					"PortraitLightAngles"		"59.100952 99.602051 0.000000"
-					"PortraitLightFOV"		"69.000000"
-					"PortraitLightDistance"		"119.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"1.000000 0.500000 0.000000"
-					"PortraitBackgroundColor2"		"1.000000 0.600000 0.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.100000 0.100000"
-					"PortraitBackgroundColor4"		"0.000000 0.610000 0.600000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.024000"
-					"PortraitHideHero"		"1"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"40.100 -86.250 -34.010"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"20.722750 -354.799927 224.141815"
-							"PortraitAngles"		"16.215820 95.405273 62.061768"
-							"PortraitFOV"		"31.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_chaos_knight"		"1"
-			}
-		}
-		"5234"
-		{
-			"name"		"Helmet of Endless Havoc"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/chaos_knight/face_of_entropy/face_of_entropy"
-			"item_description"		"#DOTA_Item_Desc_Helm_of_Endless_Havoc"
-			"item_name"		"#DOTA_Item_Helmet_of_Endless_Havoc"
-			"item_rarity"		"rare"
-			"item_slot"		"head"
-			"item_type_name"		"#DOTA_WearableType_Helmet"
-			"model_player"		"models/items/chaos_knight/face_of_entropy/face_of_entropy.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"38.241962 -56.740032 259.271118"
-					"PortraitLightAngles"		"35.364990 125.277100 0.000000"
-					"PortraitLightFOV"		"69.000000"
-					"PortraitLightDistance"		"113.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"1.000000 0.500000 0.000000"
-					"PortraitBackgroundColor2"		"1.000000 0.600000 0.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.100000 0.100000"
-					"PortraitBackgroundColor4"		"0.000000 0.610000 0.600000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"40.100 -86.250 -34.010"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"213.070511 -155.975418 252.015457"
-							"PortraitAngles"		"5.866699 144.645996 0.000000"
-							"PortraitFOV"		"15.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_chaos_knight"		"1"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"particle_create"
-					"modifier"		"particles/units/heroes/hero_chaos_knight/chaos_knight_ambient_helmet.vpcf"
-				}
-			}
-		}
-		"5235"
-		{
-			"name"		"Shield of Endless Havoc"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/chaos_knight/shield_of_entropy/shield_of_entropy"
-			"item_description"		"#DOTA_Item_Desc_Shield_of_Endless_Havoc"
-			"item_name"		"#DOTA_Item_Shield_of_Endless_Havoc"
-			"item_rarity"		"uncommon"
-			"item_slot"		"offhand_weapon"
-			"item_type_name"		"#DOTA_WearableType_Shield"
-			"model_player"		"models/items/chaos_knight/shield_of_entropy/shield_of_entropy.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"7.848442 173.228439 225.021133"
-					"PortraitLightAngles"		"22.027588 278.085938 0.000000"
-					"PortraitLightFOV"		"54.000000"
-					"PortraitLightDistance"		"154.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"1.000000 0.500000 0.000000"
-					"PortraitBackgroundColor2"		"1.000000 0.600000 0.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.100000 0.100000"
-					"PortraitBackgroundColor4"		"0.000000 0.610000 0.600000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"1"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"40.100 -86.250 -34.010"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"-57.207821 370.624146 284.978638"
-							"PortraitAngles"		"19.121704 284.309692 0.000000"
-							"PortraitFOV"		"32.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_chaos_knight"		"1"
-			}
-		}
-		"5236"
-		{
-			"name"		"Mantle of Endless Havoc"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/chaos_knight/shoulders_of_entropy/shoulders_of_entropy"
-			"item_description"		"#DOTA_Item_Desc_Mantle_of_Endless_Havoc"
-			"item_name"		"#DOTA_Item_Mantle_of_Endless_Havoc"
-			"item_slot"		"shoulder"
-			"item_type_name"		"#DOTA_WearableType_Mantle"
-			"model_player"		"models/items/chaos_knight/shoulders_of_entropy/shoulders_of_entropy.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"67.523926 -92.944107 291.908417"
-					"PortraitLightAngles"		"39.688110 126.112061 0.000000"
-					"PortraitLightFOV"		"69.000000"
-					"PortraitLightDistance"		"201.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"1.000000 0.500000 0.000000"
-					"PortraitBackgroundColor2"		"1.000000 0.600000 0.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.100000 0.100000"
-					"PortraitBackgroundColor4"		"0.000000 0.610000 0.600000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"40.100 -86.250 -34.010"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"210.440125 -160.185120 315.385559"
-							"PortraitAngles"		"20.363159 144.744873 0.000000"
-							"PortraitFOV"		"19.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_chaos_knight"		"1"
-			}
-		}
-		"5237"
-		{
-			"name"		"Sacred Orb Helm"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-13"
-			"image_inventory"		"econ/items/nerubian_assassin/nyx_helmet_carapace/nyx_helmet_carapace"
-			"item_description"		"#DOTA_Item_Desc_Sacred_Orb_Helm"
-			"item_name"		"#DOTA_Item_Sacred_Orb_Helm"
-			"item_rarity"		"uncommon"
-			"item_slot"		"head"
-			"item_type_name"		"#DOTA_WearableType_Helm"
-			"model_player"		"models/items/nerubian_assassin/nyx_helmet_carapace/nyx_helmet_carapace.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"199.203339 -23.235662 145.041473"
-					"PortraitLightAngles"		"26.367188 168.947754 0.000000"
-					"PortraitLightFOV"		"56.000000"
-					"PortraitLightDistance"		"721.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.200000 0.600000 1.000000"
-					"PortraitBackgroundColor2"		"0.300000 0.500000 1.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"1"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"65.890 197.190 -59.720"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"124.602638 81.197639 148.097122"
-							"PortraitAngles"		"26.795654 219.462891 352.133789"
-							"PortraitFOV"		"41.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_nyx_assassin"		"1"
-			}
-		}
-		"5238"
-		{
-			"name"		"Sacred Orb Venom Claws"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-13"
-			"image_inventory"		"econ/items/nerubian_assassin/nyx_weapon_carapace/nyx_weapon_carapace"
-			"item_description"		"#DOTA_Item_Desc_Sacred_Orb_Venom_Claws"
-			"item_name"		"#DOTA_Item_Sacred_Orb_Venom_Claws"
-			"item_rarity"		"uncommon"
-			"model_player"		"models/items/nerubian_assassin/nyx_weapon_carapace/nyx_weapon_carapace.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"199.203339 -23.235662 145.041473"
-					"PortraitLightAngles"		"26.367188 168.947754 0.000000"
-					"PortraitLightFOV"		"56.000000"
-					"PortraitLightDistance"		"721.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.200000 0.600000 1.000000"
-					"PortraitBackgroundColor2"		"0.300000 0.500000 1.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"65.890 197.190 -59.720"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"129.071732 104.632683 123.017555"
-							"PortraitAngles"		"22.489014 218.474121 359.928589"
-							"PortraitFOV"		"58.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_nyx_assassin"		"1"
-			}
-		}
-		"5239"
-		{
-			"name"		"Tidehunter Blink Dagger"
-			"prefab"		"wearable"
-			"creation_date"		"2013-09-04"
-			"image_inventory"		"econ/items/tidehunter/blink_dagger_tide"
-			"item_description"		"#DOTA_Item_Desc_Tidehunter_Blink_Dagger"
-			"item_name"		"#DOTA_Item_Tidehunter_Blink_Dagger"
-			"item_quality"		"genuine"
-			"item_rarity"		"mythical"
-			"item_slot"		"offhand_weapon"
-			"item_type_name"		"#DOTA_WearableType_Blink_Dagger"
-			"model_player"		"models/items/tidehunter/blink_dagger_tide/blink_dagger_tide.vmdl"
-			"particle_folder"		"particles/econ/items/tidehunter/tidehunter_blink_dagger"
-			"used_by_heroes"
-			{
-				"npc_dota_hero_tidehunter"		"1"
-			}
-			"visuals"
-			{
-				"skip_model_combine"		"0"
-				"asset_modifier0"
-				{
-					"type"		"particle_create"
-					"modifier"		"particles/econ/items/tidehunter/tidehunter_blink_dagger/tidehunter_blink_ambient.vpcf"
-				}
-			}
-		}
-		"5240"
-		{
-			"name"		"Wolfhound Rifle"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-02"
-			"image_inventory"		"econ/items/sniper/wolfhound_rifle/wolfhound_rifle"
-			"item_description"		"#DOTA_Item_Desc_Wolfhound_Rifle"
-			"item_name"		"#DOTA_Item_Wolfhound_Rifle"
-			"item_rarity"		"rare"
-			"item_type_name"		"#DOTA_WearableType_Rifle"
-			"model_player"		"models/items/sniper/wolfhound_rifle/wolfhound_rifle.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"-75.074516 -50.169971 140.933929"
-					"PortraitLightAngles"		"40.632935 27.377930 0.000000"
-					"PortraitLightFOV"		"44"
-					"PortraitLightDistance"		"190"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"4.950000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16"
-					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.200000 0.700000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0"
-					"PortraitAnimationRate"		"0"
-					"PortraitHideHero"		"1"
-					"PortraitLightScale"		"3.925000"
-					"PortraitAmbientDirection"		"39.910 -29.100 -18.910"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"315.772858 -260.899109 132.715393"
-							"PortraitAngles"		"10.893457 140.562271 17.279999"
-							"PortraitFOV"		"21"
-							"PortraitFar"		"1000"
-						}
-					}
-					"PortraitHideParticles"		"0"
-					"PortraitHideDropShadow"		"1"
-					"PortraitDesaturateParticles"		"0"
-				}
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_sniper"		"1"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"activity"
-					"asset"		"ACT_DOTA_LOADOUT"
-					"modifier"		"wolfhound"
-				}
-				"asset_modifier1"
-				{
-					"type"		"activity"
-					"asset"		"ACT_DOTA_CAPTURE"
-					"modifier"		"wolfhound"
-				}
-				"asset_modifier2"
-				{
-					"type"		"activity"
-					"asset"		"ACT_DOTA_IDLE_RARE"
-					"modifier"		"wolfhound"
-				}
-			}
-		}
-		"5241"
-		{
-			"name"		"Flaming Scepter of Ancestral Luck"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-05"
-			"image_inventory"		"econ/items/ogre_magi/ogre_ancestral_weapon/ogre_ancestral_weapon"
-			"item_description"		"#DOTA_Item_Desc_Flaming_Scepter_of_Ancestral_Luck"
-			"item_name"		"#DOTA_Item_Flaming_Scepter_of_Ancestral_Luck"
-			"item_rarity"		"rare"
-			"item_type_name"		"#DOTA_WearableType_Club"
-			"model_player"		"models/items/ogre_magi/ogre_ancestral_weapon/ogre_ancestral_weapon.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"-63.208717 -13.300231 204.962692"
-					"PortraitLightAngles"		"94.652710 60.397339 0.000000"
-					"PortraitLightFOV"		"90"
-					"PortraitLightDistance"		"321"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16"
-					"PortraitBackgroundColor1"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor2"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor3"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor4"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_ATTACK"
-					"PortraitAnimationCycle"		"0.016000"
-					"PortraitAnimationRate"		"0"
-					"PortraitHideHero"		"1"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-35.360 -76.140 -32.070"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"-584.334045 53.934464 3.915419"
-							"PortraitAngles"		"359.121094 8.234253 -72.306519"
-							"PortraitFOV"		"17"
-							"PortraitFar"		"1000"
-						}
-					}
-					"PortraitHideParticles"		"0"
-					"PortraitHideDropShadow"		"0"
-					"PortraitDesaturateParticles"		"0"
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_ogre_magi"		"1"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"activity"
-					"asset"		"ACT_DOTA_CAST_ABILITY_2"
-					"modifier"		"ancestral_scepter"
-				}
-			}
-		}
-		"5242"
-		{
-			"name"		"Bracer and Band of Ancestral Luck"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-05"
-			"image_inventory"		"econ/items/ogre_magi/ogre_ancestral_arms/ogre_ancestral_arms"
-			"item_description"		"#DOTA_Item_Desc_Bracer_and_Band"
-			"item_name"		"#DOTA_Item_Bracer_and_Band_of_Ancestral_Luck"
-			"item_slot"		"arms"
-			"item_type_name"		"#DOTA_WearableType_Bracer"
-			"model_player"		"models/items/ogre_magi/ogre_ancestral_arms/ogre_ancestral_arms.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"140.468948 -17.665033 332.980103"
-					"PortraitLightAngles"		"87.429199 168.195190 0.000000"
-					"PortraitLightFOV"		"69.000000"
-					"PortraitLightDistance"		"377.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor2"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor3"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor4"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_ATTACK"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"450.452606 -49.794052 153.970352"
-							"PortraitAngles"		"11.293945 173.358765 0.000000"
-							"PortraitFOV"		"29.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_ogre_magi"		"1"
-			}
-		}
-		"5243"
-		{
-			"name"		"Mantle of Ancestral Luck"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-05"
-			"image_inventory"		"econ/items/ogre_magi/ogre_ancestral_back/ogre_ancestral_back"
-			"item_description"		"#DOTA_Item_Desc_Mantle_of_Ancestral_Luck"
-			"item_name"		"#DOTA_Item_Mantle_of_Ancestral_Luck"
-			"item_rarity"		"uncommon"
-			"item_slot"		"back"
-			"item_type_name"		"#DOTA_WearableType_Mantle"
-			"model_player"		"models/items/ogre_magi/ogre_ancestral_back/ogre_ancestral_back.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"140.468948 -17.665033 332.980103"
-					"PortraitLightAngles"		"87.429199 168.195190 0.000000"
-					"PortraitLightFOV"		"69.000000"
-					"PortraitLightDistance"		"377.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor2"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor3"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor4"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_ATTACK"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"-558.081970 201.237518 168.999268"
-							"PortraitAngles"		"6.256714 339.834595 0.000000"
-							"PortraitFOV"		"29.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_ogre_magi"		"1"
-			}
-		}
-		"5244"
-		{
-			"name"		"Belt of Ancestral Luck"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-05"
-			"image_inventory"		"econ/items/ogre_magi/ogre_ancestral_belt/ogre_ancestral_belt"
-			"item_description"		"#DOTA_Item_Desc_Belt_of_Ancestral_Luck"
-			"item_name"		"#DOTA_Item_Belt_of_Ancestral_Luck"
-			"item_rarity"		"uncommon"
-			"item_slot"		"belt"
-			"item_type_name"		"#DOTA_WearableType_Belt"
-			"model_player"		"models/items/ogre_magi/ogre_ancestral_belt/ogre_ancestral_belt.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"140.468948 -17.665033 332.980103"
-					"PortraitLightAngles"		"87.429199 168.195190 0.000000"
-					"PortraitLightFOV"		"69.000000"
-					"PortraitLightDistance"		"377.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor2"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor3"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor4"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_ATTACK"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"450.452606 -49.794052 153.970352"
-							"PortraitAngles"		"11.293945 173.358765 0.000000"
-							"PortraitFOV"		"29.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_ogre_magi"		"1"
-			}
-		}
-		"5245"
-		{
-			"name"		"Masks of Ancestral Luck"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-05"
-			"image_inventory"		"econ/items/ogre_magi/ogre_ancestral_head/ogre_ancestral_head"
-			"item_description"		"#DOTA_Item_Desc_Masks_of_Ancestral_Luck"
-			"item_name"		"#DOTA_Item_Masks_of_Ancestral_Luck"
-			"item_rarity"		"uncommon"
-			"item_slot"		"head"
-			"item_type_name"		"#DOTA_WearableType_Masks"
-			"model_player"		"models/items/ogre_magi/ogre_ancestral_head/ogre_ancestral_head.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"107.081284 90.068001 302.825348"
-					"PortraitLightAngles"		"50.471191 230.471191 0.000000"
-					"PortraitLightFOV"		"29"
-					"PortraitLightDistance"		"377"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16"
-					"PortraitBackgroundColor1"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor2"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor3"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundColor4"		"0.900000 0.700000 0.100000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_ATTACK"
-					"PortraitAnimationCycle"		"0"
-					"PortraitAnimationRate"		"0"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"438.160919 -94.334465 166.501846"
-							"PortraitAngles"		"0.780029 166.816406 0.000000"
-							"PortraitFOV"		"14"
-							"PortraitFar"		"1000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_ogre_magi"		"1"
-			}
-		}
-		"5247"
-		{
-			"name"		"Jewel of the Forest Gloves"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-06"
-			"image_inventory"		"econ/items/drow/drow_jeweloftheforest_gloves/drow_jeweloftheforest_gloves"
-			"item_description"		"#DOTA_Item_Desc_Jewel_of_the_Forest_Gloves"
-			"item_name"		"#DOTA_Item_Jewel_of_the_Forest_Gloves"
-			"item_slot"		"arms"
-			"item_type_name"		"#DOTA_WearableType_Gloves"
-			"model_player"		"models/items/drow/drow_jeweloftheforest_gloves/drow_jeweloftheforest_gloves.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"-17.279810 -1.349969 278.853455"
-					"PortraitLightAngles"		"33.244629 229.246216 0.000000"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"377.000000"
-					"PortraitLightColor"		"254 250 250"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_ATTACK"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.730390"
-					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"171.879547 52.706654 142.703781"
-							"PortraitAngles"		"8.915405 202.972412 358.082886"
-							"PortraitFOV"		"26.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_drow_ranger"		"1"
-			}
-		}
-		"5248"
-		{
-			"name"		"Jewel of the Forest Pauldrons"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-06"
-			"image_inventory"		"econ/items/drow/drow_jeweloftheforest_pauldrons/drow_jeweloftheforest_pauldrons"
-			"item_description"		"#DOTA_Item_Desc_Jewel_of_the_Forest_Pauldrons"
-			"item_name"		"#DOTA_Item_Jewel_of_the_Forest_Pauldrons"
-			"item_rarity"		"uncommon"
-			"item_slot"		"shoulder"
-			"item_type_name"		"#DOTA_WearableType_Shoulder_Guards"
-			"model_player"		"models/items/drow/drow_jeweloftheforest_pauldrons/drow_jeweloftheforest_pauldrons.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"63.286118 -81.949020 172.518677"
-					"PortraitLightAngles"		"65.544434 177.039185 0.000000"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"377.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_ATTACK"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"1"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"143.802292 -11.217784 154.044037"
-							"PortraitAngles"		"14.655762 174.704590 358.082886"
-							"PortraitFOV"		"24.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_drow_ranger"		"1"
-			}
-		}
-		"5249"
-		{
-			"name"		"Jewel of the Forest Boots"
-			"prefab"		"wearable"
-			"creation_date"		"2013-08-06"
-			"image_inventory"		"econ/items/drow/drow_jeweloftheforest_boots/drow_jeweloftheforest_boots"
-			"item_description"		"#DOTA_Item_Desc_Jewel_of_the_Forest_Boots"
-			"item_name"		"#DOTA_Item_Jewel_of_the_Forest_Boots"
-			"item_slot"		"legs"
-			"item_type_name"		"#DOTA_WearableType_Boots"
-			"model_player"		"models/items/drow/drow_jeweloftheforest_boots/drow_jeweloftheforest_boots.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"160.579620 -225.511246 203.864548"
-					"PortraitLightAngles"		"31.354980 144.678955 0.000000"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"377.000000"
-					"PortraitLightColor"		"254 248 242"
-					"PortraitShadowColor"		"74 74 74"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"79 108 108"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_ATTACK"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"4.500000"
-					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"143.617050 -18.196016 79.031197"
-							"PortraitAngles"		"22.346191 172.699585 4.965820"
-							"PortraitFOV"		"49.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_drow_ranger"		"1"
-			}
-		}
-		"5250"
-		{
-			"name"		"Black Boots of the Voyager"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/kunkka/black_boots_of_the_voyager/black_boots_of_the_voyager"
-			"item_description"		"#DOTA_Item_Desc_Black_Boots_of_the_Voyager"
-			"item_name"		"#DOTA_Item_Black_Boots_of_the_Voyager"
-			"item_slot"		"legs"
-			"item_type_name"		"#DOTA_WearableType_Boots"
-			"model_player"		"models/items/kunkka/black_boots_of_the_voyager/black_boots_of_the_voyager.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"35.959999 12.100000 191.929993"
-					"PortraitLightAngles"		"56.430000 203.419998 359.079987"
-					"PortraitLightFOV"		"90.000000"
-					"PortraitLightDistance"		"80.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"4.525000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor2"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.500000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-17.980 -22.490 -1.490"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"-44.539280 -125.880875 29.300915"
-							"PortraitAngles"		"6.031494 69.537964 0.000000"
-							"PortraitFOV"		"34.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_kunkka"		"1"
-			}
-		}
-		"5251"
-		{
-			"name"		"Green Sleeves of the Voyager"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/kunkka/green_sleeves_of_the_voyager/green_sleeves_of_the_voyager"
-			"item_description"		"#DOTA_Item_Desc_Green_Sleeves_of_the_Voyager"
-			"item_name"		"#DOTA_Item_Green_Sleeves_of_the_Voyager"
-			"item_slot"		"gloves"
-			"item_type_name"		"#DOTA_WearableType_Gloves"
-			"model_player"		"models/items/kunkka/green_sleeves_of_the_voyager/green_sleeves_of_the_voyager.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"71.176506 49.275066 157.290009"
-					"PortraitLightAngles"		"47.268677 202.225342 359.077148"
-					"PortraitLightFOV"		"72.000000"
-					"PortraitLightDistance"		"95.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"4.525000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor2"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.500000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-17.980 -22.490 -1.490"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"136.092056 20.428078 103.577484"
-							"PortraitAngles"		"2.103882 172.155762 0.000000"
-							"PortraitFOV"		"39.000000"
-							"PortraitFar"		"1000.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_kunkka"		"1"
-			}
-		}
-		"5252"
-		{
-			"name"		"Ernest Do of the Voyager"
-			"prefab"		"wearable"
-			"creation_date"		"2013-07-19"
-			"image_inventory"		"econ/items/kunkka/ernest_do_of_the_voyager/ernest_do_of_the_voyager"
-			"item_description"		"#DOTA_Item_Desc_Ernest_Do_of_the_Voyager"
-			"item_name"		"#DOTA_Item_Ernest_Do_of_the_Voyager"
-			"item_rarity"		"rare"
-			"item_slot"		"head"
-			"item_type_name"		"#DOTA_WearableType_Hair"
-			"model_player"		"models/items/kunkka/ernest_do_of_the_voyager/ernest_do_of_the_voyager.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"31.558674 -0.232055 209.625870"
-					"PortraitLightAngles"		"49.378052 170.266113 359.077148"
-					"PortraitLightFOV"		"90"
-					"PortraitLightDistance"		"80"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"4.525000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16"
-					"PortraitBackgroundColor1"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor2"		"0.100000 0.200000 0.400000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.500000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0"
-					"PortraitAnimationRate"		"0"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-17.980 -22.490 -1.490"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"134.865021 -108.762825 183.198257"
-							"PortraitAngles"		"7.800293 139.339600 0.000000"
-							"PortraitFOV"		"20"
-							"PortraitFar"		"1000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"bucket"		"Normal"
-				"class"		"NoPrice"
-				"category_tags"		"Equipment"
-				"date"		"1/13/2014"
-				"price"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_kunkka"		"1"
-			}
-			"visuals"
-			{
-				"asset_modifier"
-				{
-					"type"		"activity"
-					"asset"		"ALL"
-					"modifier"		"ernest_pipe"
-					"style"		"0"
-				}
 			}
 		}

@@ -1,3 +1,2145 @@
+		"13113"
+		{
+			"name"		"TI9 Cache Gyro Airborne Machete Head"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-14"
+			"image_inventory"		"econ/items/gyrocopter/ti9_cache_gyro_airborne_machete_head/ti9_cache_gyro_airborne_machete_head"
+			"item_name"		"#DOTA_Item_Vote_Only_TI9_Cache_Gyro_Airborne_Machete_Head"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_Head"
+			"model_player"		"models/items/gyrocopter/ti9_cache_gyro_airborne_machete_head/ti9_cache_gyro_airborne_machete_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"49.680000 -59.250000 346.690002"
+					"PortraitLightAngles"		"110.059998 332.649994 0.000000"
+					"PortraitLightFOV"		"67"
+					"PortraitLightDistance"		"300"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"86.060 83.640 -38.760"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"174.794098 -115.610046 285.888824"
+							"PortraitAngles"		"12.826538 140.136108 0.000000"
+							"PortraitFOV"		"18"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_gyrocopter"		"1"
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"0"
+			}
+		}
+		"13114"
+		{
+			"name"		"TI9 Cache Gyro Airborne Machete Misc"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-14"
+			"image_inventory"		"econ/items/gyrocopter/ti9_cache_gyro_airborne_machete_misc/ti9_cache_gyro_airborne_machete_misc"
+			"item_name"		"#DOTA_Item_Vote_Only_TI9_Cache_Gyro_Airborne_Machete_Misc"
+			"item_slot"		"misc"
+			"item_type_name"		"#DOTA_WearableType_Misc"
+			"model_player"		"models/items/gyrocopter/ti9_cache_gyro_airborne_machete_misc/ti9_cache_gyro_airborne_machete_misc.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"207.730927 -60.226429 231.629807"
+					"PortraitLightAngles"		"14.886475 162.388916 0.000000"
+					"PortraitLightFOV"		"67"
+					"PortraitLightDistance"		"300"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"86.060 83.640 -38.760"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"231.364563 97.208946 230.589340"
+							"PortraitAngles"		"3.751833 215.870361 0.000000"
+							"PortraitFOV"		"52"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_gyrocopter"		"1"
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"0"
+			}
+		}
+		"13115"
+		{
+			"name"		"TI9 Cache Gyro Airborne Machete Off-Hand"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-14"
+			"image_inventory"		"econ/items/gyrocopter/ti9_cache_gyro_airborne_machete_off_hand/ti9_cache_gyro_airborne_machete_off_hand"
+			"item_name"		"#DOTA_Item_Vote_Only_TI9_Cache_Gyro_Airborne_Machete_OffHand"
+			"item_slot"		"offhand_weapon"
+			"item_type_name"		"#DOTA_WearableType_offhand_weapon"
+			"model_player"		"models/items/gyrocopter/ti9_cache_gyro_airborne_machete_off_hand/ti9_cache_gyro_airborne_machete_off_hand.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"207.298035 5.290609 285.804657"
+					"PortraitLightAngles"		"138.598022 355.198975 0.000000"
+					"PortraitLightFOV"		"67"
+					"PortraitLightDistance"		"300"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.279570"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"86.060 83.640 -38.760"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"307.335388 -189.416031 292.707428"
+							"PortraitAngles"		"24.389641 142.470703 0.000000"
+							"PortraitFOV"		"24"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_gyrocopter"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"entity_model"
+					"asset"		"npc_dota_gyrocopter_homing_missile"
+					"modifier"		"models/items/gyrocopter/ti9_cache_gyro_airborne_machete_off_hand/ti9_cache_gyro_airborne_machete_off_hand.vmdl"
+				}
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"0"
+			}
+		}
+		"13116"
+		{
+			"name"		"TI9 Cache Gyro Airborne Machete Weapon"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-14"
+			"image_inventory"		"econ/items/gyrocopter/ti9_cache_gyro_airborne_machete_weapon/ti9_cache_gyro_airborne_machete_weapon"
+			"item_name"		"#DOTA_Item_Vote_Only_TI9_Cache_Gyro_Airborne_Machete_Weapon"
+			"item_type_name"		"#DOTA_WearableType_Weapon"
+			"model_player"		"models/items/gyrocopter/ti9_cache_gyro_airborne_machete_weapon/ti9_cache_gyro_airborne_machete_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"207.730927 -60.226429 231.629807"
+					"PortraitLightAngles"		"14.886475 162.388916 0.000000"
+					"PortraitLightFOV"		"67"
+					"PortraitLightDistance"		"300"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"86.060 83.640 -38.760"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"248.124405 -199.124542 348.017395"
+							"PortraitAngles"		"23.181152 140.998535 0.000000"
+							"PortraitFOV"		"42"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_gyrocopter"		"1"
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"0"
+			}
+		}
+		"13122"
+		{
+			"name"		"Dolfrat and Roshinante Scholar Edition"
+			"prefab"		"courier"
+			"creation_date"		"2021-03-23"
+			"image_inventory"		"econ/courier/sw_donkey/sw_donkey"
+			"item_description"		"#DOTA_Item_Desc_Copy_of_Dolfrat_and_Roshinante"
+			"item_name"		"#DOTA_Item_Dolfrat_and_Roshinante_Scholar_Edition"
+			"item_rarity"		"mythical"
+			"particle_folder"		"particles/econ/courier/courier_dolfrat_and_roshinante"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-1.721895 -69.964607 196.436691"
+					"PortraitLightAngles"		"49.889999 111.050003 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"215"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"2.710785"
+					"PortraitAmbientDirection"		"-15.180 33.370 -28.140"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"465.769165 -526.643005 197.830627"
+							"PortraitAngles"		"9.552612 131.325073 0.000000"
+							"PortraitFOV"		"25"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+				"not marketable"
+				{
+					"attribute_class"		"not marketable"
+					"value"		"1"
+				}
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"courier"
+					"modifier"		"models/courier/sw_donkey/sw_donkey.vmdl"
+					"asset"		"radiant"
+				}
+				"asset_modifier1"
+				{
+					"type"		"courier"
+					"modifier"		"models/courier/sw_donkey/sw_donkey.vmdl"
+					"asset"		"dire"
+				}
+				"asset_modifier2"
+				{
+					"type"		"courier_flying"
+					"modifier"		"models/courier/sw_donkey/sw_donkey_flying.vmdl"
+					"asset"		"radiant"
+				}
+				"asset_modifier3"
+				{
+					"type"		"courier_flying"
+					"modifier"		"models/courier/sw_donkey/sw_donkey_flying.vmdl"
+					"asset"		"dire"
+				}
+				"asset_modifier4"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/courier/courier_dolfrat_and_roshinante/courier_dolfrat_and_roshinante_a.vpcf"
+				}
+			}
+		}
+		"13123"
+		{
+			"name"		"Wards of Dolfrat"
+			"prefab"		"ward"
+			"creation_date"		"2021-03-23"
+			"image_inventory"		"econ/items/wards/sw_ward/sw_ward_npc_dota_observer_wards"
+			"item_description"		"#DOTA_Item_Desc_Wards_of_Dolfrat"
+			"item_name"		"#DOTA_Item_Wards_of_Dolfrat"
+			"item_rarity"		"mythical"
+			"particle_folder"		"particles/econ/wards/f2p/f2p_ward"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"160.069824 196.026215 90.130226"
+					"PortraitLightAngles"		"358.895874 228.153076 0.000000"
+					"PortraitLightFOV"		"33.000000"
+					"PortraitLightDistance"		"306.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.500000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"8.398000"
+					"PortraitSpecularColor"		"251 73 82"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.251462"
+					"PortraitAnimationRate"		"1.000000"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"2.431000"
+					"PortraitAmbientDirection"		"400.000 -400.000 -50.000"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"308.783875 298.952881 291.929504"
+							"PortraitAngles"		"25.729176 224.071030 -24.479996"
+							"PortraitFOV"		"34.108002"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"SummonPosition"		"-1.519775 0.000000 0.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+				"game"
+				{
+					"PortraitLightPosition"		"90.029999 -98.820000 228.479996"
+					"PortraitLightAngles"		"53.980000 128.309998 0.000000"
+					"PortraitLightFOV"		"63.000000"
+					"PortraitLightDistance"		"322.000000"
+					"PortraitLightColor"		"237 250 254"
+					"PortraitShadowColor"		"84 84 84"
+					"PortraitShadowScale"		"5.000000"
+					"PortraitAmbientColor"		"111 173 189"
+					"PortraitAmbientScale"		"5.000000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitBackgroundTexture"		"materials/portraits_card/portrait_backgrounds/full_view_background.vmat"
+					"PortraitBackgroundModel"		"models/heroes/pedestal/pedestal_1_small.vmdl"
+					"PortraitLightScale"		"1.350000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-16.550 73.560 -14.170"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"350.314850 33.131905 230.738831"
+							"PortraitAngles"		"22.630007 185.240005 0.000000"
+							"PortraitFOV"		"20.000000"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitAnimationCycle"		"0.000000"
+					"PortraitAnimationRate"		"1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+				"not marketable"
+				{
+					"attribute_class"		"not marketable"
+					"value"		"1"
+				}
+			}
+			"used_by_heroes"		"1"
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"entity_model"
+					"asset"		"npc_dota_observer_wards"
+					"modifier"		"models/items/wards/sw_ward/sw_ward.vmdl"
+					"frequency"		"1"
+				}
+				"asset_modifier3"
+				{
+					"type"		"entity_model"
+					"asset"		"npc_dota_sentry_wards"
+					"modifier"		"models/items/wards/sw_ward/sw_ward.vmdl"
+					"frequency"		"1"
+				}
+			}
+		}
+		"13124"
+		{
+			"name"		"recycling_june2021_shards_treasure"
+			"prefab"		"dynamic_recipe"
+			"creation_date"		"2021-06-01"
+			"event_id"		"EVENT_ID_PLUS_SUBSCRIPTION"
+			"image_inventory"		"econ/testitem_slot_empty"
+			"item_description"		"#DOTA_Item_Desc_Copy_of_recycling_march2021_shards_treasure"
+			"item_name"		"#DOTA_Item_recycling_june2021_shards_treasure"
+			"item_type_name"		"#DOTA_WearableType_Recipe_Scroll"
+			"tool"
+			{
+				"type"		"dynamic_recipe"
+				"use_string"		"#ItemDynamicRecipe_Use"
+				"usage_capabilities"
+				{
+					"can_consume"		"1"
+				}
+				"usage"
+				{
+					"static_recipe"		"1"
+					"context_menu_prompt"		"#Disassemble_Treasure_Punchcard_Context"
+					"context_menu_confirm"		"#Disassemble_Treasure_Punchcard_Prompt"
+					"context_menu_confirm_title"		"#Disassemble_Punchcard_Prompt_Title"
+					"disable_delete"		"1"
+					"components"
+					{
+						"input"
+						{
+							"0"
+							{
+								"type"		"lootlist"
+								"lootlist"		"summer_2021_dplus_treasure"
+							}
+							"1"
+							{
+								"type"		"own_event_id"
+								"event_id"		"EVENT_ID_PLUS_SUBSCRIPTION"
+							}
+						}
+						"output"
+						{
+							"0"
+							{
+								"type"		"event"
+								"event_id"		"19"
+								"actions"
+								{
+									"50026"		"1"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		"13128"
+		{
+			"name"		"DeathBlossom Drow Ranger Head"
+			"prefab"		"wearable"
+			"creation_date"		"2019-10-04"
+			"hide_in_store"		"1"
+			"image_inventory"		"econ/items/drow/deathblossom_drow_ranger_head/deathblossom_drow_ranger_head"
+			"item_name"		"#DOTA_Item_DeathBlossom_Drow_Ranger_Head"
+			"item_slot"		"head"
+			"model_player"		"models/items/drow/deathblossom_drow_ranger_head/deathblossom_drow_ranger_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"6.970000 39.520000 167.710007"
+					"PortraitLightAngles"		"36.459999 259.640015 0.000000"
+					"PortraitLightFOV"		"84"
+					"PortraitLightDistance"		"73"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"11.230 -7.930 -16.650"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"97.760132 -35.638947 165.093506"
+							"PortraitAngles"		"22.631836 163.460083 0.000000"
+							"PortraitFOV"		"36"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_drow_ranger"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+			}
+		}
+		"13129"
+		{
+			"name"		"Faeriesnap Spriteleaf Back"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/puck/ti9_cache_puck_dionaea_muscipula_back/ti9_cache_puck_dionaea_muscipula_back"
+			"item_name"		"#DOTA_Item_Faeriesnap_Spriteleaf_Back"
+			"item_rarity"		"mythical"
+			"item_slot"		"back"
+			"item_type_name"		"#DOTA_WearableType_Back"
+			"model_player"		"models/items/puck/ti9_cache_puck_dionaea_muscipula_back/ti9_cache_puck_dionaea_muscipula_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"31.536917 -135.126373 231.610199"
+					"PortraitLightAngles"		"13.200073 102.535400 0.296631"
+					"PortraitLightFOV"		"58"
+					"PortraitLightDistance"		"147"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"254 254 254"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.600000 0.200000 1.000000"
+					"PortraitBackgroundColor2"		"0.200000 0.700000 1.000000"
+					"PortraitBackgroundColor3"		"0.500000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.400000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.720257"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"17.510 31.040 -20.140"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-122.281578 185.735519 251.356110"
+							"PortraitAngles"		"23.543701 303.607178 0.000000"
+							"PortraitFOV"		"44"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_puck"		"1"
+			}
+		}
+		"13130"
+		{
+			"name"		"Faeriesnap Spriteleaf Tail"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/puck/ti9_cache_puck_dionaea_muscipula_tail/ti9_cache_puck_dionaea_muscipula_tail"
+			"item_name"		"#DOTA_Item_Faeriesnap_Spriteleaf_Tail"
+			"item_rarity"		"mythical"
+			"item_slot"		"tail"
+			"item_type_name"		"#DOTA_WearableType_tail"
+			"model_player"		"models/items/puck/ti9_cache_puck_dionaea_muscipula_tail/ti9_cache_puck_dionaea_muscipula_tail.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"31.536917 -135.126373 231.610199"
+					"PortraitLightAngles"		"13.200073 102.535400 0.296631"
+					"PortraitLightFOV"		"58"
+					"PortraitLightDistance"		"147"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"254 254 254"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.600000 0.200000 1.000000"
+					"PortraitBackgroundColor2"		"0.200000 0.700000 1.000000"
+					"PortraitBackgroundColor3"		"0.500000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.400000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.504823"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"17.510 31.040 -20.140"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-229.578217 84.145798 209.596008"
+							"PortraitAngles"		"29.113770 326.074219 0.000000"
+							"PortraitFOV"		"30"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_puck"		"1"
+			}
+		}
+		"13131"
+		{
+			"name"		"Faeriesnap Spriteleaf Head"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/puck/ti9_cache_puck_dionaea_muscipula_head/ti9_cache_puck_dionaea_muscipula_head"
+			"item_name"		"#DOTA_Item_Faeriesnap_Spriteleaf_Head"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_Head"
+			"model_player"		"models/items/puck/ti9_cache_puck_dionaea_muscipula_head/ti9_cache_puck_dionaea_muscipula_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"31.536917 -135.126373 231.610199"
+					"PortraitLightAngles"		"13.200073 102.535400 0.296631"
+					"PortraitLightFOV"		"58"
+					"PortraitLightDistance"		"147"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"254 254 254"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.600000 0.200000 1.000000"
+					"PortraitBackgroundColor2"		"0.200000 0.700000 1.000000"
+					"PortraitBackgroundColor3"		"0.500000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.400000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.578778"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"17.510 31.040 -20.140"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"321.114014 592.716919 703.969666"
+							"PortraitAngles"		"39.396973 243.693237 0.000000"
+							"PortraitFOV"		"5"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_puck"		"1"
+			}
+		}
+		"13135"
+		{
+			"name"		"TI9 Cache Meepo Jungle babysitter Weapon"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-16"
+			"image_inventory"		"econ/items/meepo/ti9_cache_meepo_jungle_babysitter_weapon/ti9_cache_meepo_jungle_babysitter_weapon"
+			"item_name"		"#DOTA_Item_Vote_Only_TI9_Cache_Meepo_Jungle_babysitter_Weapon"
+			"item_type_name"		"#DOTA_WearableType_Weapon"
+			"model_player"		"models/items/meepo/ti9_cache_meepo_jungle_babysitter_weapon/ti9_cache_meepo_jungle_babysitter_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"42.580002 -198.339996 255.389999"
+					"PortraitLightAngles"		"43.130001 102.080002 0.000000"
+					"PortraitLightFOV"		"55"
+					"PortraitLightDistance"		"630"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"4.350000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.200000 0.600000 1.000000"
+					"PortraitBackgroundColor2"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.040816"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-5.980 22.280 -47.290"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-7.230999 -132.489151 143.399368"
+							"PortraitAngles"		"55.964355 69.472046 5.355835"
+							"PortraitFOV"		"64"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_meepo"		"1"
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"0"
+			}
+		}
+		"13136"
+		{
+			"name"		"TI9 Cache Meepo Jungle babysitter Back"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-16"
+			"image_inventory"		"econ/items/meepo/ti9_cache_meepo_jungle_babysitter_back/ti9_cache_meepo_jungle_babysitter_back"
+			"item_name"		"#DOTA_Item_Vote_Only_TI9_Cache_Meepo_Jungle_babysitter_Back"
+			"item_slot"		"back"
+			"item_type_name"		"#DOTA_WearableType_Back"
+			"model_player"		"models/items/meepo/ti9_cache_meepo_jungle_babysitter_back/ti9_cache_meepo_jungle_babysitter_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-88.899216 -170.752563 250.021072"
+					"PortraitLightAngles"		"46.983032 64.533691 0.000000"
+					"PortraitLightFOV"		"38"
+					"PortraitLightDistance"		"330"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"4.350000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.200000 0.600000 1.000000"
+					"PortraitBackgroundColor2"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.040816"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-5.980 22.280 -47.290"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-204.436478 -43.074509 119.519646"
+							"PortraitAngles"		"16.358643 12.595825 0.000000"
+							"PortraitFOV"		"48"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_meepo"		"1"
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"0"
+			}
+		}
+		"13137"
+		{
+			"name"		"TI9 Cache Meepo Jungle babysitter Tail"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-16"
+			"image_inventory"		"econ/items/meepo/ti9_cache_meepo_jungle_babysitter_tail/ti9_cache_meepo_jungle_babysitter_tail"
+			"item_name"		"#DOTA_Item_Vote_Only_TI9_Cache_Meepo_Jungle_babysitter_Tail"
+			"item_slot"		"tail"
+			"item_type_name"		"#DOTA_WearableType_tail"
+			"model_player"		"models/items/meepo/ti9_cache_meepo_jungle_babysitter_tail/ti9_cache_meepo_jungle_babysitter_tail.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-88.899216 -170.752563 250.021072"
+					"PortraitLightAngles"		"46.983032 64.533691 0.000000"
+					"PortraitLightFOV"		"55"
+					"PortraitLightDistance"		"630"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"4.350000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.200000 0.600000 1.000000"
+					"PortraitBackgroundColor2"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.040816"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-5.980 22.280 -47.290"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-189.140381 -53.563488 118.544060"
+							"PortraitAngles"		"29.168701 23.104248 0.000000"
+							"PortraitFOV"		"28"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_meepo"		"1"
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"0"
+			}
+		}
+		"13138"
+		{
+			"name"		"TI9 Cache Meepo Jungle babysitter Head"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-16"
+			"image_inventory"		"econ/items/meepo/ti9_cache_meepo_jungle_babysitter_head/ti9_cache_meepo_jungle_babysitter_head"
+			"item_name"		"#DOTA_Item_Vote_Only_TI9_Cache_Meepo_Jungle_babysitter_Head"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_Head"
+			"model_player"		"models/items/meepo/ti9_cache_meepo_jungle_babysitter_head/ti9_cache_meepo_jungle_babysitter_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"42.580002 -198.339996 255.389999"
+					"PortraitLightAngles"		"43.126831 102.079468 0.000000"
+					"PortraitLightFOV"		"55"
+					"PortraitLightDistance"		"630"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"4.350000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.200000 0.600000 1.000000"
+					"PortraitBackgroundColor2"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-5.980 22.280 -47.290"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"168.259598 -60.810440 103.542656"
+							"PortraitAngles"		"5.767822 160.153198 0.000000"
+							"PortraitFOV"		"33"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_meepo"		"1"
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"0"
+			}
+		}
+		"13139"
+		{
+			"name"		"TI9 Cache Meepo Jungle babysitter Arms"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-16"
+			"image_inventory"		"econ/items/meepo/ti9_cache_meepo_jungle_babysitter_arms/ti9_cache_meepo_jungle_babysitter_arms"
+			"item_name"		"#DOTA_Item_Vote_Only_TI9_Cache_Meepo_Jungle_babysitter_Arms"
+			"item_slot"		"arms"
+			"item_type_name"		"#DOTA_WearableType_Arms"
+			"model_player"		"models/items/meepo/ti9_cache_meepo_jungle_babysitter_arms/ti9_cache_meepo_jungle_babysitter_arms.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"42.580002 -198.339996 255.389999"
+					"PortraitLightAngles"		"43.130001 102.080002 0.000000"
+					"PortraitLightFOV"		"55"
+					"PortraitLightDistance"		"630"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"4.350000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.200000 0.600000 1.000000"
+					"PortraitBackgroundColor2"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-5.980 22.280 -47.290"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"57.688026 113.610893 134.684998"
+							"PortraitAngles"		"45.994263 255.322266 308.336792"
+							"PortraitFOV"		"25"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_meepo"		"1"
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"0"
+			}
+		}
+		"13140"
+		{
+			"name"		"TI9 Cache Meepo Jungle babysitter Shoulder"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-16"
+			"image_inventory"		"econ/items/meepo/ti9_cache_meepo_jungle_babysitter_shoulder/ti9_cache_meepo_jungle_babysitter_shoulder"
+			"item_name"		"#DOTA_Item_Vote_Only_TI9_Cache_Meepo_Jungle_babysitter_Shoulder"
+			"item_slot"		"shoulder"
+			"item_type_name"		"#DOTA_WearableType_Shoulder"
+			"model_player"		"models/items/meepo/ti9_cache_meepo_jungle_babysitter_shoulder/ti9_cache_meepo_jungle_babysitter_shoulder.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"198.104233 -45.177147 270.887451"
+					"PortraitLightAngles"		"46.192017 190.936890 0.000000"
+					"PortraitLightFOV"		"55"
+					"PortraitLightDistance"		"630"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"4.350000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.200000 0.600000 1.000000"
+					"PortraitBackgroundColor2"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.040816"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-5.980 22.280 -47.290"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"238.058441 -104.077522 128.032867"
+							"PortraitAngles"		"11.046753 159.691772 0.000000"
+							"PortraitFOV"		"23"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_meepo"		"1"
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"0"
+			}
+		}
+		"13141"
+		{
+			"name"		"Draconic Requiem - Belt"
+			"prefab"		"wearable"
+			"creation_date"		"2024-05-22"
+			"event_id"		"EVENT_ID_CROWNFALL"
+			"image_inventory"		"econ/items/death_prophet/scalefiends_hatred_belt/scalefiends_hatred_belt"
+			"item_name"		"#DOTA_Item_Draconic_Requiem__Belt"
+			"item_rarity"		"rare"
+			"item_slot"		"belt"
+			"item_type_name"		"#DOTA_WearableType_belt"
+			"model_player"		"models/items/death_prophet/scalefiends_hatred_belt/scalefiends_hatred_belt.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"31.000000 -49.860001 241.809998"
+					"PortraitLightAngles"		"57.740002 132.149994 0.000000"
+					"PortraitLightFOV"		"70"
+					"PortraitLightDistance"		"124"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-29.880 51.560 -1.190"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-281.591278 157.057083 294.420471"
+							"PortraitAngles"		"31.514282 327.996826 0.000000"
+							"PortraitFOV"		"32"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"tradable after date"		"1745002800"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_death_prophet"		"1"
+			}
+		}
+		"13142"
+		{
+			"name"		"Artist of the Astral Summer Loading Screen"
+			"prefab"		"loading_screen"
+			"creation_date"		"2020-02-06"
+			"event_id"		"EVENT_ID_FALL_2021"
+			"image_inventory"		"econ/loading_screens/precious_coral_ls"
+			"item_name"		"#DOTA_Item_Artist_of_the_Astral_Summer_Loading_Screen"
+			"item_rarity"		"mythical"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 403.187500"
+							"PortraitAngles"		"28.490007 212.830048 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"panorama/images/loadingscreens/precious_coral_ls/loadingscreen"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"static_attributes"
+			{
+				"tradable after date"
+				{
+					"attribute_class"		"tradable_after_date"
+					"value"		"1672567200"
+				}
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"loading_screen"
+					"asset"		"loadingscreens/precious_coral_ls/loadingscreen.vtex"
+					"modifier"		"loadingscreens/precious_coral_ls/loadingscreen.vtex"
+					"frequency"		"1"
+				}
+			}
+		}
+		"13143"
+		{
+			"name"		"Taunt: Unhidden Talents"
+			"prefab"		"taunt"
+			"creation_date"		"2021-01-07"
+			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
+			"image_inventory"		"econ/taunts/dota_item_taunt_razor"
+			"item_description"		"#DOTA_Item_Desc_Taunt_Ribbon"
+			"item_name"		"#DOTA_Item_Taunt_Unhidden_Talents"
+			"item_rarity"		"mythical"
+			"portraits"
+			{
+				"preview"
+				{
+					"PortraitLightPosition"		"-127.030647 -47.110435 112.221268"
+					"PortraitLightAngles"		"90.307617 167.920532 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"279"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"4.750000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitBackgroundModel"		"models/heroes/pedestal/pedestal_1.vmdl"
+					"PortraitAnimationActivity"		"ACT_DOTA_TAUNT"
+					"PortraitAnimationCycle"		"0.396552"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"18.200 -36.780 -11.370"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"336.546753 -257.009705 196.106735"
+							"PortraitAngles"		"1.799955 140.650085 0.000000"
+							"PortraitFOV"		"60"
+							"PortraitFar"		"2000"
+						}
+						"econ_set_preview"
+						{
+							"PortraitPosition"		"259.700012 -129.589996 350.000000"
+							"PortraitAngles"		"45.000000 160.250000 0.000000"
+							"PortraitFOV"		"29"
+							"PortraitFar"		"2000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"static_attributes"
+			{
+				"tradable after date"
+				{
+					"attribute_class"		"tradable_after_date"
+					"value"		"1672567200"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_razor"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"activity"
+					"asset"		"ACT_DOTA_TAUNT"
+					"modifier"		"taunt_ti11"
+					"style"		"0"
+					"gesture"		"1"
+				}
+				"skip_model_combine"		"1"
+			}
+		}
+		"13145"
+		{
+			"name"		"Taunt: High Flying Squirrel"
+			"prefab"		"taunt"
+			"creation_date"		"2021-01-17"
+			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
+			"image_inventory"		"econ/taunts/dota_icon_taunt_hoodwink_acorns"
+			"item_description"		"#DOTA_Item_Desc_Taunt_High_Flying_Squirrel"
+			"item_name"		"#DOTA_Item_Taunt_High_Flying_Squirrel"
+			"item_rarity"		"mythical"
+			"portraits"
+			{
+				"preview"
+				{
+					"PortraitLightPosition"		"-127.030647 -47.110435 112.221268"
+					"PortraitLightAngles"		"90.307617 167.920532 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"279"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"4.750000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitBackgroundModel"		"models/heroes/pedestal/pedestal_1_large.vmdl"
+					"PortraitAnimationActivity"		"ACT_DOTA_TAUNT"
+					"PortraitAnimationCycle"		"0.400000"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"18.200 -36.780 -11.370"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"659.502930 -589.952271 231.211411"
+							"PortraitAngles"		"5.400003 137.849991 0.000000"
+							"PortraitFOV"		"29"
+							"PortraitFar"		"2000"
+						}
+						"econ_set_preview"
+						{
+							"PortraitPosition"		"259.700012 -129.589996 350.000000"
+							"PortraitAngles"		"45.000000 160.250000 0.000000"
+							"PortraitFOV"		"25"
+							"PortraitFar"		"2000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"static_attributes"
+			{
+				"tradable after date"
+				{
+					"attribute_class"		"tradable_after_date"
+					"value"		"1672567200"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_hoodwink"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"activity"
+					"asset"		"ACT_DOTA_TAUNT"
+					"modifier"		"2021_taunt"
+					"gesture"		"1"
+				}
+			}
+		}
+		"13146"
+		{
+			"name"		"Brackish Stalker Head"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/tidehunter/ti_9_cache_tide_tidal_conqueror_head/ti_9_cache_tide_tidal_conqueror_head"
+			"item_name"		"#DOTA_Item_Brackish_Stalker_Head"
+			"item_rarity"		"rare"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_Head"
+			"model_player"		"models/items/tidehunter/ti_9_cache_tide_tidal_conqueror_head/ti_9_cache_tide_tidal_conqueror_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 403.187500"
+							"PortraitAngles"		"22.643970 216.395981 0.000000"
+							"PortraitFOV"		"19.066999"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitPlayIdleExpression"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_tidehunter"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"0"
+			}
+		}
+		"13147"
+		{
+			"name"		"Brackish Stalker Off-Hand"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/tidehunter/ti_9_cache_tide_tidal_conqueror_off_hand/ti_9_cache_tide_tidal_conqueror_off_hand"
+			"item_name"		"#DOTA_Item_Brackish_Stalker_OffHand"
+			"item_rarity"		"rare"
+			"item_slot"		"offhand_weapon"
+			"item_type_name"		"#DOTA_WearableType_offhand_weapon"
+			"model_player"		"models/items/tidehunter/ti_9_cache_tide_tidal_conqueror_off_hand/ti_9_cache_tide_tidal_conqueror_off_hand.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"69"
+					"PortraitLightDistance"		"377"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor2"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.500000 0.800000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_tidehunter/tidehunter_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-86.488220 181.265350 -165.633408"
+							"PortraitAngles"		"293.111298 271.184570 39.960007"
+							"PortraitFOV"		"63.567001"
+							"PortraitFar"		"913.190002"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_tidehunter"		"1"
+			}
+		}
+		"13148"
+		{
+			"name"		"Brackish Stalker Weapon"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/tidehunter/ti_9_cache_tide_tidal_conqueror_weapon/ti_9_cache_tide_tidal_conqueror_weapon"
+			"item_name"		"#DOTA_Item_Brackish_Stalker_Weapon"
+			"item_rarity"		"rare"
+			"item_type_name"		"#DOTA_WearableType_Weapon"
+			"model_player"		"models/items/tidehunter/ti_9_cache_tide_tidal_conqueror_weapon/ti_9_cache_tide_tidal_conqueror_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-2.795189 -194.211121 252.127441"
+					"PortraitLightAngles"		"56.420288 102.189331 0.000000"
+					"PortraitLightFOV"		"80"
+					"PortraitLightDistance"		"259"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor2"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.500000 0.800000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_tidehunter/tidehunter_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.116667"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"25.769934 -321.363739 75.044365"
+							"PortraitAngles"		"2.307129 98.964844 349.013672"
+							"PortraitFOV"		"61"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_tidehunter"		"1"
+			}
+		}
+		"13149"
+		{
+			"name"		"Brackish Stalker Arms"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/tidehunter/ti_9_cache_tide_tidal_conqueror_arms/ti_9_cache_tide_tidal_conqueror_arms"
+			"item_name"		"#DOTA_Item_Brackish_Stalker_Arms"
+			"item_rarity"		"rare"
+			"item_slot"		"arms"
+			"item_type_name"		"#DOTA_WearableType_Arms"
+			"model_player"		"models/items/tidehunter/ti_9_cache_tide_tidal_conqueror_arms/ti_9_cache_tide_tidal_conqueror_arms.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"83.767006 173.500916 237.729767"
+					"PortraitLightAngles"		"45.966797 213.991699 0.000000"
+					"PortraitLightFOV"		"56"
+					"PortraitLightDistance"		"346"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor2"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.500000 0.800000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_tidehunter/tidehunter_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.116667"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"87.647377 204.615204 86.771812"
+							"PortraitAngles"		"357.077637 226.598511 0.000000"
+							"PortraitFOV"		"53"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_tidehunter"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"0"
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/tidehunter/tidehunter_arcana/tidehunter_arcana.vmdl"
+					"modifier"		"arm_l"
+					"value"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/tidehunter/tidehunter_arcana/tidehunter_arcana_style1.vmdl"
+					"modifier"		"arm_l"
+					"value"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/tidehunter/tidehunter_arcana/tidehunter_arcana.vmdl"
+					"modifier"		"arm_r"
+					"value"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/tidehunter/tidehunter_arcana/tidehunter_arcana_style1.vmdl"
+					"modifier"		"arm_r"
+					"value"		"1"
+				}
+			}
+		}
+		"13150"
+		{
+			"name"		"Brackish Stalker Belt"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/tidehunter/ti_9_cache_tide_tidal_conqueror_belt/ti_9_cache_tide_tidal_conqueror_belt"
+			"item_name"		"#DOTA_Item_Brackish_Stalker_Belt"
+			"item_rarity"		"rare"
+			"item_slot"		"belt"
+			"item_type_name"		"#DOTA_WearableType_Belt"
+			"model_player"		"models/items/tidehunter/ti_9_cache_tide_tidal_conqueror_belt/ti_9_cache_tide_tidal_conqueror_belt.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"243.109787 -29.977718 141.673340"
+					"PortraitLightAngles"		"24.691772 108.457031 0.000000"
+					"PortraitLightFOV"		"56"
+					"PortraitLightDistance"		"346"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor2"		"0.000000 0.500000 1.000000"
+					"PortraitBackgroundColor3"		"0.500000 0.800000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_tidehunter/tidehunter_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.116667"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"164.104 0.542 86.189"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"191.595474 129.207321 70.215729"
+							"PortraitAngles"		"0.164795 211.777954 0.000000"
+							"PortraitFOV"		"53"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_tidehunter"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"0"
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/tidehunter/tidehunter_arcana/tidehunter_arcana.vmdl"
+					"modifier"		"legs"
+					"value"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/tidehunter/tidehunter_arcana/tidehunter_arcana_style1.vmdl"
+					"modifier"		"legs"
+					"value"		"1"
+				}
+			}
+		}
+		"13151"
+		{
+			"name"		"Brackish Stalker Back"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/tidehunter/ti_9_cache_tide_tidal_conqueror_back/ti_9_cache_tide_tidal_conqueror_back"
+			"item_name"		"#DOTA_Item_Brackish_Stalker_Back"
+			"item_rarity"		"rare"
+			"item_slot"		"back"
+			"item_type_name"		"#DOTA_WearableType_Back"
+			"model_player"		"models/items/tidehunter/ti_9_cache_tide_tidal_conqueror_back/ti_9_cache_tide_tidal_conqueror_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 403.187500"
+							"PortraitAngles"		"25.126822 212.830048 0.000000"
+							"PortraitFOV"		"34.108002"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitPlayIdleExpression"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_tidehunter"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"0"
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/tidehunter/tidehunter_arcana/tidehunter_arcana.vmdl"
+					"modifier"		"spine"
+					"value"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/tidehunter/tidehunter_arcana/tidehunter_arcana_style1.vmdl"
+					"modifier"		"spine"
+					"value"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/tidehunter/tidehunter_arcana/tidehunter_arcana.vmdl"
+					"modifier"		"torso"
+					"value"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"bodygroup_visibility"
+					"asset"		"models/items/tidehunter/tidehunter_arcana/tidehunter_arcana_style1.vmdl"
+					"modifier"		"torso"
+					"value"		"1"
+				}
+			}
+		}
+		"13152"
+		{
+			"name"		"Tail of Depraved Malformation"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/shadow_demon/ti9_cache_sd_corrupted_shrine_tail/ti9_cache_sd_corrupted_shrine_tail"
+			"item_name"		"#DOTA_Item_Tail_of_Depraved_Malformation"
+			"item_rarity"		"rare"
+			"item_slot"		"tail"
+			"item_type_name"		"#DOTA_WearableType_tail"
+			"model_player"		"models/items/shadow_demon/ti9_cache_sd_corrupted_shrine_tail/ti9_cache_sd_corrupted_shrine_tail.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"102.629997 98.470001 272.290009"
+					"PortraitLightAngles"		"27.860001 243.880005 0.000000"
+					"PortraitLightFOV"		"66"
+					"PortraitLightDistance"		"145"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_shadow_demon/shadow_demon_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-5.320 -165.840 9.930"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-231.762650 -219.736603 162.130981"
+							"PortraitAngles"		"24.933472 51.388550 355.715332"
+							"PortraitFOV"		"37"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_shadow_demon"		"1"
+			}
+		}
+		"13153"
+		{
+			"name"		"Grasp of Depraved Malformation"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/shadow_demon/ti9_cache_sd_corrupted_shrine_back/ti9_cache_sd_corrupted_shrine_back"
+			"item_name"		"#DOTA_Item_Grasp_of_Depraved_Malformation"
+			"item_rarity"		"rare"
+			"item_slot"		"back"
+			"item_type_name"		"#DOTA_WearableType_Back"
+			"model_player"		"models/items/shadow_demon/ti9_cache_sd_corrupted_shrine_back/ti9_cache_sd_corrupted_shrine_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-49.773556 18.814245 244.230835"
+					"PortraitLightAngles"		"6.877441 338.016357 0.000000"
+					"PortraitLightFOV"		"66"
+					"PortraitLightDistance"		"145"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_shadow_demon/shadow_demon_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-5.320 -165.840 9.930"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-431.215454 -362.558502 213.051575"
+							"PortraitAngles"		"2.064850 40.177006 -4.284668"
+							"PortraitFOV"		"24"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_shadow_demon"		"1"
+			}
+		}
+		"13154"
+		{
+			"name"		"Armor of Depraved Malformation"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/shadow_demon/ti9_cache_sd_corrupted_shrine_armor/ti9_cache_sd_corrupted_shrine_armor"
+			"item_name"		"#DOTA_Item_Armor_of_Depraved_Malformation"
+			"item_rarity"		"rare"
+			"item_slot"		"armor"
+			"item_type_name"		"#DOTA_WearableType_Armor"
+			"model_player"		"models/items/shadow_demon/ti9_cache_sd_corrupted_shrine_armor/ti9_cache_sd_corrupted_shrine_armor.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"102.629997 98.470001 272.290009"
+					"PortraitLightAngles"		"27.860001 243.880005 0.000000"
+					"PortraitLightFOV"		"66"
+					"PortraitLightDistance"		"145"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_shadow_demon/shadow_demon_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-5.320 -165.840 9.930"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"224.735260 -160.544922 169.235657"
+							"PortraitAngles"		"11.343384 141.179810 355.715332"
+							"PortraitFOV"		"67.750000"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_shadow_demon"		"1"
+			}
+		}
+		"13155"
+		{
+			"name"		"Belt of Depraved Malformation"
+			"prefab"		"wearable"
+			"creation_date"		"2019-05-15"
+			"image_inventory"		"econ/items/shadow_demon/ti9_cache_sd_corrupted_shrine_belt/ti9_cache_sd_corrupted_shrine_belt"
+			"item_name"		"#DOTA_Item_Belt_of_Depraved_Malformation"
+			"item_rarity"		"rare"
+			"item_slot"		"belt"
+			"item_type_name"		"#DOTA_WearableType_Belt"
+			"model_player"		"models/items/shadow_demon/ti9_cache_sd_corrupted_shrine_belt/ti9_cache_sd_corrupted_shrine_belt.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"102.629997 98.470001 272.290009"
+					"PortraitLightAngles"		"27.860001 243.880005 0.000000"
+					"PortraitLightFOV"		"66"
+					"PortraitLightDistance"		"145"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_shadow_demon/shadow_demon_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-5.320 -165.840 9.930"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"166.018417 -14.742332 189.112518"
+							"PortraitAngles"		"36.771240 174.303589 355.715332"
+							"PortraitFOV"		"43"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_shadow_demon"		"1"
+			}
+		}
 		"13156"
 		{
 			"name"		"TI9 Cache DP Voodoo Priestess Ghosts"
@@ -134708,2971 +136850,5 @@
 				}
 			}
 			"tournament_url"		"http://www.proleague.es/"
-			"used_by_heroes"		"1"
-		}
-		"15936"
-		{
-			"name"		"Dota 2 Cup Season 3"
-			"prefab"		"league"
-			"creation_date"		"2014-06-16"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Dota_2_Cup_Season_3"
-			"item_name"		"#DOTA_Item_Dota_2_Cup_Season_3"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1517"
-					"order"		"451"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://dota2cup.com/"
-			"used_by_heroes"		"1"
-		}
-		"15937"
-		{
-			"name"		"Battle Arena Tournament"
-			"prefab"		"league"
-			"creation_date"		"2014-07-17"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Battle_Arena_Tournament"
-			"item_name"		"#DOTA_Item_Battle_Arena_Tournament"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1643"
-					"order"		"465"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://www.battlearena.es/"
-			"used_by_heroes"		"1"
-		}
-		"15938"
-		{
-			"name"		"Dota 2 Latino Cup Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-07-24"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Dota_2_Latino_Cup_Season_2"
-			"item_name"		"#DOTA_Item_Dota_2_Latino_Cup_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1616"
-					"order"		"466"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://dota2latino.com/"
-			"used_by_heroes"		"1"
-		}
-		"15939"
-		{
-			"name"		"Dota 2 Canada Cup Season 3 Ticket"
-			"prefab"		"league"
-			"creation_date"		"2014-07-24"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Dota_2_Canada_Cup_Season_3_Ticket"
-			"item_name"		"#DOTA_Item_Dota_2_Canada_Cup_Season_3_Ticket"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1493"
-					"order"		"467"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://www.dota2.ca/"
-			"used_by_heroes"		"1"
-		}
-		"15940"
-		{
-			"name"		"Gamersportperu Season 6"
-			"prefab"		"league"
-			"creation_date"		"2014-07-24"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Gamersportperu_Season_6"
-			"item_name"		"#DOTA_Item_Gamersportperu_Season_6"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1592"
-					"order"		"468"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://www.gamersportperu.com/"
-			"used_by_heroes"		"1"
-		}
-		"15941"
-		{
-			"name"		"Balkan Challenger"
-			"prefab"		"league"
-			"creation_date"		"2014-07-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Balkan_Challenger"
-			"item_name"		"#DOTA_Item_Balkan_Challenger"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1608"
-					"order"		"469"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://dota2.rs/"
-			"used_by_heroes"		"1"
-		}
-		"15942"
-		{
-			"name"		"KUL Gaming Cup"
-			"prefab"		"league"
-			"creation_date"		"2014-06-18"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_KUL_Gaming_Cup"
-			"item_name"		"#DOTA_Item_KUL_Gaming_Cup"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1560"
-					"order"		"452"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://www.kul-gamingcup.tk/"
-			"used_by_heroes"		"1"
-		}
-		"15943"
-		{
-			"name"		"BenQ Southeast Asian Go4Dota2 Cups"
-			"prefab"		"league"
-			"creation_date"		"2014-06-18"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_BenQ_Southeast_Asian_Go4Dota2_Cup"
-			"item_name"		"#DOTA_Item_BenQ_Southeast_Asian_Go4Dota2_Cups"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1566"
-					"order"		"453"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://go4dota2.com/"
-			"used_by_heroes"		"1"
-		}
-		"15944"
-		{
-			"name"		"Dota 2 Just For Fun 3"
-			"prefab"		"league"
-			"creation_date"		"2014-06-18"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Just_For_Fun"
-			"item_name"		"#DOTA_Item_Dota_2_Just_For_Fun_3"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1561"
-					"order"		"454"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://www.dota2jff.com/"
-			"used_by_heroes"		"1"
-		}
-		"15945"
-		{
-			"name"		"Dotamax Cup"
-			"prefab"		"league"
-			"creation_date"		"2014-06-19"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Dotamax_Cup"
-			"item_name"		"#DOTA_Item_Dotamax_Cup"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1570"
-					"order"		"456"
-					"tier"		"amateur"
-					"location"		"china"
-				}
-			}
-			"tournament_url"		"http://dotamax.com/league/max/"
-			"used_by_heroes"		"1"
-		}
-		"15946"
-		{
-			"name"		"Still Alive"
-			"prefab"		"league"
-			"creation_date"		"2014-06-19"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Still_Alive"
-			"item_name"		"#DOTA_Item_Still_Alive"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1568"
-					"order"		"457"
-					"tier"		"amateur"
-					"location"		"russia"
-				}
-			}
-			"tournament_url"		"http://stillalivecup.3dn.ru/"
-			"used_by_heroes"		"1"
-		}
-		"15947"
-		{
-			"name"		"Dota 2 Persian League"
-			"prefab"		"league"
-			"creation_date"		"2014-06-19"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Dota_2_Persian_League"
-			"item_name"		"#DOTA_Item_Dota_2_Persian_League"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1574"
-					"order"		"458"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://www.dota2persian.ir/"
-			"used_by_heroes"		"1"
-		}
-		"15948"
-		{
-			"name"		"Steam Summer Sale 2014 Reward, Level 1"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2014-06-19"
-			"image_inventory"		"econ/tools/summer_sale_2014_level1"
-			"item_description"		"#DOTA_Item_Desc_Steam_Summer_Sale_2014_Reward"
-			"item_name"		"#DOTA_Item_Steam_Summer_Sale_2014_Reward_Level_1"
-			"item_type_name"		"#DOTA_WearableType_Treasure_Chest"
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"steamsummersale_2014_level1"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-			}
-		}
-		"15949"
-		{
-			"name"		"Steam Summer Sale 2014 Reward, Level 2"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2014-06-19"
-			"image_inventory"		"econ/tools/summer_sale_2014_level2"
-			"item_description"		"#DOTA_Item_Desc_Steam_Summer_Sale_2014_Reward_Level_2"
-			"item_name"		"#DOTA_Item_Steam_Summer_Sale_2014_Reward_Level_2"
-			"item_rarity"		"uncommon"
-			"item_type_name"		"#DOTA_WearableType_Tool"
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"steamsummersale_2014_level2"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-			}
-		}
-		"15950"
-		{
-			"name"		"Steam Summer Sale 2014 Reward, Level 3"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2014-06-19"
-			"image_inventory"		"econ/tools/summer_sale_2014_level3"
-			"item_description"		"#DOTA_Item_Desc_Steam_Summer_Sale_2014_Reward_Level_3"
-			"item_name"		"#DOTA_Item_Steam_Summer_Sale_2014_Reward_Level_3"
-			"item_rarity"		"rare"
-			"item_type_name"		"#DOTA_WearableType_Treasure_Chest"
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"steamsummersale_2014_level3"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-			}
-		}
-		"15951"
-		{
-			"name"		"Steam Summer Sale 2014 Reward, Level 4"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2014-06-19"
-			"image_inventory"		"econ/tools/summer_sale_2014_level4"
-			"item_description"		"#DOTA_Item_Desc_Steam_Summer_Sale_2014_Reward_Level_4"
-			"item_name"		"#DOTA_Item_Steam_Summer_Sale_2014_Reward_Level_4"
-			"item_rarity"		"mythical"
-			"item_type_name"		"#DOTA_WearableType_Treasure_Chest"
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"steamsummersale_2014_level4"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-			}
-		}
-		"15952"
-		{
-			"name"		"Steam Summer Sale 2014 Reward, Level 5"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2014-06-19"
-			"image_inventory"		"econ/tools/summer_sale_2014_level5"
-			"item_description"		"#DOTA_Item_Desc_Copy_of_Steam_Summer_Sale_2014_Reward_Level_5"
-			"item_name"		"#DOTA_Item_Steam_Summer_Sale_2014_Reward_Level_5"
-			"item_rarity"		"immortal"
-			"item_type_name"		"#DOTA_WearableType_Treasure_Chest"
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"steamsummersale_2014_level5"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-			}
-		}
-		"15953"
-		{
-			"name"		"SDL 2014 Season 3"
-			"prefab"		"league"
-			"creation_date"		"2014-07-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_SDL_2014_Season_3"
-			"item_name"		"#DOTA_Item_SDL_2014_Season_3"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1654"
-					"order"		"470"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://www.shigueoleague.com/"
-			"used_by_heroes"		"1"
-		}
-		"15954"
-		{
-			"name"		"Stella Champ Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-06-23"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Stella_Champ_Season_2"
-			"item_name"		"#DOTA_Item_Stella_Champ_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1577"
-					"order"		"459"
-					"tier"		"amateur"
-					"location"		"russia"
-				}
-			}
-			"tournament_url"		"http://stella-champ.jimdo.com/"
-			"used_by_heroes"		"1"
-		}
-		"15955"
-		{
-			"name"		"D2LPR Season 1"
-			"prefab"		"league"
-			"creation_date"		"2014-06-23"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_D2LPR_Season_1"
-			"item_name"		"#DOTA_Item_D2LPR_Season_1"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1579"
-					"order"		"460"
-					"tier"		"amateur"
-					"location"		"russia"
-				}
-			}
-			"tournament_url"		"http://d2lpr.do.am/"
-			"used_by_heroes"		"1"
-		}
-		"15956"
-		{
-			"name"		"PKDota presents The Inaugural"
-			"prefab"		"league"
-			"creation_date"		"2014-06-23"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_PKDota_presents_The_Inaugural"
-			"item_name"		"#DOTA_Item_PKDota_presents_The_Inaugural"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1565"
-					"order"		"461"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://www.pkdota.com/forums/Thread-PK-Dota-s-The-Inaugural-5-v-5-dota-2-tournament-Details-inside"
-			"used_by_heroes"		"1"
-		}
-		"15957"
-		{
-			"name"		"CEVO Season 5 Ticket"
-			"prefab"		"league"
-			"creation_date"		"2014-06-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_CEVO_Season_5_Ticket"
-			"item_name"		"#DOTA_Item_CEVO_Season_5_Ticket"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1587"
-					"order"		"462"
-					"premium"		"1"
-					"prize_pool"
-					{
-						"base_prize_pool"		"1000"
-						"stop_sales_time"		"1413108000"
-						"description"		"#DOTA_Item_Desc_CEVO_Season_5_Ticket"
-						"items"
-						{
-							"item"
-							{
-								"itemdef"		"20585"
-								"additional_pool"		"1.250000"
-							}
-						}
-					}
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://cevo.com/event/dota2/?tg=105"
-			"used_by_heroes"		"1"
-		}
-		"15958"
-		{
-			"name"		"Torneos Dota Latino Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-06-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Torneos_Dota_Latino_Season_2"
-			"item_name"		"#DOTA_Item_Torneos_Dota_Latino_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1465"
-					"order"		"463"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://www.torneosdotalatino.com/"
-			"used_by_heroes"		"1"
-		}
-		"15959"
-		{
-			"name"		"D2L Western Challenge - No Contribution"
-			"prefab"		"league"
-			"creation_date"		"2014-06-30"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_D2L_Western_Challenge__No_Contribution"
-			"item_name"		"#DOTA_Item_D2L_Western_Challenge__No_Contribution"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1135"
-					"order"		"284"
-					"tier"		"premium"
-				}
-			}
-			"tournament_url"		"http://www.d2l.gg/"
-			"used_by_heroes"		"1"
-		}
-		"15960"
-		{
-			"name"		"Aiyou Joy League"
-			"prefab"		"league"
-			"creation_date"		"2014-06-30"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Aiyou_Joy_League"
-			"item_name"		"#DOTA_Item_Aiyou_Joy_League"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1601"
-					"order"		"464"
-					"free_to_spectate"		"1"
-					"tier"		"amateur"
-					"location"		"china"
-				}
-			}
-			"tournament_url"		"http://g.aiyou.com/dota2"
-			"used_by_heroes"		"1"
-		}
-		"15961"
-		{
-			"name"		"Dota 2 Champion's League Season 2 Ticket - No Contribution"
-			"prefab"		"league"
-			"creation_date"		"2014-07-07"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Copy_of_Dota_2_Champions_League_Season_2_Ticket"
-			"item_name"		"#DOTA_Item_Dota_2_Champions_League_Season_2_Ticket__No_Contribution"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"196"
-					"order"		"186"
-					"admin"		"0"
-					"tier"		"premium"
-				}
-			}
-			"tournament_url"		"http://www.d2cl.org/"
-			"used_by_heroes"		"1"
-		}
-		"15962"
-		{
-			"name"		"Despair Emoticon Pack"
-			"prefab"		"tool"
-			"capabilities"
-			{
-				"usable_gc"		"1"
-				"usable_out_of_game"		"1"
-			}
-			"creation_date"		"2014-08-19"
-			"image_inventory"		"econ/tools/emoticons_despair_pack"
-			"item_description"		"#DOTA_Item_Desc_Despair_Emoticon_Pack"
-			"item_name"		"#DOTA_Item_Despair_Emoticon_Pack"
-			"item_rarity"		"uncommon"
-			"item_type_name"		"#DOTA_WearableType_Emoticon_Pack"
-			"price_info"
-			{
-				"category_tags"		"Emoticons"
-				"date"		"8/27/2014"
-				"price"		"199"
-			}
-			"tool"
-			{
-				"type"		"emoticon_unlock"
-				"use_string"		"#UnlockEmoticons"
-				"usage"
-				{
-					"emoticon_id_start"		"26"
-					"emoticon_id_end"		"30"
-				}
-			}
-		}
-		"15963"
-		{
-			"name"		"World Esports Championship"
-			"prefab"		"league"
-			"creation_date"		"2014-07-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_World_Esports_Championship"
-			"item_name"		"#DOTA_Item_World_Esports_Championship"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1663"
-					"order"		"472"
-					"tier"		"premium"
-				}
-			}
-			"tournament_url"		"http://wec.d8tv.com/"
-			"used_by_heroes"		"1"
-		}
-		"15964"
-		{
-			"name"		"NADota Elite League August"
-			"prefab"		"league"
-			"creation_date"		"2014-07-28"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_NADota_Elite_League_August"
-			"item_name"		"#DOTA_Item_NADota_Elite_League_August"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1667"
-					"order"		"473"
-					"tier"		"amateur"
-					"location"		"northamerica"
-				}
-			}
-			"tournament_url"		"http://neodota.com/nel"
-			"used_by_heroes"		"1"
-		}
-		"15965"
-		{
-			"name"		"Ossetia Open Cup Season 1"
-			"prefab"		"league"
-			"creation_date"		"2014-07-28"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Ossetia_Open_Cup_Season_1"
-			"item_name"		"#DOTA_Item_Ossetia_Open_Cup_Season_1"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1673"
-					"order"		"474"
-					"tier"		"amateur"
-					"location"		"russia"
-				}
-			}
-			"tournament_url"		"http://ossetianopencup.besaba.com/"
-			"used_by_heroes"		"1"
-		}
-		"15966"
-		{
-			"name"		"Inter-Cafe Championship - Powered by Logitech G"
-			"prefab"		"league"
-			"creation_date"		"2014-07-28"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_InterCafe_Championship__Powered_by_Logitech_G"
-			"item_name"		"#DOTA_Item_InterCafe_Championship__Powered_by_Logitech_G"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1658"
-					"order"		"475"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://forum.esports.co.in/"
-			"used_by_heroes"		"1"
-		}
-		"15967"
-		{
-			"name"		"Prime DX Dota 2 Master Tournament"
-			"prefab"		"league"
-			"creation_date"		"2014-07-28"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Prime_DX_Dota_2_Master_Tournament"
-			"item_name"		"#DOTA_Item_Prime_DX_Dota_2_Master_Tournament"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1683"
-					"order"		"476"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://forum.esportsprime.com/threads/the-prime-dx-master-dota-2-tournament-iespa.573/"
-			"used_by_heroes"		"1"
-		}
-		"15968"
-		{
-			"name"		"Battle 4 Arcana"
-			"prefab"		"league"
-			"creation_date"		"2014-07-28"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Battle_4_Arcana"
-			"item_name"		"#DOTA_Item_Battle_4_Arcana"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1671"
-					"order"		"477"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://netzonegaming.com/rd2l/battle4arcana"
-			"used_by_heroes"		"1"
-		}
-		"15969"
-		{
-			"name"		"Gladius Dota 2"
-			"prefab"		"league"
-			"creation_date"		"2014-08-19"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Gladius_Dota_2"
-			"item_name"		"#DOTA_Item_Gladius_Dota_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1814"
-					"order"		"504"
-					"tier"		"amateur"
-					"location"		"southamerica"
-					"free_to_spectate"		"1"
-				}
-			}
-			"tournament_url"		"http://austin-p-k.wix.com/tgd2"
-			"used_by_heroes"		"1"
-		}
-		"15970"
-		{
-			"name"		"Korea Dota League Tier 3 Season 3"
-			"prefab"		"league"
-			"creation_date"		"2014-07-29"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Korea_Dota_League_Tier_3_Season_3"
-			"item_name"		"#DOTA_Item_Korea_Dota_League_Tier_3_Season_3"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1670"
-					"order"		"479"
-					"admin"		"0"
-					"free_to_spectate"		"1"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://dota2.nexon.com/League/KDL/KDL_Season3_01.aspx"
-			"used_by_heroes"		"1"
-		}
-		"15971"
-		{
-			"name"		"Korea Dota League Season 3 Ticket"
-			"prefab"		"league"
-			"creation_date"		"2014-07-29"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Korea_Dota_League_Season_3_Ticket"
-			"item_name"		"#DOTA_Item_Korea_Dota_League_Season_3_Ticket"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1669"
-					"order"		"480"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://dota2.nexon.com/"
-			"used_by_heroes"		"1"
-		}
-		"15972"
-		{
-			"name"		"UCL Moscow Cup"
-			"prefab"		"league"
-			"creation_date"		"2014-08-04"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_UCL_Moscow_Cup"
-			"item_name"		"#DOTA_Item_UCL_Moscow_Cup"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1637"
-					"order"		"481"
-					"tier"		"amateur"
-					"location"		"russia"
-				}
-			}
-			"tournament_url"		"http://unileague.ru/"
-			"used_by_heroes"		"1"
-		}
-		"15973"
-		{
-			"name"		"GrossuCup Season 1"
-			"prefab"		"league"
-			"creation_date"		"2014-08-04"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_GrossuCup_Season_1"
-			"item_name"		"#DOTA_Item_GrossuCup_Season_1"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1655"
-					"order"		"482"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://www.grossugamers.com/"
-			"used_by_heroes"		"1"
-		}
-		"15974"
-		{
-			"name"		"GEMplay Challenge Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-08-04"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_GEMplay_Challenge_Season_2"
-			"item_name"		"#DOTA_Item_GEMplay_Challenge_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1701"
-					"order"		"483"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://www.gemplay.mk/"
-			"used_by_heroes"		"1"
-		}
-		"15975"
-		{
-			"name"		"OnArt Cup"
-			"prefab"		"league"
-			"creation_date"		"2014-08-04"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_OnArt_Cup"
-			"item_name"		"#DOTA_Item_OnArt_Cup"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1713"
-					"order"		"484"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://www.boradota.com/"
-			"used_by_heroes"		"1"
-		}
-		"15976"
-		{
-			"name"		"Indonesia Game Show 2014 Dota 2 Tournament"
-			"prefab"		"league"
-			"creation_date"		"2014-08-04"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Indonesia_Game_Show_2014_Dota_2_Tournament"
-			"item_name"		"#DOTA_Item_Indonesia_Game_Show_2014_Dota_2_Tournament"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1672"
-					"order"		"485"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://ligagame.com/esports/index.php?threads/indonesia-game-show-dota-2-tournament.45/"
-			"used_by_heroes"		"1"
-		}
-		"15977"
-		{
-			"name"		"Aorus Corsair Dota 2 Clash by NGL"
-			"prefab"		"league"
-			"creation_date"		"2014-08-04"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Aorus_Corsair_Dota_2_Clash_by_NGL"
-			"item_name"		"#DOTA_Item_Aorus_Corsair_Dota_2_Clash_by_NGL"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1728"
-					"order"		"486"
-					"tier"		"amateur"
-					"location"		"europe"
-					"free_to_spectate"		"1"
-				}
-			}
-			"tournament_url"		"http://www.nagleague.co.za/"
-			"used_by_heroes"		"1"
-		}
-		"15978"
-		{
-			"name"		"SCL New Star Tournament"
-			"prefab"		"league"
-			"creation_date"		"2014-08-04"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_SCL_New_Star_Tournament"
-			"item_name"		"#DOTA_Item_SCL_New_Star_Tournament"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1702"
-					"order"		"487"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://www.star-cloud-league.com/"
-			"used_by_heroes"		"1"
-		}
-		"15979"
-		{
-			"name"		"CZ-SK Dota 2 League Season 2 Ticket"
-			"prefab"		"league"
-			"creation_date"		"2014-08-04"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_CZSK_Dota_2_League_Season_2_Ticket"
-			"item_name"		"#DOTA_Item_CZSK_Dota_2_League_Season_2_Ticket"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1708"
-					"order"		"488"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://www.dota2league.cz/"
-			"used_by_heroes"		"1"
-		}
-		"15980"
-		{
-			"name"		"Flux Dota 2 Tournament"
-			"prefab"		"league"
-			"creation_date"		"2014-08-04"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Flux_Dota_2_Tournament"
-			"item_name"		"#DOTA_Item_Flux_Dota_2_Tournament"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1722"
-					"order"		"489"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://www.maindota2.com/sekilas-esport/flux-dota-2-tournament/"
-			"used_by_heroes"		"1"
-		}
-		"15981"
-		{
-			"name"		"The /vg/ Masters"
-			"prefab"		"league"
-			"creation_date"		"2014-08-04"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_The_vg_Masters"
-			"item_name"		"#DOTA_Item_The_vg_Masters"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1345"
-					"order"		"490"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://thevgmasters.com/"
-			"used_by_heroes"		"1"
-		}
-		"15982"
-		{
-			"name"		"Dota 2 Community Crackdown Tournament #2"
-			"prefab"		"league"
-			"creation_date"		"2014-08-04"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Dota_2_Community_Crackdown_Tournament_#2"
-			"item_name"		"#DOTA_Item_Dota_2_Community_Crackdown_Tournament_#2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1399"
-					"order"		"491"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://aspectofgaming.co.nz/d2cc2-tournament/"
-			"used_by_heroes"		"1"
-		}
-		"15983"
-		{
-			"name"		"Dota 2 Kings of LAN"
-			"prefab"		"league"
-			"creation_date"		"2014-08-04"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Dota_2_Kings_of_LAN"
-			"item_name"		"#DOTA_Item_Dota_2_Kings_of_LAN"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1734"
-					"order"		"492"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-					"free_to_spectate"		"1"
-				}
-			}
-			"tournament_url"		"http://gamer.lk/index.php/topic,25927.0.html"
-			"used_by_heroes"		"1"
-		}
-		"15984"
-		{
-			"name"		"CSPL: Dota 2 Pro League"
-			"prefab"		"league"
-			"creation_date"		"2014-08-05"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_CSPL_Dota_2_Pro_League"
-			"item_name"		"#DOTA_Item_CSPL_Dota_2_Pro_League"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1699"
-					"order"		"493"
-					"tier"		"amateur"
-					"location"		"russia"
-				}
-			}
-			"tournament_url"		"http://cspl.ru/index.php?ind=mixes&type=dota2"
-			"used_by_heroes"		"1"
-		}
-		"15985"
-		{
-			"name"		"Top Europe Challenge Ticket"
-			"prefab"		"league"
-			"creation_date"		"2014-08-05"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Top_Europe_Challenge_Ticket"
-			"item_name"		"#DOTA_Item_Top_Europe_Challenge_Ticket"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1693"
-					"order"		"494"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://dota2pot.com/top-europe-challenge/"
-			"used_by_heroes"		"1"
-		}
-		"15986"
-		{
-			"name"		"i league Ticket"
-			"prefab"		"league"
-			"creation_date"		"2014-08-05"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_iLeague_Ticket"
-			"item_name"		"#DOTA_Item_i_league_Ticket"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1709"
-					"order"		"495"
-					"premium"		"1"
-					"prize_pool"
-					{
-						"base_prize_pool"		"192000"
-						"stop_sales_time"		"1410084000"
-						"description"		"#DOTA_Item_Desc_iLeague_Ticket"
-						"items"
-						{
-							"item"
-							{
-								"itemdef"		"20609"
-								"additional_pool"		"2.500000"
-							}
-						}
-					}
-					"tier"		"premium"
-					"free_to_spectate"		"1"
-				}
-			}
-			"tournament_url"		"http://v.imbatv.cn/"
-			"used_by_heroes"		"1"
-		}
-		"15987"
-		{
-			"name"		"D2TV League Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-08-08"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_D2TV_League_Season_2"
-			"item_name"		"#DOTA_Item_D2TV_League_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1733"
-					"order"		"496"
-					"tier"		"amateur"
-					"location"		"china"
-				}
-			}
-			"tournament_url"		"http://www.dbdota2.com/forum.php?gid=42"
-			"used_by_heroes"		"1"
-		}
-		"15988"
-		{
-			"name"		"NADota Elite League September"
-			"prefab"		"league"
-			"creation_date"		"2014-08-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_NADota_Elite_League_September"
-			"item_name"		"#DOTA_Item_NADota_Elite_League_September"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1800"
-					"order"		"514"
-					"tier"		"amateur"
-					"location"		"northamerica"
-				}
-			}
-			"tournament_url"		"http://neodota.com/nel"
-			"used_by_heroes"		"1"
-		}
-		"15989"
-		{
-			"name"		"VPGAME"
-			"prefab"		"league"
-			"creation_date"		"2014-08-11"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_VPGAME"
-			"item_name"		"#DOTA_Item_VPGAME"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1751"
-					"order"		"497"
-					"tier"		"amateur"
-					"location"		"china"
-				}
-			}
-			"tournament_url"		"http://www.vpgame.com/topic/tieba"
-			"used_by_heroes"		"1"
-		}
-		"15990"
-		{
-			"name"		"Golden Esports League Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-08-11"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Golden_Esports_League_Season_2"
-			"item_name"		"#DOTA_Item_Golden_Esports_League_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1755"
-					"order"		"498"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://www.goldenesports.com/"
-			"used_by_heroes"		"1"
-		}
-		"15991"
-		{
-			"name"		"ASUS ROG Insomnia52 Dota 2 Cup"
-			"prefab"		"league"
-			"creation_date"		"2014-08-11"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_ASUS_ROG_Insomnia52_Dota_2_Cup"
-			"item_name"		"#DOTA_Item_ASUS_ROG_Insomnia52_Dota_2_Cup"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1748"
-					"order"		"499"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://insomniagamingfestival.com/i52/tournaments/event-byoc/dota2/"
-			"used_by_heroes"		"1"
-		}
-		"15992"
-		{
-			"name"		"PAGE Esports Club League"
-			"prefab"		"league"
-			"creation_date"		"2014-08-11"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_PAGE_Esports_Club_League"
-			"item_name"		"#DOTA_Item_PAGE_Esports_Club_League"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1775"
-					"order"		"500"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://www.maindota2.com/pecl/"
-			"used_by_heroes"		"1"
-		}
-		"15993"
-		{
-			"name"		"Liga Dotera Venezolana"
-			"prefab"		"league"
-			"creation_date"		"2014-08-11"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Liga_Dotera_Venezolana"
-			"item_name"		"#DOTA_Item_Liga_Dotera_Venezolana"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1736"
-					"order"		"501"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://www.cdven.com.ve/torneos/ldv3.php"
-			"used_by_heroes"		"1"
-		}
-		"15994"
-		{
-			"name"		"Semipro Cup Series Season 52"
-			"prefab"		"league"
-			"creation_date"		"2014-08-11"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Semipro_Cup_Series_Season_52"
-			"item_name"		"#DOTA_Item_Semipro_Cup_Series_Season_52"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1774"
-					"order"		"502"
-					"tier"		"amateur"
-					"location"		"northamerica"
-				}
-			}
-			"tournament_url"		"http://semiprodota.com/"
-			"used_by_heroes"		"1"
-		}
-		"15995"
-		{
-			"name"		"D2INT Southeast Asia Dota 2 Cup"
-			"prefab"		"league"
-			"creation_date"		"2014-09-09"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_D2INT_Southeast_Asia_Dota_2_Cup"
-			"item_name"		"#DOTA_Item_D2INT_Southeast_Asia_Dota_2_Cup"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1878"
-					"order"		"534"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://www.heliosesports.com/helios-esports-x-sea-dota-2-tournament/"
-			"used_by_heroes"		"1"
-		}
-		"15996"
-		{
-			"name"		"Fantasy Ticket Season 2"
-			"prefab"		"tool"
-			"capabilities"
-			{
-				"usable_gc"		"1"
-				"usable_out_of_game"		"1"
-			}
-			"creation_date"		"2014-08-12"
-			"hide_tradecraftdelete"		"1"
-			"image_inventory"		"econ/tools/fantasy_createteam_2"
-			"item_description"		"#DOTA_Item_Desc_Fantasy_Ticket_Season_2"
-			"item_name"		"#DOTA_Item_Fantasy_Ticket_Season_2"
-			"item_rarity"		"uncommon"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"fantasy_ticket"
-				"usage"
-				{
-					"season"		"4"
-				}
-			}
-			"used_by_heroes"		"1"
-		}
-		"15997"
-		{
-			"name"		"Excellent Moscow Cup Season 2 Ticket"
-			"prefab"		"league"
-			"creation_date"		"2014-08-13"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Excellent_Moscow_Cup_Season_2_Ticket"
-			"item_name"		"#DOTA_Item_Excellent_Moscow_Cup_Season_2_Ticket"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1761"
-					"order"		"503"
-					"prize_pool"
-					{
-						"base_prize_pool"		"60000"
-						"stop_sales_time"		"1413108000"
-						"description"		"#DOTA_Item_Desc_Excellent_Moscow_Cup_Season_2"
-						"items"
-						{
-							"item"
-							{
-								"itemdef"		"20300"
-								"additional_pool"		"2.500000"
-							}
-						}
-					}
-					"tier"		"premium"
-				}
-			}
-			"tournament_url"		"http://emcup.tv/"
-			"used_by_heroes"		"1"
-		}
-		"15998"
-		{
-			"name"		"Electro Dota 2 League Season 1"
-			"prefab"		"league"
-			"creation_date"		"2014-08-19"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Electro_Dota_2_League_Season_1"
-			"item_name"		"#DOTA_Item_Electro_Dota_2_League_Season_1"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1796"
-					"order"		"505"
-					"tier"		"amateur"
-					"location"		"russia"
-				}
-			}
-			"tournament_url"		"http://electrodl.ru/"
-			"used_by_heroes"		"1"
-		}
-		"15999"
-		{
-			"name"		"ProveYourSkillz Tier 1: South America"
-			"prefab"		"league"
-			"creation_date"		"2014-08-19"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_ProveYourSkillz_Tier_1_South_America"
-			"item_name"		"#DOTA_Item_ProveYourSkillz_Tier_1_South_America"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1791"
-					"order"		"506"
-					"free_to_spectate"		"1"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://proveyourskillz.com/"
-			"used_by_heroes"		"1"
-		}
-		"16000"
-		{
-			"name"		"CSPL: Dota 2 League Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-08-19"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_CSPL_Dota_2_League_Season_2"
-			"item_name"		"#DOTA_Item_CSPL_Dota_2_League_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1650"
-					"order"		"507"
-					"tier"		"amateur"
-					"location"		"russia"
-				}
-			}
-			"tournament_url"		"http://cspl.ru/index.php?ind=mixes&type=dota2"
-			"used_by_heroes"		"1"
-		}
-		"16001"
-		{
-			"name"		"Barganizer Online Tournament"
-			"prefab"		"league"
-			"creation_date"		"2014-08-19"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Barganizer_Online_Tournament"
-			"item_name"		"#DOTA_Item_Barganizer_Online_Tournament"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1805"
-					"order"		"508"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://barganizer.net/"
-			"used_by_heroes"		"1"
-		}
-		"16002"
-		{
-			"name"		"MSI Southeast Asian Dragon Battle"
-			"prefab"		"league"
-			"creation_date"		"2014-08-20"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_MSI_Southeast_Asian_Dragon_Battle"
-			"item_name"		"#DOTA_Item_MSI_Southeast_Asian_Dragon_Battle"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1839"
-					"order"		"509"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://seadragonbattle.com/"
-			"used_by_heroes"		"1"
-		}
-		"16003"
-		{
-			"name"		"SLTV Star Series Season 10 Ticket"
-			"prefab"		"league"
-			"creation_date"		"2014-08-20"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_SLTV_Star_Series_Season_10_Ticket"
-			"item_name"		"#DOTA_Item_SLTV_Star_Series_Season_10_Ticket"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1803"
-					"order"		"510"
-					"premium"		"1"
-					"bonus_itemdefs"
-					{
-						"10848"		"1"
-						"10849"		"1"
-						"11130"		"1"
-					}
-					"prize_pool"
-					{
-						"base_prize_pool"		"80000"
-						"stop_sales_time"		"1414317600"
-						"description"		"#DOTA_Item_Desc_SLTV_Star_Series_Season_10_Ticket"
-						"items"
-						{
-							"item"
-							{
-								"itemdef"		"20627"
-								"additional_pool"		"2.500000"
-							}
-						}
-					}
-					"tier"		"premium"
-				}
-			}
-			"tournament_url"		"http://dota2.starladder.tv/"
-			"used_by_heroes"		"1"
-		}
-		"16004"
-		{
-			"name"		"Dota 2 Champion's League Season 4 Ticket"
-			"prefab"		"league"
-			"creation_date"		"2014-08-21"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Dota_2_Champions_League_Season_4_Ticket"
-			"item_name"		"#DOTA_Item_Dota_2_Champions_League_Season_4_Ticket"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1712"
-					"order"		"511"
-					"tier"		"premium"
-					"premium"		"1"
-					"prize_pool"
-					{
-						"base_prize_pool"		"50000"
-						"stop_sales_time"		"1415181600"
-						"description"		"#DOTA_Item_Desc_Dota_2_Champions_League_Season_4_Ticket"
-						"items"
-						{
-							"item"
-							{
-								"itemdef"		"20629"
-								"additional_pool"		"2.500000"
-							}
-						}
-					}
-				}
-			}
-			"tournament_url"		"http://d2cl.org/"
-			"used_by_heroes"		"1"
-		}
-		"16005"
-		{
-			"name"		"Dota Regions"
-			"prefab"		"league"
-			"creation_date"		"2014-08-21"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Dota_Regions"
-			"item_name"		"#DOTA_Item_Dota_Regions"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1674"
-					"order"		"512"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://www.dotaregions.com/"
-			"used_by_heroes"		"1"
-		}
-		"16006"
-		{
-			"name"		"ElPadrinoth American Cup"
-			"prefab"		"league"
-			"creation_date"		"2014-08-21"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_ElPadrinoth_American_Cup"
-			"item_name"		"#DOTA_Item_ElPadrinoth_American_Cup"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1735"
-					"order"		"510"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://elpadrinoth.com/torneos/"
-			"used_by_heroes"		"1"
-		}
-		"16007"
-		{
-			"name"		"2014 National Electronic Sports Tournament Ticket"
-			"prefab"		"league"
-			"creation_date"		"2014-08-22"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_2014_National_Electronic_Sports_Tournament_Ticket"
-			"item_name"		"#DOTA_Item_2014_National_Electronic_Sports_Tournament_Ticket"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1523"
-					"order"		"513"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://nest.sports.cn/"
-			"used_by_heroes"		"1"
-		}
-		"16008"
-		{
-			"name"		"PinoyDota Online Battle Season 3"
-			"prefab"		"league"
-			"creation_date"		"2014-08-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_PinoyDota_Online_Battle_Season_3"
-			"item_name"		"#DOTA_Item_PinoyDota_Online_Battle_Season_3"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1818"
-					"order"		"515"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://www.pinoydota.net/online-battle-season-3"
-			"used_by_heroes"		"1"
-		}
-		"16009"
-		{
-			"name"		"CS KMUTT Dota 2 League"
-			"prefab"		"league"
-			"creation_date"		"2014-08-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_CS_KMUTT_Dota_2_League"
-			"item_name"		"#DOTA_Item_CS_KMUTT_Dota_2_League"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1820"
-					"order"		"516"
-					"free_to_spectate"		"1"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://challonge.com/CS_KMUTT_Dota2_League"
-			"used_by_heroes"		"1"
-		}
-		"16010"
-		{
-			"name"		"Megalodon Starters League Season 1"
-			"prefab"		"league"
-			"creation_date"		"2014-08-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Megalodon_Starters_League_Season_1"
-			"item_name"		"#DOTA_Item_Megalodon_Starters_League_Season_1"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1741"
-					"order"		"517"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://www.megalodongaming.com/megalodon-starters-league/"
-			"used_by_heroes"		"1"
-		}
-		"16011"
-		{
-			"name"		"The Translational"
-			"prefab"		"league"
-			"creation_date"		"2014-08-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_The_Translational"
-			"item_name"		"#DOTA_Item_The_Translational"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1842"
-					"order"		"518"
-					"free_to_spectate"		"1"
-					"admin"		"0"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://translation.steampowered.com/tt14.php"
-			"used_by_heroes"		"1"
-		}
-		"16012"
-		{
-			"name"		"KESL Season 1"
-			"prefab"		"league"
-			"creation_date"		"2014-08-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_KESL_Season_1"
-			"item_name"		"#DOTA_Item_KESL_Season_1"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1849"
-					"order"		"519"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-					"free_to_spectate"		"1"
-				}
-			}
-			"tournament_url"		"http://kesl.tv/season1/dota2/"
-			"used_by_heroes"		"1"
-		}
-		"16013"
-		{
-			"name"		"VietDOTA League Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-08-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_VietDOTA_League_Season_2"
-			"item_name"		"#DOTA_Item_VietDOTA_League_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1846"
-					"order"		"520"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-					"free_to_spectate"		"1"
-				}
-			}
-			"tournament_url"		"http://dota2shop.vn/vdleague2/"
-			"used_by_heroes"		"1"
-		}
-		"16014"
-		{
-			"name"		"Japan Dota Cup #2"
-			"prefab"		"league"
-			"creation_date"		"2014-08-25"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Japan_Dota_Cup_Season_2"
-			"item_name"		"#DOTA_Item_Japan_Dota_Cup_#2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1859"
-					"order"		"521"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://japandota.com/tournament/"
-			"used_by_heroes"		"1"
-		}
-		"16015"
-		{
-			"name"		"Persian Gulf Cup Ticket"
-			"prefab"		"league"
-			"creation_date"		"2014-08-26"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Persian_Gulf_Cup_Ticket"
-			"item_name"		"#DOTA_Item_Persian_Gulf_Cup_Ticket"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1706"
-					"order"		"522"
-					"tier"		"professional"
-					"location"		"unset"
-				}
-			}
-			"tournament_url"		"http://dota2persian.ir/"
-			"used_by_heroes"		"1"
-		}
-		"16016"
-		{
-			"name"		"Techies Emoticon"
-			"prefab"		"tool"
-			"capabilities"
-			{
-				"usable_gc"		"1"
-				"usable_out_of_game"		"1"
-			}
-			"creation_date"		"2014-09-04"
-			"image_inventory"		"econ/tools/emoticons_techies"
-			"item_description"		"#DOTA_Item_Desc_Techies_Emoticon"
-			"item_name"		"#DOTA_Item_Techies_Emoticon"
-			"item_rarity"		"legendary"
-			"item_type_name"		"#DOTA_WearableType_Emoticon_Unlock"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"8/29/2014"
-				"price"		"0"
-			}
-			"tool"
-			{
-				"type"		"emoticon_unlock"
-				"use_string"		"#UnlockEmoticons"
-				"usage"
-				{
-					"emoticon_id_start"		"31"
-					"emoticon_id_end"		"31"
-				}
-			}
-		}
-		"16017"
-		{
-			"name"		"ESL One New York 2014"
-			"prefab"		"league"
-			"creation_date"		"2014-08-27"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_ESL_One_New_York_2014"
-			"item_name"		"#DOTA_Item_ESL_One_New_York_2014"
-			"item_rarity"		"rare"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1886"
-					"order"		"523"
-					"tier"		"premium"
-					"prize_pool"
-					{
-						"base_prize_pool"		"100000"
-						"stop_sales_time"		"1412971200"
-						"description"		"#DOTA_Item_Desc_ESL_One_New_York_2014"
-						"items"
-						{
-							"0"
-							{
-								"itemdef"		"16017"
-								"additional_pool"		"1.250000"
-							}
-							"1"
-							{
-								"itemdef"		"20648"
-								"revenue_percent"		"0.250000"
-							}
-						}
-					}
-				}
-			}
-			"tournament_url"		"http://www.esl-one.com/dota2/new-york-2014/"
-			"used_by_heroes"		"1"
-		}
-		"16018"
-		{
-			"name"		"Rise of the Myrimidons"
-			"prefab"		"league"
-			"creation_date"		"2014-09-02"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Rise_of_the_Myrimidons"
-			"item_name"		"#DOTA_Item_Rise_of_the_Myrimidons"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1764"
-					"order"		"524"
-					"tier"		"amateur"
-					"disabled"		"0"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://doclermyrmidons.com/"
-			"used_by_heroes"		"1"
-		}
-		"16019"
-		{
-			"name"		"Bulgarian Amateur League Season 3"
-			"prefab"		"league"
-			"creation_date"		"2014-09-02"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Bulgarian_Amateur_League_Season_3"
-			"item_name"		"#DOTA_Item_Bulgarian_Amateur_League_Season_3"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1868"
-					"order"		"525"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://dota2-bg.net/tournament/BAL3"
-			"used_by_heroes"		"1"
-		}
-		"16020"
-		{
-			"name"		"Sina Cup Season 5"
-			"prefab"		"league"
-			"creation_date"		"2014-09-02"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Sina_Cup_Seaosn_5"
-			"item_name"		"#DOTA_Item_Sina_Cup_Season_5"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1869"
-					"order"		"526"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://games.sina.com.cn/o/z/dota2/2014-08-20/1741565004.shtml"
-			"used_by_heroes"		"1"
-		}
-		"16021"
-		{
-			"name"		"Battle of Central Europe Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-09-02"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Battle_of_Central_Europe_Season_2"
-			"item_name"		"#DOTA_Item_Battle_of_Central_Europe_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1757"
-					"order"		"527"
-					"tier"		"professional"
-					"location"		"unset"
-				}
-			}
-			"tournament_url"		"http://dota2leagues.eu/boce"
-			"used_by_heroes"		"1"
-		}
-		"16022"
-		{
-			"name"		"European Elite League September"
-			"prefab"		"league"
-			"creation_date"		"2014-09-02"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_European_Elite_League_September"
-			"item_name"		"#DOTA_Item_European_Elite_League_September"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1875"
-					"order"		"528"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://neodota.com/eel/"
-			"used_by_heroes"		"1"
-		}
-		"16023"
-		{
-			"name"		"E-Spot Dota 2 Challenge"
-			"prefab"		"league"
-			"creation_date"		"2014-09-02"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_ESpot_Dota_2_Challenge"
-			"item_name"		"#DOTA_Item_ESpot_Dota_2_Challenge"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1864"
-					"order"		"529"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://www.e-spotd2c.com/"
-			"used_by_heroes"		"1"
-		}
-		"16024"
-		{
-			"name"		"Game Show Dota 2 League"
-			"prefab"		"league"
-			"creation_date"		"2014-09-02"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Game_Show_Dota_2_League"
-			"item_name"		"#DOTA_Item_Game_Show_Dota_2_League"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1887"
-					"order"		"530"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://dreamhack.ru/"
-			"used_by_heroes"		"1"
-		}
-		"16025"
-		{
-			"name"		"Revival E-Sports Dota 2 Open Tournament"
-			"prefab"		"league"
-			"creation_date"		"2014-09-02"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Revival_ESports_Dota_2_Open_Tournament"
-			"item_name"		"#DOTA_Item_Revival_ESports_Dota_2_Open_Tournament"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1893"
-					"order"		"531"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-					"free_to_spectate"		"1"
-				}
-			}
-			"tournament_url"		"http://www.revivalesports.com/"
-			"used_by_heroes"		"1"
-		}
-		"16026"
-		{
-			"name"		"SCL 1v1 Mirror Series"
-			"prefab"		"league"
-			"creation_date"		"2014-09-02"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_SCL_1v1_Mirror_Series"
-			"item_name"		"#DOTA_Item_SCL_1v1_Mirror_Series"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1750"
-					"order"		"532"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://www.star-cloud-league.com/"
-			"used_by_heroes"		"1"
-		}
-		"16027"
-		{
-			"name"		"TP Anatolian Cup"
-			"prefab"		"league"
-			"creation_date"		"2014-09-02"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_TP_Anatolian_Cup"
-			"item_name"		"#DOTA_Item_TP_Anatolian_Cup"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1905"
-					"order"		"533"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://www.dota2lig.com/"
-			"used_by_heroes"		"1"
-		}
-		"16028"
-		{
-			"name"		"URUDota Cup Season 1"
-			"prefab"		"league"
-			"creation_date"		"2014-09-09"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_URUDota_Cup_Season_1"
-			"item_name"		"#DOTA_Item_URUDota_Cup_Season_1"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1937"
-					"order"		"535"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://www.urudota.com/"
-			"used_by_heroes"		"1"
-		}
-		"16029"
-		{
-			"name"		"Lima Five Peru Season 6"
-			"prefab"		"league"
-			"creation_date"		"2014-09-09"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Lima_Five_Peru_Season_6"
-			"item_name"		"#DOTA_Item_Lima_Five_Peru_Season_6"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1935"
-					"order"		"536"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://www.limafiveperu.com/"
-			"used_by_heroes"		"1"
-		}
-		"16030"
-		{
-			"name"		"Nvidia Game24 Invitational"
-			"prefab"		"league"
-			"creation_date"		"2014-09-09"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Nvidia_Game24_Invitational"
-			"item_name"		"#DOTA_Item_Nvidia_Game24_Invitational"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1950"
-					"order"		"537"
-					"tier"		"professional"
-					"free_to_spectate"		"1"
-				}
-			}
-			"tournament_url"		"http://game24.nvidia.com/#/info"
-			"used_by_heroes"		"1"
-		}
-		"16031"
-		{
-			"name"		"UGC Dota 2 League"
-			"prefab"		"league"
-			"creation_date"		"2014-09-09"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_UGC_Dota_2_League"
-			"item_name"		"#DOTA_Item_UGC_Dota_2_League"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1798"
-					"order"		"538"
-					"tier"		"amateur"
-					"location"		"northamerica"
-				}
-			}
-			"tournament_url"		"http://www.ugcleague.com/home_dota2.cfm"
-			"used_by_heroes"		"1"
-		}
-		"16032"
-		{
-			"name"		"OGSeries Dota 2 Online #1"
-			"prefab"		"league"
-			"creation_date"		"2014-09-09"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_OGSeries_Dota_2_Online_#1"
-			"item_name"		"#DOTA_Item_OGSeries_Dota_2_Online_#1"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1913"
-					"order"		"539"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://www.ogseries.tv/dota2/news/13/ogseries-dota-2-online-1/"
-			"used_by_heroes"		"1"
-		}
-		"16033"
-		{
-			"name"		"Dota 2 Champion's League Season 3 Ticket - No Contribution"
-			"prefab"		"league"
-			"creation_date"		"2014-09-10"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Copy_of_Dota_2_Champions_League_Season_3_Ticket"
-			"item_name"		"#DOTA_Item_Dota_2_Champions_League_Season_3_Ticket__No_Contribution"
-			"item_rarity"		"rare"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1068"
-					"order"		"299"
-					"tier"		"premium"
-				}
-			}
-			"tournament_url"		"http://d2cl.org/"
-			"used_by_heroes"		"1"
-		}
-		"16034"
-		{
-			"name"		"Heroic Effigy of Triumph"
-			"prefab"		"misc"
-			"capabilities"
-			{
-				"usable_gc"		"1"
-				"usable_out_of_game"		"1"
-			}
-			"creation_date"		"2014-10-06"
-			"image_inventory"		"econ/tools/effigystatue_ti4"
-			"item_class"		"tool"
-			"item_description"		"#DOTA_Item_Desc_Heroic_Effigy"
-			"item_name"		"#DOTA_Item_Heroic_Effigy_of_Triumph"
-			"item_rarity"		"rare"
-			"item_slot"		"heroic_statue"
-			"item_type_name"		"#DOTA_WearableType_Misc"
-			"player_loadout"		"1"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-			}
-			"tool"
-			{
-				"type"		"hero_statue_reforge"
-			}
-		}
-		"16035"
-		{
-			"name"		"Crashgame League"
-			"prefab"		"league"
-			"creation_date"		"2014-09-15"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Crashgame_League"
-			"item_name"		"#DOTA_Item_Crashgame_League"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1739"
-					"order"		"540"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://www.crashgame2.com/"
-			"used_by_heroes"		"1"
-		}
-		"16036"
-		{
-			"name"		"Battle of America"
-			"prefab"		"league"
-			"creation_date"		"2014-09-15"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Battle_of_America"
-			"item_name"		"#DOTA_Item_Battle_of_America"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1829"
-					"order"		"541"
-					"tier"		"professional"
-				}
-			}
-			"tournament_url"		"http://dota2leagues.eu/boa/"
-			"used_by_heroes"		"1"
-		}
-		"16037"
-		{
-			"name"		"DOTA2PK Tournament Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-09-15"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_DOTA2PK_Tournament_Season_2"
-			"item_name"		"#DOTA_Item_DOTA2PK_Tournament_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1957"
-					"order"		"542"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://dota2pk.com/"
-			"used_by_heroes"		"1"
-		}
-		"16038"
-		{
-			"name"		"GG Latin League"
-			"prefab"		"league"
-			"creation_date"		"2014-09-15"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_GG_Latin_League"
-			"item_name"		"#DOTA_Item_GG_Latin_League"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1969"
-					"order"		"543"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://www.ggstoreperu.com/#!gglatinleague/c9qb"
-			"used_by_heroes"		"1"
-		}
-		"16039"
-		{
-			"name"		"Dota Pit League Season 2 Ticket"
-			"prefab"		"league"
-			"creation_date"		"2014-09-15"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Dota_Pit_League_Season_2_Ticket"
-			"item_name"		"#DOTA_Item_Dota_Pit_League_Season_2_Ticket"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1942"
-					"order"		"544"
-					"tier"		"premium"
-					"premium"		"1"
-					"prize_pool"
-					{
-						"base_prize_pool"		"75000"
-						"stop_sales_time"		"1417341600"
-						"description"		"#DOTA_Item_Desc_Dota_Pit_League_Season_2"
-						"items"
-						{
-							"item"
-							{
-								"itemdef"		"20603"
-								"revenue_percent"		"0.125000"
-							}
-						}
-					}
-				}
-			}
-			"tournament_url"		"http://www.dotapit.com/"
-		}
-		"16040"
-		{
-			"name"		"Yard Red Festival"
-			"prefab"		"league"
-			"creation_date"		"2014-09-22"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Yard_Red_Festival"
-			"item_name"		"#DOTA_Item_Yard_Red_Festival"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1925"
-					"order"		"545"
-					"tier"		"professional"
-					"location"		"unset"
-				}
-			}
-			"tournament_url"		"http://progl.ru/yard_red_festival"
-			"used_by_heroes"		"1"
-		}
-		"16041"
-		{
-			"name"		"BG-D2CB League Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-09-22"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_BGD2CB_League_Season_2"
-			"item_name"		"#DOTA_Item_BGD2CB_League_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1944"
-					"order"		"546"
-					"tier"		"amateur"
-					"free_to_spectate"		"1"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://banglagamer.com/content.php"
-			"used_by_heroes"		"1"
-		}
-		"16042"
-		{
-			"name"		"Dota International Clan Wars - Season 1"
-			"prefab"		"league"
-			"creation_date"		"2014-09-22"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Dota_International_Clan_Wars__Season_1"
-			"item_name"		"#DOTA_Item_Dota_International_Clan_Wars__Season_1"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1964"
-					"order"		"547"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://www.dotainternational.com/"
-			"used_by_heroes"		"1"
-		}
-		"16043"
-		{
-			"name"		"Eternal League Season 1"
-			"prefab"		"league"
-			"creation_date"		"2014-09-22"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Eternal_League_Season_1"
-			"item_name"		"#DOTA_Item_Eternal_League_Season_1"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1883"
-					"order"		"548"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://dota2tourney.com/tourney/eternal/eternal.php"
-			"used_by_heroes"		"1"
-		}
-		"16044"
-		{
-			"name"		"The Prime Dota 2 Tournament Season 1"
-			"prefab"		"league"
-			"creation_date"		"2014-09-22"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_The_Prime_Dota_2_Tournament_Season_1"
-			"item_name"		"#DOTA_Item_The_Prime_Dota_2_Tournament_Season_1"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1974"
-					"order"		"549"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://www.maindota2.com/events/theprime-season-1/"
-			"used_by_heroes"		"1"
-		}
-		"16045"
-		{
-			"name"		"Barganizer Online Tournament Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-09-23"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Barganizer_Online_Tournament_Season_2"
-			"item_name"		"#DOTA_Item_Barganizer_Online_Tournament_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1978"
-					"order"		"550"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://barganizer.net/"
-			"used_by_heroes"		"1"
-		}
-		"16046"
-		{
-			"name"		"Oem Dota Camp"
-			"prefab"		"league"
-			"creation_date"		"2014-09-23"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Oem_Dota_Camp"
-			"item_name"		"#DOTA_Item_Oem_Dota_Camp"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1971"
-					"order"		"551"
-					"tier"		"amateur"
-					"location"		"southamerica"
-					"free_to_spectate"		"1"
-				}
-			}
-			"tournament_url"		"http://www.megalodongaming.com/oem-dota-camp/"
-			"used_by_heroes"		"1"
-		}
-		"16047"
-		{
-			"name"		"Arsenal of Carpathians"
-			"prefab"		"league"
-			"creation_date"		"2014-09-23"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Arsenal_of_Carpathians"
-			"item_name"		"#DOTA_Item_Arsenal_of_Carpathians"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"2002"
-					"order"		"552"
-					"tier"		"amateur"
-					"location"		"europe"
-				}
-			}
-			"tournament_url"		"http://www.dota2.hu/aoc/index.php"
-			"used_by_heroes"		"1"
-		}
-		"16048"
-		{
-			"name"		"Master Gaming Series Dota 2 Tournament"
-			"prefab"		"league"
-			"creation_date"		"2014-09-23"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Master_Gaming_Series_Dota_2_Tournament"
-			"item_name"		"#DOTA_Item_Master_Gaming_Series_Dota_2_Tournament"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1988"
-					"order"		"553"
-					"tier"		"amateur"
-					"location"		"southeastasia"
-					"free_to_spectate"		"1"
-				}
-			}
-			"tournament_url"		"http://qeon.co.id/news/detail/1856"
-			"used_by_heroes"		"1"
-		}
-		"16049"
-		{
-			"name"		"Mazoku League"
-			"prefab"		"league"
-			"creation_date"		"2014-09-23"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Mazoku_League"
-			"item_name"		"#DOTA_Item_Mazoku_League"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1984"
-					"order"		"554"
-					"free_to_spectate"		"1"
-					"tier"		"amateur"
-					"location"		"southamerica"
-				}
-			}
-			"tournament_url"		"http://www.grossugamers.com/grossu-gamers/dota-2/mazoku-league-por-grossu-gamers-season-1/"
-			"used_by_heroes"		"1"
-		}
-		"16050"
-		{
-			"name"		"OGSeries Dota 2 Online Season 2"
-			"prefab"		"league"
-			"creation_date"		"2014-09-23"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_OGSeries_Dota_2_Online_Season_2"
-			"item_name"		"#DOTA_Item_OGSeries_Dota_2_Online_Season_2"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"2009"
-					"order"		"555"
-					"tier"		"amateur"
-					"location"		"northamerica"
-				}
-			}
-			"tournament_url"		"http://www.ogseries.tv/dota2/"
-			"used_by_heroes"		"1"
-		}
-		"16051"
-		{
-			"name"		"Gigabyte Windforce Dota 2 Cup"
-			"prefab"		"league"
-			"creation_date"		"2014-09-23"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Gigabyte_Windforce_Dota_2_Cup"
-			"item_name"		"#DOTA_Item_Gigabyte_Windforce_Dota_2_Cup"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"2020"
-					"order"		"556"
-					"tier"		"professional"
-					"location"		"southeastasia"
-				}
-			}
-			"tournament_url"		"http://dotatalk.com/windforcecup/"
-			"used_by_heroes"		"1"
-		}
-		"16052"
-		{
-			"name"		"AD2L Season 5"
-			"prefab"		"league"
-			"creation_date"		"2014-09-23"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_AD2L_Season_5"
-			"item_name"		"#DOTA_Item_AD2L_Season_5"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"2040"
-					"order"		"557"
-					"tier"		"amateur"
-					"location"		"northamerica"
-				}
-			}
-			"tournament_url"		"http://amateurdota2league.com/"
 			"used_by_heroes"		"1"
 		}

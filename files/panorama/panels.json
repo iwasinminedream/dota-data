@@ -376,6 +376,9 @@
     "base": "Panel",
     "attributes": [
       {
+        "name": "hudclass"
+      },
+      {
         "name": "layoutfile"
       },
       {
@@ -3062,6 +3065,60 @@
     "attributes": []
   },
   {
+    "name": "DOTADarkCarnivalAscensionBadge",
+    "base": "Panel",
+    "attributes": [
+      {
+        "name": "badgetype"
+      },
+      {
+        "name": "level"
+      },
+      {
+        "name": "tooltiptype"
+      }
+    ]
+  },
+  {
+    "name": "DOTADarkCarnivalAugmentDetails",
+    "base": "Panel",
+    "attributes": [
+      {
+        "name": "showprice",
+        "description": "Show the gold cost change of each augment"
+      }
+    ]
+  },
+  {
+    "name": "DOTADarkCarnivalAugmentImage",
+    "base": "Panel",
+    "attributes": [
+      {
+        "name": "tooltip",
+        "description": "Tooltip shown on hover: none, ability, or augment"
+      }
+    ]
+  },
+  {
+    "name": "DOTADarkCarnivalBlessingTutorials",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalBlessings",
+    "base": "Panel",
+    "attributes": [
+      {
+        "name": "eventid"
+      }
+    ]
+  },
+  {
+    "name": "DOTADarkCarnivalBlessingsPage",
+    "base": "DOTABPDarkCarnivalBasePage",
+    "attributes": []
+  },
+  {
     "name": "DOTADarkCarnivalButton",
     "base": "TextButton",
     "attributes": []
@@ -3073,6 +3130,11 @@
   },
   {
     "name": "DOTADarkCarnivalCompletionProgress",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalDirectionalArrow",
     "base": "Panel",
     "attributes": []
   },
@@ -3112,6 +3174,41 @@
     "attributes": []
   },
   {
+    "name": "DOTADarkCarnivalGameDebugMap",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalGameHud",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalGameModeEventNPCDialog",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalGameModeLoadingStatus",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalGameModeOptionalObjective",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalHeroSelect",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalHowToPlay",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
     "name": "DOTADarkCarnivalHowToPlayPopup",
     "base": "Popup",
     "attributes": []
@@ -3122,7 +3219,27 @@
     "attributes": []
   },
   {
+    "name": "DOTADarkCarnivalInventoryAugmentGrid",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalInventoryAugmentViewer",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalInventoryItemPicker",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
     "name": "DOTADarkCarnivalInventoryTray",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalItemAffixViewer",
     "base": "Panel",
     "attributes": []
   },
@@ -3134,6 +3251,11 @@
   {
     "name": "DOTADarkCarnivalOverworldPage",
     "base": "DOTABPDarkCarnivalBasePage",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalPVEInfoPopup",
+    "base": "Popup",
     "attributes": []
   },
   {
@@ -3166,6 +3288,21 @@
   {
     "name": "DOTADarkCarnivalRewardsPopup",
     "base": "Popup",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalScoreboard",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalScoreboardPlayer",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalShop",
+    "base": "Panel",
     "attributes": []
   },
   {
@@ -3535,6 +3672,11 @@
   {
     "name": "DOTADarkCarnivalTokenTraderPopup",
     "base": "DOTAOverworldEncounterNodePopup",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalTutorials",
+    "base": "Panel",
     "attributes": []
   },
   {
@@ -5407,6 +5549,21 @@
     ]
   },
   {
+    "name": "DOTAIngamePrediction",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTAIngamePredictionResult",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTAIngamePredictionsContainer",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
     "name": "DOTAInnateDisplay",
     "base": "Panel",
     "attributes": []
@@ -6827,6 +6984,16 @@
     "attributes": []
   },
   {
+    "name": "DOTAPostGameDarkCarnival",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTAPostGameDarkCarnivalAccoladeCarousel",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
     "name": "DOTAPostGameFall2021EncounterRow",
     "base": "Panel",
     "attributes": []
@@ -6914,6 +7081,11 @@
         "name": "itemname"
       }
     ]
+  },
+  {
+    "name": "DOTAPredictionsButton",
+    "base": "Panel",
+    "attributes": []
   },
   {
     "name": "DOTAPreviewAudioButton",
@@ -8163,6 +8335,31 @@
     "attributes": []
   },
   {
+    "name": "DOTATooltipDarkCarnivalAchievement",
+    "base": "TooltipBase",
+    "attributes": []
+  },
+  {
+    "name": "DOTATooltipDarkCarnivalAscension",
+    "base": "TooltipBase",
+    "attributes": []
+  },
+  {
+    "name": "DOTATooltipDarkCarnivalAugment",
+    "base": "TooltipBase",
+    "attributes": []
+  },
+  {
+    "name": "DOTATooltipDarkCarnivalBlessing",
+    "base": "TooltipBase",
+    "attributes": []
+  },
+  {
+    "name": "DOTATooltipDarkCarnivalDamageBreakdown",
+    "base": "TooltipBase",
+    "attributes": []
+  },
+  {
     "name": "DOTATooltipDarkCarnivalFortuneTellerStoryNode",
     "base": "TooltipBase",
     "attributes": []
@@ -8174,6 +8371,11 @@
   },
   {
     "name": "DOTATooltipDarkCarnivalNode",
+    "base": "TooltipBase",
+    "attributes": []
+  },
+  {
+    "name": "DOTATooltipDarkCarnivalSouvenir",
     "base": "TooltipBase",
     "attributes": []
   },
@@ -10064,9 +10266,6 @@
       },
       {
         "name": "class"
-      },
-      {
-        "name": "clipaftertransform"
       },
       {
         "name": "composition-layer-texture-name"

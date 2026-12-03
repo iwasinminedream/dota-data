@@ -1,13 +1,13 @@
-ClientVersion=6999
-ServerVersion=6999
+ClientVersion=7001
+ServerVersion=7001
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11286306
-VersionDate=Nov 30 2026
-VersionTime=11:46:35
+SourceRevision=11299123
+VersionDate=Dec 02 2026
+VersionTime=15:37:43
 $> script_reload
 Initializing script VM...
 ...done
@@ -937,6 +937,7 @@ Initializing script VM...
       },{
         "type":"handle"
       },{
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
         "type":"int"
       }],
     "description":"Finds a clear random position around a given target unit, using the target unit's padded collision radius.",
@@ -9143,7 +9144,7 @@ Initializing script VM...
     "enum":"DotaDefaultUIElement_t",
     "kind":"constant",
     "name":"DOTA_DEFAULT_UI_ELEMENT_COUNT",
-    "value":36
+    "value":37
   },{
     "enum":"DotaDefaultUIElement_t",
     "kind":"constant",
@@ -9269,6 +9270,11 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_DEFAULT_UI_SHOP_SUGGESTEDITEMS",
     "value":12
+  },{
+    "enum":"DotaDefaultUIElement_t",
+    "kind":"constant",
+    "name":"DOTA_DEFAULT_UI_TALENTS",
+    "value":36
   },{
     "enum":"DotaDefaultUIElement_t",
     "kind":"constant",
@@ -9773,7 +9779,7 @@ Initializing script VM...
     "enum":"DOTAHUDVisibility_t",
     "kind":"constant",
     "name":"DOTA_HUD_VISIBILITY_COUNT",
-    "value":36
+    "value":37
   },{
     "enum":"DOTAHUDVisibility_t",
     "kind":"constant",
@@ -9894,6 +9900,11 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_HUD_VISIBILITY_SHOP_SUGGESTEDITEMS",
     "value":12
+  },{
+    "enum":"DOTAHUDVisibility_t",
+    "kind":"constant",
+    "name":"DOTA_HUD_VISIBILITY_TALENTS",
+    "value":36
   },{
     "enum":"DOTAHUDVisibility_t",
     "kind":"constant",
@@ -10696,6 +10707,16 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_PERSONA_2_END",
+    "value":115
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
+    "name":"DOTA_LOADOUT_PERSONA_2_START",
+    "value":78
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY1",
     "value":25
   },{
@@ -10703,6 +10724,11 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY1_PERSONA_1",
     "value":63
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY1_PERSONA_2",
+    "value":101
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10716,6 +10742,11 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY2_PERSONA_2",
+    "value":102
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY3",
     "value":27
   },{
@@ -10723,6 +10754,11 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY3_PERSONA_1",
     "value":65
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY3_PERSONA_2",
+    "value":103
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10736,6 +10772,11 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY4_PERSONA_2",
+    "value":104
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY_ATTACK",
     "value":24
   },{
@@ -10743,6 +10784,11 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY_ATTACK_PERSONA_1",
     "value":62
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY_ATTACK_PERSONA_2",
+    "value":100
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10756,6 +10802,11 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_1_PERSONA_2",
+    "value":106
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_2",
     "value":31
   },{
@@ -10763,6 +10814,11 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_2_PERSONA_1",
     "value":69
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_2_PERSONA_2",
+    "value":107
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10776,6 +10832,11 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_3_PERSONA_2",
+    "value":108
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_4",
     "value":33
   },{
@@ -10783,6 +10844,11 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_4_PERSONA_1",
     "value":71
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_4_PERSONA_2",
+    "value":109
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10796,6 +10862,11 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_5_PERSONA_2",
+    "value":110
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_6",
     "value":35
   },{
@@ -10803,6 +10874,11 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_6_PERSONA_1",
     "value":73
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_6_PERSONA_2",
+    "value":111
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10816,6 +10892,11 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_7_PERSONA_2",
+    "value":112
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_8",
     "value":37
   },{
@@ -10823,6 +10904,11 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_8_PERSONA_1",
     "value":75
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_8_PERSONA_2",
+    "value":113
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10836,6 +10922,11 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_9_PERSONA_2",
+    "value":114
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY_ULTIMATE",
     "value":29
   },{
@@ -10843,6 +10934,11 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ABILITY_ULTIMATE_PERSONA_1",
     "value":67
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ABILITY_ULTIMATE_PERSONA_2",
+    "value":105
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10856,13 +10952,18 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_AMBIENT_EFFECTS_PERSONA_2",
+    "value":99
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ANCIENT",
-    "value":109
+    "value":147
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ANNOUNCER",
-    "value":80
+    "value":118
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10876,6 +10977,11 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ARMOR_PERSONA_2",
+    "value":85
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ARMS",
     "value":6
   },{
@@ -10883,6 +10989,11 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ARMS_PERSONA_1",
     "value":46
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_ARMS_PERSONA_2",
+    "value":84
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10896,6 +11007,11 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_BACK_PERSONA_2",
+    "value":88
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_BELT",
     "value":8
   },{
@@ -10906,8 +11022,13 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_BELT_PERSONA_2",
+    "value":86
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_BLINK_EFFECT",
-    "value":91
+    "value":129
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10921,53 +11042,58 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_BODY_HEAD_PERSONA_2",
+    "value":93
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_COSTUME",
     "value":15
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_COUNT",
-    "value":112
+    "value":150
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_COURIER",
-    "value":79
+    "value":117
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_COURIER_EFFECT",
-    "value":104
+    "value":142
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_CURSOR_PACK",
-    "value":89
+    "value":127
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_DEATH_EFFECT",
-    "value":101
+    "value":139
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_DIRE_CREEPS",
-    "value":95
+    "value":133
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_DIRE_SIEGE_CREEPS",
-    "value":106
+    "value":144
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_DIRE_TOWER",
-    "value":97
+    "value":135
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_EMBLEM",
-    "value":92
+    "value":130
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10981,13 +11107,18 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_GLOVES_PERSONA_2",
+    "value":90
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_HEAD",
     "value":4
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_HEAD_EFFECT",
-    "value":102
+    "value":140
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -10996,8 +11127,13 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_HEAD_PERSONA_2",
+    "value":82
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_HEROIC_STATUE",
-    "value":87
+    "value":125
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -11016,8 +11152,13 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_HERO_EFFIGY_PERSONA_2",
+    "value":98
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_HUD_SKIN",
-    "value":84
+    "value":122
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -11027,7 +11168,7 @@ Initializing script VM...
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_KILL_EFFECT",
-    "value":100
+    "value":138
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -11041,18 +11182,23 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_LEGS_PERSONA_2",
+    "value":89
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_LOADING_SCREEN",
-    "value":85
+    "value":123
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_MAP_EFFECT",
-    "value":103
+    "value":141
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_MEGA_KILLS",
-    "value":81
+    "value":119
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -11066,6 +11212,11 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_MISC_PERSONA_2",
+    "value":92
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_MOUNT",
     "value":18
   },{
@@ -11076,13 +11227,18 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_MOUNT_PERSONA_2",
+    "value":94
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_MULTIKILL_BANNER",
-    "value":88
+    "value":126
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_MUSIC",
-    "value":82
+    "value":120
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -11096,8 +11252,13 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_NECK_PERSONA_2",
+    "value":87
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_NONE",
-    "value":111
+    "value":149
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -11116,38 +11277,48 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_OFFHAND_WEAPON2_PERSONA_2",
+    "value":81
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_OFFHAND_WEAPON_PERSONA_1",
     "value":41
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_OFFHAND_WEAPON_PERSONA_2",
+    "value":79
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_PERSONA_SELECTOR",
-    "value":78
+    "value":116
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_PET_EFFIGY",
-    "value":110
+    "value":148
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_RADIANT_CREEPS",
-    "value":94
+    "value":132
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_RADIANT_SIEGE_CREEPS",
-    "value":105
+    "value":143
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_RADIANT_TOWER",
-    "value":96
+    "value":134
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_ROSHAN",
-    "value":107
+    "value":145
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -11161,6 +11332,11 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_SHAPESHIFT_PERSONA_2",
+    "value":96
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_SHOULDER",
     "value":5
   },{
@@ -11171,8 +11347,13 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_SHOULDER_PERSONA_2",
+    "value":83
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_STREAK_EFFECT",
-    "value":99
+    "value":137
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -11186,6 +11367,11 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_SUMMON_PERSONA_2",
+    "value":95
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_TAIL",
     "value":13
   },{
@@ -11193,6 +11379,11 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_TAIL_PERSONA_1",
     "value":53
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_TAIL_PERSONA_2",
+    "value":91
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -11206,23 +11397,28 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_TAUNT_PERSONA_2",
+    "value":97
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_TELEPORT_EFFECT",
-    "value":90
+    "value":128
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_TERRAIN",
-    "value":93
+    "value":131
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_TORMENTOR",
-    "value":108
+    "value":146
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_VERSUS_SCREEN",
-    "value":98
+    "value":136
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -11236,8 +11432,13 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_VOICE_PERSONA_2",
+    "value":115
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_WARD",
-    "value":83
+    "value":121
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
@@ -11256,13 +11457,23 @@ Initializing script VM...
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_WEAPON2_PERSONA_2",
+    "value":80
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_WEAPON_PERSONA_1",
     "value":40
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
+    "name":"DOTA_LOADOUT_TYPE_WEAPON_PERSONA_2",
+    "value":78
+  },{
+    "enum":"DOTASlotType_t",
+    "kind":"constant",
     "name":"DOTA_LOADOUT_TYPE_WEATHER",
-    "value":86
+    "value":124
   },{
     "kind":"constant",
     "name":"DOTA_MAX_ABILITIES",
@@ -11612,12 +11823,12 @@ Initializing script VM...
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_PLAYER_LOADOUT_END",
-    "value":110
+    "value":148
   },{
     "enum":"DOTASlotType_t",
     "kind":"constant",
     "name":"DOTA_PLAYER_LOADOUT_START",
-    "value":79
+    "value":117
   },{
     "enum":"DOTAPostGameColumn_t",
     "kind":"constant",
@@ -11717,12 +11928,17 @@ Initializing script VM...
     "enum":"DOTAProjectileAttachment_t",
     "kind":"constant",
     "name":"DOTA_PROJECTILE_ATTACHMENT_LAST",
-    "value":6
+    "value":7
   },{
     "enum":"DOTAProjectileAttachment_t",
     "kind":"constant",
     "name":"DOTA_PROJECTILE_ATTACHMENT_NONE",
     "value":0
+  },{
+    "enum":"DOTAProjectileAttachment_t",
+    "kind":"constant",
+    "name":"DOTA_PROJECTILE_ATTACHMENT_WEAPON",
+    "value":6
   },{
     "enum":"DotaPseudoRandomType",
     "kind":"constant",
@@ -11793,6 +12009,41 @@ Initializing script VM...
     "kind":"constant",
     "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_1",
     "value":84
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_10",
+    "value":93
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_11",
+    "value":94
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_12",
+    "value":95
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_13",
+    "value":96
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_14",
+    "value":97
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_15",
+    "value":98
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_16",
+    "value":99
   },{
     "enum":"DotaPseudoRandomType",
     "kind":"constant",
@@ -13587,7 +13838,7 @@ Initializing script VM...
     "enum":"modifierfunction",
     "kind":"constant",
     "name":"MODIFIER_FUNCTION_LAST",
-    "value":417
+    "value":419
   },{
     "enum":"modifierpriority",
     "kind":"constant",
@@ -13979,6 +14230,12 @@ Initializing script VM...
     "kind":"constant",
     "name":"MODIFIER_PROPERTY_BUYBACK_PENALTY_PERCENT",
     "value":332
+  },{
+    "description":"GetModifierCannotBeMissed",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_CANNOT_BE_MISSED",
+    "value":417
   },{
     "description":"GetModifierCanAttackTrees",
     "enum":"modifierfunction",
@@ -14705,6 +14962,12 @@ Initializing script VM...
     "kind":"constant",
     "name":"MODIFIER_PROPERTY_MAX_ATTACK_RANGE",
     "value":120
+  },{
+    "description":"GetModifierMaxHealthCap",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_MAX_HEALTH_CAP",
+    "value":418
   },{
     "description":"GetModifierMinAttackRange",
     "enum":"modifierfunction",
@@ -18682,6 +18945,11 @@ Initializing script VM...
         "name":"IsDaynightCycleDisabled",
         "returns":"bool"
       },{
+        "args":[],
+        "description":"Get if fog of war is hidden on the minimap.",
+        "name":"IsMinimapFogOfWarDisabled",
+        "returns":"bool"
+      },{
         "args":[{
             "name":"hFunction",
             "type":"handle"
@@ -19285,6 +19553,14 @@ Initializing script VM...
           }],
         "description":"Set the maximum attack speed for units.",
         "name":"SetMaximumAttackSpeed",
+        "returns":"void"
+      },{
+        "args":[{
+            "name":"bDisable",
+            "type":"bool"
+          }],
+        "description":"Set if fog of war is hidden on the minimap.",
+        "name":"SetMinimapFogOfWarDisabled",
         "returns":"void"
       },{
         "args":[{
@@ -21004,6 +21280,22 @@ Initializing script VM...
         "returns":"void"
       }],
     "name":"CDOTA_Ability_Animation_TailSpin"
+  },{
+    "extend":"CDOTABaseAbility",
+    "kind":"class",
+    "members":[{
+        "args":[{
+            "name":"vTarget",
+            "type":"<unknown>"
+          },{
+            "name":"vStart",
+            "type":"<unknown>"
+          }],
+        "description":"Launch Spear to a target position from a source position",
+        "name":"LaunchSpear",
+        "returns":"void"
+      }],
+    "name":"CDOTA_Ability_DarkCarnival_Aghanim_Spear"
   },{
     "extend":"CDOTABaseAbility",
     "kind":"class",
@@ -25297,6 +25589,19 @@ Initializing script VM...
     "kind":"class",
     "members":[{
         "args":[{
+            "name":"flTime",
+            "type":"float"
+          }],
+        "description":"Set the life time of this item",
+        "name":"SetLifeTime",
+        "returns":"void"
+      }],
+    "name":"CDOTA_Item_DarkCarnival_XP_Pickup"
+  },{
+    "extend":"CDOTA_Item",
+    "kind":"class",
+    "members":[{
+        "args":[{
             "name":"hCaster",
             "type":"handle"
           },{
@@ -26382,6 +26687,14 @@ Initializing script VM...
           }],
         "name":"GetDenies",
         "returns":"int"
+      },{
+        "args":[{
+            "name":"nPlayerID",
+            "type":"int"
+          }],
+        "description":"(nPlayerID)",
+        "name":"GetEventGameUpgrades",
+        "returns":"handle"
       },{
         "args":[{
             "name":"nPlayerID",
@@ -29809,7 +30122,6 @@ Initializing script VM...
 $> cl_script_reload
 Initializing script VM...
 ...done
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
 [{
     "args":[{
         "type":"float"
@@ -31757,15 +32069,11 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST3_STATUE",
-    "value":1793
+    "value":1794
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST4_STATUE",
-    "value":1796
-  },{
-    "kind":"constant",
-    "name":"ACT_DOTA_CAST5_STATUE",
-    "value":1798
+    "value":1797
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_ABILITY_1",
@@ -31881,7 +32189,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FENCE",
-    "value":1803
+    "value":1800
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FORGE_SPIRIT",
@@ -32001,7 +32309,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CHANNEL_STATUE",
-    "value":1795
+    "value":1796
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CHILLING_TOUCH",
@@ -32041,7 +32349,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CYCLONE",
-    "value":1811
+    "value":1807
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DAGON",
@@ -32061,7 +32369,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DEFEAT_STATUE",
-    "value":1794
+    "value":1795
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DIE",
@@ -32077,7 +32385,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DISABLED_END",
-    "value":1797
+    "value":1792
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DP_SPIRIT_SIPHON",
@@ -32217,7 +32525,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_IMPALE",
-    "value":1812
+    "value":1808
   },{
     "kind":"constant",
     "name":"ACT_DOTA_INTRO",
@@ -32341,7 +32649,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_LOADOUT_STATUE",
-    "value":1808
+    "value":1812
   },{
     "kind":"constant",
     "name":"ACT_DOTA_LOOK_AROUND",
@@ -32485,7 +32793,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RADIANT_CREEP_HAMMER",
-    "value":1800
+    "value":1802
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RATTLETRAP_BATTERYASSAULT",
@@ -32525,7 +32833,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_IN",
-    "value":1801
+    "value":1798
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_LOOP",
@@ -32537,7 +32845,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_OUT",
-    "value":1802
+    "value":1799
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_START",
@@ -32557,7 +32865,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RUN_ALT",
-    "value":1809
+    "value":1811
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RUN_RARE",
@@ -32645,7 +32953,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"ACT_DOTA_SPWN",
-    "value":1804
+    "value":1803
   },{
     "kind":"constant",
     "name":"ACT_DOTA_STARTLE",
@@ -32746,6 +33054,10 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"constant",
     "name":"ACT_DOTA_TINKER_REARM3",
     "value":1557
+  },{
+    "kind":"constant",
+    "name":"ACT_DOTA_TORRENT",
+    "value":1809
   },{
     "kind":"constant",
     "name":"ACT_DOTA_TRANSITION",
@@ -38268,11 +38580,15 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"DOTA_PROJECTILE_ATTACHMENT_LAST",
-    "value":6
+    "value":7
   },{
     "kind":"constant",
     "name":"DOTA_PROJECTILE_ATTACHMENT_NONE",
     "value":0
+  },{
+    "kind":"constant",
+    "name":"DOTA_PROJECTILE_ATTACHMENT_WEAPON",
+    "value":6
   },{
     "enum":"DotaPseudoRandomType",
     "kind":"constant",
@@ -38343,6 +38659,41 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"constant",
     "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_1",
     "value":84
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_10",
+    "value":93
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_11",
+    "value":94
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_12",
+    "value":95
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_13",
+    "value":96
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_14",
+    "value":97
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_15",
+    "value":98
+  },{
+    "enum":"DotaPseudoRandomType",
+    "kind":"constant",
+    "name":"DOTA_PSEUDO_RANDOM_CUSTOM_GAME_16",
+    "value":99
   },{
     "enum":"DotaPseudoRandomType",
     "kind":"constant",
@@ -39852,7 +40203,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "enum":"modifierfunction",
     "kind":"constant",
     "name":"MODIFIER_FUNCTION_LAST",
-    "value":417
+    "value":419
   },{
     "enum":"modifierpriority",
     "kind":"constant",
@@ -40244,6 +40595,12 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"constant",
     "name":"MODIFIER_PROPERTY_BUYBACK_PENALTY_PERCENT",
     "value":332
+  },{
+    "description":"GetModifierCannotBeMissed",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_CANNOT_BE_MISSED",
+    "value":417
   },{
     "description":"GetModifierCanAttackTrees",
     "enum":"modifierfunction",
@@ -40970,6 +41327,12 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"constant",
     "name":"MODIFIER_PROPERTY_MAX_ATTACK_RANGE",
     "value":120
+  },{
+    "description":"GetModifierMaxHealthCap",
+    "enum":"modifierfunction",
+    "kind":"constant",
+    "name":"MODIFIER_PROPERTY_MAX_HEALTH_CAP",
+    "value":418
   },{
     "description":"GetModifierMinAttackRange",
     "enum":"modifierfunction",
@@ -42520,7 +42883,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"battlemaiden_debut_truncated",
-    "value":1792
+    "value":1793
   },{
     "enum":"DOTACustomCameraEventFlags_t",
     "kind":"constant",
@@ -42589,19 +42952,19 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_a",
-    "value":1805
+    "value":1804
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_b",
-    "value":1806
+    "value":1805
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_c",
-    "value":1807
+    "value":1806
   },{
     "kind":"constant",
     "name":"radiant_melee_mars_shieldbash",
-    "value":1799
+    "value":1801
   },{
     "extend":"C_BaseModelEntity",
     "kind":"class",
@@ -46406,6 +46769,14 @@ $> dump_panorama_events
 | Yes
 | Hide the buff tooltip
 |-
+| <code>DOTAHideDarkCarnivalAugmentTooltip()</code>
+| Yes
+| Hide the Dark Carnival augment tooltip.
+|-
+| <code>DOTAHideDarkCarnivalSouvenirTooltip()</code>
+| Yes
+| Hide the Dark Carnival souvenir tooltip.
+|-
 | <code>DOTAHideDroppedItemTooltip()</code>
 | Yes
 | Hide the dropped item tooltip
@@ -46474,6 +46845,10 @@ $> dump_panorama_events
 | Yes
 | Show an ability tooltip.
 |-
+| <code>DOTAShowAbilityTooltipForAbilityEntityIndex(int32 abilityEntityIndex)</code>
+| Yes
+| Show a tooltip for a specific ability or item entity.
+|-
 | <code>DOTAShowAbilityTooltipForEntityIndex(string abilityName, int32 entityIndex)</code>
 | Yes
 | Show an ability tooltip. Level information comes from the entity specified by the entityIndex.
@@ -46494,9 +46869,33 @@ $> dump_panorama_events
 | Yes
 | Show an ability tooltip for a specific level.
 |-
+| <code>DOTAShowAbilityTooltipWithAffix(string abilityName, class AbilityID_t, int32)</code>
+| Yes
+| Show an ability tooltip with an affix.
+|-
+| <code>DOTAShowAbilityTooltipWithComponents(string abilityName)</code>
+| Yes
+| Show an item tooltip with its recipe components.
+|-
 | <code>DOTAShowBuffTooltip(int32 entityIndex, int32 buffSerial, bool bOnEnemy)</code>
 | Yes
 | Show a buff tooltip for the specified entityIndex + buff serial.
+|-
+| <code>DOTAShowDarkCarnivalAugmentTooltip(class AbilityID_t augmentAbilityID, int32 level, class AbilityID_t eldritchAffixAbilityID)</code>
+| Yes
+| Show a Dark Carnival augment tooltip. The eldritch affix is -1 unless the augment carries an eldritch debuff.
+|-
+| <code>DOTAShowDarkCarnivalSouvenirTooltip(class AbilityID_t souvenirAbilityID, int32 level, class PlayerID_t playerID)</code>
+| Yes
+| Show a Dark Carnival souvenir tooltip for a player. A level of 0 uses that player's owned level, or the base level.
+|-
+| <code>DOTAShowDarkCarnivalStashAugmentTooltip(class AbilityID_t augmentAbilityID, int32 level, class AbilityID_t eldritchAffixAbilityID)</code>
+| Yes
+| Show a Dark Carnival augment tooltip for an augment in the stash, with a click to socket title.
+|-
+| <code>DOTAShowDroppedDarkCarnivalAugmentTooltip(int32 x, int32 y, class AbilityID_t augmentAbilityID, int32 level, class AbilityID_t eldritchAffixAbilityID)</code>
+| Yes
+| Show a Dark Carnival augment tooltip at a screen position for an augment on the ground.
 |-
 | <code>DOTAShowEconItemTooltip(class item_definition_index_t itemDef, class style_index_t styleIndex, class HeroID_t heroID)</code>
 | Yes
@@ -47669,43 +48068,83 @@ declare enum DOTASlotType_t
     DOTA_LOADOUT_TYPE_VOICE_PERSONA_1 = 77,
     DOTA_LOADOUT_PERSONA_1_START = 40,
     DOTA_LOADOUT_PERSONA_1_END = 77,
-    DOTA_LOADOUT_TYPE_PERSONA_SELECTOR = 78,
-    DOTA_LOADOUT_TYPE_COURIER = 79,
-    DOTA_LOADOUT_TYPE_ANNOUNCER = 80,
-    DOTA_LOADOUT_TYPE_MEGA_KILLS = 81,
-    DOTA_LOADOUT_TYPE_MUSIC = 82,
-    DOTA_LOADOUT_TYPE_WARD = 83,
-    DOTA_LOADOUT_TYPE_HUD_SKIN = 84,
-    DOTA_LOADOUT_TYPE_LOADING_SCREEN = 85,
-    DOTA_LOADOUT_TYPE_WEATHER = 86,
-    DOTA_LOADOUT_TYPE_HEROIC_STATUE = 87,
-    DOTA_LOADOUT_TYPE_MULTIKILL_BANNER = 88,
-    DOTA_LOADOUT_TYPE_CURSOR_PACK = 89,
-    DOTA_LOADOUT_TYPE_TELEPORT_EFFECT = 90,
-    DOTA_LOADOUT_TYPE_BLINK_EFFECT = 91,
-    DOTA_LOADOUT_TYPE_EMBLEM = 92,
-    DOTA_LOADOUT_TYPE_TERRAIN = 93,
-    DOTA_LOADOUT_TYPE_RADIANT_CREEPS = 94,
-    DOTA_LOADOUT_TYPE_DIRE_CREEPS = 95,
-    DOTA_LOADOUT_TYPE_RADIANT_TOWER = 96,
-    DOTA_LOADOUT_TYPE_DIRE_TOWER = 97,
-    DOTA_LOADOUT_TYPE_VERSUS_SCREEN = 98,
-    DOTA_LOADOUT_TYPE_STREAK_EFFECT = 99,
-    DOTA_LOADOUT_TYPE_KILL_EFFECT = 100,
-    DOTA_LOADOUT_TYPE_DEATH_EFFECT = 101,
-    DOTA_LOADOUT_TYPE_HEAD_EFFECT = 102,
-    DOTA_LOADOUT_TYPE_MAP_EFFECT = 103,
-    DOTA_LOADOUT_TYPE_COURIER_EFFECT = 104,
-    DOTA_LOADOUT_TYPE_RADIANT_SIEGE_CREEPS = 105,
-    DOTA_LOADOUT_TYPE_DIRE_SIEGE_CREEPS = 106,
-    DOTA_LOADOUT_TYPE_ROSHAN = 107,
-    DOTA_LOADOUT_TYPE_TORMENTOR = 108,
-    DOTA_LOADOUT_TYPE_ANCIENT = 109,
-    DOTA_LOADOUT_TYPE_PET_EFFIGY = 110,
-    DOTA_PLAYER_LOADOUT_START = 79,
-    DOTA_PLAYER_LOADOUT_END = 110,
-    DOTA_LOADOUT_TYPE_NONE = 111,
-    DOTA_LOADOUT_TYPE_COUNT = 112,
+    DOTA_LOADOUT_TYPE_WEAPON_PERSONA_2 = 78,
+    DOTA_LOADOUT_TYPE_OFFHAND_WEAPON_PERSONA_2 = 79,
+    DOTA_LOADOUT_TYPE_WEAPON2_PERSONA_2 = 80,
+    DOTA_LOADOUT_TYPE_OFFHAND_WEAPON2_PERSONA_2 = 81,
+    DOTA_LOADOUT_TYPE_HEAD_PERSONA_2 = 82,
+    DOTA_LOADOUT_TYPE_SHOULDER_PERSONA_2 = 83,
+    DOTA_LOADOUT_TYPE_ARMS_PERSONA_2 = 84,
+    DOTA_LOADOUT_TYPE_ARMOR_PERSONA_2 = 85,
+    DOTA_LOADOUT_TYPE_BELT_PERSONA_2 = 86,
+    DOTA_LOADOUT_TYPE_NECK_PERSONA_2 = 87,
+    DOTA_LOADOUT_TYPE_BACK_PERSONA_2 = 88,
+    DOTA_LOADOUT_TYPE_LEGS_PERSONA_2 = 89,
+    DOTA_LOADOUT_TYPE_GLOVES_PERSONA_2 = 90,
+    DOTA_LOADOUT_TYPE_TAIL_PERSONA_2 = 91,
+    DOTA_LOADOUT_TYPE_MISC_PERSONA_2 = 92,
+    DOTA_LOADOUT_TYPE_BODY_HEAD_PERSONA_2 = 93,
+    DOTA_LOADOUT_TYPE_MOUNT_PERSONA_2 = 94,
+    DOTA_LOADOUT_TYPE_SUMMON_PERSONA_2 = 95,
+    DOTA_LOADOUT_TYPE_SHAPESHIFT_PERSONA_2 = 96,
+    DOTA_LOADOUT_TYPE_TAUNT_PERSONA_2 = 97,
+    DOTA_LOADOUT_TYPE_HERO_EFFIGY_PERSONA_2 = 98,
+    DOTA_LOADOUT_TYPE_AMBIENT_EFFECTS_PERSONA_2 = 99,
+    DOTA_LOADOUT_TYPE_ABILITY_ATTACK_PERSONA_2 = 100,
+    DOTA_LOADOUT_TYPE_ABILITY1_PERSONA_2 = 101,
+    DOTA_LOADOUT_TYPE_ABILITY2_PERSONA_2 = 102,
+    DOTA_LOADOUT_TYPE_ABILITY3_PERSONA_2 = 103,
+    DOTA_LOADOUT_TYPE_ABILITY4_PERSONA_2 = 104,
+    DOTA_LOADOUT_TYPE_ABILITY_ULTIMATE_PERSONA_2 = 105,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_1_PERSONA_2 = 106,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_2_PERSONA_2 = 107,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_3_PERSONA_2 = 108,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_4_PERSONA_2 = 109,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_5_PERSONA_2 = 110,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_6_PERSONA_2 = 111,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_7_PERSONA_2 = 112,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_8_PERSONA_2 = 113,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_9_PERSONA_2 = 114,
+    DOTA_LOADOUT_TYPE_VOICE_PERSONA_2 = 115,
+    DOTA_LOADOUT_PERSONA_2_START = 78,
+    DOTA_LOADOUT_PERSONA_2_END = 115,
+    DOTA_LOADOUT_TYPE_PERSONA_SELECTOR = 116,
+    DOTA_LOADOUT_TYPE_COURIER = 117,
+    DOTA_LOADOUT_TYPE_ANNOUNCER = 118,
+    DOTA_LOADOUT_TYPE_MEGA_KILLS = 119,
+    DOTA_LOADOUT_TYPE_MUSIC = 120,
+    DOTA_LOADOUT_TYPE_WARD = 121,
+    DOTA_LOADOUT_TYPE_HUD_SKIN = 122,
+    DOTA_LOADOUT_TYPE_LOADING_SCREEN = 123,
+    DOTA_LOADOUT_TYPE_WEATHER = 124,
+    DOTA_LOADOUT_TYPE_HEROIC_STATUE = 125,
+    DOTA_LOADOUT_TYPE_MULTIKILL_BANNER = 126,
+    DOTA_LOADOUT_TYPE_CURSOR_PACK = 127,
+    DOTA_LOADOUT_TYPE_TELEPORT_EFFECT = 128,
+    DOTA_LOADOUT_TYPE_BLINK_EFFECT = 129,
+    DOTA_LOADOUT_TYPE_EMBLEM = 130,
+    DOTA_LOADOUT_TYPE_TERRAIN = 131,
+    DOTA_LOADOUT_TYPE_RADIANT_CREEPS = 132,
+    DOTA_LOADOUT_TYPE_DIRE_CREEPS = 133,
+    DOTA_LOADOUT_TYPE_RADIANT_TOWER = 134,
+    DOTA_LOADOUT_TYPE_DIRE_TOWER = 135,
+    DOTA_LOADOUT_TYPE_VERSUS_SCREEN = 136,
+    DOTA_LOADOUT_TYPE_STREAK_EFFECT = 137,
+    DOTA_LOADOUT_TYPE_KILL_EFFECT = 138,
+    DOTA_LOADOUT_TYPE_DEATH_EFFECT = 139,
+    DOTA_LOADOUT_TYPE_HEAD_EFFECT = 140,
+    DOTA_LOADOUT_TYPE_MAP_EFFECT = 141,
+    DOTA_LOADOUT_TYPE_COURIER_EFFECT = 142,
+    DOTA_LOADOUT_TYPE_RADIANT_SIEGE_CREEPS = 143,
+    DOTA_LOADOUT_TYPE_DIRE_SIEGE_CREEPS = 144,
+    DOTA_LOADOUT_TYPE_ROSHAN = 145,
+    DOTA_LOADOUT_TYPE_TORMENTOR = 146,
+    DOTA_LOADOUT_TYPE_ANCIENT = 147,
+    DOTA_LOADOUT_TYPE_PET_EFFIGY = 148,
+    DOTA_PLAYER_LOADOUT_START = 117,
+    DOTA_PLAYER_LOADOUT_END = 148,
+    DOTA_LOADOUT_TYPE_NONE = 149,
+    DOTA_LOADOUT_TYPE_COUNT = 150,
 }
 
 declare enum modifierfunction
@@ -48544,7 +48983,11 @@ declare enum modifierfunction
     MODIFIER_PROPERTY_HEALTH_DRAIN_PERCENTAGE = 415,
     /** GetModifierHealthBarPipsFragile */
     MODIFIER_PROPERTY_HEALTHBAR_PIPS_FRAGILE = 416,
-    MODIFIER_FUNCTION_LAST = 417,
+    /** GetModifierCannotBeMissed */
+    MODIFIER_PROPERTY_CANNOT_BE_MISSED = 417,
+    /** GetModifierMaxHealthCap */
+    MODIFIER_PROPERTY_MAX_HEALTH_CAP = 418,
+    MODIFIER_FUNCTION_LAST = 419,
     MODIFIER_FUNCTION_INVALID = 65535,
 }
 
@@ -48744,7 +49187,8 @@ declare enum DotaDefaultUIElement_t
     DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_CRAFT = 33,
     DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_SLOT = 34,
     DOTA_DEFAULT_UI_INVENTORY_TPSCROLL = 35,
-    DOTA_DEFAULT_UI_ELEMENT_COUNT = 36,
+    DOTA_DEFAULT_UI_TALENTS = 36,
+    DOTA_DEFAULT_UI_ELEMENT_COUNT = 37,
 }
 
 declare enum PlayerUltimateStateOrTime_t
@@ -49068,6 +49512,931 @@ declare enum DOTA_SHOP_TYPE
 $> cl_dump_modifier_list
 modifier_path_movespeed
 modifier_path_in_lane
+modifier_creature_ability_cast_warning
+modifier_breakable_container
+modifier_dark_carnival_summoning_box
+modifier_dark_carnival_summoning_box_hide
+modifier_dark_carnival_enable_motion_control
+modifier_dark_carnival_intro_run
+modifier_dark_carnival_hero_ambient_effects
+modifier_dark_carnival_spotlight
+modifier_dark_carnival_event_npc_dialog
+modifier_dark_carnival_elite_chest
+modifier_dark_carnival_elite_chest_opened
+modifier_dark_carnival_game_mode_modifier
+modifier_dark_carnival_elite
+modifier_dark_carnival_elite_shock
+modifier_dark_carnival_elite_shock_thinker
+modifier_dark_carnival_elite_shock_bolt_thinker
+modifier_dark_carnival_elite_shock_slow
+modifier_dark_carnival_elite_burning
+modifier_dark_carnival_elite_burning_burn
+modifier_dark_carnival_elite_burning_aura
+modifier_dark_carnival_elite_freezing
+modifier_dark_carnival_elite_freezing_slow
+modifier_dark_carnival_elite_freezing_frostbite
+modifier_dark_carnival_elite_meteoric
+modifier_dark_carnival_elite_meteoric_thinker
+modifier_dark_carnival_elite_meteoric_land
+modifier_dark_carnival_elite_flicker
+modifier_dark_carnival_elite_bulwark
+modifier_dark_carnival_elite_shell
+modifier_dark_carnival_elite_shell_counterspell
+modifier_dark_carnival_elite_swarm
+modifier_dark_carnival_elite_swarm_copy
+modifier_dark_carnival_health_lost
+modifier_dark_carnival_roshan_moving
+modifier_dark_carnival_boss_intro
+modifier_dark_carnival_boss_intro_recovery
+modifier_dark_carnival_boss_cinematic_actor
+modifier_dark_carnival_boss_spawn_pose
+modifier_dark_carnival_boss_spawn_animation
+modifier_dark_carnival_respawn_invulnerability
+modifier_dark_carnival_respawn_protection
+modifier_dark_carnival_revive_relocation_thinker
+modifier_dark_carnival_revive_relocation
+modifier_dark_carnival_hero_corpse_sink
+modifier_dark_carnival_run_activity_modifier
+modifier_dark_carnival_ascension
+modifier_dark_carnival_event_round_retired
+modifier_dark_carnival_airlock_npc_blind
+modifier_dark_carnival_airlock_immunity
+modifier_dark_carnival_airlock_waiting
+modifier_dark_carnival_previous_airlock_zap
+modifier_dark_carnival_holdout_waiting
+modifier_dark_carnival_stagger
+modifier_absolute_no_cc
+modifier_cc_resistance
+modifier_dark_carnival_magic_barrier
+modifier_dark_carnival_player_battle_damage_tally
+modifier_dark_carnival_player_battle_victory_pose
+modifier_dark_carnival_player_battle_last_life_drain
+modifier_dark_carnival_tiny_grow
+modifier_dark_carnival_tiny_shrink
+modifier_dark_carnival_tonko_cooldown_reduction
+modifier_dark_carnival_tonko_aoe_bonus
+modifier_dark_carnival_glass_cannon
+modifier_dark_carnival_splashy_attributes
+modifier_dark_carnival_zappy_spell_amp
+modifier_dark_carnival_zappy_magic_resistance
+modifier_dark_carnival_shop_discount
+modifier_dark_carnival_pressure_plate_standing
+modifier_dark_carnival_cosmic_roshan_roar_thinker
+modifier_dark_carnival_cosmic_roshan_roar_stunned
+modifier_dark_carnival_cosmic_roshan_grabbed
+modifier_dark_carnival_cosmic_roshan_grabbing
+modifier_dark_carnival_cosmic_roshan_thrown
+modifier_dark_carnival_teleport_then_delete
+modifier_item_dark_carnival_relic_flux_repulsor
+modifier_arc_warden_flux_push_dc
+modifier_arc_warden_flux_dc
+modifier_item_dark_carnival_relic_double_bubble
+modifier_arc_warden_magnetic_field_thinker_evasion_dc
+modifier_arc_warden_magnetic_field_thinker_attack_speed_dc
+modifier_arc_warden_magnetic_field_evasion_dc
+modifier_arc_warden_magnetic_field_attack_speed_dc
+modifier_arc_warden_spark_wraith_intrinsic
+modifier_item_dark_carnival_relic_blastfire_wraith
+modifier_arc_warden_spark_wraith_purge_dc
+modifier_arc_warden_spark_wraith_thinker_dc
+modifier_item_dark_carnival_relic_attunement_core
+modifier_arc_warden_tempest_double_special_illusion
+modifier_arc_warden_summon_runes_intrinsic_dc
+modifier_axe_berserkers_call_dc_attack_speed
+modifier_axe_battle_hunger_dc
+modifier_axe_counter_helix_dc
+modifier_axe_culling_blade_dc_leap
+modifier_item_dark_carnival_relic_raging_rotor
+modifier_item_dark_carnival_relic_raging_rotor_frenzy
+modifier_item_dark_carnival_relic_red_mist_war_drum
+modifier_item_dark_carnival_relic_red_mist_war_drum_call
+modifier_item_dark_carnival_relic_executioners_whetstone
+modifier_item_dark_carnival_relic_bloody_stew
+modifier_dark_carnival_hero_cannonball_in_cannon
+modifier_dark_carnival_hero_cannonball_in_air
+modifier_dark_carnival_hero_cannonball_reloading
+modifier_crystal_maiden_freezing_field_dc_center
+modifier_crystal_maiden_freezing_field_dc
+modifier_crystal_maiden_freezing_field_dc_steering
+modifier_item_dark_carnival_relic_frosty_locket
+modifier_item_dark_carnival_relic_miniature_igloo
+modifier_item_dark_carnival_relic_miniature_igloo_statue
+modifier_item_dark_carnival_relic_miniature_igloo_frostbite
+modifier_item_dark_carnival_relic_chilling_cane
+modifier_item_dark_carnival_relic_arctic_coat
+modifier_dark_seer_dc_hero_replica
+modifier_dark_seer_wall_of_replica_dc
+modifier_dark_seer_vacuum_dc
+modifier_dark_seer_normal_punch_dc
+modifier_dark_seer_normal_punch_dc_collision
+modifier_dark_seer_normal_punch_dc_replica_thinker
+modifier_item_dark_carnival_relic_damathryx_belt
+modifier_item_dark_carnival_relic_damathryx_belt_heal
+modifier_item_dark_carnival_relic_quantum_knuckles
+modifier_item_dark_carnival_relic_quantum_knuckles_buff
+modifier_item_dark_carnival_relic_ishkafels_kaleidoscope
+modifier_item_dark_carnival_relic_ishkafels_kaleidoscope_shell
+modifier_item_dark_carnival_relic_ishkafels_kaleidoscope_zone
+modifier_item_dark_carnival_relic_ishkafels_kaleidoscope_slow
+modifier_item_dark_carnival_relic_pocket_mirror
+modifier_dazzle_nothl_projection_body_invisible_dc
+modifier_item_dark_carnival_relic_dezun_charm
+modifier_item_dark_carnival_relic_dezun_charm_barrier
+modifier_item_dark_carnival_relic_gravediggers_cloak
+modifier_item_dark_carnival_relic_hexbloom_orchid
+modifier_item_dark_carnival_relic_nothl_sigil
+modifier_item_dark_carnival_relic_nothl_sigil_soul
+modifier_gyrocopter_homing_missile_damage_amp_dc
+modifier_gyrocopter_homing_missile_dc
+modifier_gyrocopter_rocket_barrage_dc
+modifier_gyrocopter_rocket_barrage_dc_turret
+modifier_item_dark_carnival_relic_rocket_rig
+modifier_item_dark_carnival_relic_aviators_radio
+modifier_item_dark_carnival_relic_aviators_radio_call_down
+modifier_item_dark_carnival_relic_napalm_array
+modifier_item_dark_carnival_relic_napalm_array_trail
+modifier_item_dark_carnival_relic_napalm_array_burn
+modifier_item_dark_carnival_relic_wingmans_badge
+modifier_item_dark_carnival_relic_wingmans_badge_wingman
+modifier_item_dark_carnival_relic_wingmans_badge_barrage
+modifier_gyrocopter_side_gunner_spawn_ability_dc
+modifier_item_dc_acorn_shot_tome
+modifier_item_dc_bandits_arbalest
+modifier_item_dc_sharpshooter_tome
+modifier_item_dc_tomokan_ballista
+modifier_item_dc_tomokan_ballista_procdamage
+modifier_item_dc_bushwhack_tome
+modifier_item_dc_ironwood_tree
+modifier_item_dc_scurry_tome
+modifier_item_dc_mistwoods_striders
+modifier_item_dark_carnival_relic_seed_repeater
+modifier_item_dark_carnival_relic_bandits_net
+modifier_item_dark_carnival_relic_conifer_caltrops
+modifier_item_dark_carnival_relic_squirrel_scope
+modifier_item_dark_carnival_relic_frostbound_compass
+modifier_item_dark_carnival_relic_solar_mirror
+modifier_item_dark_carnival_relic_solar_mirror_swap
+modifier_item_dark_carnival_relic_solar_mirror_chill
+modifier_item_dark_carnival_relic_solar_mirror_burn_zone
+modifier_item_dark_carnival_relic_resounding_gong
+modifier_item_dark_carnival_relic_emberfall_gauntlets_attack
+modifier_item_dark_carnival_relic_emberfall_gauntlets
+modifier_item_dark_carnival_relic_emberfall_gauntlets_burn
+modifier_item_dark_carnival_relic_meteoric_lodestone
+modifier_keeper_of_the_light_radiant_bind_dc_tracker
+modifier_keeper_of_the_light_bright_speed_dc
+modifier_item_dark_carnival_relic_celestial_saddle
+modifier_item_dark_carnival_relic_sanctified_shroud
+modifier_item_dark_carnival_relic_sanctified_shroud_evasion
+modifier_item_dark_carnival_relic_prayer_beads
+modifier_item_dark_carnival_relic_wizards_staff
+modifier_item_dark_carnival_relic_wizards_staff_aura
+modifier_item_dark_carnival_relic_adepts_talon
+modifier_item_dark_carnival_relic_kraws_old_faithful
+modifier_item_dark_carnival_relic_kraws_old_faithful_image
+modifier_item_dark_carnival_relic_kraws_old_faithful_grapple
+modifier_item_dark_carnival_relic_resonant_uchigatana
+modifier_item_dark_carnival_relic_shadowhawks_charm
+modifier_kunkka_x_marks_the_spot_thinker_dc
+modifier_kunkka_x_marks_the_spot_dc
+modifier_item_dark_carnival_relic_sea_legs
+modifier_item_dark_carnival_relic_kunkka_torrent_thinker
+modifier_item_dark_carnival_relic_captains_wheel
+modifier_item_dark_carnival_relic_captains_wheel_thinker
+modifier_item_dark_carnival_relic_claddish_cutlass
+modifier_item_dark_carnival_relic_claddish_cutlass_buff
+modifier_item_dark_carnival_relic_tiny_boat_cannons
+modifier_item_dark_carnival_relic_tiny_boat
+modifier_largo_dc_catchy_lick_intrinsic
+modifier_largo_dc_catchy_lick_collateral
+modifier_largo_dc_catchy_lick_drag
+modifier_item_dark_carnival_relic_bottomless_gullet
+modifier_item_dark_carnival_relic_bottomless_gullet_barrier
+modifier_item_dark_carnival_relic_frogling_flippers
+modifier_item_dark_carnival_relic_swan_song_score
+modifier_item_dark_carnival_relic_stomping_metronome
+modifier_legion_commander_gladiators_unite_thinker
+modifier_legion_commander_gladiators_unite_kill_tracker
+modifier_legion_commander_gladiators_unite_bonus_damage
+modifier_legion_commander_gladiators_unite_permanent_bonus_damage
+modifier_legion_commander_gladiators_unite
+modifier_item_dc_press_the_attack_tome
+modifier_item_dc_pyrebrand
+modifier_item_dc_pyrebrand_commanders_aura
+modifier_legion_commander_moment_of_courage_dc
+modifier_item_dc_moment_of_courage_tome
+modifier_item_dc_crusaders_sabatons
+modifier_item_dc_overwhelming_odds_tome
+modifier_item_dc_bronze_legion_gauntlets
+modifier_item_dark_carnival_relic_pyrebrand
+modifier_item_dark_carnival_relic_pyrebrand_burn
+modifier_item_dark_carnival_relic_bronze_legion_emblem
+modifier_item_dark_carnival_relic_bronze_legion_emblem_odds
+modifier_item_dark_carnival_relic_bronze_legion_emblem_shield
+modifier_item_dark_carnival_relic_stonehall_gauntlet
+modifier_item_dark_carnival_relic_commanders_warhorn
+modifier_item_dark_carnival_relic_commanders_warhorn_trooper
+modifier_lina_dragon_slave_dc_dancing_dragon
+modifier_item_dark_carnival_relic_dancing_dragon
+modifier_item_dark_carnival_relic_brightest_core
+modifier_item_dark_carnival_relic_brightest_core_thinker
+modifier_item_dark_carnival_relic_smoldering_soul
+modifier_item_dark_carnival_relic_splintered_bolt
+modifier_item_dark_carnival_relic_splintered_bolt_strike
+modifier_marci_fetch
+modifier_marci_fetch_courier
+modifier_marci_fetch_courier_hit
+modifier_item_dark_carnival_relic_porters_gauntlets
+modifier_item_dark_carnival_relic_royal_escort_sash
+modifier_marci_grapple_dc_held
+modifier_marci_grapple_dc_thrown
+modifier_marci_grapple_dc_throw_impact
+modifier_marci_grapple_dc_visual_toss
+modifier_marci_grapple_dc_holding
+modifier_marci_bodyguard_dc_escort_aura
+modifier_marci_bodyguard_dc_escort
+modifier_item_dark_carnival_relic_springstep_boots
+modifier_item_dark_carnival_relic_springstep_boots_fury
+modifier_item_dark_carnival_relic_tempest_wraps
+modifier_item_dark_carnival_relic_tempest_wraps_burst
+modifier_mars_dauntless_dc
+modifier_mars_dauntless_effect_dc
+modifier_mars_spear_impale_dc
+modifier_special_mars_spear_burning_trail_thinker_dc
+modifier_special_mars_spear_burning_trail_burn_dc
+modifier_mars_spear_stun_dc
+modifier_mars_arena_of_blood_thinker_dc
+modifier_mars_arena_of_blood_animation_aura_dc
+modifier_mars_arena_of_blood_animation_dc
+modifier_mars_arena_of_blood_buff_aura_dc
+modifier_mars_arena_of_blood_buff_dc
+modifier_mars_arena_of_blood_dc
+modifier_mars_arena_of_blood_vision_obstruction_aura_dc
+modifier_mars_arena_of_blood_spear_dc
+modifier_mars_arena_of_blood_leash_dc
+modifier_mars_arena_of_blood_vision_obstruction_dc
+modifier_mars_arena_of_blood_self_leash_dc
+modifier_mars_arena_of_blood_marker_dc
+modifier_mars_arena_kill_buff_dc
+modifier_mars_bulwark_dc
+modifier_mars_bulwark_active_dc
+modifier_mars_bulwark_soldier_bonus_dc
+modifier_mars_bulwark_soldier_thinker_dc
+modifier_mars_scepter_damage_tracker_dc
+modifier_mars_scepter_damage_slow_dc
+modifier_mars_scepter_damage_dc
+modifier_mars_gods_rebuke_slow_dc
+modifier_mars_gods_rebuke_crit_dc
+modifier_item_dark_carnival_relic_boomstick
+modifier_item_dark_carnival_relic_total_rebuke
+modifier_item_dark_carnival_relic_legion_standard
+modifier_item_dark_carnival_relic_colosseum
+modifier_mirana_celestial_quiver_dc
+modifier_item_dark_carnival_relic_starcallers_sight
+modifier_item_dark_carnival_relic_moonlit_fletching
+modifier_item_dark_carnival_relic_moonstrider_saddle
+modifier_item_dark_carnival_relic_moonstrider_saddle_landing
+modifier_item_dark_carnival_relic_moonstrider_saddle_moonlight
+modifier_item_dark_carnival_relic_sunburst_quiver
+modifier_item_dark_carnival_relic_sunburst_quiver_ally
+modifier_muerta_supernatural_dc
+modifier_muerta_spectral_blast_ethereal
+modifier_item_dc_revenants_tome
+modifier_item_dc_ofrenda
+modifier_item_dark_carnival_relic_revenant_charm
+modifier_item_dark_carnival_relic_revenant_charm_revenant
+modifier_item_dark_carnival_relic_revenant_charm_slow
+modifier_item_dark_carnival_relic_deadeye_flintlocks
+modifier_item_dark_carnival_relic_restless_round
+modifier_item_dark_carnival_relic_restless_round_thinker
+modifier_item_dark_carnival_relic_veilwalkers_shroud
+modifier_oracle_fortunes_end_channel_target_dc
+modifier_oracle_fortunes_end_purge_repeatedly_dc
+modifier_oracle_fortunes_end_purge_dc
+modifier_oracle_fates_edict_dc
+modifier_oracle_purifying_flames_dc
+modifier_oracle_false_promise_timer_dc
+modifier_oracle_false_promise_dc
+modifier_oracle_rain_of_destiny_aura_dc
+modifier_oracle_rain_of_destiny_dc
+modifier_oracle_diviners_deck_intrinsic_dc
+modifier_oracle_diviners_deck_death_dc
+modifier_oracle_diviners_deck_the_fool_dc
+modifier_oracle_diviners_deck_the_world_dc
+modifier_oracle_diviners_deck_the_lovers_dc
+modifier_oracle_diviners_deck_the_tower_dc
+modifier_oracle_diviners_deck_death_next_dc
+modifier_oracle_diviners_deck_the_fool_next_dc
+modifier_oracle_diviners_deck_the_world_next_dc
+modifier_oracle_diviners_deck_the_lovers_next_dc
+modifier_oracle_diviners_deck_the_tower_next_dc
+modifier_item_dark_carnival_relic_wheel_of_fortune
+modifier_item_dark_carnival_relic_fatespinners_threads
+modifier_item_dark_carnival_relic_pyromancers_flint
+modifier_item_dark_carnival_relic_false_prophets_manuscripts
+modifier_item_dark_carnival_relic_false_prophets_manuscripts_buff
+modifier_shredder_whirling_death_dc_attribute
+modifier_item_dark_carnival_relic_whirling_death
+modifier_shredder_timber_chain_dc_ally_launch
+modifier_shredder_timber_chain_dc_ally
+modifier_shredder_reactive_armor_dc
+modifier_shredder_reactive_armor_dc_stack
+modifier_item_dark_carnival_relic_lifeline_chain
+modifier_item_dark_carnival_relic_lifeline_chain_armor
+modifier_item_dark_carnival_relic_lifeline_chain_barrier
+modifier_item_dark_carnival_relic_whirlwind_rig
+modifier_item_dark_carnival_relic_warped_saw
+modifier_item_dark_carnival_relic_barbed_plate
+modifier_darkcarnival_slark_dark_pact
+modifier_darkcarnival_slark_dark_pact_pulses
+modifier_darkcarnival_slark_pounce
+modifier_darkcarnival_slark_pounce_leash
+modifier_darkcarnival_slark_shadow_dance_aura
+modifier_darkcarnival_slark_shadow_dance_passive_regen
+modifier_darkcarnival_slark_shadow_dance
+modifier_darkcarnival_slark_shadow_dance_visual
+modifier_darkcarnival_slark_essence_shift
+modifier_darkcarnival_slark_saltwater_shiv
+modifier_darkcarnival_slark_saltwater_shiv_effect
+modifier_item_dark_carnival_relic_spread_shooter
+modifier_item_dark_carnival_relic_sugarsnaps
+modifier_item_dark_carnival_relic_sugarsnaps_buff
+modifier_item_dark_carnival_relic_autocannon
+modifier_item_dark_carnival_relic_dragon_shells
+modifier_sniper_headshot_dc
+modifier_item_dark_carnival_relic_drum_magazine
+modifier_item_dark_carnival_relic_drum_magazine_buff
+modifier_item_dark_carnival_relic_sawed_off_barrel
+modifier_item_dark_carnival_relic_training_scope
+modifier_item_dark_carnival_relic_flak_bombs
+modifier_item_dark_carnival_relic_flak_bombs_tracker
+modifier_spirit_breaker_greater_bash_cascading_bashes_tracker_dc
+modifier_spirit_breaker_greater_bash_dc
+modifier_spirit_breaker_greater_bash_cascading_bashes_dc
+modifier_spirit_breaker_bulls_hit_debuff_dc
+modifier_spirit_breaker_charge_of_darkness_dc
+modifier_spirit_breaker_charge_of_darkness_debuff_immune_dc
+modifier_item_dark_carnival_relic_frenzied_whistle
+modifier_item_dark_carnival_relic_frenzied_whistle_speed
+modifier_item_dark_carnival_relic_imperators_regalia
+modifier_item_dark_carnival_relic_imperators_regalia_clone
+modifier_item_dark_carnival_relic_heavy_dice
+modifier_item_dark_carnival_relic_heavy_dice_rebash
+modifier_item_dark_carnival_relic_planeshifting_gauntlets
+modifier_item_dark_carnival_relic_planeshifting_gauntlets_attack
+modifier_techies_minefield_sign_dc
+modifier_techies_minefield_sign_dc_aura
+modifier_item_dc_sticky_bomb_tome
+modifier_item_dc_sticky_bomb_tome_chain
+modifier_item_dc_sticky_bomb_tome_toss
+modifier_item_dc_cluster_bomb
+modifier_dc_tesla_coil
+modifier_techies_reactive_tazer_dc
+modifier_item_dc_tesla_coil
+modifier_item_dc_explosive_spring_hop
+modifier_item_dc_explosive_spring
+modifier_item_dc_proximity_mine_tome
+modifier_item_dc_demolitionists_boots
+modifier_item_dark_carnival_relic_medic_spring
+modifier_item_dark_carnival_relic_medic_spring_passenger
+modifier_item_dark_carnival_relic_spare_coil
+modifier_item_dark_carnival_relic_cluster_charge
+modifier_item_dark_carnival_relic_bombastic_ordnance
+modifier_item_dark_carnival_relic_trick_hatchets
+modifier_item_dark_carnival_relic_trick_hatchets_whirl
+modifier_item_dark_carnival_relic_berserkers_kit
+modifier_item_dark_carnival_relic_rage_band
+modifier_item_dark_carnival_relic_hypnotic_salts
+modifier_ursa_fury_swipes_dc
+modifier_ursa_cub_dc
+modifier_item_dark_carnival_relic_rampage_paws
+modifier_item_dark_carnival_relic_bear_scouts_sash
+modifier_item_dark_carnival_relic_dirty_claws
+modifier_item_dark_carnival_relic_sharp_shredders
+modifier_venomancer_snakekiss
+modifier_item_dark_carnival_relic_nesting_urn
+modifier_item_dark_carnival_relic_miasma_fang
+modifier_item_dark_carnival_relic_miasma_fang_thinker
+modifier_item_dark_carnival_relic_miasma_fang_poison
+modifier_item_dark_carnival_relic_serpent_locket
+modifier_item_dark_carnival_relic_serpent_locket_dispel
+modifier_item_dark_carnival_relic_spiteblood_gland
+modifier_void_spirit_aether_remnant_unit_dc
+modifier_void_spirit_aether_remnant_thinker_dc
+modifier_void_spirit_aether_remnant_watch_thinker_dc
+modifier_void_spirit_aether_remnant_pull_dc
+modifier_void_spirit_resonant_pulse_ring_dc
+modifier_void_spirit_intrinsic_edge_dc
+modifier_item_dark_carnival_relic_dimensional_blade
+modifier_item_dark_carnival_relic_dimensional_blade_buff
+modifier_item_dark_carnival_relic_rift_aid_kit
+modifier_item_dark_carnival_relic_rift_aid_kit_passenger
+modifier_item_dark_carnival_relic_reverberating_gloves
+modifier_item_dark_carnival_relic_aether_echoes
+modifier_windrunner_tailwind_intrinsic_dc
+modifier_windrunner_tailwind_dc
+modifier_windrunner_tailwind_counter_dc
+modifier_windrunner_shackle_shot_dc
+modifier_windrunner_shackleshot_self_damage_buff_dc
+modifier_windrunner_powershot_slow_dc
+modifier_windrunner_windrun_charge_counter_dc
+modifier_windrunner_bladed_fletchettes_damage_dc
+modifier_windrunner_windrun_invis_dc
+modifier_windrunner_windrun_invis_thinker_dc
+modifier_windrunner_windrun_dc
+modifier_windrunner_whirlwind_dc
+modifier_windrunner_focusfire_dc
+modifier_windrunner_gale_force_aura_dc
+modifier_windrunner_gale_force_dc
+modifier_item_dark_carnival_relic_scattering_prism
+modifier_item_dark_carnival_relic_bladed_fletchettes
+modifier_item_dark_carnival_relic_behemoths_sinew
+modifier_item_dark_carnival_relic_behemoths_sinew_mark
+modifier_item_dark_carnival_relic_sunbreeze_twine
+modifier_dark_carnival_ringmaster_box
+modifier_dark_carnival_mystery_box_drop
+modifier_dark_carnival_mystery_box_in_box
+modifier_dark_carnival_mystery_box_landmine
+modifier_dark_carnival_mystery_box_silence
+modifier_dark_carnival_mystery_box_watching
+modifier_dark_carnival_mystery_box_held
+modifier_dark_carnival_mystery_box_camera_return
+modifier_dark_carnival_mystery_box_tries
+modifier_dark_carnival_aghanim_crystal_attack_debuff
+modifier_dark_carnival_aghanim_crystal_attack_active
+modifier_dark_carnival_aghanim_staff_beams_debuff
+modifier_dark_carnival_aghanim_staff_beams_linger_thinker
+modifier_dark_carnival_aghanim_staff_beams_thinker
+modifier_dark_carnival_aghanim_portal_spawn_effect
+modifier_dark_carnival_aghanim_summon_portals_thinker
+modifier_dark_carnival_aghanim_spell_swap_crystal
+modifier_dark_carnival_aghanim_spell_swap
+modifier_dark_carnival_aghanim_passive
+modifier_dark_carnival_aghanim_defeat_unkillable
+modifier_dark_carnival_axe_automaton_berserkers_call
+modifier_dark_carnival_axe_automaton_berserkers_call_armor
+modifier_dark_carnival_axe_automaton_battle_hunger
+modifier_dark_carnival_axe_automaton_counter_helix
+modifier_dark_carnival_cogliacci_whip_thinker
+modifier_dark_carnival_cogliacci_whip
+modifier_dark_carnival_cogliacci_whip_fear
+modifier_dark_carnival_cogliacci_unicycle_move
+modifier_dark_carnival_cogliacci_whoopee_cloud
+modifier_dark_carnival_cogliacci_whoopee_cloud_debuff
+modifier_dark_carnival_cogliacci_whoopee_arc
+modifier_dark_carnival_cogliacci_impalement_dagger
+modifier_dark_carnival_cogliacci_box_throw
+modifier_dark_carnival_cogliacci_summon_box
+modifier_dark_carnival_cogliacci_spotlight_preview
+modifier_dark_carnival_cogliacci_spotlight_thinker
+modifier_dark_carnival_cogliacci_spotlight_hook
+modifier_dark_carnival_cogliacci_spotlight_hook_pull
+modifier_dark_carnival_cogliacci_spotlight_darkness
+modifier_dark_carnival_cogliacci_spotlight_blind
+modifier_dark_carnival_cogliacci_wheel_of_wonder_thinker
+modifier_dark_carnival_cogliacci_weak_man_tonic
+modifier_dark_carnival_cogliacci_weak_man_tonic_vessel
+modifier_dark_carnival_cogliacci_box_prisoner
+modifier_dark_carnival_cogliacci_victory_prisoner
+modifier_dark_carnival_cogliacci_stolen_items
+modifier_dark_carnival_cogliacci_box_slide
+modifier_dark_carnival_cogliacci_box_chase
+modifier_dark_carnival_cogliacci_bounce_ball
+modifier_dark_carnival_cogliacci_transformation_heal
+modifier_dark_carnival_cogliacci_borrowed_time_fx
+modifier_dark_carnival_cogliacci_passive
+modifier_dark_carnival_cogliacci_ending_unkillable
+modifier_dark_carnival_cogliacci_respawn_box
+modifier_dark_carnival_cogliacci_unicycle_escalation
+modifier_dark_carnival_cogliacci_clown_victory_pose
+modifier_giga_clown_jump_smash_no_turning
+modifier_giant_clown_melee_smash_thinker
+modifier_dark_carnival_melee_smash_bonus_damage
+modifier_pie_target_thinker
+modifier_pie_catapult_pie_launch_debuff
+modifier_snail_trebuchet_rock_volley
+modifier_jack_in_the_box_dummy_thinker
+modifier_dark_carnival_mecha_donkey_explosion
+modifier_dark_carnival_bonus_chicken
+modifier_dark_carnival_bonus_chicken_expire
+modifier_dark_carnival_bonus_chicken_portal_exit
+modifier_dark_carnival_lifestealer_passive
+modifier_dark_carnival_lifestealer_enraged_pulse
+modifier_dark_carnival_bubble_cannon_slow
+modifier_dark_carnival_whoopie_blast_leap
+modifier_dark_carnival_primal_beast_boss_onslaught_windup
+modifier_dark_carnival_primal_beast_boss_onslaught_movement
+modifier_dark_carnival_primal_beast_boss_onslaught_skewer_impact
+modifier_dark_carnival_primal_beast_boss_onslaught_knockback
+modifier_dark_carnival_primal_beast_onslaught_counter
+modifier_dark_carnival_primal_beast_pulverize
+modifier_dark_carnival_primal_beast_pulverize_self
+modifier_dark_carnival_primal_beast_trample
+modifier_dark_carnival_primal_beast_uproar_slow
+modifier_dark_carnival_primal_beast_roared_self
+modifier_giga_clown_earth_shock_thinker
+modifier_frog_submerge
+modifier_frog_submerge_aura_effect
+modifier_frog_emerge
+modifier_dark_carnival_frog_shaman_swing
+modifier_dark_carnival_gaoler_melee_smash_thinker
+modifier_dark_carnival_gaoler_shock
+modifier_dark_carnival_gaoler_lamp
+modifier_dark_carnival_gaoler_passive
+modifier_dark_carnival_undying_clown_zombie_bite_swing
+modifier_dark_carnival_undying_clown_zombie_body
+modifier_dark_carnival_undying_clown_zombie_deathlust
+modifier_dark_carnival_undying_clown_zombie
+modifier_dark_carnival_undying_clown_tombstone_aura
+modifier_dark_carnival_undying_clown_tombstone
+modifier_dark_carnival_undying_clown_decay_debuff_counter
+modifier_dark_carnival_undying_clown_decay_debuff
+modifier_dark_carnival_undying_clown_decay_buff_counter
+modifier_dark_carnival_undying_clown_decay_buff
+modifier_dark_carnival_undying_clown_decay_slow
+modifier_dark_carnival_undying_clown_decay_thinker
+modifier_dark_carnival_monkey_king_spring_telegraph
+modifier_dark_carnival_monkey_king_boundless_strike_leap
+modifier_dark_carnival_broodmother_web_buff
+modifier_dark_carnival_broodmother_web
+modifier_dark_carnival_broodmother_egg
+modifier_dark_carnival_broodmother_incapacitating_bite_debuff
+modifier_dark_carnival_broodmother_incapacitating_bite
+modifier_dark_carnival_broodmother_kidnap_self
+modifier_dark_carnival_broodmother_kidnap
+modifier_dark_carnival_frog_mystic_bloodlust_barrier
+modifier_dark_carnival_cosmic_jelly_acid_burst_fuse
+modifier_dark_carnival_cosmic_jelly_acid_burst
+modifier_dark_carnival_cosmic_jelly_acid_burst_slow
+modifier_dark_carnival_cosmic_jelly_acid_pool
+modifier_dark_carnival_death_prophet_spirit_siphon
+modifier_dark_carnival_death_prophet_merqueen
+modifier_dark_carnival_nyx_assassin_impale
+modifier_dark_carnival_nyx_assassin_impale_targeted
+modifier_dark_carnival_nyx_assassin_zealot_mound
+modifier_dark_carnival_nyx_assassin_spiked_carapace
+modifier_dark_carnival_splitting_horror_emerge
+modifier_dark_carnival_splitting_horror_split
+modifier_dark_carnival_splitting_horror_eldritch_grasp
+modifier_dark_carnival_splitting_horror_eldritch_grasp_pull
+modifier_dark_carnival_undead_ogre_seal_flop
+modifier_dark_carnival_undead_tusk_bone_ball
+modifier_dark_carnival_undead_tusk_bone_ball_contained
+modifier_dark_carnival_undead_tusk_walrus_kick_air_time
+modifier_dark_carnival_faceless_void_time_zone
+modifier_dark_carnival_faceless_void_time_zone_effect
+modifier_dark_carnival_faceless_void_time_walk
+modifier_dark_carnival_spectate
+modifier_dark_carnival_tendril_of_beyond_death
+modifier_dark_carnival_tendril_of_beyond_passive
+modifier_dark_carnival_bashy_bash
+modifier_dark_carnival_smashy_passive
+modifier_dark_carnival_bashy_passive
+modifier_dark_carnival_lich_dead_mans_drift
+modifier_dark_carnival_lich_chain_frost_bounce_delay
+modifier_dark_carnival_lich_spire_movement
+modifier_dark_carnival_lich_impending_gaze
+modifier_dark_carnival_lich_impending_gaze_pull
+modifier_dark_carnival_lich_icicle_bomb_thinker
+modifier_dark_carnival_lich_icicle_slow
+modifier_dark_carnival_lich_hypothermia_thinker
+modifier_dark_carnival_lich_hypothermia_slow
+modifier_dark_carnival_lich_hypothermia_freeze
+modifier_dark_carnival_lich_hypothermia_push
+modifier_dark_carnival_lich_hypothermia_gloat
+modifier_dark_carnival_life_stealer_automaton_rage_meter
+modifier_dark_carnival_life_stealer_automaton_rage
+modifier_dark_carnival_life_stealer_automaton_swipe_slow
+modifier_dark_carnival_life_stealer_automaton_open_wounds_leap
+modifier_dark_carnival_life_stealer_automaton_open_wounds_slow
+modifier_dark_carnival_life_stealer_automaton_self_stun
+modifier_dark_carnival_life_stealer_automaton_infest_exit_stun
+modifier_dark_carnival_life_stealer_automaton_infest
+modifier_dark_carnival_life_stealer_automaton_infest_host
+modifier_dark_carnival_morphling_automaton_spell_target_watch
+modifier_dark_carnival_morphling_automaton_agi_mode
+modifier_dark_carnival_morphling_automaton_str_mode
+modifier_dark_carnival_morphling_automaton_morph
+modifier_dark_carnival_morphling_automaton_sharpshooter_debuff
+modifier_dark_carnival_morphling_automaton_sharpshooter_recoil
+modifier_dark_carnival_morphling_automaton_sharpshooter_windup
+modifier_dark_carnival_morphling_automaton_morph_hoodwink_sharpshooter_aim
+modifier_dark_carnival_morphling_automaton_the_calling_slow
+modifier_dark_carnival_morphling_automaton_the_calling_silence
+modifier_dark_carnival_morphling_automaton_the_calling_thinker
+modifier_dark_carnival_morphling_automaton_morph_stagger
+modifier_dark_carnival_morphling_automaton_blast_off_leap
+modifier_dark_carnival_morphling_automaton_freezing_field_slow
+modifier_dark_carnival_morphling_automaton_freezing_field
+modifier_dark_carnival_morphling_automaton_plague_ward_status
+modifier_dark_carnival_morphling_automaton_venomous_gale_poison
+modifier_dark_carnival_morphling_automaton_plague_ward_gale
+modifier_dark_carnival_morphling_automaton_dragon_slave_burn
+modifier_dark_carnival_morphling_automaton_dragon_slave_flames
+modifier_dark_carnival_morphling_automaton_dragon_slave_trail
+modifier_dark_carnival_morphling_automaton_raptor_dance_immune
+modifier_dark_carnival_morphling_automaton_waveform_invulnerable
+modifier_dark_carnival_morphling_automaton_slow
+modifier_dark_carnival_morphling_automaton_str_adaptive_strike_thinker
+modifier_dark_carnival_morphling_automaton_bullbelly_blitz
+modifier_dark_carnival_morphling_automaton_star_storm_thinker
+modifier_dark_carnival_morphling_automaton_shrapnel_slow
+modifier_dark_carnival_morphling_automaton_shrapnel_patch
+modifier_dark_carnival_morphling_automaton_shrapnel_volley
+modifier_dark_carnival_morphling_automaton_chakram_spiral
+modifier_dark_carnival_morphling_automaton_scatterblast_slow
+modifier_dark_carnival_morphling_automaton_morph_snapfire_scatterblast_aim
+modifier_dark_carnival_morphling_automaton_press_the_attack
+modifier_dark_carnival_morphling_automaton_ion_shell_zone
+modifier_dark_carnival_morphling_automaton_homing_missile
+modifier_dark_carnival_morphling_automaton_berserkers_rage_maim
+modifier_dark_carnival_morphling_automaton_berserkers_rage
+modifier_dark_carnival_morphling_automaton_fervor
+modifier_dark_carnival_morphling_automaton_fervor_form
+modifier_dark_carnival_morphling_automaton_ghost_ship_wake_slow
+modifier_dark_carnival_morphling_automaton_ghost_ship_wake
+modifier_dark_carnival_morphling_automaton_culling_blade_thinker
+modifier_dark_carnival_morphling_automaton_aether_remnant_pull
+modifier_dark_carnival_morphling_automaton_aether_remnant
+modifier_dark_carnival_morphling_automaton_chaos_meteor_burn
+modifier_dark_carnival_morphling_automaton_chaos_meteor_land
+modifier_dark_carnival_morphling_automaton_chaos_meteor_volley
+modifier_dark_carnival_morphling_automaton_dispose_lock
+modifier_dark_carnival_morphling_automaton_dispose_leap
+modifier_dark_carnival_morphling_automaton_dispose_slow
+modifier_dark_carnival_morphling_automaton_dispose_throw
+modifier_dark_carnival_morphling_automaton_spark_wraith_slow
+modifier_dark_carnival_morphling_automaton_spark_wraith_thinker
+modifier_dark_carnival_morphling_automaton_poison_touch
+modifier_dark_carnival_morphling_automaton_ursa_overpower
+modifier_dark_carnival_morphling_automaton_earthshock_leap
+modifier_dark_carnival_morphling_automaton_earthshock_slow
+modifier_dark_carnival_morphling_automaton_earthshock_thinker
+modifier_dark_carnival_pugna_automaton_nether_ward_tracking
+modifier_dark_carnival_pugna_automaton_decrepify_wave
+modifier_dark_carnival_pugna_automaton_life_drain_channel
+modifier_dark_carnival_pugna_automaton_life_drain
+modifier_dark_carnival_sven_automaton_stormbolt_hide
+modifier_dark_carnival_sven_automaton_self_stun
+modifier_dark_carnival_sven_automaton_warcry_orbit_shield_damage_model
+modifier_dark_carnival_sven_automaton_warcry_orbit
+modifier_sven_automaton_cleaving_strike_slow
+modifier_dark_carnival_sven_automaton_gods_strength
+modifier_dark_carnival_sven_automaton_gods_strength_blast_thinker
+modifier_dark_carnival_tidehunter_automaton_backstroke
+modifier_dark_carnival_optional_objective_capture_point
+modifier_dark_carnival_point_defense_vip
+modifier_dark_carnival_escort_waypoint
+modifier_dark_carnival_escort_crystal_mined
+modifier_dark_carnival_optional_objective_escort
+modifier_dark_carnival_rescue_captive
+modifier_dark_carnival_retrieval_vip
+modifier_dark_carnival_retrieval_carrier
+modifier_dark_carnival_retrieval_object
+modifier_dark_carnival_channel_outpost_channeling
+modifier_dark_carnival_channel_outpost
+modifier_dark_carnival_rolling_globe_thinker
+modifier_dark_carnival_rolling_globe_on_ball
+modifier_dark_carnival_rolling_globe_mad_dash
+modifier_dark_carnival_rolling_globe_catch_breath
+modifier_dark_carnival_rolling_globe_fall
+modifier_dark_carnival_balloon_thinker
+modifier_dark_carnival_firework
+modifier_dark_carnival_pied
+modifier_dark_carnival_shrine
+modifier_dark_carnival_shrine_heal
+modifier_dark_carnival_walking_tight_rope
+modifier_dark_carnival_tight_rope_finished
+modifier_dark_carnival_tight_rope_ready
+modifier_dark_carnival_tight_rope_tries
+modifier_dark_carnival_tight_rope_death
+modifier_dark_carnival_tight_rope_reviving
+modifier_dark_carnival_tight_rope_jump
+modifier_dark_carnival_tight_rope_shield
+modifier_dark_carnival_tight_rope_dagger_thrower
+modifier_dark_carnival_tight_rope_disable
+modifier_dark_carnival_unicycle_race_racer
+modifier_dark_carnival_unicycle_race_unicycle
+modifier_dark_carnival_unicycle_race_intro
+modifier_dark_carnival_unicycle_race_movement
+modifier_dark_carnival_unicycle_race_stunned
+modifier_dark_carnival_unicycle_race_speed_boost
+modifier_dark_carnival_unicycle_race_slow_down
+modifier_dark_carnival_unicycle_race_banana
+modifier_dark_carnival_unicycle_race_drop
+modifier_dark_carnival_unicycle_race_airlifted
+modifier_dark_carnival_unicycle_race_courier
+modifier_item_dc_divine_regalia
+modifier_item_dc_stygian_desolator
+modifier_dc_stygian_desolator_debuff
+modifier_item_dc_conjurers_catalyst_overheat
+modifier_item_dc_conjurers_catalyst
+modifier_item_dark_carnival_huge_stuffed_animal
+modifier_dark_carnival_tome_of_aghanim
+modifier_dark_carnival_scroll_of_aghanim
+modifier_item_dark_carnival_fragile_egg
+modifier_item_ambient_sorcery
+modifier_item_ambient_sorcery_effect
+modifier_item_bear_cloak
+modifier_item_bear_cloak_effect
+modifier_item_bogduggs_baldric
+modifier_item_bogduggs_cudgel
+modifier_item_bogduggs_lucky_femur
+modifier_item_carapace_of_qaldin
+modifier_item_creed_of_omniscience
+modifier_item_dark_carnival_affix_change_ability_value
+modifier_item_dark_carnival_affix_change_item_attributes
+modifier_item_dark_carnival_affix_item_extra_charge
+modifier_item_dark_carnival_kazurai_katana
+modifier_dark_carnival_tree_dance_leap
+modifier_dark_carnival_tree_dance_perch
+modifier_dark_carnival_primal_spring_thinker
+modifier_item_dark_carnival_relic_monkeys_paw
+modifier_dark_carnival_riftshadow_clones
+modifier_item_dark_carnival_relic_riftshadow_crystal
+modifier_dark_carnival_souvenir_mute_watcher
+modifier_item_dark_carnival_relic_strygwyrs_tooth
+modifier_item_dark_carnival_relic_strygwyrs_tooth_blood_rite
+modifier_dark_carnival_zombie_modifier
+modifier_item_dark_carnival_relic_gummy_vitamin
+modifier_item_dark_carnival_relic_gummy_vitamin_zombie
+modifier_item_dark_carnival_relic_aggrons_lucky_tibia
+modifier_item_dark_carnival_relic_nivan_dice
+modifier_item_dark_carnival_relic_oblivion_pendant
+modifier_dark_carnival_side_gunner
+modifier_item_dark_carnival_relic_side_gunner
+modifier_item_dark_carnival_relic_clasureme_cloak
+modifier_item_dark_carnival_relic_clasureme_cloak_speed
+modifier_item_dark_carnival_relic_gorgons_gem
+modifier_item_dark_carnival_relic_spectral_prowlers
+modifier_dark_carnival_relic_spectral_prowlers_phased
+modifier_item_dark_carnival_relic_stormcrafters_armor
+modifier_item_dark_carnival_relic_stormcrafters_armor_knockback
+modifier_item_dark_carnival_relic_octarine_wand
+modifier_item_dark_carnival_relic_trample_hooves
+modifier_item_dark_carnival_relic_gatling_core
+modifier_item_dark_carnival_relic_chaotic_sacrifice
+modifier_item_dark_carnival_relic_goblins_greed
+modifier_item_dark_carnival_relic_enchantress_wisps
+modifier_item_dark_carnival_relic_enchantress_wisp
+modifier_item_dark_carnival_relic_wild_raptors
+modifier_item_dark_carnival_relic_wild_raptors_summon_raptor
+modifier_item_dark_carnival_relic_overload
+modifier_item_dark_carnival_relic_overload_empowered
+modifier_item_dark_carnival_relic_oyo_malt_draught
+modifier_item_dark_carnival_relic_moon_glaive
+modifier_item_dark_carnival_relic_tether_order
+modifier_item_dark_carnival_relic_tether
+modifier_item_dark_carnival_relic_admirals_cutlass
+modifier_item_dark_carnival_relic_eldwurms_heart
+modifier_item_dark_carnival_relic_eldwurms_heart_cooldown
+modifier_item_dark_carnival_relic_holy_persuasion
+modifier_item_dark_carnival_relic_mark
+modifier_item_dark_carnival_relic_mark_debuff
+modifier_item_dark_carnival_relic_healing_hammer
+modifier_item_dark_carnival_relic_healing_hammer_zeal
+modifier_item_dark_carnival_relic_tailwind
+modifier_item_dark_carnival_relic_tailwind_stack
+modifier_item_dark_carnival_relic_tailwind_counter
+modifier_item_dark_carnival_relic_block_of_cheese
+modifier_item_dark_carnival_relic_veil_of_avernus
+modifier_item_dark_carnival_relic_nishai_totem
+modifier_item_dark_carnival_relic_old_pebble
+modifier_item_dark_carnival_relic_spellslinger_restore
+modifier_item_dark_carnival_relic_spellslinger
+modifier_item_dark_carnival_relic_supernova
+modifier_item_dark_carnival_relic_supernova_hiding
+modifier_item_dark_carnival_relic_supernova_egg
+modifier_item_dark_carnival_relic_shopkeepers_favor
+modifier_item_dark_carnival_relic_kazurai_katana
+modifier_item_dark_carnival_relic_frostbite_skull
+modifier_item_dark_carnival_relic_frostbite_skull_counter
+modifier_item_dark_carnival_relic_frostbite_skull_stack
+modifier_item_dark_carnival_relic_dark_rift_scythe
+modifier_item_dark_carnival_relic_jaw_of_the_vile
+modifier_item_dark_carnival_relic_tag_team
+modifier_item_dark_carnival_relic_tag_team_sigil
+modifier_item_dark_carnival_relic_tag_team_debuff
+modifier_item_dark_carnival_relic_purification
+modifier_item_dark_carnival_relic_purification_glow
+modifier_item_dark_carnival_relic_purification_burn
+modifier_item_dark_carnival_relic_arcane_bolt
+modifier_item_dark_carnival_relic_lightning_hands
+modifier_item_dark_carnival_relic_lightning_hands_arc
+modifier_item_dark_carnival_relic_berserkers_blood_burn
+modifier_item_dark_carnival_relic_berserkers_blood
+modifier_item_dark_carnival_relic_blade_dance
+modifier_item_dark_carnival_relic_blade_dance_swiftslash
+modifier_item_dark_carnival_relic_blade_dance_swiftslash_invulnerability
+modifier_item_dark_carnival_relic_blade_dance_swiftslash_cooldown
+modifier_item_dark_carnival_relic_bone_guard
+modifier_item_dark_carnival_relic_bone_guard_skeleton
+modifier_item_dark_carnival_relic_counter_helix
+modifier_item_dark_carnival_relic_counter_helix_spin
+modifier_item_dark_carnival_relic_sun_beam
+modifier_item_dark_carnival_relic_sun_beam_cooldown
+modifier_item_dark_carnival_relic_sun_beam_active
+modifier_item_dark_carnival_relic_caustic_finale
+modifier_item_dark_carnival_relic_caustic_finale_venom
+modifier_item_dark_carnival_relic_runic_infusion_empower
+modifier_item_dark_carnival_relic_runic_infusion
+modifier_item_dark_carnival_relic_runic_infusion_next_doubledamage
+modifier_item_dark_carnival_relic_runic_infusion_next_haste
+modifier_item_dark_carnival_relic_runic_infusion_next_illusion
+modifier_item_dark_carnival_relic_runic_infusion_next_regen
+modifier_item_dark_carnival_relic_runic_infusion_next_arcane
+modifier_item_dark_carnival_relic_runic_infusion_next_shield
+modifier_item_dark_carnival_relic_curiosity_counter
+modifier_item_dark_carnival_relic_curiosity_temporary
+modifier_item_dark_carnival_relic_curiosity
+modifier_item_dark_carnival_relic_kraken_shell
+modifier_item_dark_carnival_relic_bristleback
+modifier_item_dark_carnival_relic_bristleback_quill
+modifier_item_dark_carnival_relic_proximity_mine
+modifier_item_dark_carnival_relic_proximity_mine_mine
+modifier_item_dark_carnival_relic_proximity_mine_debuff
+modifier_item_dark_carnival_relic_deploy_turrets
+modifier_item_dark_carnival_relic_deploy_turrets_drop
+modifier_item_dark_carnival_relic_deploy_turrets_turret
+modifier_item_dark_carnival_relic_fatal_bonds
+modifier_item_dark_carnival_relic_fatal_bonds_bond
+modifier_item_dark_carnival_relic_wisp_spirits
+modifier_item_dark_carnival_relic_juxtapose
+modifier_item_dark_carnival_relic_unicycle
+modifier_item_dark_carnival_relic_unicycle_ride
+modifier_item_dark_carnival_relic_healing_ward
+modifier_item_dark_carnival_relic_healing_ward_form
+modifier_item_dark_carnival_relic_healing_ward_heal
+modifier_item_dark_carnival_relic_shadow_wave
+modifier_item_dark_carnival_relic_shadow_wave_armor
+modifier_item_dark_carnival_relic_death_ward
+modifier_item_dark_carnival_relic_death_ward_ward
+modifier_item_dark_carnival_relic_froglings
+modifier_item_dark_carnival_relic_fire_remnant
+modifier_item_dark_carnival_relic_fire_remnant_remnant
+modifier_item_dark_carnival_relic_fire_remnant_travel
+modifier_item_dark_carnival_relic_shukuchi
+modifier_item_dark_carnival_relic_shukuchi_cooldown
+modifier_item_dark_carnival_unwavering_condition
+modifier_item_dc_ballista
+modifier_item_dc_devils_will
+modifier_item_dc_elven_tunic
+modifier_item_dc_enchanted_quiver
+modifier_item_dc_fairy_trinket
+modifier_item_dc_force_boots
+modifier_item_dc_giants_ring
+modifier_item_dc_grove_bow
+modifier_item_dc_grove_bow_debuff
+modifier_item_dc_guardian_shell
+modifier_item_dc_havoc_hammer
+modifier_dc_havoc_hammer_slow
+modifier_item_dc_imp_claw
+modifier_item_dc_keen_optic
+modifier_item_dc_khanda
+modifier_item_dc_minotaur_horn
+modifier_item_dc_minotaur_horn_debuff_immune
+modifier_item_dc_ogre_seal_totem
+modifier_dc_ogreseal_flop
+modifier_item_dc_paladin_sword
+modifier_item_dc_penta_edged_sword
+modifier_dc_penta_edged_sword_maim
+modifier_item_dc_princes_knife
+modifier_item_dc_princes_knife_burn
+modifier_item_dc_quickening_charm
+modifier_item_dc_spell_prism
+modifier_item_dc_telescope_aura
+modifier_item_dc_telescope
+modifier_item_dc_timeless_relic
+modifier_item_dc_tranquil_boots
+modifier_item_dc_tranquil_boots_heal
+modifier_item_dc_trickster_cloak
+modifier_dc_trickster_cloak_fade
+modifier_item_dc_trident
+modifier_item_dc_vambrace
+modifier_item_glimmerdark_shield_prism
+modifier_item_glimmerdark_shield
+modifier_item_gravel_foot
+modifier_dc_large_frostbitten_icicle
+modifier_item_ice_dragon_maw
+modifier_item_longclaws_amulet
+modifier_item_necronomicon_4
+modifier_item_oblivions_locket
+modifier_item_paw_of_lucius
+modifier_item_pelt_of_the_old_wolf
+modifier_item_precious_egg
+modifier_item_preserved_skull
+modifier_item_preserved_skull_effect
+modifier_item_sign_of_the_arachnid
+modifier_item_sign_of_the_arachnid_effect
+modifier_item_slippers_of_the_abyss_sprint
+modifier_item_slippers_of_the_abyss
+modifier_item_stonework_pendant
+modifier_item_stony_coat
+modifier_item_treads_of_ermacor
+modifier_item_wand_of_the_brine_bubble
+modifier_item_wand_of_the_brine
+modifier_item_watchers_gaze
+modifier_item_winter_embrace
 modifier_datadriven
 modifier_lua
 modifier_lua_horizontal_motion
@@ -52540,12 +53909,9 @@ modifier_special_bonus_exp_boost
 modifier_stacking_gold_rate_boost
 modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
-modifier_dark_carnival_balloon_thinker
-modifier_dark_carnival_firework
-modifier_dark_carnival_pied
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.417998
+Time: 0.382338
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list
@@ -52590,7 +53956,6 @@ anim_showmainactivity                                                           
 animated_material_attributes                                                     : true             : cl, cheat                        : 
 animevents_dump                                                                  : cmd              : sv, cheat                        : List all the currently registered anim events. 
 animgraph2_enable_parallel_update                                                : true             : sv, cl, rep                      : 
-animgraph2_serialize_pose_recipe_in_pre_pack_entities                            : true             : sv, cl, rep                      : 
 animgraph_debug                                                                  : false            : sv, cl, rep, cheat               : Debug animation graph
 animgraph_debug_entindex                                                         : 0                : sv, cl, rep, cheat               : The entity to specifically debug
 animgraph_debug_filterent                                                        : 0                : sv, cl, rep                      : Filter setting for animgraph_debug_variables output. If set to -1, show debug for all entities. If set to 0, show debug for any NPCs that have been npc_selected. If set to >0, something other than 0, show debug for the entity with the matching entindex.
@@ -52628,6 +53993,7 @@ animgraph_slowdownonslopes_enabled                                              
 animgraph_trace_ignore_prop_physics                                              : true             : sv, cl, rep                      : 
 animgraph_trace_static_only                                                      : false            : sv, cl, rep, cheat               : 
 animgraph_verify_dirty_netvar_optimization                                       : false            : rep                              : 
+asset_thumbnails_old_fingerprint_style                                           : false            :                                  : Thumbnail fingerprints don't follow strong references and leave out the preview model
 assetbrowser                                                                     : cmd              : vconsole_set_focus               : Show the global asset browser.
 assetbrowser_name_filter_delay                                                   : 250              :                                  : Millisecond delay between typing in the assetbrowser filter and the filter being applied
 assetsystem_check_compile_state                                                  : cmd              :                                  : Perform a detailed check of an asset's compile state
@@ -52647,7 +54013,6 @@ assetsystem_quiet_inputs_before_reload                                          
 assetsystem_reload_queue_requeue_pause                                           : 1                :                                  : Time (sec) to pause assetsystem reload behavior if a requeue is requested
 assetsystem_stats                                                                : cmd              : linked                           : Information about the current assetsystem database.
 assetsystem_test_resort                                                          : cmd              : linked                           : (Dev command - regenerate the asset sort indicies)
-assetthumbnail_old_fingerprint_style                                             : false            :                                  : Set to true to revert to old behavior
 attached_output_stall_ms                                                         : 250              :                                  : 
 auto_bug                                                                         : cmd              : norecord                         : auto_bug : create non-interactive bug report.
 autosave                                                                         : cmd              : sv                               : Autosave
@@ -52975,6 +54340,7 @@ cl_imgui_debug_entity                                                           
 cl_imgui_set_selection                                                           : cmd              : cl, cheat                        : Sets ImGui selection. Add 'focus' to bring the Entity Browser to the front.
 cl_imgui_set_status_text                                                         : cmd              : cl, cheat                        : Sets ImGui header status text
 cl_input_enable_raw_keyboard                                                     : false            : release                          : Enable raw keyboard input
+cl_input_enable_rumble                                                           : false            : a, release                       : 
 cl_interp                                                                        : cmd              : cl, release                      : Read the effective client simulation interpolation amount in terms of time.
 cl_interp_all                                                                    : false            : cl                               : Disable interpolation list optimizations.
 cl_interp_animationvars                                                          : true             : cl                               : Interpolate LATCH_ANIMATION_BIT vars if interpolation interval is greater than simulation interval
@@ -53054,7 +54420,6 @@ cl_predictioncopy_print                                                         
 cl_predictioncopy_runs                                                           : true             : cl                               : 
 cl_printfps                                                                      : cmd              : cl                               : Print information from cl_showfps.
 cl_prop_debug                                                                    : cmd              : cl, cheat                        : Toggle prop debug mode. If on, props will show colorcoded bounding boxes. Red means ignore all damage. White means respond physically to damage but never break. Green maps health in the range of 100 down to 1.
-cl_querycache_stats                                                              : cmd              : cl, cheat                        : Display status of the query cache (client only)
 cl_ragdoll_limit                                                                 : 20               : cl, a                            : Maximum number of ragdolls to show (-1 disables limit)
 cl_ragdoll_lru_debug                                                             : false            : cl, rep, cheat                   : 
 cl_ragdoll_reload                                                                : false            : cl                               : 
@@ -53745,7 +55110,33 @@ dota_custom_ui_debug_panel                                                      
 dota_cycle_prev_selected                                                         : cmd              : cl                               : 
 dota_cycle_selected                                                              : cmd              : cl                               : 
 dota_damage_flash                                                                : true             : sv, a                            : Flash when enemies take damage from the player
+dota_dark_carnival_blessing_tutorials_dismissed                                  : 0                : cl, a, per_user                  : Space separated names of the Dark Carnival Blessings page tutorial tooltips the player has dismissed.
+dota_dark_carnival_cogliacci_death_delay                                         : 3                : sv, cheat                        : Seconds Cogliacci lingers at 1 HP delivering his defeat line before he explodes and dies.
+dota_dark_carnival_cogliacci_next_phase                                          : cmd              : sv, cheat                        : Deals Cogliacci his max health in damage, pushing him into his next phase.
+dota_dark_carnival_event_npc_interact_range                                      : 350              : sv, cheat                        : 2D distance at which a hero ordered to an event NPC starts the interaction.
 dota_dark_carnival_fortune_teller_time_between_welcome_backs                     : 10               : cl                               : 
+dota_dark_carnival_game_mode_arcana_cards_enable                                 : false            : sv, cl, rep, cheat               : 
+dota_dark_carnival_game_mode_show_tutorial                                       : true             : cl, a, per_user                  : Show tutorial tooltips in the Dark Carnival game mode.
+dota_dark_carnival_game_mode_tutorial_dump                                       : cmd              : cl                               : Print the state of every Dark Carnival tutorial tooltip.
+dota_dark_carnival_game_mode_tutorials_dismissed                                 : 0                : cl, a, per_user                  : Space separated names of the Dark Carnival tutorial tooltips the player has dismissed.
+dota_dark_carnival_music_battle_duration                                         : 10               : sv                               : 
+dota_dark_carnival_music_battle_rest_time                                        : 5                : sv                               : 
+dota_dark_carnival_overlaymap_curtain_open                                       : -1               : cl                               : 
+dota_dark_carnival_pickup_attract_radius                                         : 300              : sv, cheat                        : Distance at which a Dark Carnival pickup starts flying towards a hero.
+dota_dark_carnival_pickup_bob_amplitude                                          : 4                : sv, cheat                        : Vertical bob of an idle Dark Carnival pickup.
+dota_dark_carnival_pickup_carry_height                                           : 200              : sv, cheat                        : Height above a carrying unit's origin that a carried Dark Carnival pickup rides at.
+dota_dark_carnival_pickup_hover_height                                           : 24               : sv, cheat                        : Height above the ground a landed Dark Carnival pickup rests at.
+dota_dark_carnival_pickup_launch_duration                                        : 0.3              : sv, cheat                        : Seconds a Dark Carnival pickup spends in the air after spawning.
+dota_dark_carnival_pickup_launch_height                                          : 100              : sv, cheat                        : Apex height above the start point for a spawning Dark Carnival pickup.
+dota_dark_carnival_pickup_launch_scatter                                         : 250              : sv, cheat                        : Max horizontal distance a Dark Carnival pickup lands from its spawn point.
+dota_dark_carnival_pickup_seek_duration                                          : 0.3              : sv, cheat                        : Seconds a Dark Carnival pickup takes to reach the hero once attracted.
+dota_dark_carnival_pickup_seek_lift                                              : 60               : sv, cheat                        : How far above the hero's head a Dark Carnival pickup peaks while flying in.
+dota_dark_carnival_pickup_seek_snap                                              : 4                : sv, cheat                        : Exponent of the Dark Carnival pickup flight curve. 1 is linear, higher values start slow and snap into the hero.
+dota_dark_carnival_show_blessing_tutorials                                       : true             : cl, a, per_user                  : Show tutorial tooltips on the Dark Carnival Blessings page.
+dota_dark_carnival_show_how_to_play                                              : cmd              : cl                               : Show the Dark Carnival how to play popup.
+dota_dark_carnival_spawn_capture_point                                           : cmd              : sv, cheat                        : 
+dota_dark_carnival_spawn_escort                                                  : cmd              : sv, cheat                        : 
+dota_dark_carnival_spawn_optional_objective                                      : cmd              : sv, cheat                        : Spawns an optional objective in the current room, or around your hero in the gym. <capture|escort|rescue|retrieval|channel|press>
 dota_dark_carnival_visual_novel_enable_auto_advance                              : true             : cl, a, per_user                  : 
 dota_dashboard_enable_mouse_history                                              : true             : cl, a, per_user                  : Enables Mouse4/Mouse5 to navigate dashboard history.
 dota_dashboard_force_background                                                  : 0                : cl                               : 
@@ -53756,6 +55147,7 @@ dota_dawnbreaker_attack_combo_step_time                                         
 dota_daynightcycle_pause                                                         : false            : sv, cheat                        : 0 = resume day/night cycle; 1 = pause day/night cycle; default = 0;
 dota_daynightcycle_toggle                                                        : cmd              : sv, cheat                        : Toggle the day-night cycle.
 dota_db_frontpage_takeover_set_stream                                            : cmd              : cl                               : <control_num> <stream_name> [t1_wins] [t2_wins] Overrides an entry in the list to have specific match data.
+dota_dc_windrunner_focus_fire_fx_threshold                                       : 1                : sv, cl, rep, cheat               : 
 dota_dead_unit_delete_time                                                       : 1                : sv, cheat                        : 
 dota_dead_unit_disappear_time                                                    : 4                : sv, cheat                        : 
 dota_debug_change_cursor_during_pending_order                                    : false            : cl                               : 
@@ -53766,6 +55158,7 @@ dota_debug_lasthit_timing                                                       
 dota_debug_location_x                                                            : 0.01             : sv                               : 
 dota_debug_location_y                                                            : 0.01             : sv                               : 
 dota_debug_onstage_seats                                                         : false            : cl                               : 
+dota_debug_pet_always_follows_illusion                                           : false            : sv                               : 
 dota_debug_so_cache                                                              : false            : cl                               : Log SO cache messages
 dota_debug_stuck                                                                 : false            : sv, cheat                        : 
 dota_debut_movie_volume                                                          : 0.6              : cl                               : 
@@ -53988,9 +55381,6 @@ dota_health_bar_dispell_effect                                                  
 dota_health_bar_healing_effect                                                   : false            : cl, a, per_user                  : 
 dota_health_bar_hurt_effect                                                      : true             : cl, a, per_user                  : 
 dota_health_bar_ice_blast_shatter_threshold                                      : true             : cl                               : 
-dota_health_bar_madness                                                          : false            : cl                               : 
-dota_health_bar_madness_vertical_scale                                           : 0.8              : cl                               : 
-dota_health_bar_max_health_cap                                                   : true             : cl                               : 
 dota_health_bar_pips                                                             : true             : cl                               : 
 dota_health_bar_shields                                                          : true             : cl                               : 
 dota_health_bar_soul_ring_mana                                                   : true             : cl                               : 
@@ -54012,7 +55402,6 @@ dota_help_tips_enabled                                                          
 dota_help_tips_reset                                                             : cmd              : cl                               : Removes records of any already dismissed help tips.
 dota_help_tips_reset_intro                                                       : cmd              : cl                               : Removes records of intro tips.
 dota_hero_adjectives_dump                                                        : cmd              : cl                               : [adjective] [value] Dumps out which heroes have which adjectives
-dota_hero_auto_graball                                                           : false            : cl                               : 
 dota_hero_demo_allow_connections                                                 : false            : cl, a, per_user                  : 
 dota_hero_demo_default_enemy                                                     : npc_dota_hero_axe : cl, a                            : 
 dota_hero_demo_default_enemy_variant                                             : 0                : cl, a                            : 
@@ -54101,6 +55490,7 @@ dota_hud_hide_mainhud                                                           
 dota_hud_hide_minimap                                                            : false            : cl                               : 
 dota_hud_hide_overlaymap                                                         : true             : cl                               : 
 dota_hud_hide_topbar                                                             : false            : cl                               : 
+dota_hud_ingame_predictions_hide                                                 : false            : cl                               : 
 dota_hud_ministun_duration                                                       : 0.25             : cl                               : Stuns lower than this will add UnitMiniStunned class to the HUD
 dota_hud_netgraph                                                                : false            : cl, a, per_user                  : Display net statistics on the hud
 dota_hud_new_query_panel                                                         : false            : cl, a                            : Enable new query panel
@@ -55352,8 +56742,6 @@ fade_debug_splitscreen_slot                                                     
 fadein                                                                           : cmd              : sv, cheat                        : fadein {time r g b}: Fades the screen in from black or from the specified color over the given number of seconds.
 fadeout                                                                          : cmd              : sv, cheat                        : fadeout {time r g b}: Fades the screen to black or to the specified color over the given number of seconds.
 fake_chat_members                                                                : 0                : cl                               : Number of users in chat channel.
-fake_event_game_active                                                           : -1               : cl                               : 
-fake_event_game_countdown                                                        : -1               : cl                               : 
 fantasy_craft_decode_title_awards                                                : cmd              : cl                               : <league_id> <award_number> Convert a title awards uint64 into which titles were awarded
 fantasy_craft_populate_league_data                                               : cmd              : cl                               : <fantasy league id> adds teams to the fantasy crafting data for the given fantasy league id
 fantasy_craft_reset_2024_tutorial                                                : cmd              : cl                               : Resets the user back to the base tutorial state
@@ -55508,6 +56896,7 @@ gfx_load_skin_diffusion_profile_image                                           
 gfx_load_skin_diffusion_profile_sum_of_gaussians                                 : cmd              :                                  : Load sum-of-gaussians skin diffusion profile.
 gfx_make_gpu_scrambled_halton_code                                               : cmd              :                                  : Make some code for me
 give                                                                             : cmd              : sv, vconsole_fuzzy               : Give item to player.  Arguments: <item_name>
+give_bots                                                                        : cmd              : sv, vconsole_fuzzy               : Give item to all bots.  Arguments: <item_name>
 give_oriented                                                                    : cmd              : sv, vconsole_fuzzy               : Give item oriented to player angles.  Arguments: <item_name>
 givecurrentammo                                                                  : cmd              : sv, cheat                        : Give a supply of ammo for current weapon.. 
 global_set                                                                       : cmd              : sv, cheat                        : global_set <globalname> <state>: Sets the state of the given env_global (0 = OFF, 1 = ON, 2 = DEAD).
@@ -55956,6 +57345,7 @@ nav_draw_markup                                                                 
 nav_draw_mesh                                                                    : true             : sv, cheat                        : 
 nav_draw_mesh_grid                                                               : false            : sv, cheat                        : Draw the mesh's spatial grid structure around the edit cursor position.
 nav_draw_mesh_offset                                                             : 1                : sv, cheat                        : Vertical offset for drawing the mesh (useful for flat planes where the mesh is often a fixed offset from the physical ground
+nav_draw_proc_links                                                              : false            : sv, cheat                        : Draw procedural nav link volumes regardless of tags; detail follows nav_proclinks_debug.
 nav_edit                                                                         : 0                : sv, cheat                        : Set to one to interactively edit the Navigation Mesh. Set to zero to leave edit mode.
 nav_edit_draw_navlink_ranges                                                     : true             : sv, cheat                        : Add base metrics horizontal/vertical target range text to the navlink debug label when the movement defines one.
 nav_edit_draw_navlinks                                                           : true             : sv, cheat                        : 
@@ -55980,7 +57370,6 @@ nav_gen_connect_overlap                                                         
 nav_gen_degen_limit                                                              : 0.001            : sv, cheat                        : 
 nav_gen_false                                                                    : false            : sv, cheat                        : Always false
 nav_gen_freeway_split_tol                                                        : 1                : sv, cheat                        : 
-nav_gen_freeway_split_vertical_extent                                            : 0                : sv, cheat                        : Half height of the freeway split slab, 0 uses the freeway half width
 nav_gen_island_removal                                                           : false            : sv, cheat                        : 
 nav_gen_island_removal_all_hulls                                                 : true             : sv, cheat                        : 
 nav_gen_join_nonzup                                                              : true             : sv, cheat                        : 
@@ -56295,8 +57684,6 @@ panorama_focus_world_panels                                                     
 panorama_generate_layout_xsd                                                     : cmd              :                                  : Generate the Layout XML Schema Definition for the current run-time (types are dependent on which game DLL is running).
 panorama_joystick_enabled                                                        : true             : a                                : Enable panorama joystick input
 panorama_print_cache_status                                                      : cmd              :                                  : Print internal panorama refcounts for every file
-panorama_show_fps                                                                : false            :                                  : 
-panorama_show_fps_scale                                                          : 1                :                                  : 
 panorama_streaming_load_local_images                                             : false            : cl                               : 
 panorama_worldpanel_update_cull_distance                                         : 1000             : cl                               : 
 panorama_worldpanel_update_cull_size_threshold                                   : 5                : cl                               : 
@@ -56325,9 +57712,6 @@ path_enable_high_resolution_debug_rendering                                     
 path_mover_entity_spawner_debug                                                  : false            : sv                               : 
 pause                                                                            : cmd              : release                          : Toggle the server pause state.
 periodic_resource_cache_duration_s                                               : 600              : cl                               : 
-pet_preview_gravity                                                              : 0 0 -800         :                                  : 
-pet_preview_underwater                                                           : false            :                                  : 
-pet_preview_wind                                                                 : 0 0 0            :                                  : 
 phonemedelay                                                                     : 0                : cl                               : Phoneme delay to account for sound system latency.
 phonemefilter                                                                    : 0.08             : cl                               : Time duration of box filter to pass over phonemes.
 phonemesnap                                                                      : 2                : cl                               : Lod at level at which visemes stops always considering two phonemes, regardless of duration.
@@ -56504,7 +57888,6 @@ r_dota_disable_portrait_world_renderer                                          
 r_dota_draw_overlays                                                             : true             : cl, cheat                        : 
 r_dota_draw_water                                                                : true             : cl, cheat                        : 
 r_dota_enabled_3d_skybox_postprocess                                             : true             : cl                               : 
-r_dota_force_dynamic_worldspace_texcoords                                        : false            : cl                               : 
 r_dota_framebuffer_refraction                                                    : true             : cl, cheat                        : 
 r_dota_fsr_enable_mip_bias                                                       : true             : cl                               : Apply negative mip bias when rendering with FSR.
 r_dota_fsr_rcas_sharpness                                                        : 0.25             : cl                               : RCAS sharpness when using FSR + RCAS upsample.
@@ -56631,8 +58014,6 @@ r_low_latency_trigger_flash                                                     
 r_mapextents                                                                     : 1444             : cl, cheat                        : Set the max dimension for the map.  This determines the far clipping plane
 r_max_texture_pool_size                                                          : 0                :                                  : Upper limit on texture pool size.
 r_mipgen_compute_shader                                                          : true             :                                  : Use compute shader for mipgen.
-r_mixed_shadows_fade_in_time                                                     : 0.5              : sv, cl, rep                      : 
-r_mixed_shadows_fade_out_time                                                    : 0.5              : sv, cl, rep                      : 
 r_morphing_enabled                                                               : true             : cheat                            : 
 r_multigpu_num_gpus_found                                                        : 1                :                                  : 
 r_multigpu_num_gpus_used                                                         : 1                :                                  : 
@@ -56656,8 +58037,6 @@ r_particle_max_draw_distance                                                    
 r_particle_max_size_cull                                                         : 1200             :                                  : Particle systems larger than this in every dimension skip culling to save CPU.  They will be drawn anyway.
 r_particle_max_texture_layers                                                    : -1               :                                  : 
 r_particle_min_timestep                                                          : 0                :                                  : A minimum on particle simulation time, particle simulation happening more frequently than this will lerp.
-r_particle_multiplier                                                            : 1                : cheat                            : Render each particle system N times for perf testing
-r_particle_render_test                                                           : false            :                                  : render particles 100 times and show perf
 r_particle_timescale                                                             : 1                :                                  : 
 r_particle_warn_threshold_ms                                                     : 0                :                                  : Threshold to warn about when rendering particles.
 r_pipeline_stats_command_flush                                                   : false            :                                  : Experimental: Set to 1 to enable full GPU pipeline flushing after each command list.
@@ -56666,6 +58045,8 @@ r_pipeline_stats_present_flush                                                  
 r_pipeline_stats_use_flush_api                                                   : true             :                                  : Experimental: Set to 1 to use the ID3D11DeviceContext11::Flush() to flush the GPU pipeline instead of queries.
 r_pixelvisibility_partial                                                        : true             : cheat                            : 
 r_pixelvisibility_spew                                                           : false            : cheat                            : 
+r_pooled_buffer_sparse                                                           : true             :                                  : Reserve the VB/IBPool as a sparse buffer and commit memory to it as it grows, rather than reallocating and copying it.  Can be toggled live, which moves each pool into a new buffer.
+r_pooled_buffer_sparse_block_mb                                                  : 128              :                                  : Size in MB of each block of memory committed to a sparse VB/IBPool.
 r_prefer_loop_unrolling                                                          : true             :                                  : Prefer shader loop unrolling.
 r_print_buffers                                                                  : cmd              : linked                           : Print Vertex/Index/GPU buffers.
 r_print_texture_stats                                                            : cmd              :                                  : Texture stats
@@ -56881,6 +58262,7 @@ sc_enable_discard                                                               
 sc_extended_stats                                                                : false            : cheat                            : 
 sc_fade_distance_scale_override                                                  : -1               : cheat                            : 
 sc_fog_cull                                                                      : true             : cheat                            : 
+sc_force_dynamic_world_texcoords_in_hammer_aggregates                            : false            :                                  : 
 sc_force_lod_level                                                               : -1               : cheat                            : 
 sc_force_materials_batchable                                                     : false            : cheat                            : 
 sc_force_single_display_list_per_layer                                           : false            :                                  : 
@@ -57063,7 +58445,7 @@ snd_ducktovolume                                                                
 snd_enable_subgraph_corenull_passthrough                                         : true             :                                  : 
 snd_enable_subgraph_log                                                          : false            :                                  : 
 snd_envelope_rate                                                                : 0.9              : cheat                            : 
-snd_filter                                                                       : 0                : cheat                            : 
+snd_filter                                                                       : 0                : cheat                            : Don't start voices whose vsnd doesn't contain this (sound filter, start stage solo; ' ' AND, '|' OR, '-' NOT). Replaces other mute / solo rules.
 snd_foliage_db_loss                                                              : 0                : sv, cheat                        : foliage dB loss per 1200 units
 snd_front_headphone_position                                                     : cmd              :                                  : Specifies the position (in degrees) of the virtual front left/right headphones.
 snd_front_stereo_speaker_position                                                : cmd              :                                  : Specifies the position (in degrees) of the virtual front left/right speakers.
@@ -57128,6 +58510,8 @@ snd_sos_cl_soundevent_stop_last                                                 
 snd_sos_cl_soundevent_unpause_last                                               : cmd              : cl                               : Test
 snd_sos_compare_operator_stacks                                                  : cmd              : cheat                            : Compares 2 operator stacks and spews any errors
 snd_sos_debug_trigger_opvar                                                      : false            : sv                               : 
+snd_sos_filter_clear                                                             : cmd              :                                  : Clear every sound filter (mute / solo) rule, whichever front end set it: console, snd_filter, snd_sos_soundevent_filter or VConsole Filter Audio
+snd_sos_filter_list                                                              : cmd              :                                  : List the sound filter (mute / solo) rules and the front end that set them
 snd_sos_flush_operators                                                          : cmd              : cheat                            : Flush and re-parse the sound operator system
 snd_sos_get_operator_field_info                                                  : cmd              : cheat                            : Currently gets info for a single operator field
 snd_sos_hide_simple_parameter_overwrite_warnings                                 : true             :                                  : 
@@ -57136,6 +58520,7 @@ snd_sos_list_global_opvars                                                      
 snd_sos_list_operator_updates                                                    : false            : cheat                            : 
 snd_sos_list_stack_fields                                                        : cmd              :                                  : Lists the operators of each operator stack (library stack) and their fields, by the full names stackValues uses: snd_sos_list_stack_fields [stack name filter] [field name filter] ('' for any stack). Called from a tool stream tool it replies with them instead (stackFields records, one per stack)
 snd_sos_max_event_base_depth                                                     : 4                :                                  : 
+snd_sos_mute                                                                     : cmd              : cheat                            : Mute (they keep running, silently): snd_sos_mute <entry> ...: name (exact sound event), ~text (sound event contains), vsnd:path, vsnd:~text, #guid (one sound event instance). Replaces another front end's rules (snd_filter, snd_sos_soundevent_filter, VConsole Filter Audio). No arguments: list.
 snd_sos_opvar_debug                                                              : false            : cheat                            : 
 snd_sos_pause_soundevent                                                         : cmd              : cheat                            : Pause the specified soundevent in the list
 snd_sos_pause_system                                                             : false            : cheat                            : 
@@ -57183,8 +58568,9 @@ snd_sos_show_soundevent_param_overwrite                                         
 snd_sos_show_soundevent_start                                                    : false            : cheat                            : 
 snd_sos_show_track_list                                                          : false            :                                  : 
 snd_sos_show_voice_elapsed_time                                                  : false            :                                  : 
+snd_sos_solo                                                                     : cmd              : cheat                            : Solo (while anything is soloed only that is heard; mute wins): snd_sos_solo <entry> ...: name (exact sound event), ~text (sound event contains), vsnd:path, vsnd:~text, #guid (one sound event instance). Replaces another front end's rules (snd_filter, snd_sos_soundevent_filter, VConsole Filter Audio). No arguments: list.
 snd_sos_soundevent_deferred_interval_time                                        : 0.1              :                                  : 
-snd_sos_soundevent_filter                                                        : 0                : cheat                            : 
+snd_sos_soundevent_filter                                                        : 0                : cheat                            : Don't start sound events whose name doesn't contain this (sound filter, start stage solo; ' ' AND, '|' OR, '-' NOT). Replaces other mute / solo rules. '' clears.
 snd_sos_soundevent_max_deferred_time                                             : 5                :                                  : 
 snd_sos_soundevent_profile                                                       : cmd              : cheat                            : Dump a record of current soundevents and profile data
 snd_sos_soundevent_show_deferral_warning                                         : false            :                                  : 
@@ -57201,7 +58587,9 @@ snd_sos_sv_soundevent_stop_last                                                 
 snd_sos_sv_soundevent_unpause_last                                               : cmd              : sv                               : Test
 snd_sos_sv_test_gender                                                           : cmd              : sv                               : Test
 snd_sos_test_soundmessage                                                        : cmd              : cheat                            : test
+snd_sos_unmute                                                                   : cmd              : cheat                            : Unmute: snd_sos_unmute <entry> ... (as given to snd_sos_mute). No arguments: unmute all.
 snd_sos_unpause_soundevent                                                       : cmd              : cheat                            : UnPause the first soundevent in the list
+snd_sos_unsolo                                                                   : cmd              : cheat                            : Unsolo: snd_sos_unsolo <entry> ... (as given to snd_sos_solo). No arguments: unsolo all.
 snd_sound_areas_debug                                                            : false            : cl, rep, cheat                   : 
 snd_sound_areas_debug_interval                                                   : 0.2              : cl, rep, cheat                   : 
 snd_soundmixer                                                                   : Default_Mix      :                                  : 
@@ -57224,6 +58612,7 @@ snd_steamaudio_baked_occlusion_pathing_deviation_slope                          
 snd_steamaudio_baked_occlusion_pathing_exponent                                  : 0.1              : cheat                            : Adjust scaling of pathing energy by exponentiall scaling with pathing delta.
 snd_steamaudio_baked_occlusion_reflection_factor                                 : 1                : cheat                            : Adjust scaling for reflection energy when combining it to calculate occlusion value.
 snd_steamaudio_baked_occlusion_reflection_regularization                         : 0                : cheat                            : Ambient noise energy to serve as a floor for reflection energy.
+snd_steamaudio_baked_occlusion_viz_source_probe_scale                            : 1                :                                  : Hammer only. Scales the size of the source probe when visualizing baked occlusion.
 snd_steamaudio_custombake_dimensions_outsidefield_bake_enabled                   : true             :                                  : Enable baking outside field for probes baking custom dimensions data.
 snd_steamaudio_custombake_dimensions_size_and_inout_bake_enabled                 : true             :                                  : Enable baking size and inout data for probes when baking custom dimensions data.
 snd_steamaudio_custombake_dimensions_smallsizefield_bake_enabled                 : true             :                                  : Enable baking insize size field for probes when baking custom dimensions data.
@@ -57233,6 +58622,7 @@ snd_steamaudio_custombake_materials_max_raylength                               
 snd_steamaudio_custombake_materials_numrays                                      : 8192             :                                  : Number of rays to trace to find resonant materials.
 snd_steamaudio_custombake_occlusion_air_absorption_coefficient                   : 0                :                                  : Air absorption coefficient used when baking occlusion.
 snd_steamaudio_custombake_occlusion_bidirectional                                : false            :                                  : Run simulation from both source and listner and average the results. Potential way to reduce noise.
+snd_steamaudio_custombake_occlusion_log_gpu_timing                               : false            :                                  : Log the GPU time of the reflection rays, shadow rays and energy gather of each occlusion bake pass. OptiX only.
 snd_steamaudio_custombake_occlusion_numsimulations                               : 1                :                                  : Number of reflection simulations to run when baking occlusion. Potential way to reduce noise.
 snd_steamaudio_custombake_occlusion_spatialfilter_mode                           : 0                :                                  : Spatial filter of the occlusion reflection energy, applied when baking. 0: No spatial filtering. 1: bidirectional spatial filter.
 snd_steamaudio_custombake_occlusion_spatialfilter_radius_factor                  : 2                :                                  : Radius factor to multiply the distance between probes with to get the radius within which probes are averaged by the occlusion spatial filter, applied when baking.
@@ -57245,6 +58635,10 @@ snd_steamaudio_dimensions_max_ray_length                                        
 snd_steamaudio_display_dimension_data_inside                                     : true             :                                  : When visualizing dimensions data at runtime, draw the inside direction.
 snd_steamaudio_display_dimension_data_outside                                    : true             :                                  : When visualizing dimensions data at runtime, draw the outisde direction.
 snd_steamaudio_display_dimension_data_size                                       : true             :                                  : When visualizing dimensions data at runtime, draw the size of the space.
+snd_steamaudio_display_occlusion_filter                                          : 0                :                                  : When visualizing occlusion data at runtime, only label sounds whose event name matches this filter (case insensitive; space for AND, '|' for OR, '-' for NOT). Empty labels every sound.
+snd_steamaudio_display_occlusion_mode                                            : 0                :                                  : When visualizing occlusion data at runtime, which of the sounds passing the filter are labeled. 0: every sound. 1: only the latest started sound at each location, showing its value without the event name.
+snd_steamaudio_display_occlusion_source_probes_only                              : false            :                                  : When visualizing occlusion data at runtime, draw only the source probes of labeled sounds, not every occlusion probe.
+snd_steamaudio_display_occlusion_value                                           : 0                :                                  : When visualizing occlusion data at runtime, which value is labeled. 0: the baked value. 1: the calc_occlusion_info output, for sounds whose stack has that operator. Display only; it doesn't change what is heard.
 snd_steamaudio_display_probes                                                    : cmd              :                                  : Load all the probes from a file and display probes based on the passed on arguments.
 snd_steamaudio_dynamicpathing_max_samples                                        : 16               : sv, cl, rep                      : 
 snd_steamaudio_enabe_append_probes_to_cover_navmesh                              : true             :                                  : Flag to choose whether to append probes to cover nav mesh.
@@ -57532,7 +58926,6 @@ sv_pvs_entity                                                                   
 sv_pvs_max_distance                                                              : 0                : rep, release                     : if set, adds a maximum range to PVS/PAS checks
 sv_pvs_random                                                                    : false            : sv                               : If set, objects blink in/out of pvs randomly.
 sv_pvs_shadows_include_env                                                       : false            : sv, rep, release                 : 
-sv_querycache_stats                                                              : cmd              : sv                               : Display status of the query cache (client only)
 sv_ragdoll_lru_debug                                                             : false            : sv, rep, cheat                   : 
 sv_rcon_banpenalty                                                               : 0                :                                  : Number of minutes to ban users who fail rcon authentication
 sv_rcon_log                                                                      : true             :                                  : Enable/disable rcon logging.
@@ -57597,7 +58990,6 @@ sv_waterfriction                                                                
 sys_info                                                                         : cmd              : release                          : Print system information to the console
 sys_minidumpexpandedspew                                                         : true             :                                  : 
 sys_minidumpspewlines                                                            : 2000             : release                          : Lines of crash dump console spew to keep.
-target_scan_use_query_cache                                                      : true             : sv                               : 
 telemetry_message                                                                : cmd              : sv, cheat                        : Place a message in the telemetry timeline
 telemetry_toggle_timespan                                                        : cmd              : sv, cheat                        : Starts/stops a timespan with an ever increasing name.
 test_arcana_initial_info                                                         : true             : cl, a                            : 
@@ -57883,7 +59275,7 @@ writeip                                                                         
 writekeybindings                                                                 : cmd              : release                          : Saves current key bindings to disk.
 zoom_sensitivity_ratio                                                           : 1                : cl, a, per_user                  : Additional mouse sensitivity scale factor applied when FOV is zoomed in.
 --------------
-5332 total convars/concommands
+5358 total convars/concommands
 $> cl_panorama_typescript_declarations
 interface CPanoramaScript_GameEvents
 {
@@ -60763,43 +62155,83 @@ declare enum DOTASlotType_t
     DOTA_LOADOUT_TYPE_VOICE_PERSONA_1 = 77,
     DOTA_LOADOUT_PERSONA_1_START = 40,
     DOTA_LOADOUT_PERSONA_1_END = 77,
-    DOTA_LOADOUT_TYPE_PERSONA_SELECTOR = 78,
-    DOTA_LOADOUT_TYPE_COURIER = 79,
-    DOTA_LOADOUT_TYPE_ANNOUNCER = 80,
-    DOTA_LOADOUT_TYPE_MEGA_KILLS = 81,
-    DOTA_LOADOUT_TYPE_MUSIC = 82,
-    DOTA_LOADOUT_TYPE_WARD = 83,
-    DOTA_LOADOUT_TYPE_HUD_SKIN = 84,
-    DOTA_LOADOUT_TYPE_LOADING_SCREEN = 85,
-    DOTA_LOADOUT_TYPE_WEATHER = 86,
-    DOTA_LOADOUT_TYPE_HEROIC_STATUE = 87,
-    DOTA_LOADOUT_TYPE_MULTIKILL_BANNER = 88,
-    DOTA_LOADOUT_TYPE_CURSOR_PACK = 89,
-    DOTA_LOADOUT_TYPE_TELEPORT_EFFECT = 90,
-    DOTA_LOADOUT_TYPE_BLINK_EFFECT = 91,
-    DOTA_LOADOUT_TYPE_EMBLEM = 92,
-    DOTA_LOADOUT_TYPE_TERRAIN = 93,
-    DOTA_LOADOUT_TYPE_RADIANT_CREEPS = 94,
-    DOTA_LOADOUT_TYPE_DIRE_CREEPS = 95,
-    DOTA_LOADOUT_TYPE_RADIANT_TOWER = 96,
-    DOTA_LOADOUT_TYPE_DIRE_TOWER = 97,
-    DOTA_LOADOUT_TYPE_VERSUS_SCREEN = 98,
-    DOTA_LOADOUT_TYPE_STREAK_EFFECT = 99,
-    DOTA_LOADOUT_TYPE_KILL_EFFECT = 100,
-    DOTA_LOADOUT_TYPE_DEATH_EFFECT = 101,
-    DOTA_LOADOUT_TYPE_HEAD_EFFECT = 102,
-    DOTA_LOADOUT_TYPE_MAP_EFFECT = 103,
-    DOTA_LOADOUT_TYPE_COURIER_EFFECT = 104,
-    DOTA_LOADOUT_TYPE_RADIANT_SIEGE_CREEPS = 105,
-    DOTA_LOADOUT_TYPE_DIRE_SIEGE_CREEPS = 106,
-    DOTA_LOADOUT_TYPE_ROSHAN = 107,
-    DOTA_LOADOUT_TYPE_TORMENTOR = 108,
-    DOTA_LOADOUT_TYPE_ANCIENT = 109,
-    DOTA_LOADOUT_TYPE_PET_EFFIGY = 110,
-    DOTA_PLAYER_LOADOUT_START = 79,
-    DOTA_PLAYER_LOADOUT_END = 110,
-    DOTA_LOADOUT_TYPE_NONE = 111,
-    DOTA_LOADOUT_TYPE_COUNT = 112,
+    DOTA_LOADOUT_TYPE_WEAPON_PERSONA_2 = 78,
+    DOTA_LOADOUT_TYPE_OFFHAND_WEAPON_PERSONA_2 = 79,
+    DOTA_LOADOUT_TYPE_WEAPON2_PERSONA_2 = 80,
+    DOTA_LOADOUT_TYPE_OFFHAND_WEAPON2_PERSONA_2 = 81,
+    DOTA_LOADOUT_TYPE_HEAD_PERSONA_2 = 82,
+    DOTA_LOADOUT_TYPE_SHOULDER_PERSONA_2 = 83,
+    DOTA_LOADOUT_TYPE_ARMS_PERSONA_2 = 84,
+    DOTA_LOADOUT_TYPE_ARMOR_PERSONA_2 = 85,
+    DOTA_LOADOUT_TYPE_BELT_PERSONA_2 = 86,
+    DOTA_LOADOUT_TYPE_NECK_PERSONA_2 = 87,
+    DOTA_LOADOUT_TYPE_BACK_PERSONA_2 = 88,
+    DOTA_LOADOUT_TYPE_LEGS_PERSONA_2 = 89,
+    DOTA_LOADOUT_TYPE_GLOVES_PERSONA_2 = 90,
+    DOTA_LOADOUT_TYPE_TAIL_PERSONA_2 = 91,
+    DOTA_LOADOUT_TYPE_MISC_PERSONA_2 = 92,
+    DOTA_LOADOUT_TYPE_BODY_HEAD_PERSONA_2 = 93,
+    DOTA_LOADOUT_TYPE_MOUNT_PERSONA_2 = 94,
+    DOTA_LOADOUT_TYPE_SUMMON_PERSONA_2 = 95,
+    DOTA_LOADOUT_TYPE_SHAPESHIFT_PERSONA_2 = 96,
+    DOTA_LOADOUT_TYPE_TAUNT_PERSONA_2 = 97,
+    DOTA_LOADOUT_TYPE_HERO_EFFIGY_PERSONA_2 = 98,
+    DOTA_LOADOUT_TYPE_AMBIENT_EFFECTS_PERSONA_2 = 99,
+    DOTA_LOADOUT_TYPE_ABILITY_ATTACK_PERSONA_2 = 100,
+    DOTA_LOADOUT_TYPE_ABILITY1_PERSONA_2 = 101,
+    DOTA_LOADOUT_TYPE_ABILITY2_PERSONA_2 = 102,
+    DOTA_LOADOUT_TYPE_ABILITY3_PERSONA_2 = 103,
+    DOTA_LOADOUT_TYPE_ABILITY4_PERSONA_2 = 104,
+    DOTA_LOADOUT_TYPE_ABILITY_ULTIMATE_PERSONA_2 = 105,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_1_PERSONA_2 = 106,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_2_PERSONA_2 = 107,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_3_PERSONA_2 = 108,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_4_PERSONA_2 = 109,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_5_PERSONA_2 = 110,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_6_PERSONA_2 = 111,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_7_PERSONA_2 = 112,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_8_PERSONA_2 = 113,
+    DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_9_PERSONA_2 = 114,
+    DOTA_LOADOUT_TYPE_VOICE_PERSONA_2 = 115,
+    DOTA_LOADOUT_PERSONA_2_START = 78,
+    DOTA_LOADOUT_PERSONA_2_END = 115,
+    DOTA_LOADOUT_TYPE_PERSONA_SELECTOR = 116,
+    DOTA_LOADOUT_TYPE_COURIER = 117,
+    DOTA_LOADOUT_TYPE_ANNOUNCER = 118,
+    DOTA_LOADOUT_TYPE_MEGA_KILLS = 119,
+    DOTA_LOADOUT_TYPE_MUSIC = 120,
+    DOTA_LOADOUT_TYPE_WARD = 121,
+    DOTA_LOADOUT_TYPE_HUD_SKIN = 122,
+    DOTA_LOADOUT_TYPE_LOADING_SCREEN = 123,
+    DOTA_LOADOUT_TYPE_WEATHER = 124,
+    DOTA_LOADOUT_TYPE_HEROIC_STATUE = 125,
+    DOTA_LOADOUT_TYPE_MULTIKILL_BANNER = 126,
+    DOTA_LOADOUT_TYPE_CURSOR_PACK = 127,
+    DOTA_LOADOUT_TYPE_TELEPORT_EFFECT = 128,
+    DOTA_LOADOUT_TYPE_BLINK_EFFECT = 129,
+    DOTA_LOADOUT_TYPE_EMBLEM = 130,
+    DOTA_LOADOUT_TYPE_TERRAIN = 131,
+    DOTA_LOADOUT_TYPE_RADIANT_CREEPS = 132,
+    DOTA_LOADOUT_TYPE_DIRE_CREEPS = 133,
+    DOTA_LOADOUT_TYPE_RADIANT_TOWER = 134,
+    DOTA_LOADOUT_TYPE_DIRE_TOWER = 135,
+    DOTA_LOADOUT_TYPE_VERSUS_SCREEN = 136,
+    DOTA_LOADOUT_TYPE_STREAK_EFFECT = 137,
+    DOTA_LOADOUT_TYPE_KILL_EFFECT = 138,
+    DOTA_LOADOUT_TYPE_DEATH_EFFECT = 139,
+    DOTA_LOADOUT_TYPE_HEAD_EFFECT = 140,
+    DOTA_LOADOUT_TYPE_MAP_EFFECT = 141,
+    DOTA_LOADOUT_TYPE_COURIER_EFFECT = 142,
+    DOTA_LOADOUT_TYPE_RADIANT_SIEGE_CREEPS = 143,
+    DOTA_LOADOUT_TYPE_DIRE_SIEGE_CREEPS = 144,
+    DOTA_LOADOUT_TYPE_ROSHAN = 145,
+    DOTA_LOADOUT_TYPE_TORMENTOR = 146,
+    DOTA_LOADOUT_TYPE_ANCIENT = 147,
+    DOTA_LOADOUT_TYPE_PET_EFFIGY = 148,
+    DOTA_PLAYER_LOADOUT_START = 117,
+    DOTA_PLAYER_LOADOUT_END = 148,
+    DOTA_LOADOUT_TYPE_NONE = 149,
+    DOTA_LOADOUT_TYPE_COUNT = 150,
 }
 
 declare enum modifierfunction
@@ -61638,7 +63070,11 @@ declare enum modifierfunction
     MODIFIER_PROPERTY_HEALTH_DRAIN_PERCENTAGE = 415,
     /** GetModifierHealthBarPipsFragile */
     MODIFIER_PROPERTY_HEALTHBAR_PIPS_FRAGILE = 416,
-    MODIFIER_FUNCTION_LAST = 417,
+    /** GetModifierCannotBeMissed */
+    MODIFIER_PROPERTY_CANNOT_BE_MISSED = 417,
+    /** GetModifierMaxHealthCap */
+    MODIFIER_PROPERTY_MAX_HEALTH_CAP = 418,
+    MODIFIER_FUNCTION_LAST = 419,
     MODIFIER_FUNCTION_INVALID = 65535,
 }
 
@@ -61838,7 +63274,8 @@ declare enum DotaDefaultUIElement_t
     DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_CRAFT = 33,
     DOTA_DEFAULT_UI_INVENTORY_NEUTRAL_SLOT = 34,
     DOTA_DEFAULT_UI_INVENTORY_TPSCROLL = 35,
-    DOTA_DEFAULT_UI_ELEMENT_COUNT = 36,
+    DOTA_DEFAULT_UI_TALENTS = 36,
+    DOTA_DEFAULT_UI_ELEMENT_COUNT = 37,
 }
 
 declare enum PlayerUltimateStateOrTime_t
@@ -62538,6 +63975,9 @@ $> panorama_panels
     "name": "CustomUIElement",
     "base": "Panel",
     "attributes": [
+      {
+        "name": "hudclass"
+      },
       {
         "name": "layoutfile"
       },
@@ -65225,6 +66665,60 @@ $> panorama_panels
     "attributes": []
   },
   {
+    "name": "DOTADarkCarnivalAscensionBadge",
+    "base": "Panel",
+    "attributes": [
+      {
+        "name": "badgetype"
+      },
+      {
+        "name": "level"
+      },
+      {
+        "name": "tooltiptype"
+      }
+    ]
+  },
+  {
+    "name": "DOTADarkCarnivalAugmentDetails",
+    "base": "Panel",
+    "attributes": [
+      {
+        "name": "showprice",
+        "description": "Show the gold cost change of each augment"
+      }
+    ]
+  },
+  {
+    "name": "DOTADarkCarnivalAugmentImage",
+    "base": "Panel",
+    "attributes": [
+      {
+        "name": "tooltip",
+        "description": "Tooltip shown on hover: none, ability, or augment"
+      }
+    ]
+  },
+  {
+    "name": "DOTADarkCarnivalBlessingTutorials",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalBlessings",
+    "base": "Panel",
+    "attributes": [
+      {
+        "name": "eventid"
+      }
+    ]
+  },
+  {
+    "name": "DOTADarkCarnivalBlessingsPage",
+    "base": "DOTABPDarkCarnivalBasePage",
+    "attributes": []
+  },
+  {
     "name": "DOTADarkCarnivalButton",
     "base": "TextButton",
     "attributes": []
@@ -65236,6 +66730,11 @@ $> panorama_panels
   },
   {
     "name": "DOTADarkCarnivalCompletionProgress",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalDirectionalArrow",
     "base": "Panel",
     "attributes": []
   },
@@ -65275,6 +66774,41 @@ $> panorama_panels
     "attributes": []
   },
   {
+    "name": "DOTADarkCarnivalGameDebugMap",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalGameHud",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalGameModeEventNPCDialog",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalGameModeLoadingStatus",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalGameModeOptionalObjective",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalHeroSelect",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalHowToPlay",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
     "name": "DOTADarkCarnivalHowToPlayPopup",
     "base": "Popup",
     "attributes": []
@@ -65285,7 +66819,27 @@ $> panorama_panels
     "attributes": []
   },
   {
+    "name": "DOTADarkCarnivalInventoryAugmentGrid",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalInventoryAugmentViewer",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalInventoryItemPicker",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
     "name": "DOTADarkCarnivalInventoryTray",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalItemAffixViewer",
     "base": "Panel",
     "attributes": []
   },
@@ -65297,6 +66851,11 @@ $> panorama_panels
   {
     "name": "DOTADarkCarnivalOverworldPage",
     "base": "DOTABPDarkCarnivalBasePage",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalPVEInfoPopup",
+    "base": "Popup",
     "attributes": []
   },
   {
@@ -65329,6 +66888,21 @@ $> panorama_panels
   {
     "name": "DOTADarkCarnivalRewardsPopup",
     "base": "Popup",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalScoreboard",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalScoreboardPlayer",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalShop",
+    "base": "Panel",
     "attributes": []
   },
   {
@@ -65698,6 +67272,11 @@ $> panorama_panels
   {
     "name": "DOTADarkCarnivalTokenTraderPopup",
     "base": "DOTAOverworldEncounterNodePopup",
+    "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalTutorials",
+    "base": "Panel",
     "attributes": []
   },
   {
@@ -67570,6 +69149,21 @@ $> panorama_panels
     ]
   },
   {
+    "name": "DOTAIngamePrediction",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTAIngamePredictionResult",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTAIngamePredictionsContainer",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
     "name": "DOTAInnateDisplay",
     "base": "Panel",
     "attributes": []
@@ -68990,6 +70584,16 @@ $> panorama_panels
     "attributes": []
   },
   {
+    "name": "DOTAPostGameDarkCarnival",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
+    "name": "DOTAPostGameDarkCarnivalAccoladeCarousel",
+    "base": "Panel",
+    "attributes": []
+  },
+  {
     "name": "DOTAPostGameFall2021EncounterRow",
     "base": "Panel",
     "attributes": []
@@ -69077,6 +70681,11 @@ $> panorama_panels
         "name": "itemname"
       }
     ]
+  },
+  {
+    "name": "DOTAPredictionsButton",
+    "base": "Panel",
+    "attributes": []
   },
   {
     "name": "DOTAPreviewAudioButton",
@@ -70326,6 +71935,31 @@ $> panorama_panels
     "attributes": []
   },
   {
+    "name": "DOTATooltipDarkCarnivalAchievement",
+    "base": "TooltipBase",
+    "attributes": []
+  },
+  {
+    "name": "DOTATooltipDarkCarnivalAscension",
+    "base": "TooltipBase",
+    "attributes": []
+  },
+  {
+    "name": "DOTATooltipDarkCarnivalAugment",
+    "base": "TooltipBase",
+    "attributes": []
+  },
+  {
+    "name": "DOTATooltipDarkCarnivalBlessing",
+    "base": "TooltipBase",
+    "attributes": []
+  },
+  {
+    "name": "DOTATooltipDarkCarnivalDamageBreakdown",
+    "base": "TooltipBase",
+    "attributes": []
+  },
+  {
     "name": "DOTATooltipDarkCarnivalFortuneTellerStoryNode",
     "base": "TooltipBase",
     "attributes": []
@@ -70337,6 +71971,11 @@ $> panorama_panels
   },
   {
     "name": "DOTATooltipDarkCarnivalNode",
+    "base": "TooltipBase",
+    "attributes": []
+  },
+  {
+    "name": "DOTATooltipDarkCarnivalSouvenir",
     "base": "TooltipBase",
     "attributes": []
   },
@@ -72227,9 +73866,6 @@ $> panorama_panels
       },
       {
         "name": "class"
-      },
-      {
-        "name": "clipaftertransform"
       },
       {
         "name": "composition-layer-texture-name"
@@ -74482,7 +76118,7 @@ interface DOTAHUDOverlayMap
     fixedoffsetenabled( _arg_1: boolean ): boolean;
     minheightgroupbrightness( _arg_1: number ): number;
     SetFixedOffset( _arg_1: number, _arg_2: number ): void;
-    SetFixedBackgroundTexturePosition( _arg_1: number, _arg_2: number, _arg_3: number ): void;
+    SetFixedBackgroundTexturePosition( _arg_1: number, _arg_2: number, _arg_3: number, _arg_4: number ): void;
     SetPanelEvent( _arg_1 ): void;
     RunScriptInPanelContext( _arg_1 ): void;
     rememberchildfocus( _arg_1: boolean ): boolean;

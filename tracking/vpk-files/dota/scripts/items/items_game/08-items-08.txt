@@ -1,3 +1,2289 @@
+		"19160"
+		{
+			"name"		"Indomitable Legacy - Shoulder"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-21"
+			"event_id"		"EVENT_ID_SPRING_2021"
+			"image_inventory"		"econ/items/sven/endless_fury_sven_shoulder/endless_fury_sven_shoulder"
+			"item_name"		"#DOTA_Item_Indomitable_Legacy__Shoulder"
+			"item_rarity"		"mythical"
+			"item_slot"		"shoulder"
+			"item_type_name"		"#DOTA_WearableType_shoulder"
+			"model_player"		"models/items/sven/endless_fury_sven_shoulder/endless_fury_sven_shoulder.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"109.153259 15.954762 242.068542"
+					"PortraitLightAngles"		"45.911865 186.141357 0.000000"
+					"PortraitLightFOV"		"45"
+					"PortraitLightDistance"		"211"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor3"		"0.600000 0.200000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.100000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.050000"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"148.947189 10.516361 169.866776"
+							"PortraitAngles"		"10.678711 183.471680 0.000000"
+							"PortraitFOV"		"42"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+				"giftable"
+				{
+					"attribute_class"		"giftable"
+					"value"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sven"		"1"
+			}
+			"visuals"
+			{
+				"hide_styles_from_ui"		"1"
+				"styles"
+				{
+					"0"
+					{
+						"name"		"#DOTA_Style_Endless_Fury__Sven_Weapon_0"
+						"auto_style_rule"		"modifier_sven_gods_strength == 0"
+					}
+					"1"
+					{
+						"name"		"#DOTA_Style_Endless_Fury__Sven_Weapon_1"
+						"auto_style_rule"		"modifier_sven_gods_strength > 0"
+					}
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_shoulder.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_shoulder.vpcf"
+					"control_point_number"		"1"
+					"cp_position"		"58 118 255"
+					"style"		"0"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_shoulder.vpcf"
+					"control_point_number"		"2"
+					"cp_position"		"0 0 0"
+					"style"		"0"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_shoulder.vpcf"
+					"control_point_number"		"1"
+					"cp_position"		"255 50 10"
+					"style"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_shoulder.vpcf"
+					"control_point_number"		"2"
+					"cp_position"		"1 0 0"
+					"style"		"1"
+				}
+				"styles"
+				{
+					"0"
+					{
+						"name"		"#DOTA_Style_Endless_Fury__Sven_Weapon_0"
+						"auto_style_rule"		"modifier_sven_gods_strength == 0"
+					}
+					"1"
+					{
+						"name"		"#DOTA_Style_Endless_Fury__Sven_Weapon_1"
+						"auto_style_rule"		"modifier_sven_gods_strength > 0"
+					}
+				}
+			}
+		}
+		"19161"
+		{
+			"name"		"Indomitable Legacy - Weapon"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-21"
+			"event_id"		"EVENT_ID_SPRING_2021"
+			"image_inventory"		"econ/items/sven/endless_fury_sven_weapon/endless_fury_sven_weapon"
+			"item_name"		"#DOTA_Item_Indomitable_Legacy__Weapon"
+			"item_rarity"		"mythical"
+			"item_type_name"		"#DOTA_WearableType_weapon"
+			"model_player"		"models/items/sven/endless_fury_sven_weapon/endless_fury_sven_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"86.523247 -189.342712 251.034088"
+					"PortraitLightAngles"		"55.711670 124.557495 0.000000"
+					"PortraitLightFOV"		"50"
+					"PortraitLightDistance"		"212"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor3"		"0.600000 0.200000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.100000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_ATTACK"
+					"PortraitAnimationCycle"		"0.966667"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-0.850 75.650 30.680"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"148.817169 4.963116 368.230499"
+							"PortraitAngles"		"58.348389 221.215210 16.627808"
+							"PortraitFOV"		"40"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+				"giftable"
+				{
+					"attribute_class"		"giftable"
+					"value"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sven"		"1"
+			}
+			"visuals"
+			{
+				"hide_styles_from_ui"		"1"
+				"styles"
+				{
+					"0"
+					{
+						"name"		"#DOTA_Style_Endless_Fury__Sven_Weapon_0"
+						"auto_style_rule"		"modifier_sven_gods_strength == 0"
+					}
+					"1"
+					{
+						"name"		"#DOTA_Style_Endless_Fury__Sven_Weapon_1"
+						"auto_style_rule"		"modifier_sven_gods_strength > 0"
+					}
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_weapon.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_weapon.vpcf"
+					"control_point_number"		"1"
+					"cp_position"		"58 118 255"
+					"style"		"0"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_weapon.vpcf"
+					"control_point_number"		"2"
+					"cp_position"		"0 0 0"
+					"style"		"0"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_weapon.vpcf"
+					"control_point_number"		"1"
+					"cp_position"		"255 50 10"
+					"style"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_weapon.vpcf"
+					"control_point_number"		"2"
+					"cp_position"		"1 0 0"
+					"style"		"1"
+				}
+				"styles"
+				{
+					"0"
+					{
+						"name"		"#DOTA_Style_Endless_Fury__Sven_Weapon_0"
+						"auto_style_rule"		"modifier_sven_gods_strength == 0"
+					}
+					"1"
+					{
+						"name"		"#DOTA_Style_Endless_Fury__Sven_Weapon_1"
+						"auto_style_rule"		"modifier_sven_gods_strength > 0"
+					}
+				}
+			}
+		}
+		"19162"
+		{
+			"name"		"Indomitable Legacy - Head"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-21"
+			"event_id"		"EVENT_ID_SPRING_2021"
+			"image_inventory"		"econ/items/sven/endless_fury_sven_head/endless_fury_sven_head"
+			"item_name"		"#DOTA_Item_Indomitable_Legacy__Head"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_head"
+			"model_player"		"models/items/sven/endless_fury_sven_head/endless_fury_sven_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"163.987473 -90.138206 314.287140"
+					"PortraitLightAngles"		"40.825195 151.885986 0.000000"
+					"PortraitLightFOV"		"24"
+					"PortraitLightDistance"		"249"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor3"		"0.600000 0.200000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.100000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"100.285957 -33.854362 156.053909"
+							"PortraitAngles"		"353.309326 166.437378 0.000000"
+							"PortraitFOV"		"49"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+				"giftable"
+				{
+					"attribute_class"		"giftable"
+					"value"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sven"		"1"
+			}
+			"visuals"
+			{
+				"hide_styles_from_ui"		"1"
+				"styles"
+				{
+					"0"
+					{
+						"name"		"#DOTA_Style_Endless_Fury__Sven_Weapon_0"
+						"auto_style_rule"		"modifier_sven_gods_strength == 0"
+					}
+					"1"
+					{
+						"name"		"#DOTA_Style_Endless_Fury__Sven_Weapon_1"
+						"auto_style_rule"		"modifier_sven_gods_strength > 0"
+					}
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_head.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_head.vpcf"
+					"control_point_number"		"1"
+					"cp_position"		"58 118 255"
+					"style"		"0"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_head.vpcf"
+					"control_point_number"		"2"
+					"cp_position"		"0 0 0"
+					"style"		"0"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_head.vpcf"
+					"control_point_number"		"1"
+					"cp_position"		"255 50 10"
+					"style"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/econ/items/sven/sven_endless_fury/sven_endless_fury_head.vpcf"
+					"control_point_number"		"2"
+					"cp_position"		"1 0 0"
+					"style"		"1"
+				}
+				"styles"
+				{
+					"0"
+					{
+						"name"		"#DOTA_Style_Endless_Fury__Sven_Weapon_0"
+						"auto_style_rule"		"modifier_sven_gods_strength == 0"
+					}
+					"1"
+					{
+						"name"		"#DOTA_Style_Endless_Fury__Sven_Weapon_1"
+						"auto_style_rule"		"modifier_sven_gods_strength > 0"
+					}
+				}
+				"skip_model_combine"		"1"
+			}
+		}
+		"19163"
+		{
+			"name"		"Darktrench Stalker - Back"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-21"
+			"event_id"		"EVENT_ID_SPRING_2021"
+			"image_inventory"		"econ/items/morphling/abyss_overlord_back/abyss_overlord_back"
+			"item_name"		"#DOTA_Item_Darktrench_Stalker__Back"
+			"item_rarity"		"mythical"
+			"item_slot"		"back"
+			"item_type_name"		"#DOTA_WearableType_back"
+			"model_player"		"models/items/morphling/abyss_overlord_back/abyss_overlord_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"387.264313 416.665192 536.458374"
+							"PortraitAngles"		"35.185566 226.178329 0.000000"
+							"PortraitFOV"		"14.884000"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_morphling"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/morphling/morph_abyss_overlord/morph_abyss_back_ambient.vpcf"
+				}
+			}
+		}
+		"19164"
+		{
+			"name"		"Darktrench Stalker - Head"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-21"
+			"event_id"		"EVENT_ID_SPRING_2021"
+			"image_inventory"		"econ/items/morphling/abyss_overlord_head/abyss_overlord_head"
+			"item_name"		"#DOTA_Item_Darktrench_Stalker__Head"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_head"
+			"model_player"		"models/items/morphling/abyss_overlord_head/abyss_overlord_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 213.435425"
+							"PortraitAngles"		"8.366331 214.372803 0.000000"
+							"PortraitFOV"		"12.837000"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"39.399700 -137.589447 65.329758"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_morphling"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/morphling/morph_abyss_overlord/morph_abyss_head_ambient.vpcf"
+				}
+			}
+		}
+		"19165"
+		{
+			"name"		"Darktrench Stalker Loading Screen"
+			"prefab"		"loading_screen"
+			"creation_date"		"2021-07-21"
+			"event_id"		"EVENT_ID_SPRING_2021"
+			"image_inventory"		"econ/loading_screens/abyss_overlord_ls"
+			"item_name"		"#DOTA_Item_Darktrench_Stalker_Loading_Screen"
+			"item_rarity"		"mythical"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 403.187500"
+							"PortraitAngles"		"28.490007 212.830048 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"panorama/images/loadingscreens/abyss_overlord_ls/loadingscreen"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"loading_screen"
+					"asset"		"loadingscreens/abyss_overlord_ls/loadingscreen.vtex"
+					"modifier"		"loadingscreens/abyss_overlord_ls/loadingscreen.vtex"
+					"frequency"		"1"
+				}
+			}
+		}
+		"19166"
+		{
+			"name"		"Darktrench Stalker - Arms"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-21"
+			"event_id"		"EVENT_ID_SPRING_2021"
+			"image_inventory"		"econ/items/morphling/abyss_overlord_arms/abyss_overlord_arms"
+			"item_name"		"#DOTA_Item_Darktrench_Stalker__Arms"
+			"item_rarity"		"mythical"
+			"item_slot"		"arms"
+			"item_type_name"		"#DOTA_WearableType_arms"
+			"model_player"		"models/items/morphling/abyss_overlord_arms/abyss_overlord_arms.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"402.705811 379.003174 403.187500"
+							"PortraitAngles"		"29.713017 221.301712 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.700000"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_morphling"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/morphling/morph_abyss_overlord/morph_abyss_arms_ambient.vpcf"
+				}
+			}
+		}
+		"19167"
+		{
+			"name"		"Darktrench Stalker - Misc"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-21"
+			"event_id"		"EVENT_ID_SPRING_2021"
+			"image_inventory"		"econ/items/morphling/abyss_overlord_misc/abyss_overlord_misc"
+			"item_name"		"#DOTA_Item_Darktrench_Stalker__Misc"
+			"item_rarity"		"mythical"
+			"item_slot"		"misc"
+			"item_type_name"		"#DOTA_WearableType_misc"
+			"model_player"		"models/items/morphling/abyss_overlord_misc/abyss_overlord_misc.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 403.187500"
+							"PortraitAngles"		"28.490007 212.830048 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_morphling"		"1"
+			}
+		}
+		"19168"
+		{
+			"name"		"Darktrench Stalker - Shoulder"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-21"
+			"event_id"		"EVENT_ID_SPRING_2021"
+			"image_inventory"		"econ/items/morphling/abyss_overlord_shoulder/abyss_overlord_shoulder"
+			"item_name"		"#DOTA_Item_Darktrench_Stalker__Shoulder"
+			"item_rarity"		"mythical"
+			"item_slot"		"shoulder"
+			"item_type_name"		"#DOTA_WearableType_shoulder"
+			"model_player"		"models/items/morphling/abyss_overlord_shoulder/abyss_overlord_shoulder.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"628.324768 254.373505 403.187500"
+							"PortraitAngles"		"24.089014 201.695953 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_morphling"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/morphling/morph_abyss_overlord/morph_abyss_shoulder_ambient.vpcf"
+				}
+			}
+		}
+		"19176"
+		{
+			"name"		"Bane of the Deathstalkers - Head"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"event_id"		"EVENT_ID_FALL_2021"
+			"image_inventory"		"econ/items/phantom_assassin/athena_pa_head/athena_pa_head"
+			"item_name"		"#DOTA_Item_Bane_of_the_Deathstalkers__Head"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_head"
+			"model_player"		"models/items/phantom_assassin/athena_pa_head/athena_pa_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"76.932938 -29.410818 221.487381"
+					"PortraitLightAngles"		"38.671875 155.000610 0.000000"
+					"PortraitLightFOV"		"34"
+					"PortraitLightDistance"		"130"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.500000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.750000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_CAPTURE"
+					"PortraitAnimationCycle"		"0.971429"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"197.904 4.526 -33.190"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"184.099548 -79.017067 125.591217"
+							"PortraitAngles"		"351.513062 154.890747 2.109375"
+							"PortraitFOV"		"23"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"static_attributes"
+			{
+				"giftable"
+				{
+					"attribute_class"		"giftable"
+					"value"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_phantom_assassin"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/phantom_assassin/pa_2022_cc/pa_2022_cc_head.vpcf"
+				}
+				"skip_model_combine"		"1"
+			}
+		}
+		"19177"
+		{
+			"name"		"Bane of the Deathstalkers - Back"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"event_id"		"EVENT_ID_FALL_2021"
+			"image_inventory"		"econ/items/phantom_assassin/athena_pa_back/athena_pa_back"
+			"item_name"		"#DOTA_Item_Bane_of_the_Deathstalkers__Back"
+			"item_rarity"		"mythical"
+			"item_slot"		"back"
+			"item_type_name"		"#DOTA_WearableType_back"
+			"model_player"		"models/items/phantom_assassin/athena_pa_back/athena_pa_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-128.323593 156.617081 157.666870"
+					"PortraitLightAngles"		"25.669556 299.712524 0.000000"
+					"PortraitLightFOV"		"46"
+					"PortraitLightDistance"		"242"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.500000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.750000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_CAPTURE"
+					"PortraitAnimationCycle"		"0.285714"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"197.904 4.526 -33.190"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-304.867645 172.114166 183.329224"
+							"PortraitAngles"		"20.522461 331.534424 2.109375"
+							"PortraitFOV"		"37"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"static_attributes"
+			{
+				"giftable"
+				{
+					"attribute_class"		"giftable"
+					"value"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_phantom_assassin"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/phantom_assassin/pa_2022_cc/pa_2022_cc_back.vpcf"
+				}
+				"skip_model_combine"		"1"
+			}
+		}
+		"19178"
+		{
+			"name"		"Bane of the Deathstalkers - Belt"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"event_id"		"EVENT_ID_FALL_2021"
+			"image_inventory"		"econ/items/phantom_assassin/athena_pa_belt/athena_pa_belt"
+			"item_name"		"#DOTA_Item_Bane_of_the_Deathstalkers__Belt"
+			"item_rarity"		"mythical"
+			"item_slot"		"belt"
+			"item_type_name"		"#DOTA_WearableType_belt"
+			"model_player"		"models/items/phantom_assassin/athena_pa_belt/athena_pa_belt.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"76.932938 -29.410818 221.487381"
+					"PortraitLightAngles"		"57.661743 141.822510 0.000000"
+					"PortraitLightFOV"		"46"
+					"PortraitLightDistance"		"242"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.500000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.750000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_CAPTURE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"197.904 4.526 -33.190"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"180.583405 -50.599747 123.926201"
+							"PortraitAngles"		"12.628784 164.196167 2.109375"
+							"PortraitFOV"		"32"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"giftable"
+				{
+					"attribute_class"		"giftable"
+					"value"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_phantom_assassin"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/phantom_assassin/pa_2022_cc/pa_2022_cc_belt.vpcf"
+				}
+				"skip_model_combine"		"1"
+			}
+		}
+		"19179"
+		{
+			"name"		"Bane of the Deathstalkers - Shoulder"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"event_id"		"EVENT_ID_FALL_2021"
+			"image_inventory"		"econ/items/phantom_assassin/athena_pa_shoulder/athena_pa_shoulder"
+			"item_name"		"#DOTA_Item_Bane_of_the_Deathstalkers__Shoulder"
+			"item_rarity"		"mythical"
+			"item_slot"		"shoulder"
+			"item_type_name"		"#DOTA_WearableType_shoulder"
+			"model_player"		"models/items/phantom_assassin/athena_pa_shoulder/athena_pa_shoulder.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"76.932938 -29.410818 221.487381"
+					"PortraitLightAngles"		"57.661743 141.822510 0.000000"
+					"PortraitLightFOV"		"46"
+					"PortraitLightDistance"		"242"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.500000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.750000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_CAPTURE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"197.904 4.526 -33.190"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"171.517883 -70.294586 129.537476"
+							"PortraitAngles"		"359.835205 155.258789 2.109375"
+							"PortraitFOV"		"30"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"giftable"
+				{
+					"attribute_class"		"giftable"
+					"value"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_phantom_assassin"		"1"
+			}
+		}
+		"19180"
+		{
+			"name"		"Bane of the Deathstalkers - Weapon"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"event_id"		"EVENT_ID_FALL_2021"
+			"image_inventory"		"econ/items/phantom_assassin/athena_pa_weapon/athena_pa_weapon"
+			"item_name"		"#DOTA_Item_Bane_of_the_Deathstalkers__Weapon"
+			"item_rarity"		"mythical"
+			"item_type_name"		"#DOTA_WearableType_weapon"
+			"model_player"		"models/items/phantom_assassin/athena_pa_weapon/athena_pa_weapon.vmdl"
+			"particle_folder"		"particles/econ/items/phantom_assassin/phantom_assassin_weapon_generic"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"32.533707 -110.264771 201.445526"
+					"PortraitLightAngles"		"58.441772 121.690063 0.000000"
+					"PortraitLightFOV"		"52"
+					"PortraitLightDistance"		"148"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.500000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.750000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_CAPTURE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"3.097000"
+					"PortraitAmbientDirection"		"197.904 4.526 -33.190"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"151.453949 -181.697403 353.430298"
+							"PortraitAngles"		"49.398853 140.318527 0.000000"
+							"PortraitFOV"		"28.412001"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"1"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"static_attributes"
+			{
+				"giftable"
+				{
+					"attribute_class"		"giftable"
+					"value"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_phantom_assassin"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_phantom_assassin/phantom_assassin_ambient_blade.vpcf"
+					"modifier"		"particles/econ/items/phantom_assassin/phantom_assassin_weapon_generic/phantom_assassin_ambient_blade_generic.vpcf"
+				}
+				"asset_modifier3"
+				{
+					"type"		"particle_snapshot"
+					"asset"		"particles/econ/items/phantom_assassin/phantom_assassin_weapon_generic.vsnap"
+					"modifier"		"particles/models/items/phantom_assassin/athena_pa_weapon/athena_pa_weapon_fx.vsnap"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/phantom_assassin/pa_2022_cc/pa_2022_cc_weapon.vpcf"
+				}
+			}
+		}
+		"19181"
+		{
+			"name"		"Serket of the Black Sands - Arms"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"image_inventory"		"econ/items/sand_king/king_of_egypt_arms/king_of_egypt_arms"
+			"item_name"		"#DOTA_Item_Serket_of_the_Black_Sands__Arms"
+			"item_rarity"		"mythical"
+			"item_slot"		"arms"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/sand_king/king_of_egypt_arms/king_of_egypt_arms.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"139.831879 -26.979588 209.136566"
+					"PortraitLightAngles"		"43.401489 148.381348 0.000000"
+					"PortraitLightFOV"		"68"
+					"PortraitLightDistance"		"216"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_sandking/sandking_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-1.700 4.370 -8.860"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"323.956360 63.963943 139.369141"
+							"PortraitAngles"		"13.268479 190.833771 0.000000"
+							"PortraitFOV"		"47"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"1"
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sand_king"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/sand_king/king_of_egypt/king_of_egypt_arm_ambient.vpcf"
+				}
+			}
+		}
+		"19182"
+		{
+			"name"		"Serket of the Black Sands - Back"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"image_inventory"		"econ/items/sand_king/king_of_egypt_back/king_of_egypt_back"
+			"item_name"		"#DOTA_Item_Serket_of_the_Black_Sands__Back"
+			"item_rarity"		"mythical"
+			"item_slot"		"back"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/sand_king/king_of_egypt_back/king_of_egypt_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"249.133636 86.668297 241.482239"
+					"PortraitLightAngles"		"137.345581 18.231812 0.000000"
+					"PortraitLightFOV"		"68"
+					"PortraitLightDistance"		"216"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_sandking/sandking_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_DISABLED"
+					"PortraitAnimationCycle"		"0.360656"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-1.700 4.370 -8.860"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-123.846382 -53.116806 372.419800"
+							"PortraitAngles"		"82.000008 137.008316 0.000000"
+							"PortraitFOV"		"28"
+							"PortraitFar"		"5000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"1"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"1"
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sand_king"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/sand_king/king_of_egypt/king_of_egypt_tail_ambient.vpcf"
+				}
+			}
+		}
+		"19183"
+		{
+			"name"		"Serket of the Black Sands - Head"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"image_inventory"		"econ/items/sand_king/king_of_egypt_body_head/king_of_egypt_body_head"
+			"item_name"		"#DOTA_Item_Serket_of_the_Black_Sands__Head"
+			"item_rarity"		"immortal"
+			"item_slot"		"body_head"
+			"item_type_name"		"#DOTA_WearableType_Helm"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/sand_king/king_of_egypt_body_head/king_of_egypt_body_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"97.599464 105.215393 203.415344"
+					"PortraitLightAngles"		"36.914063 223.626709 0.000000"
+					"PortraitLightFOV"		"68"
+					"PortraitLightDistance"		"216"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_sandking/sandking_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-1.700 4.370 -8.860"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"408.437164 164.830597 125.890533"
+							"PortraitAngles"		"2.318115 203.444824 0.000000"
+							"PortraitFOV"		"20"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+				"game"
+				{
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"304.851685 78.378105 62.148952"
+							"PortraitAngles"		"350.670013 197.400009 0.000000"
+							"PortraitFOV"		"18"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"PortraitLightPosition"		"-37.810001 26.969999 180.800003"
+					"PortraitLightAngles"		"128.250000 158.539993 0.000000"
+					"PortraitLightFOV"		"68"
+					"PortraitLightDistance"		"216"
+					"PortraitLightColor"		"200 209 254"
+					"PortraitShadowColor"		"63 63 63"
+					"PortraitShadowScale"		"5"
+					"PortraitAmbientColor"		"177 129 74"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_desert.vmat"
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitAnimationActivity"		"ACT_DOTA_CAPTURE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+					"PortraitLightScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"400.000 -400.000 -50.000"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+				}
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"1"
+				"cannot trade"		"1"
+				"not marketable"		"1"
+				"can_equip_as_ability_effects"
+				{
+					"attribute_class"		"can_equip_as_ability_effects"
+					"value"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sand_king"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/sand_king/king_of_egypt/king_of_egypt_head_ambient.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_sandking/sandking_burrowstrike.vpcf"
+					"modifier"		"particles/econ/items/sand_king/king_of_egypt/king_of_egypt_burrowstrike.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"1"
+				}
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"sandking_burrowstrike"
+					"modifier"		"sand_king/king_of_egypt/king_of_egypt_burrowstrike"
+					"apply_when_equipped_in_ability_effects_slot"		"1"
+				}
+			}
+		}
+		"19184"
+		{
+			"name"		"Serket of the Black Sands - Legs"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"image_inventory"		"econ/items/sand_king/king_of_egypt_legs/king_of_egypt_legs"
+			"item_name"		"#DOTA_Item_Serket_of_the_Black_Sands__Legs"
+			"item_rarity"		"mythical"
+			"item_slot"		"legs"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/sand_king/king_of_egypt_legs/king_of_egypt_legs.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"98.209198 -69.613541 227.466568"
+					"PortraitLightAngles"		"37.836914 148.628540 0.000000"
+					"PortraitLightFOV"		"68"
+					"PortraitLightDistance"		"216"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_sandking/sandking_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-1.700 4.370 -8.860"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"71.748642 -218.359421 155.391098"
+							"PortraitAngles"		"33.700562 119.190674 0.000000"
+							"PortraitFOV"		"34"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"1"
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sand_king"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+			}
+		}
+		"19185"
+		{
+			"name"		"Serket of the Black Sands - Shoulder"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"image_inventory"		"econ/items/sand_king/king_of_egypt_shoulder/king_of_egypt_shoulder"
+			"item_name"		"#DOTA_Item_Serket_of_the_Black_Sands__Shoulder"
+			"item_rarity"		"mythical"
+			"item_slot"		"shoulder"
+			"model_player"		"models/items/sand_king/king_of_egypt_shoulder/king_of_egypt_shoulder.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"97.463554 -77.868301 210.010437"
+					"PortraitLightAngles"		"37.908325 136.521606 0.000000"
+					"PortraitLightFOV"		"68"
+					"PortraitLightDistance"		"216"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_sandking/sandking_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-1.700 4.370 -8.860"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"227.173981 -97.828102 187.935165"
+							"PortraitAngles"		"20.698242 156.456299 0.000000"
+							"PortraitFOV"		"30"
+							"PortraitFar"		"996"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"1"
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_sand_king"		"1"
+			}
+		}
+		"19186"
+		{
+			"name"		"Apex Automated - Power Cog"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"event_id"		"EVENT_ID_FALL_2021"
+			"image_inventory"		"econ/items/rattletrap/crockwork_cog/crockwork_cog_npc_dota_rattletrap_cog"
+			"item_name"		"#DOTA_Item_Apex_Automated__Power_Cog"
+			"item_rarity"		"mythical"
+			"item_slot"		"ability2"
+			"portraits"
+			{
+				"models/items/rattletrap/crockwork_cog/crockwork_cog.vmdl"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"352.200012 33.160000 282.100006"
+							"PortraitAngles"		"35.929996 185.000015 -9.720001"
+							"PortraitFOV"		"10.612000"
+							"PortraitFar"		"768.479980"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -8.119684 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"25.157000"
+					"PortraitLightDistance"		"377"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2.854000"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"2.665000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.767975 0.468651 0.140648"
+					"PortraitBackgroundColor2"		"0.250000 0.250000 0.250000"
+					"PortraitBackgroundColor3"		"0.500000 0.500000 0.500000"
+					"PortraitBackgroundColor4"		"0.700000 0.700000 0.700000"
+					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_slyrak.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.141304"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"374.906921 -179.324615 294.037872"
+							"PortraitAngles"		"33.847500 154.560608 0.000000"
+							"PortraitFOV"		"15.863000"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"26"
+					"PortraitLightDistance"		"377"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitLightScale"		"6.076000"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.510870"
+					"PortraitAnimationRate"		"0"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"1"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_rattletrap"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"entity_model"
+					"asset"		"npc_dota_rattletrap_cog"
+					"modifier"		"models/items/rattletrap/crockwork_cog/crockwork_cog.vmdl"
+				}
+			}
+		}
+		"19187"
+		{
+			"name"		"Apex Automated - Weapon"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"event_id"		"EVENT_ID_FALL_2021"
+			"image_inventory"		"econ/items/rattletrap/crockwork_weapon/crockwork_weapon"
+			"item_name"		"#DOTA_Item_Apex_Automated__Weapon"
+			"item_rarity"		"mythical"
+			"item_type_name"		"#DOTA_WearableType_weapon"
+			"model_player"		"models/items/rattletrap/crockwork_weapon/crockwork_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"153.145294 68.880959 121.622162"
+					"PortraitLightAngles"		"20.174231 -132.837814 32.004459"
+					"PortraitLightFOV"		"44.196999"
+					"PortraitLightDistance"		"267"
+					"PortraitLightColor"		"251 254 225"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"2.825000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_slark/portrait_slark.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"2.818000"
+					"PortraitAmbientDirection"		"-14.670 -120.380 -46.560"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"51.449760 27.829187 100.213997"
+							"PortraitAngles"		"40.010902 252.221588 0.000000"
+							"PortraitFOV"		"38"
+							"PortraitFar"		"347"
+						}
+					}
+					"PortraitHideParticles"		"1"
+					"PortraitHideDropShadow"		"1"
+					"PortraitDesaturateParticles"		"0"
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_rattletrap"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/clockwerk/clockwerk_2022_cc/clockwerk_2022_cc_weapon.vpcf"
+				}
+			}
+		}
+		"19188"
+		{
+			"name"		"Apex Automated - Rocket"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"event_id"		"EVENT_ID_FALL_2021"
+			"image_inventory"		"econ/items/rattletrap/crockwork_misc/crockwork_misc"
+			"item_name"		"#DOTA_Item_Apex_Automated__Rocket"
+			"item_rarity"		"mythical"
+			"item_slot"		"misc"
+			"item_type_name"		"#DOTA_WearableType_misc"
+			"model_player"		"models/items/rattletrap/crockwork_misc/crockwork_misc.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"17.638334 167.760452 169.587006"
+					"PortraitLightAngles"		"11.716919 209.794922 0.000000"
+					"PortraitLightFOV"		"63"
+					"PortraitLightDistance"		"267"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"2.825000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_slark/portrait_slark.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-14.670 -120.380 -46.560"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"122.865036 254.301468 77.571671"
+							"PortraitAngles"		"353.847656 239.007568 9.997559"
+							"PortraitFOV"		"19"
+							"PortraitFar"		"347"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_rattletrap"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/clockwerk/clockwerk_2022_cc/clockwerk_2022_cc_rocket.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_rattletrap/rattletrap_rocket_flare.vpcf"
+					"modifier"		"particles/econ/items/clockwerk/clockwerk_2022_cc/clockwerk_2022_cc_rocket_flare.vpcf"
+				}
+			}
+		}
+		"19189"
+		{
+			"name"		"Apex Automated - Head"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"event_id"		"EVENT_ID_FALL_2021"
+			"image_inventory"		"econ/items/rattletrap/crockwork_head/crockwork_head"
+			"item_name"		"#DOTA_Item_Apex_Automated__Head"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_head"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/rattletrap/crockwork_head/crockwork_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-37.197678 41.605068 174.621017"
+					"PortraitLightAngles"		"31.739502 226.213989 0.000000"
+					"PortraitLightFOV"		"63"
+					"PortraitLightDistance"		"267"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"2.825000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_slark/portrait_slark.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-14.670 -120.380 -46.560"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"131.456039 -13.809735 141.924301"
+							"PortraitAngles"		"16.446533 173.589478 5.482178"
+							"PortraitFOV"		"32"
+							"PortraitFar"		"347"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_rattletrap"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/clockwerk/clockwerk_2022_cc/clockwerk_2022_cc_head.vpcf"
+				}
+			}
+		}
+		"19190"
+		{
+			"name"		"Apex Automated - Armor"
+			"prefab"		"wearable"
+			"creation_date"		"2021-07-09"
+			"event_id"		"EVENT_ID_FALL_2021"
+			"image_inventory"		"econ/items/rattletrap/crockwork_armor/crockwork_armor"
+			"item_name"		"#DOTA_Item_Apex_Automated__Armor"
+			"item_rarity"		"mythical"
+			"item_slot"		"armor"
+			"item_type_name"		"#DOTA_WearableType_armor"
+			"model_player"		"models/items/rattletrap/crockwork_armor/crockwork_armor.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-37.197678 41.605068 174.621017"
+					"PortraitLightAngles"		"50.020752 247.791138 0.000000"
+					"PortraitLightFOV"		"63"
+					"PortraitLightDistance"		"267"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"2.825000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_slark/portrait_slark.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-14.670 -120.380 -46.560"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-104.525566 66.480568 111.413605"
+							"PortraitAngles"		"20.385132 328.881226 356.110840"
+							"PortraitFOV"		"83"
+							"PortraitFar"		"347"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_rattletrap"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/clockwerk/clockwerk_2022_cc/clockwerk_2022_cc_body.vpcf"
+				}
+			}
+		}
+		"19191"
+		{
+			"name"		"Hippomaniacs Bronze Tier Support"
+			"item_name"		"#DOTA_Item_Hippomaniacs_Bronze_Tier_Support"
+			"image_inventory"		"teamfancontent/season_2/8113549/teamlogo"
+			"prefab"		"tool"
+			"event_id"		"EVENT_ID_TEAM_FANDOM"
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+				"not marketable"
+				{
+					"attribute_class"		"not marketable"
+					"value"		"1"
+				}
+				"cannot delete"
+				{
+					"attribute_class"		"cannot_delete"
+					"value"		"1"
+				}
+			}
+			"creation_date"		"2021-07-13"
+			"expiration_date"		"2021-10-18"
+			"hide_in_store"		"1"
+			"price_info"
+			{
+				"category_tags"		"Tools"
+				"date"		"10/18/2021"
+				"price"		"0"
+			}
+			"tool"
+			{
+				"type"		"claim_event_action"
+				"use_string"		"#ConsumeItem"
+				"usage"
+				{
+					"event_id"		"30"
+					"action_id"		"10212"
+				}
+			}
+		}
+		"19192"
+		{
+			"name"		"Hippomaniacs Bronze to Silver Tier Support"
+			"item_name"		"#DOTA_Item_Hippomaniacs_Bronze_to_Silver_Tier_Support"
+			"image_inventory"		"teamfancontent/season_2/8113549/teamlogo"
+			"prefab"		"tool"
+			"event_id"		"EVENT_ID_TEAM_FANDOM"
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+				"not marketable"
+				{
+					"attribute_class"		"not marketable"
+					"value"		"1"
+				}
+				"cannot delete"
+				{
+					"attribute_class"		"cannot_delete"
+					"value"		"1"
+				}
+			}
+			"creation_date"		"2021-07-13"
+			"expiration_date"		"2021-10-18"
+			"hide_in_store"		"1"
+			"price_info"
+			{
+				"category_tags"		"Tools"
+				"date"		"10/18/2021"
+				"price"		"0"
+			}
+			"tool"
+			{
+				"type"		"claim_event_action"
+				"use_string"		"#ConsumeItem"
+				"usage"
+				{
+					"event_id"		"30"
+					"action_id"		"10213"
+				}
+			}
+		}
+		"19193"
+		{
+			"name"		"Hippomaniacs Silver to Gold Tier Support"
+			"item_name"		"#DOTA_Item_Hippomaniacs_Silver_to_Gold_Tier_Support"
+			"image_inventory"		"teamfancontent/season_2/8113549/teamlogo"
+			"prefab"		"tool"
+			"event_id"		"EVENT_ID_TEAM_FANDOM"
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+				"not marketable"
+				{
+					"attribute_class"		"not marketable"
+					"value"		"1"
+				}
+				"cannot delete"
+				{
+					"attribute_class"		"cannot_delete"
+					"value"		"1"
+				}
+			}
+			"creation_date"		"2021-07-13"
+			"expiration_date"		"2021-10-18"
+			"hide_in_store"		"1"
+			"price_info"
+			{
+				"category_tags"		"Tools"
+				"date"		"10/18/2021"
+				"price"		"0"
+			}
+			"tool"
+			{
+				"type"		"claim_event_action"
+				"use_string"		"#ConsumeItem"
+				"usage"
+				{
+					"event_id"		"30"
+					"action_id"		"10214"
+				}
+			}
+		}
+		"19194"
+		{
+			"name"		"Team Wallpaper - Hippomaniacs, Season 2, #1"
+			"prefab"		"loading_screen"
+			"image_inventory"		"teamfancontent/season_2/8113549/wallpaper0"
+			"item_rarity"		"uncommon"
+			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Hippomaniacs_Season_2__1"
+			"static_attributes"
+			{
+				"cannot trade"
+				{
+					"attribute_class"		"cannot_trade"
+					"value"		"1"
+				}
+				"not marketable"
+				{
+					"attribute_class"		"not marketable"
+					"value"		"1"
+				}
+				"cannot delete"
+				{
+					"attribute_class"		"cannot_delete"
+					"value"		"1"
+				}
+			}
+			"creation_date"		"2021-07-13"
+			"expiration_date"		"2021-10-18"
+			"hide_in_store"		"1"
+			"price_info"
+			{
+				"category_tags"		"Loading Screens"
+				"date"		"10/18/2021"
+				"price"		"0"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"loading_screen"
+					"asset"		"teamfancontent/season_2/8113549/wallpaper0.png"
+					"modifier"		"teamfancontent/season_2/8113549/wallpaper0.png"
+					"frequency"		"1"
+				}
+			}
+		}
 		"19195"
 		{
 			"name"		"Team Wallpaper - Hippomaniacs, Season 2, #2"
@@ -141177,3340 +143463,6 @@
 					"asset"		"teamfancontent/season_3/1838315/wallpaper1.png"
 					"modifier"		"teamfancontent/season_3/1838315/wallpaper1.png"
 					"frequency"		"1"
-				}
-			}
-		}
-		"22540"
-		{
-			"name"		"Alliance Bronze to Silver Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Alliance_Bronze_to_Silver_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/111474/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"399"
-				"regional_prices"
-				{
-					"gbp"		"299"
-					"eur"		"347"
-					"chf"		"375"
-					"rub"		"20000"
-					"pln"		"1647"
-					"brl"		"1597"
-					"jpy"		"45000"
-					"nok"		"3600"
-					"idr"		"3799900"
-					"myr"		"1200"
-					"php"		"12000"
-					"sgd"		"447"
-					"thb"		"8750"
-					"vnd"		"5450000"
-					"krw"		"472000"
-					"try"		"3200"
-					"uah"		"6500"
-					"mxn"		"6147"
-					"cad"		"497"
-					"aud"		"562"
-					"nzd"		"584"
-					"cny"		"2300"
-					"rmb"		"2300"
-					"inr"		"19500"
-					"clp"		"249500"
-					"pen"		"1162"
-					"cop"		"1077500"
-					"zar"		"4500"
-					"hkd"		"2800"
-					"twd"		"6650"
-					"sar"		"1074"
-					"aed"		"1475"
-					"ars"		"25899"
-					"ils"		"1247"
-					"kzt"		"125000"
-					"kwd"		"107"
-					"qar"		"1450"
-					"crc"		"192500"
-					"uyu"		"11750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10165"
-				}
-			}
-		}
-		"22541"
-		{
-			"name"		"Alliance Silver to Gold Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Alliance_Silver_to_Gold_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/111474/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"499"
-				"regional_prices"
-				{
-					"gbp"		"374"
-					"eur"		"437"
-					"chf"		"462"
-					"rub"		"25000"
-					"pln"		"2047"
-					"brl"		"1997"
-					"jpy"		"57500"
-					"nok"		"4500"
-					"idr"		"4749900"
-					"myr"		"1500"
-					"php"		"15000"
-					"sgd"		"562"
-					"thb"		"11000"
-					"vnd"		"6800000"
-					"krw"		"590000"
-					"try"		"4000"
-					"uah"		"8000"
-					"mxn"		"7697"
-					"cad"		"637"
-					"aud"		"697"
-					"nzd"		"729"
-					"cny"		"2800"
-					"rmb"		"2800"
-					"inr"		"24500"
-					"clp"		"312500"
-					"pen"		"1450"
-					"cop"		"1347500"
-					"zar"		"5750"
-					"hkd"		"3400"
-					"twd"		"8300"
-					"sar"		"1349"
-					"aed"		"1825"
-					"ars"		"32399"
-					"ils"		"1575"
-					"kzt"		"157500"
-					"kwd"		"135"
-					"qar"		"1800"
-					"crc"		"242500"
-					"uyu"		"14750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10166"
-				}
-			}
-		}
-		"22542"
-		{
-			"name"		"Team Wallpaper - Alliance, Season 3, #1"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/111474/wallpaper0"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Alliance_Season_3__1"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/111474/wallpaper0.png"
-					"modifier"		"teamfancontent/season_3/111474/wallpaper0.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22543"
-		{
-			"name"		"Team Wallpaper - Alliance, Season 3, #2"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/111474/wallpaper1"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Alliance_Season_3__2"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/111474/wallpaper1.png"
-					"modifier"		"teamfancontent/season_3/111474/wallpaper1.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22544"
-		{
-			"name"		"Thunder Predator Bronze to Silver Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Thunder_Predator_Bronze_to_Silver_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/7391077/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"399"
-				"regional_prices"
-				{
-					"gbp"		"299"
-					"eur"		"347"
-					"chf"		"375"
-					"rub"		"20000"
-					"pln"		"1647"
-					"brl"		"1597"
-					"jpy"		"45000"
-					"nok"		"3600"
-					"idr"		"3799900"
-					"myr"		"1200"
-					"php"		"12000"
-					"sgd"		"447"
-					"thb"		"8750"
-					"vnd"		"5450000"
-					"krw"		"472000"
-					"try"		"3200"
-					"uah"		"6500"
-					"mxn"		"6147"
-					"cad"		"497"
-					"aud"		"562"
-					"nzd"		"584"
-					"cny"		"2300"
-					"rmb"		"2300"
-					"inr"		"19500"
-					"clp"		"249500"
-					"pen"		"1162"
-					"cop"		"1077500"
-					"zar"		"4500"
-					"hkd"		"2800"
-					"twd"		"6650"
-					"sar"		"1074"
-					"aed"		"1475"
-					"ars"		"25899"
-					"ils"		"1247"
-					"kzt"		"125000"
-					"kwd"		"107"
-					"qar"		"1450"
-					"crc"		"192500"
-					"uyu"		"11750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10169"
-				}
-			}
-		}
-		"22545"
-		{
-			"name"		"Thunder Predator Silver to Gold Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Thunder_Predator_Silver_to_Gold_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/7391077/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"499"
-				"regional_prices"
-				{
-					"gbp"		"374"
-					"eur"		"437"
-					"chf"		"462"
-					"rub"		"25000"
-					"pln"		"2047"
-					"brl"		"1997"
-					"jpy"		"57500"
-					"nok"		"4500"
-					"idr"		"4749900"
-					"myr"		"1500"
-					"php"		"15000"
-					"sgd"		"562"
-					"thb"		"11000"
-					"vnd"		"6800000"
-					"krw"		"590000"
-					"try"		"4000"
-					"uah"		"8000"
-					"mxn"		"7697"
-					"cad"		"637"
-					"aud"		"697"
-					"nzd"		"729"
-					"cny"		"2800"
-					"rmb"		"2800"
-					"inr"		"24500"
-					"clp"		"312500"
-					"pen"		"1450"
-					"cop"		"1347500"
-					"zar"		"5750"
-					"hkd"		"3400"
-					"twd"		"8300"
-					"sar"		"1349"
-					"aed"		"1825"
-					"ars"		"32399"
-					"ils"		"1575"
-					"kzt"		"157500"
-					"kwd"		"135"
-					"qar"		"1800"
-					"crc"		"242500"
-					"uyu"		"14750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10170"
-				}
-			}
-		}
-		"22546"
-		{
-			"name"		"Team Wallpaper - Thunder Predator, Season 3, #1"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/7391077/wallpaper0"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Thunder_Predator_Season_3__1"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/7391077/wallpaper0.png"
-					"modifier"		"teamfancontent/season_3/7391077/wallpaper0.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22547"
-		{
-			"name"		"Team Wallpaper - Thunder Predator, Season 3, #2"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/7391077/wallpaper1"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Thunder_Predator_Season_3__2"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/7391077/wallpaper1.png"
-					"modifier"		"teamfancontent/season_3/7391077/wallpaper1.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22548"
-		{
-			"name"		"Bloodbird's Lament - Head"
-			"prefab"		"wearable"
-			"creation_date"		"2024-07-09"
-			"image_inventory"		"econ/items/spectre/spectre_screeauk/spectre_screeauk_head"
-			"item_name"		"#DOTA_Item_Bloodbirds_Lament__Head"
-			"item_rarity"		"mythical"
-			"item_slot"		"head"
-			"item_type_name"		"#DOTA_WearableType_Head"
-			"model_player"		"models/items/spectre/spectre_screeauk/spectre_screeauk_head.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"227.647919 36.782967 155.828598"
-					"PortraitLightAngles"		"355.138550 193.079224 0.000000"
-					"PortraitLightFOV"		"41"
-					"PortraitLightDistance"		"294"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16"
-					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor2"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0"
-					"PortraitAnimationRate"		"0"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-14.590 42.120 -5.590"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"186.770248 -98.854927 146.688660"
-							"PortraitAngles"		"350.189209 151.864014 357.901611"
-							"PortraitFOV"		"37"
-							"PortraitFar"		"1000"
-						}
-					}
-					"hero_presets"
-					{
-						"Default"
-						{
-							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
-						}
-					}
-					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
-					"PortraitPlayIdleExpression"		"0"
-					"PortraitHideParticles"		"0"
-					"PortraitHideDropShadow"		"0"
-					"PortraitDesaturateParticles"		"0"
-					"PortraitDesaturateHero"		"1"
-					"PortraitVignetteItem"		"0"
-					"PortraitAllowAnimatedPortrait"		"1"
-				}
-			}
-			"static_attributes"
-			{
-				"tradable after date"		"1745002800"
-				"giftable"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_spectre"		"1"
-			}
-			"visuals"
-			{
-				"skip_model_combine"		"1"
-				"asset_modifier"
-				{
-					"type"		"model_skin"
-					"skin"		"1"
-				}
-				"asset_modifier"
-				{
-					"type"		"particle_create"
-					"modifier"		"particles/econ/items/spectre/spectre_screeauk/spectre_screeauk_head_ambient.vpcf"
-				}
-			}
-		}
-		"22549"
-		{
-			"name"		"Bloodbird's Lament - Belt"
-			"prefab"		"wearable"
-			"creation_date"		"2024-07-09"
-			"image_inventory"		"econ/items/spectre/spectre_screeauk/spectre_screeauk_belt"
-			"item_name"		"#DOTA_Item_Bloodbirds_Lament__Belt"
-			"item_rarity"		"mythical"
-			"item_slot"		"belt"
-			"item_type_name"		"#DOTA_WearableType_Belt"
-			"match_cycle_to_parent"		"0"
-			"model_player"		"models/items/spectre/spectre_screeauk/spectre_screeauk_belt.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"88.099358 -10.352940 168.862015"
-					"PortraitLightAngles"		"36.419678 174.765015 0.000000"
-					"PortraitLightFOV"		"90"
-					"PortraitLightDistance"		"196"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16"
-					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor2"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.163934"
-					"PortraitAnimationRate"		"0"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-14.590 42.120 -5.590"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"225.620865 -85.681717 34.648735"
-							"PortraitAngles"		"355.649414 161.641846 357.901611"
-							"PortraitFOV"		"55"
-							"PortraitFar"		"1000"
-						}
-					}
-					"hero_presets"
-					{
-						"Default"
-						{
-							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
-						}
-					}
-					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
-					"PortraitPlayIdleExpression"		"0"
-					"PortraitHideParticles"		"1"
-					"PortraitHideDropShadow"		"0"
-					"PortraitDesaturateParticles"		"0"
-					"PortraitDesaturateHero"		"1"
-					"PortraitVignetteItem"		"0"
-					"PortraitAllowAnimatedPortrait"		"1"
-				}
-			}
-			"static_attributes"
-			{
-				"tradable after date"		"1745002800"
-				"giftable"		"0"
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_spectre"		"1"
-			}
-			"visuals"
-			{
-				"skip_model_combine"		"1"
-				"asset_modifier"
-				{
-					"type"		"particle_create"
-					"modifier"		"particles/econ/items/spectre/spectre_screeauk/spectre_screeauk_belt_ambient.vpcf"
-				}
-			}
-		}
-		"22550"
-		{
-			"name"		"Battle Pass 2022 Loading Screen IV"
-			"prefab"		"loading_screen"
-			"creation_date"		"2022-07-18"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2022"
-			"image_inventory"		"econ/loading_screens/ti11_molten_heroes"
-			"item_name"		"#DOTA_Item_Battle_Pass_2022_Loading_Screen_IV"
-			"item_rarity"		"rare"
-			"static_attributes"
-			{
-				"tradable after date"		"1698865200"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/ti11_molten_heroes/loadingscreen.vtex"
-					"modifier"		"loadingscreens/ti11_molten_heroes/loadingscreen.vtex"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22551"
-		{
-			"name"		"DogChamp Bronze to Silver Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_DogChamp_Bronze_to_Silver_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/8604954/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"399"
-				"regional_prices"
-				{
-					"gbp"		"299"
-					"eur"		"347"
-					"chf"		"375"
-					"rub"		"20000"
-					"pln"		"1647"
-					"brl"		"1597"
-					"jpy"		"45000"
-					"nok"		"3600"
-					"idr"		"3799900"
-					"myr"		"1200"
-					"php"		"12000"
-					"sgd"		"447"
-					"thb"		"8750"
-					"vnd"		"5450000"
-					"krw"		"472000"
-					"try"		"3200"
-					"uah"		"6500"
-					"mxn"		"6147"
-					"cad"		"497"
-					"aud"		"562"
-					"nzd"		"584"
-					"cny"		"2300"
-					"rmb"		"2300"
-					"inr"		"19500"
-					"clp"		"249500"
-					"pen"		"1162"
-					"cop"		"1077500"
-					"zar"		"4500"
-					"hkd"		"2800"
-					"twd"		"6650"
-					"sar"		"1074"
-					"aed"		"1475"
-					"ars"		"25899"
-					"ils"		"1247"
-					"kzt"		"125000"
-					"kwd"		"107"
-					"qar"		"1450"
-					"crc"		"192500"
-					"uyu"		"11750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10177"
-				}
-			}
-		}
-		"22552"
-		{
-			"name"		"DogChamp Silver to Gold Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_DogChamp_Silver_to_Gold_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/8604954/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"499"
-				"regional_prices"
-				{
-					"gbp"		"374"
-					"eur"		"437"
-					"chf"		"462"
-					"rub"		"25000"
-					"pln"		"2047"
-					"brl"		"1997"
-					"jpy"		"57500"
-					"nok"		"4500"
-					"idr"		"4749900"
-					"myr"		"1500"
-					"php"		"15000"
-					"sgd"		"562"
-					"thb"		"11000"
-					"vnd"		"6800000"
-					"krw"		"590000"
-					"try"		"4000"
-					"uah"		"8000"
-					"mxn"		"7697"
-					"cad"		"637"
-					"aud"		"697"
-					"nzd"		"729"
-					"cny"		"2800"
-					"rmb"		"2800"
-					"inr"		"24500"
-					"clp"		"312500"
-					"pen"		"1450"
-					"cop"		"1347500"
-					"zar"		"5750"
-					"hkd"		"3400"
-					"twd"		"8300"
-					"sar"		"1349"
-					"aed"		"1825"
-					"ars"		"32399"
-					"ils"		"1575"
-					"kzt"		"157500"
-					"kwd"		"135"
-					"qar"		"1800"
-					"crc"		"242500"
-					"uyu"		"14750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10178"
-				}
-			}
-		}
-		"22553"
-		{
-			"name"		"Team Wallpaper - DogChamp, Season 3, #2"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/8604954/wallpaper1"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_DogChamp_Season_3__2"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/8604954/wallpaper1.png"
-					"modifier"		"teamfancontent/season_3/8604954/wallpaper1.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22554"
-		{
-			"name"		"Quincy Crew Bronze to Silver Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Quincy_Crew_Bronze_to_Silver_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/7390454/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"399"
-				"regional_prices"
-				{
-					"gbp"		"299"
-					"eur"		"347"
-					"chf"		"375"
-					"rub"		"20000"
-					"pln"		"1647"
-					"brl"		"1597"
-					"jpy"		"45000"
-					"nok"		"3600"
-					"idr"		"3799900"
-					"myr"		"1200"
-					"php"		"12000"
-					"sgd"		"447"
-					"thb"		"8750"
-					"vnd"		"5450000"
-					"krw"		"472000"
-					"try"		"3200"
-					"uah"		"6500"
-					"mxn"		"6147"
-					"cad"		"497"
-					"aud"		"562"
-					"nzd"		"584"
-					"cny"		"2300"
-					"rmb"		"2300"
-					"inr"		"19500"
-					"clp"		"249500"
-					"pen"		"1162"
-					"cop"		"1077500"
-					"zar"		"4500"
-					"hkd"		"2800"
-					"twd"		"6650"
-					"sar"		"1074"
-					"aed"		"1475"
-					"ars"		"25899"
-					"ils"		"1247"
-					"kzt"		"125000"
-					"kwd"		"107"
-					"qar"		"1450"
-					"crc"		"192500"
-					"uyu"		"11750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10181"
-				}
-			}
-		}
-		"22555"
-		{
-			"name"		"Quincy Crew Silver to Gold Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Quincy_Crew_Silver_to_Gold_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/7390454/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"499"
-				"regional_prices"
-				{
-					"gbp"		"374"
-					"eur"		"437"
-					"chf"		"462"
-					"rub"		"25000"
-					"pln"		"2047"
-					"brl"		"1997"
-					"jpy"		"57500"
-					"nok"		"4500"
-					"idr"		"4749900"
-					"myr"		"1500"
-					"php"		"15000"
-					"sgd"		"562"
-					"thb"		"11000"
-					"vnd"		"6800000"
-					"krw"		"590000"
-					"try"		"4000"
-					"uah"		"8000"
-					"mxn"		"7697"
-					"cad"		"637"
-					"aud"		"697"
-					"nzd"		"729"
-					"cny"		"2800"
-					"rmb"		"2800"
-					"inr"		"24500"
-					"clp"		"312500"
-					"pen"		"1450"
-					"cop"		"1347500"
-					"zar"		"5750"
-					"hkd"		"3400"
-					"twd"		"8300"
-					"sar"		"1349"
-					"aed"		"1825"
-					"ars"		"32399"
-					"ils"		"1575"
-					"kzt"		"157500"
-					"kwd"		"135"
-					"qar"		"1800"
-					"crc"		"242500"
-					"uyu"		"14750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10182"
-				}
-			}
-		}
-		"22556"
-		{
-			"name"		"Team Wallpaper - Quincy Crew, Season 3, #1"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/7390454/wallpaper0"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Quincy_Crew_Season_3__1"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/7390454/wallpaper0.png"
-					"modifier"		"teamfancontent/season_3/7390454/wallpaper0.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22557"
-		{
-			"name"		"Team Wallpaper - Quincy Crew, Season 3, #2"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/7390454/wallpaper1"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Quincy_Crew_Season_3__2"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/7390454/wallpaper1.png"
-					"modifier"		"teamfancontent/season_3/7390454/wallpaper1.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22558"
-		{
-			"name"		"Battle Pass 2022 Custom Game Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2022-07-18"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2022"
-			"hide_in_store"		"1"
-			"image_inventory"		"econ/testitem_slot_empty"
-			"item_name"		"#DOTA_Item_Battle_Pass_2022_Custom_Game_Loading_Screen"
-			"item_rarity"		"rare"
-			"static_attributes"
-			{
-				"tradable after date"		"1698865200"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/compendium2021_5_ls/loadingscreen.vtex"
-					"modifier"		"loadingscreens/compendium2021_5_ls/loadingscreen.vtex"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22559"
-		{
-			"name"		"Bonus Week Battle Chest"
-			"prefab"		"tool"
-			"capabilities"
-			{
-				"can_gift_wrap"		"0"
-			}
-			"creation_date"		"2022-07-18"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2022"
-			"expiration_date"		"2023-03-01 12:00:00"
-			"hide_in_store"		"1"
-			"image_inventory"		"econ/tools/aghs_mystery_box"
-			"item_description"		"#DOTA_Item_Desc_Barrier_Bonus_Bounty"
-			"item_name"		"#DOTA_Item_Bonus_Week_Battle_Chest"
-			"item_rarity"		"seasonal"
-			"portraits"
-			{
-				"icon"
-				{
-					"cameras"
-					{
-						"Default"
-						{
-							"PortraitPosition"		"480.132111 302.748627 403.187500"
-							"PortraitAngles"		"28.490007 212.830048 0.000000"
-							"PortraitFOV"		"16"
-							"PortraitFar"		"1000"
-						}
-					}
-					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
-					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
-					"PortraitLightFOV"		"120"
-					"PortraitLightDistance"		"336"
-					"PortraitLightColor"		"254 248 242"
-					"PortraitLightScale"		"2"
-					"PortraitShadowColor"		"74 74 74"
-					"PortraitShadowScale"		"1"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
-					"PortraitAmbientColor"		"79 108 108"
-					"PortraitAmbientScale"		"1"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16"
-					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0"
-					"PortraitAnimationRate"		"1"
-					"PortraitPlayIdleExpression"		"0"
-					"PortraitHideHero"		"0"
-					"PortraitHideParticles"		"0"
-					"PortraitHideDropShadow"		"0"
-					"PortraitDesaturateParticles"		"0"
-					"PortraitDesaturateHero"		"1"
-					"PortraitVignetteItem"		"0"
-				}
-			}
-			"static_attributes"
-			{
-				"cannot trade"		"1"
-				"not marketable"		"1"
-				"giftable"		"0"
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"36"
-					"action_id"		"3100"
-				}
-			}
-		}
-		"22560"
-		{
-			"name"		"Gaimin Gladiators Bronze Tier Support - DPC Summer Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Gaimin_Gladiators_Bronze_Tier_Support_-_DPC_Summer_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_5/8599101/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_2021_2022_TOUR3"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2022-06-10"
-			"expiration_date"		"2022-08-16"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"05/16/2022"
-				"price"		"99"
-				"regional_prices"
-				{
-					"gbp"		"74"
-					"eur"		"87"
-					"chf"		"92"
-					"rub"		"3250"
-					"pln"		"412"
-					"brl"		"397"
-					"jpy"		"11500"
-					"nok"		"900"
-					"idr"		"949900"
-					"myr"		"300"
-					"php"		"3000"
-					"sgd"		"112"
-					"thb"		"2200"
-					"vnd"		"1350000"
-					"krw"		"117000"
-					"try"		"797"
-					"uah"		"1600"
-					"mxn"		"1547"
-					"cad"		"125"
-					"aud"		"137"
-					"nzd"		"144"
-					"cny"		"550"
-					"rmb"		"550"
-					"inr"		"4800"
-					"clp"		"62500"
-					"pen"		"290"
-					"cop"		"267500"
-					"zar"		"1125"
-					"hkd"		"700"
-					"twd"		"1650"
-					"sar"		"269"
-					"aed"		"375"
-					"ars"		"6449"
-					"ils"		"312"
-					"kzt"		"31200"
-					"kwd"		"27"
-					"qar"		"362"
-					"crc"		"48000"
-					"uyu"		"2900"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"37"
-					"action_id"		"10007"
-				}
-			}
-		}
-		"22561"
-		{
-			"name"		"Gaimin Gladiators Bronze to Silver Tier Support - DPC Summer Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Gaimin_Gladiators_Bronze_to_Silver_Tier_Support_-_DPC_Summer_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_5/8599101/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_2021_2022_TOUR3"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2022-06-10"
-			"expiration_date"		"2022-08-16"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"05/16/2022"
-				"price"		"399"
-				"regional_prices"
-				{
-					"gbp"		"299"
-					"eur"		"347"
-					"chf"		"375"
-					"rub"		"13000"
-					"pln"		"1647"
-					"brl"		"1597"
-					"jpy"		"45000"
-					"nok"		"3600"
-					"idr"		"3799900"
-					"myr"		"1200"
-					"php"		"12000"
-					"sgd"		"447"
-					"thb"		"8750"
-					"vnd"		"5450000"
-					"krw"		"472000"
-					"try"		"3200"
-					"uah"		"6500"
-					"mxn"		"6147"
-					"cad"		"497"
-					"aud"		"562"
-					"nzd"		"584"
-					"cny"		"2300"
-					"rmb"		"2300"
-					"inr"		"19500"
-					"clp"		"249500"
-					"pen"		"1162"
-					"cop"		"1077500"
-					"zar"		"4500"
-					"hkd"		"2800"
-					"twd"		"6650"
-					"sar"		"1074"
-					"aed"		"1475"
-					"ars"		"25899"
-					"ils"		"1247"
-					"kzt"		"125000"
-					"kwd"		"107"
-					"qar"		"1450"
-					"crc"		"192500"
-					"uyu"		"11700"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"37"
-					"action_id"		"10008"
-				}
-			}
-		}
-		"22562"
-		{
-			"name"		"Gaimin Gladiators Silver to Gold Tier Support - DPC Summer Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Gaimin_Gladiators_Silver_to_Gold_Tier_Support_-_DPC_Summer_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_5/8599101/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_2021_2022_TOUR3"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2022-06-10"
-			"expiration_date"		"2022-08-16"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"05/16/2022"
-				"price"		"499"
-				"regional_prices"
-				{
-					"gbp"		"374"
-					"eur"		"437"
-					"chf"		"462"
-					"rub"		"16000"
-					"pln"		"2047"
-					"brl"		"1997"
-					"jpy"		"57500"
-					"nok"		"4500"
-					"idr"		"4749900"
-					"myr"		"1500"
-					"php"		"15000"
-					"sgd"		"562"
-					"thb"		"11000"
-					"vnd"		"6800000"
-					"krw"		"590000"
-					"try"		"4000"
-					"uah"		"8000"
-					"mxn"		"7697"
-					"cad"		"637"
-					"aud"		"697"
-					"nzd"		"729"
-					"cny"		"2800"
-					"rmb"		"2800"
-					"inr"		"24500"
-					"clp"		"312500"
-					"pen"		"1450"
-					"cop"		"1347500"
-					"zar"		"5750"
-					"hkd"		"3400"
-					"twd"		"8300"
-					"sar"		"1349"
-					"aed"		"1825"
-					"ars"		"32399"
-					"ils"		"1575"
-					"kzt"		"157500"
-					"kwd"		"135"
-					"qar"		"1800"
-					"crc"		"242500"
-					"uyu"		"14700"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"37"
-					"action_id"		"10009"
-				}
-			}
-		}
-		"22563"
-		{
-			"name"		"Team Wallpaper - Gaimin Gladiators, Season 5, #1"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_5/8599101/wallpaper0"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Gaimin_Gladiators_Season_5__1"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2022-06-10"
-			"expiration_date"		"2022-08-16"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"05/16/2022"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_5/8599101/wallpaper0.png"
-					"modifier"		"teamfancontent/season_5/8599101/wallpaper0.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22564"
-		{
-			"name"		"Team Wallpaper - Gaimin Gladiators, Season 5, #2"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_5/8599101/wallpaper1"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Gaimin_Gladiators_Season_5__2"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2022-06-10"
-			"expiration_date"		"2022-08-16"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"05/16/2022"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_5/8599101/wallpaper1.png"
-					"modifier"		"teamfancontent/season_5/8599101/wallpaper1.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22565"
-		{
-			"name"		"Neon Esports Bronze Tier Support - DPC Summer Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Neon_Esports_Bronze_Tier_Support_-_DPC_Summer_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_5/8360138/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_2021_2022_TOUR3"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2022-06-10"
-			"expiration_date"		"2022-08-16"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"05/16/2022"
-				"price"		"99"
-				"regional_prices"
-				{
-					"gbp"		"74"
-					"eur"		"87"
-					"chf"		"92"
-					"rub"		"3250"
-					"pln"		"412"
-					"brl"		"397"
-					"jpy"		"11500"
-					"nok"		"900"
-					"idr"		"949900"
-					"myr"		"300"
-					"php"		"3000"
-					"sgd"		"112"
-					"thb"		"2200"
-					"vnd"		"1350000"
-					"krw"		"117000"
-					"try"		"797"
-					"uah"		"1600"
-					"mxn"		"1547"
-					"cad"		"125"
-					"aud"		"137"
-					"nzd"		"144"
-					"cny"		"550"
-					"rmb"		"550"
-					"inr"		"4800"
-					"clp"		"62500"
-					"pen"		"290"
-					"cop"		"267500"
-					"zar"		"1125"
-					"hkd"		"700"
-					"twd"		"1650"
-					"sar"		"269"
-					"aed"		"375"
-					"ars"		"6449"
-					"ils"		"312"
-					"kzt"		"31200"
-					"kwd"		"27"
-					"qar"		"362"
-					"crc"		"48000"
-					"uyu"		"2900"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"37"
-					"action_id"		"10013"
-				}
-			}
-		}
-		"22566"
-		{
-			"name"		"Gambit Esports Bronze to Silver Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Gambit_Esports_Bronze_to_Silver_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/8376696/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"399"
-				"regional_prices"
-				{
-					"gbp"		"299"
-					"eur"		"347"
-					"chf"		"375"
-					"rub"		"20000"
-					"pln"		"1647"
-					"brl"		"1597"
-					"jpy"		"45000"
-					"nok"		"3600"
-					"idr"		"3799900"
-					"myr"		"1200"
-					"php"		"12000"
-					"sgd"		"447"
-					"thb"		"8750"
-					"vnd"		"5450000"
-					"krw"		"472000"
-					"try"		"3200"
-					"uah"		"6500"
-					"mxn"		"6147"
-					"cad"		"497"
-					"aud"		"562"
-					"nzd"		"584"
-					"cny"		"2300"
-					"rmb"		"2300"
-					"inr"		"19500"
-					"clp"		"249500"
-					"pen"		"1162"
-					"cop"		"1077500"
-					"zar"		"4500"
-					"hkd"		"2800"
-					"twd"		"6650"
-					"sar"		"1074"
-					"aed"		"1475"
-					"ars"		"25899"
-					"ils"		"1247"
-					"kzt"		"125000"
-					"kwd"		"107"
-					"qar"		"1450"
-					"crc"		"192500"
-					"uyu"		"11750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10185"
-				}
-			}
-		}
-		"22567"
-		{
-			"name"		"Gambit Esports Silver to Gold Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Gambit_Esports_Silver_to_Gold_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/8376696/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"499"
-				"regional_prices"
-				{
-					"gbp"		"374"
-					"eur"		"437"
-					"chf"		"462"
-					"rub"		"25000"
-					"pln"		"2047"
-					"brl"		"1997"
-					"jpy"		"57500"
-					"nok"		"4500"
-					"idr"		"4749900"
-					"myr"		"1500"
-					"php"		"15000"
-					"sgd"		"562"
-					"thb"		"11000"
-					"vnd"		"6800000"
-					"krw"		"590000"
-					"try"		"4000"
-					"uah"		"8000"
-					"mxn"		"7697"
-					"cad"		"637"
-					"aud"		"697"
-					"nzd"		"729"
-					"cny"		"2800"
-					"rmb"		"2800"
-					"inr"		"24500"
-					"clp"		"312500"
-					"pen"		"1450"
-					"cop"		"1347500"
-					"zar"		"5750"
-					"hkd"		"3400"
-					"twd"		"8300"
-					"sar"		"1349"
-					"aed"		"1825"
-					"ars"		"32399"
-					"ils"		"1575"
-					"kzt"		"157500"
-					"kwd"		"135"
-					"qar"		"1800"
-					"crc"		"242500"
-					"uyu"		"14750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10186"
-				}
-			}
-		}
-		"22568"
-		{
-			"name"		"Team Wallpaper - Gambit Esports, Season 3, #1"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/8376696/wallpaper0"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Gambit_Esports_Season_3__1"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/8376696/wallpaper0.png"
-					"modifier"		"teamfancontent/season_3/8376696/wallpaper0.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22569"
-		{
-			"name"		"Team Wallpaper - Gambit Esports, Season 3, #2"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/8376696/wallpaper1"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Gambit_Esports_Season_3__2"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/8376696/wallpaper1.png"
-					"modifier"		"teamfancontent/season_3/8376696/wallpaper1.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22570"
-		{
-			"name"		"Evil Geniuses Bronze to Silver Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Evil_Geniuses_Bronze_to_Silver_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/39/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"399"
-				"regional_prices"
-				{
-					"gbp"		"299"
-					"eur"		"347"
-					"chf"		"375"
-					"rub"		"20000"
-					"pln"		"1647"
-					"brl"		"1597"
-					"jpy"		"45000"
-					"nok"		"3600"
-					"idr"		"3799900"
-					"myr"		"1200"
-					"php"		"12000"
-					"sgd"		"447"
-					"thb"		"8750"
-					"vnd"		"5450000"
-					"krw"		"472000"
-					"try"		"3200"
-					"uah"		"6500"
-					"mxn"		"6147"
-					"cad"		"497"
-					"aud"		"562"
-					"nzd"		"584"
-					"cny"		"2300"
-					"rmb"		"2300"
-					"inr"		"19500"
-					"clp"		"249500"
-					"pen"		"1162"
-					"cop"		"1077500"
-					"zar"		"4500"
-					"hkd"		"2800"
-					"twd"		"6650"
-					"sar"		"1074"
-					"aed"		"1475"
-					"ars"		"25899"
-					"ils"		"1247"
-					"kzt"		"125000"
-					"kwd"		"107"
-					"qar"		"1450"
-					"crc"		"192500"
-					"uyu"		"11750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10173"
-				}
-			}
-		}
-		"22571"
-		{
-			"name"		"Evil Geniuses Silver to Gold Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Evil_Geniuses_Silver_to_Gold_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/39/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"499"
-				"regional_prices"
-				{
-					"gbp"		"374"
-					"eur"		"437"
-					"chf"		"462"
-					"rub"		"25000"
-					"pln"		"2047"
-					"brl"		"1997"
-					"jpy"		"57500"
-					"nok"		"4500"
-					"idr"		"4749900"
-					"myr"		"1500"
-					"php"		"15000"
-					"sgd"		"562"
-					"thb"		"11000"
-					"vnd"		"6800000"
-					"krw"		"590000"
-					"try"		"4000"
-					"uah"		"8000"
-					"mxn"		"7697"
-					"cad"		"637"
-					"aud"		"697"
-					"nzd"		"729"
-					"cny"		"2800"
-					"rmb"		"2800"
-					"inr"		"24500"
-					"clp"		"312500"
-					"pen"		"1450"
-					"cop"		"1347500"
-					"zar"		"5750"
-					"hkd"		"3400"
-					"twd"		"8300"
-					"sar"		"1349"
-					"aed"		"1825"
-					"ars"		"32399"
-					"ils"		"1575"
-					"kzt"		"157500"
-					"kwd"		"135"
-					"qar"		"1800"
-					"crc"		"242500"
-					"uyu"		"14750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10174"
-				}
-			}
-		}
-		"22572"
-		{
-			"name"		"Team Wallpaper - Evil Geniuses, Season 3, #2"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/39/wallpaper1"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Evil_Geniuses_Season_3__2"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/39/wallpaper1.png"
-					"modifier"		"teamfancontent/season_3/39/wallpaper1.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22573"
-		{
-			"name"		"Team Tickles Bronze to Silver Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Team_Tickles_Bronze_to_Silver_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/8599101/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"399"
-				"regional_prices"
-				{
-					"gbp"		"299"
-					"eur"		"347"
-					"chf"		"375"
-					"rub"		"20000"
-					"pln"		"1647"
-					"brl"		"1597"
-					"jpy"		"45000"
-					"nok"		"3600"
-					"idr"		"3799900"
-					"myr"		"1200"
-					"php"		"12000"
-					"sgd"		"447"
-					"thb"		"8750"
-					"vnd"		"5450000"
-					"krw"		"472000"
-					"try"		"3200"
-					"uah"		"6500"
-					"mxn"		"6147"
-					"cad"		"497"
-					"aud"		"562"
-					"nzd"		"584"
-					"cny"		"2300"
-					"rmb"		"2300"
-					"inr"		"19500"
-					"clp"		"249500"
-					"pen"		"1162"
-					"cop"		"1077500"
-					"zar"		"4500"
-					"hkd"		"2800"
-					"twd"		"6650"
-					"sar"		"1074"
-					"aed"		"1475"
-					"ars"		"25899"
-					"ils"		"1247"
-					"kzt"		"125000"
-					"kwd"		"107"
-					"qar"		"1450"
-					"crc"		"192500"
-					"uyu"		"11750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10189"
-				}
-			}
-		}
-		"22574"
-		{
-			"name"		"Team Tickles Silver to Gold Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Team_Tickles_Silver_to_Gold_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/8599101/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"499"
-				"regional_prices"
-				{
-					"gbp"		"374"
-					"eur"		"437"
-					"chf"		"462"
-					"rub"		"25000"
-					"pln"		"2047"
-					"brl"		"1997"
-					"jpy"		"57500"
-					"nok"		"4500"
-					"idr"		"4749900"
-					"myr"		"1500"
-					"php"		"15000"
-					"sgd"		"562"
-					"thb"		"11000"
-					"vnd"		"6800000"
-					"krw"		"590000"
-					"try"		"4000"
-					"uah"		"8000"
-					"mxn"		"7697"
-					"cad"		"637"
-					"aud"		"697"
-					"nzd"		"729"
-					"cny"		"2800"
-					"rmb"		"2800"
-					"inr"		"24500"
-					"clp"		"312500"
-					"pen"		"1450"
-					"cop"		"1347500"
-					"zar"		"5750"
-					"hkd"		"3400"
-					"twd"		"8300"
-					"sar"		"1349"
-					"aed"		"1825"
-					"ars"		"32399"
-					"ils"		"1575"
-					"kzt"		"157500"
-					"kwd"		"135"
-					"qar"		"1800"
-					"crc"		"242500"
-					"uyu"		"14750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10190"
-				}
-			}
-		}
-		"22575"
-		{
-			"name"		"Team Wallpaper - Team Tickles, Season 3, #1"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/8599101/wallpaper0"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Team_Tickles_Season_3__1"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/8599101/wallpaper0.png"
-					"modifier"		"teamfancontent/season_3/8599101/wallpaper0.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22576"
-		{
-			"name"		"Team Wallpaper - Team Tickles, Season 3, #2"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/8599101/wallpaper1"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Team_Tickles_Season_3__2"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/8599101/wallpaper1.png"
-					"modifier"		"teamfancontent/season_3/8599101/wallpaper1.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22577"
-		{
-			"name"		"OG Bronze to Silver Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_OG_Bronze_to_Silver_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/2586976/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"399"
-				"regional_prices"
-				{
-					"gbp"		"299"
-					"eur"		"347"
-					"chf"		"375"
-					"rub"		"20000"
-					"pln"		"1647"
-					"brl"		"1597"
-					"jpy"		"45000"
-					"nok"		"3600"
-					"idr"		"3799900"
-					"myr"		"1200"
-					"php"		"12000"
-					"sgd"		"447"
-					"thb"		"8750"
-					"vnd"		"5450000"
-					"krw"		"472000"
-					"try"		"3200"
-					"uah"		"6500"
-					"mxn"		"6147"
-					"cad"		"497"
-					"aud"		"562"
-					"nzd"		"584"
-					"cny"		"2300"
-					"rmb"		"2300"
-					"inr"		"19500"
-					"clp"		"249500"
-					"pen"		"1162"
-					"cop"		"1077500"
-					"zar"		"4500"
-					"hkd"		"2800"
-					"twd"		"6650"
-					"sar"		"1074"
-					"aed"		"1475"
-					"ars"		"25899"
-					"ils"		"1247"
-					"kzt"		"125000"
-					"kwd"		"107"
-					"qar"		"1450"
-					"crc"		"192500"
-					"uyu"		"11750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10193"
-				}
-			}
-		}
-		"22578"
-		{
-			"name"		"OG Silver to Gold Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_OG_Silver_to_Gold_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/2586976/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"499"
-				"regional_prices"
-				{
-					"gbp"		"374"
-					"eur"		"437"
-					"chf"		"462"
-					"rub"		"25000"
-					"pln"		"2047"
-					"brl"		"1997"
-					"jpy"		"57500"
-					"nok"		"4500"
-					"idr"		"4749900"
-					"myr"		"1500"
-					"php"		"15000"
-					"sgd"		"562"
-					"thb"		"11000"
-					"vnd"		"6800000"
-					"krw"		"590000"
-					"try"		"4000"
-					"uah"		"8000"
-					"mxn"		"7697"
-					"cad"		"637"
-					"aud"		"697"
-					"nzd"		"729"
-					"cny"		"2800"
-					"rmb"		"2800"
-					"inr"		"24500"
-					"clp"		"312500"
-					"pen"		"1450"
-					"cop"		"1347500"
-					"zar"		"5750"
-					"hkd"		"3400"
-					"twd"		"8300"
-					"sar"		"1349"
-					"aed"		"1825"
-					"ars"		"32399"
-					"ils"		"1575"
-					"kzt"		"157500"
-					"kwd"		"135"
-					"qar"		"1800"
-					"crc"		"242500"
-					"uyu"		"14750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10194"
-				}
-			}
-		}
-		"22579"
-		{
-			"name"		"Team Wallpaper - OG, Season 3, #1"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/2586976/wallpaper0"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_OG_Season_3__1"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/2586976/wallpaper0.png"
-					"modifier"		"teamfancontent/season_3/2586976/wallpaper0.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22580"
-		{
-			"name"		"Arkosh Gaming Bronze to Silver Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Arkosh_Gaming_Bronze_to_Silver_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/8180753/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"399"
-				"regional_prices"
-				{
-					"gbp"		"299"
-					"eur"		"347"
-					"chf"		"375"
-					"rub"		"20000"
-					"pln"		"1647"
-					"brl"		"1597"
-					"jpy"		"45000"
-					"nok"		"3600"
-					"idr"		"3799900"
-					"myr"		"1200"
-					"php"		"12000"
-					"sgd"		"447"
-					"thb"		"8750"
-					"vnd"		"5450000"
-					"krw"		"472000"
-					"try"		"3200"
-					"uah"		"6500"
-					"mxn"		"6147"
-					"cad"		"497"
-					"aud"		"562"
-					"nzd"		"584"
-					"cny"		"2300"
-					"rmb"		"2300"
-					"inr"		"19500"
-					"clp"		"249500"
-					"pen"		"1162"
-					"cop"		"1077500"
-					"zar"		"4500"
-					"hkd"		"2800"
-					"twd"		"6650"
-					"sar"		"1074"
-					"aed"		"1475"
-					"ars"		"25899"
-					"ils"		"1247"
-					"kzt"		"125000"
-					"kwd"		"107"
-					"qar"		"1450"
-					"crc"		"192500"
-					"uyu"		"11750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10197"
-				}
-			}
-		}
-		"22581"
-		{
-			"name"		"Arkosh Gaming Silver to Gold Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Arkosh_Gaming_Silver_to_Gold_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/8180753/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"499"
-				"regional_prices"
-				{
-					"gbp"		"374"
-					"eur"		"437"
-					"chf"		"462"
-					"rub"		"25000"
-					"pln"		"2047"
-					"brl"		"1997"
-					"jpy"		"57500"
-					"nok"		"4500"
-					"idr"		"4749900"
-					"myr"		"1500"
-					"php"		"15000"
-					"sgd"		"562"
-					"thb"		"11000"
-					"vnd"		"6800000"
-					"krw"		"590000"
-					"try"		"4000"
-					"uah"		"8000"
-					"mxn"		"7697"
-					"cad"		"637"
-					"aud"		"697"
-					"nzd"		"729"
-					"cny"		"2800"
-					"rmb"		"2800"
-					"inr"		"24500"
-					"clp"		"312500"
-					"pen"		"1450"
-					"cop"		"1347500"
-					"zar"		"5750"
-					"hkd"		"3400"
-					"twd"		"8300"
-					"sar"		"1349"
-					"aed"		"1825"
-					"ars"		"32399"
-					"ils"		"1575"
-					"kzt"		"157500"
-					"kwd"		"135"
-					"qar"		"1800"
-					"crc"		"242500"
-					"uyu"		"14750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10198"
-				}
-			}
-		}
-		"22582"
-		{
-			"name"		"Team Wallpaper - Arkosh Gaming, Season 3, #1"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/8180753/wallpaper0"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Arkosh_Gaming_Season_3__1"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/8180753/wallpaper0.png"
-					"modifier"		"teamfancontent/season_3/8180753/wallpaper0.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22583"
-		{
-			"name"		"Team Wallpaper - Arkosh Gaming, Season 3, #2"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/8180753/wallpaper1"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_Arkosh_Gaming_Season_3__2"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/8180753/wallpaper1.png"
-					"modifier"		"teamfancontent/season_3/8180753/wallpaper1.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22584"
-		{
-			"name"		"T1 Bronze to Silver Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_T1_Bronze_to_Silver_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/8214850/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"399"
-				"regional_prices"
-				{
-					"gbp"		"299"
-					"eur"		"347"
-					"chf"		"375"
-					"rub"		"20000"
-					"pln"		"1647"
-					"brl"		"1597"
-					"jpy"		"45000"
-					"nok"		"3600"
-					"idr"		"3799900"
-					"myr"		"1200"
-					"php"		"12000"
-					"sgd"		"447"
-					"thb"		"8750"
-					"vnd"		"5450000"
-					"krw"		"472000"
-					"try"		"3200"
-					"uah"		"6500"
-					"mxn"		"6147"
-					"cad"		"497"
-					"aud"		"562"
-					"nzd"		"584"
-					"cny"		"2300"
-					"rmb"		"2300"
-					"inr"		"19500"
-					"clp"		"249500"
-					"pen"		"1162"
-					"cop"		"1077500"
-					"zar"		"4500"
-					"hkd"		"2800"
-					"twd"		"6650"
-					"sar"		"1074"
-					"aed"		"1475"
-					"ars"		"25899"
-					"ils"		"1247"
-					"kzt"		"125000"
-					"kwd"		"107"
-					"qar"		"1450"
-					"crc"		"192500"
-					"uyu"		"11750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10201"
-				}
-			}
-		}
-		"22585"
-		{
-			"name"		"T1 Silver to Gold Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_T1_Silver_to_Gold_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/8214850/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"499"
-				"regional_prices"
-				{
-					"gbp"		"374"
-					"eur"		"437"
-					"chf"		"462"
-					"rub"		"25000"
-					"pln"		"2047"
-					"brl"		"1997"
-					"jpy"		"57500"
-					"nok"		"4500"
-					"idr"		"4749900"
-					"myr"		"1500"
-					"php"		"15000"
-					"sgd"		"562"
-					"thb"		"11000"
-					"vnd"		"6800000"
-					"krw"		"590000"
-					"try"		"4000"
-					"uah"		"8000"
-					"mxn"		"7697"
-					"cad"		"637"
-					"aud"		"697"
-					"nzd"		"729"
-					"cny"		"2800"
-					"rmb"		"2800"
-					"inr"		"24500"
-					"clp"		"312500"
-					"pen"		"1450"
-					"cop"		"1347500"
-					"zar"		"5750"
-					"hkd"		"3400"
-					"twd"		"8300"
-					"sar"		"1349"
-					"aed"		"1825"
-					"ars"		"32399"
-					"ils"		"1575"
-					"kzt"		"157500"
-					"kwd"		"135"
-					"qar"		"1800"
-					"crc"		"242500"
-					"uyu"		"14750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10202"
-				}
-			}
-		}
-		"22586"
-		{
-			"name"		"Team Wallpaper - T1, Season 3, #1"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/8214850/wallpaper0"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_T1_Season_3__1"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/8214850/wallpaper0.png"
-					"modifier"		"teamfancontent/season_3/8214850/wallpaper0.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22587"
-		{
-			"name"		"Team Wallpaper - T1, Season 3, #2"
-			"prefab"		"loading_screen"
-			"image_inventory"		"teamfancontent/season_3/8214850/wallpaper1"
-			"item_rarity"		"uncommon"
-			"item_name"		"#DOTA_Item_Team_Wallpaper_-_T1_Season_3__2"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"11/11/2021"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"teamfancontent/season_3/8214850/wallpaper1.png"
-					"modifier"		"teamfancontent/season_3/8214850/wallpaper1.png"
-					"frequency"		"1"
-				}
-			}
-		}
-		"22588"
-		{
-			"name"		"Nigma Galaxy SEA Bronze to Silver Tier Support - DPC Winter Tour - 2021-2022"
-			"item_name"		"#DOTA_Item_Nigma_Galaxy_SEA_Bronze_to_Silver_Tier_Support_-_DPC_Winter_Tour_-_2021-2022"
-			"image_inventory"		"teamfancontent/season_3/8572181/teamlogo"
-			"prefab"		"tool"
-			"event_id"		"EVENT_ID_TEAM_FANDOM_FALL_2021"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"cannot delete"
-				{
-					"attribute_class"		"cannot_delete"
-					"value"		"1"
-				}
-			}
-			"creation_date"		"2021-12-06"
-			"expiration_date"		"2022-03-01"
-			"hide_in_store"		"1"
-			"price_info"
-			{
-				"category_tags"		"Tools"
-				"date"		"11/11/2021"
-				"price"		"399"
-				"regional_prices"
-				{
-					"gbp"		"299"
-					"eur"		"347"
-					"chf"		"375"
-					"rub"		"20000"
-					"pln"		"1647"
-					"brl"		"1597"
-					"jpy"		"45000"
-					"nok"		"3600"
-					"idr"		"3799900"
-					"myr"		"1200"
-					"php"		"12000"
-					"sgd"		"447"
-					"thb"		"8750"
-					"vnd"		"5450000"
-					"krw"		"472000"
-					"try"		"3200"
-					"uah"		"6500"
-					"mxn"		"6147"
-					"cad"		"497"
-					"aud"		"562"
-					"nzd"		"584"
-					"cny"		"2300"
-					"rmb"		"2300"
-					"inr"		"19500"
-					"clp"		"249500"
-					"pen"		"1162"
-					"cop"		"1077500"
-					"zar"		"4500"
-					"hkd"		"2800"
-					"twd"		"6650"
-					"sar"		"1074"
-					"aed"		"1475"
-					"ars"		"25899"
-					"ils"		"1247"
-					"kzt"		"125000"
-					"kwd"		"107"
-					"qar"		"1450"
-					"crc"		"192500"
-					"uyu"		"11750"
-				}
-			}
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"34"
-					"action_id"		"10205"
 				}
 			}
 		}

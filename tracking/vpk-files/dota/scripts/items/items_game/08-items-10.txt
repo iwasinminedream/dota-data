@@ -1,3 +1,2967 @@
+		"25529"
+		{
+			"name"		"Needlepoint Necromancer - Misc"
+			"prefab"		"wearable"
+			"creation_date"		"2024-10-01"
+			"event_id"		"EVENT_ID_CROWNFALL"
+			"image_inventory"		"econ/items/dazzle/dazzle_magic_voodoo_misc/dazzle_magic_voodoo_misc"
+			"item_name"		"#DOTA_Item_Needlepoint_Necromancer__Misc"
+			"item_rarity"		"mythical"
+			"item_slot"		"misc"
+			"model_player"		"models/items/dazzle/dazzle_magic_voodoo_misc/dazzle_magic_voodoo_misc.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"79.707436 -34.826336 198.449799"
+					"PortraitLightAngles"		"134.967041 341.477051 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"118"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.450000 0.505000 0.680000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"0.180000 0.200000 0.280000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-4.580 -3.380 -12.900"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"238.053619 -136.736877 123.977020"
+							"PortraitAngles"		"1.268921 149.968872 0.000000"
+							"PortraitFOV"		"30"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_dazzle"		"1"
+			}
+		}
+		"25530"
+		{
+			"name"		"Needlepoint Necromancer - Weapon"
+			"prefab"		"wearable"
+			"creation_date"		"2024-10-01"
+			"event_id"		"EVENT_ID_CROWNFALL"
+			"image_inventory"		"econ/items/dazzle/dazzle_magic_voodoo_weapon/dazzle_magic_voodoo_weapon"
+			"item_name"		"#DOTA_Item_Needlepoint_Necromancer__Weapon"
+			"item_rarity"		"mythical"
+			"model_player"		"models/items/dazzle/dazzle_magic_voodoo_weapon/dazzle_magic_voodoo_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"81.801323 -118.976891 184.492172"
+					"PortraitLightAngles"		"129.589233 254.948730 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"118"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.450000 0.505000 0.680000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"0.180000 0.200000 0.280000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.137255"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-4.580 -3.380 -12.900"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"134.176193 -17.249640 144.921326"
+							"PortraitAngles"		"49.194759 141.199783 -6.690674"
+							"PortraitFOV"		"69"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"1"
+					"PortraitDesaturateParticles"		"0"
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_dazzle"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/dazzle/dazzle_cc2024_magic_voodoo/dazzle_cc2024_magic_voodoo_weapon_ambient.vpcf"
+				}
+			}
+		}
+		"25531"
+		{
+			"name"		"The Wilding Tiger"
+			"prefab"		"bundle"
+			"bundle"
+			{
+				"The Wilding Tiger - Loading Screen"		"1"
+				"The Wilding Tiger - Arms"		"1"
+				"The Wilding Tiger - Back"		"1"
+				"The Wilding Tiger - Head"		"1"
+				"The Wilding Tiger - Shoulder"		"1"
+				"The Wilding Tiger - Weapon"		"1"
+				"The Wilding Tiger - Off-Hand Weapon"		"1"
+			}
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/loading_screens/brewmaster_hujiang_ls"
+			"item_name"		"#DOTA_Item_The_Wilding_Tiger"
+			"item_rarity"		"mythical"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"1172.192993 546.887024 403.187500"
+							"PortraitAngles"		"12.886112 205.270874 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1712.089966"
+						}
+					}
+					"PortraitLightPosition"		"124.544479 202.844757 308.170013"
+					"PortraitLightAngles"		"54.790001 -125.464684 0.000000"
+					"PortraitLightFOV"		"76.790001"
+					"PortraitLightDistance"		"977.739990"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"0.371 -0.924 -0.094"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"10"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"0"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_brewmaster"		"1"
+			}
+		}
+		"25532"
+		{
+			"name"		"The Wilding Tiger - Loading Screen"
+			"prefab"		"loading_screen"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/loading_screens/brewmaster_hujiang_ls"
+			"item_name"		"#DOTA_Item_The_Wilding_Tiger__Loading_Screen"
+			"item_rarity"		"mythical"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 403.187500"
+							"PortraitAngles"		"28.490007 212.830048 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"panorama/images/loadingscreens/brewmaster_hujiang_ls/loadingscreen"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"loading_screen"
+					"asset"		"loadingscreens/brewmaster_hujiang_ls/loadingscreen.vtex"
+					"modifier"		"loadingscreens/brewmaster_hujiang_ls/loadingscreen.vtex"
+					"frequency"		"1"
+				}
+			}
+		}
+		"25533"
+		{
+			"name"		"The Wilding Tiger - Arms"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/items/brewmaster/brewmaster_hujiang_arms/brewmaster_hujiang_arms"
+			"item_name"		"#DOTA_Item_The_Wilding_Tiger__Arms"
+			"item_rarity"		"mythical"
+			"item_slot"		"arms"
+			"model_player"		"models/items/brewmaster/brewmaster_hujiang_arms/brewmaster_hujiang_arms.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"168.494354 -62.024101 201.542114"
+					"PortraitLightAngles"		"37.825924 170.207138 0.000000"
+					"PortraitLightFOV"		"61"
+					"PortraitLightDistance"		"214.369995"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"25.260 74.460 -28.780"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"184.545349 205.977234 250.315430"
+							"PortraitAngles"		"24.428337 224.417740 0.000000"
+							"PortraitFOV"		"46"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_brewmaster"		"1"
+			}
+		}
+		"25534"
+		{
+			"name"		"The Wilding Tiger - Back"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/items/brewmaster/brewmaster_hujiang_back/brewmaster_hujiang_back"
+			"item_name"		"#DOTA_Item_The_Wilding_Tiger__Back"
+			"item_rarity"		"mythical"
+			"item_slot"		"back"
+			"model_player"		"models/items/brewmaster/brewmaster_hujiang_back/brewmaster_hujiang_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-186.988373 -8.088287 192.700226"
+					"PortraitLightAngles"		"28.789677 -8.729907 0.000000"
+					"PortraitLightFOV"		"69"
+					"PortraitLightDistance"		"257"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"3.230000"
+					"PortraitAmbientDirection"		"-0.605 -0.745 -0.281"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-165.336365 -43.250542 90.067871"
+							"PortraitAngles"		"7.372210 8.266088 0.000000"
+							"PortraitFOV"		"72"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_brewmaster"		"1"
+			}
+		}
+		"25535"
+		{
+			"name"		"The Wilding Tiger - Head"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/items/brewmaster/brewmaster_hujiang_head/brewmaster_hujiang_head"
+			"item_name"		"#DOTA_Item_The_Wilding_Tiger__Head"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"model_player"		"models/items/brewmaster/brewmaster_hujiang_head/brewmaster_hujiang_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"53.991112 90.356377 262.189789"
+					"PortraitLightAngles"		"52.594986 -101.445282 10.702431"
+					"PortraitLightFOV"		"61"
+					"PortraitLightDistance"		"197"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5.660000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"0.554 -0.615 -0.561"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"121.798859 29.618252 176.454544"
+							"PortraitAngles"		"7.082368 197.030701 0.000000"
+							"PortraitFOV"		"54.290001"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_brewmaster"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"0"
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/brewmaster/brewmaster_2022_cc/brewmaster_2022_cc_head_ambient.vpcf"
+				}
+			}
+		}
+		"25536"
+		{
+			"name"		"The Wilding Tiger - Shoulder"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/items/brewmaster/brewmaster_hujiang_shoulders/brewmaster_hujiang_shoulders"
+			"item_name"		"#DOTA_Item_The_Wilding_Tiger__Shoulder"
+			"item_rarity"		"mythical"
+			"item_slot"		"shoulder"
+			"model_player"		"models/items/brewmaster/brewmaster_hujiang_shoulders/brewmaster_hujiang_shoulders.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"59.101372 108.624809 262.189789"
+					"PortraitLightAngles"		"49.150005 -121.387192 7.001719"
+					"PortraitLightFOV"		"61"
+					"PortraitLightDistance"		"418.750000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"10"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"4.420000"
+					"PortraitAmbientDirection"		"0.533 -0.759 -0.375"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"205.281799 77.244720 140.147202"
+							"PortraitAngles"		"11.047336 200.343185 0.000000"
+							"PortraitFOV"		"75"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_brewmaster"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/brewmaster/brewmaster_2022_cc/brewmaster_2022_cc_shoulders_ambient.vpcf"
+				}
+			}
+		}
+		"25537"
+		{
+			"name"		"The Wilding Tiger - Weapon"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/items/brewmaster/brewmaster_hujiang_weapon/brewmaster_hujiang_weapon"
+			"item_name"		"#DOTA_Item_The_Wilding_Tiger__Weapon"
+			"item_rarity"		"mythical"
+			"model_player"		"models/items/brewmaster/brewmaster_hujiang_weapon/brewmaster_hujiang_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"64.510017 321.729614 187.668686"
+					"PortraitLightAngles"		"13.529664 -107.490829 0.000000"
+					"PortraitLightFOV"		"59"
+					"PortraitLightDistance"		"677.840027"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"7.470000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.456790"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-0.979 0.159 0.126"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-312.698120 761.879272 224.975357"
+							"PortraitAngles"		"3.372990 289.083740 27.760000"
+							"PortraitFOV"		"17.040001"
+							"PortraitFar"		"1066.380005"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_brewmaster"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/brewmaster/brewmaster_2022_cc/brewmaster_2022_cc_weapon_ambient.vpcf"
+				}
+			}
+		}
+		"25538"
+		{
+			"name"		"The Wilding Tiger - Off-Hand Weapon"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/items/brewmaster/brewmaster_hujiang_weapon_offhand/brewmaster_hujiang_weapon_offhand"
+			"item_name"		"#DOTA_Item_The_Wilding_Tiger__OffHand_Weapon"
+			"item_rarity"		"mythical"
+			"item_slot"		"offhand_weapon"
+			"model_player"		"models/items/brewmaster/brewmaster_hujiang_weapon_offhand/brewmaster_hujiang_weapon_offhand.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"36.043831 53.241177 -64.036819"
+					"PortraitLightAngles"		"270.401001 181.757812 0.000000"
+					"PortraitLightFOV"		"61"
+					"PortraitLightDistance"		"197"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"25.260 74.460 -28.780"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"45.493687 107.985535 -163.093948"
+							"PortraitAngles"		"283.650513 225.159302 351.348267"
+							"PortraitFOV"		"28.940001"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_brewmaster"		"1"
+			}
+		}
+		"25539"
+		{
+			"name"		"Team Wallpaper - BetBoom Team, Season 9, #1"
+			"prefab"		"loading_screen"
+			"image_inventory"		"teamfancontent/season_9/8255888/wallpaper0"
+			"item_rarity"		"uncommon"
+			"item_name"		"#DOTA_Item_Team_Wallpaper_-_BetBoom_Team_Season_9__1"
+			"creation_date"		"2023-05-22"
+			"expiration_date"		"2023-08-15"
+			"hide_in_store"		"1"
+			"static_attributes"
+			{
+				"not marketable"		"1"
+				"cannot delete"		"1"
+				"cannot trade"		"1"
+			}
+			"price_info"
+			{
+				"category_tags"		"Loading Screens"
+				"date"		"09/01/2022"
+				"price"		"0"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"loading_screen"
+					"asset"		"teamfancontent/season_9/8255888/wallpaper0.png"
+					"modifier"		"teamfancontent/season_9/8255888/wallpaper0.png"
+					"frequency"		"1"
+				}
+			}
+		}
+		"25543"
+		{
+			"name"		"Team Wallpaper - BetBoom Team, Season 9, #2"
+			"prefab"		"loading_screen"
+			"image_inventory"		"teamfancontent/season_9/8255888/wallpaper1"
+			"item_rarity"		"uncommon"
+			"item_name"		"#DOTA_Item_Team_Wallpaper_-_BetBoom_Team_Season_9__2"
+			"creation_date"		"2023-05-22"
+			"expiration_date"		"2023-08-15"
+			"hide_in_store"		"1"
+			"static_attributes"
+			{
+				"not marketable"		"1"
+				"cannot delete"		"1"
+				"cannot trade"		"1"
+			}
+			"price_info"
+			{
+				"category_tags"		"Loading Screens"
+				"date"		"09/01/2022"
+				"price"		"0"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"loading_screen"
+					"asset"		"teamfancontent/season_9/8255888/wallpaper1.png"
+					"modifier"		"teamfancontent/season_9/8255888/wallpaper1.png"
+					"frequency"		"1"
+				}
+			}
+		}
+		"25544"
+		{
+			"name"		"BetBoom Team Card Pack - DPC Summer Tour - 2023"
+			"item_name"		"#DOTA_Item_BetBoom_Team_Card_Pack_-_DPC_Summer_Tour_-_2023"
+			"image_inventory"		"teamfancontent/season_9/8255888/teamlogo"
+			"hide_in_inventory"		"1"
+			"prefab"		"tool"
+			"event_id"		"EVENT_ID_TEAM_2023_TOUR3"
+			"creation_date"		"2023-05-22"
+			"expiration_date"		"2023-08-15"
+			"price_info"
+			{
+				"category_tags"		"Tools"
+				"date"		"09/01/2022"
+				"price"		"49"
+				"regional_prices"
+				{
+					"gbp"		"39"
+					"eur"		"45"
+					"chf"		"45"
+					"rub"		"1700"
+					"pln"		"195"
+					"brl"		"195"
+					"jpy"		"5500"
+					"nok"		"450"
+					"idr"		"464900"
+					"myr"		"150"
+					"php"		"1500"
+					"sgd"		"55"
+					"thb"		"1100"
+					"vnd"		"700000"
+					"krw"		"58000"
+					"try"		"395"
+					"uah"		"800"
+					"mxn"		"750"
+					"cad"		"65"
+					"aud"		"65"
+					"nzd"		"69"
+					"cny"		"300"
+					"rmb"		"300"
+					"inr"		"2400"
+					"clp"		"30000"
+					"pen"		"145"
+					"cop"		"132000"
+					"zar"		"550"
+					"hkd"		"400"
+					"twd"		"800"
+					"sar"		"129"
+					"aed"		"180"
+					"ars"		"3199"
+					"ils"		"155"
+					"kzt"		"15500"
+					"kwd"		"15"
+					"qar"		"180"
+					"crc"		"23500"
+					"uyu"		"1500"
+				}
+			}
+			"hide_in_store"		"1"
+			"static_attributes"
+			{
+				"not marketable"		"1"
+				"cannot delete"		"1"
+				"cannot trade"		"1"
+				"team ID"		"8255888"
+			}
+			"tool"
+			{
+				"type"		"player_card_pack"
+				"use_string"		"#ConsumeItem"
+				"usage"
+				{
+					"card_count"		"5"
+					"gold_rarity"		"10"
+					"premium"		"0"
+				}
+			}
+		}
+		"25594"
+		{
+			"name"		"Taur Rider"
+			"prefab"		"bundle"
+			"bundle"
+			{
+				"Taur Rider Armor"		"1"
+				"Taur Rider Arms"		"1"
+				"Taur Rider Back"		"1"
+				"Taur Rider Offhand"		"1"
+				"Taur Rider Head"		"1"
+				"Taur Rider Shoulders"		"1"
+				"Taur Rider Weapons"		"1"
+				"Taur Rider Loading Screen"		"1"
+			}
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/loading_screens/alchemist_minotaur_champion_ls_regal"
+			"item_name"		"#DOTA_Item_Taur_Rider"
+			"item_rarity"		"mythical"
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+				"featured_until"		"1694588400"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_alchemist"		"1"
+			}
+		}
+		"25595"
+		{
+			"name"		"Taur Rider Armor"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/items/alchemist/alchemist_minotaur_champion_armor_regal/alchemist_minotaur_champion_armor_regal"
+			"item_name"		"#DOTA_Item_Taur_Rider_Armor"
+			"item_rarity"		"mythical"
+			"item_slot"		"armor"
+			"model_player"		"models/items/alchemist/alchemist_minotaur_champion_armor_regal/alchemist_minotaur_champion_armor_regal.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"111.076103 -4.354370 202.572815"
+					"PortraitLightAngles"		"61.435547 163.866577 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"142"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-0.850 75.650 30.680"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"305.120819 128.001694 196.747650"
+							"PortraitAngles"		"11.250000 203.730469 0.000000"
+							"PortraitFOV"		"26"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_alchemist"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/alchemist/alch_2023_cc/alch_2023_cc_armor.vpcf"
+				}
+			}
+		}
+		"25596"
+		{
+			"name"		"recycling_august_2023_collectors_cache"
+			"prefab"		"dynamic_recipe"
+			"creation_date"		"2023-08-28"
+			"event_id"		"EVENT_ID_PLUS_SUBSCRIPTION"
+			"image_inventory"		"econ/testitem_slot_empty"
+			"item_description"		"#DOTA_Item_Desc_recycling_august_2023_collectors_cache"
+			"item_name"		"#DOTA_Item_recycling_august_2023_collectors_cache"
+			"item_type_name"		"#DOTA_WearableType_Recipe_Scroll"
+			"tool"
+			{
+				"type"		"dynamic_recipe"
+				"use_string"		"#ItemDynamicRecipe_Use"
+				"usage_capabilities"
+				{
+					"can_consume"		"1"
+				}
+				"usage"
+				{
+					"static_recipe"		"1"
+					"context_menu_prompt"		"#Disassemble_Treasure_Punchcard_Context"
+					"context_menu_confirm"		"#Disassemble_Treasure_Punchcard_Prompt"
+					"context_menu_confirm_title"		"#Disassemble_Punchcard_Prompt_Title"
+					"disable_delete"		"1"
+					"components"
+					{
+						"input"
+						{
+							"0"
+							{
+								"type"		"lootlist"
+								"lootlist"		"loadout_armory_2023_treasure"
+							}
+							"1"
+							{
+								"type"		"own_event_id"
+								"event_id"		"EVENT_ID_PLUS_SUBSCRIPTION"
+							}
+						}
+						"output"
+						{
+							"0"
+							{
+								"type"		"event"
+								"event_id"		"19"
+								"actions"
+								{
+									"50046"		"1"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		"25597"
+		{
+			"name"		"International 2023 - Team Loading Screen Treasure"
+			"prefab"		"treasure_chest"
+			"capabilities"
+			{
+				"decodable"		"1"
+				"no_key_required"		"1"
+			}
+			"creation_date"		"2023-08-28"
+			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
+			"image_inventory"		"econ/tools/ti2023_team_loadscreen_treasure"
+			"item_description"		"#DOTA_Item_Desc_International_2023__Team_Loading_Screen_Treasure"
+			"item_name"		"#DOTA_Item_International_2023__Team_Loading_Screen_Treasure"
+			"item_rarity"		"rare"
+			"static_attributes"
+			{
+				"treasure loot list"		"international_2023_team_loading_screen_treasure"
+				"featured_until"		"1697007600"
+				"additional_exclusive_tooltip_text"		"DOTA_EconItemSet_Tooltip_Immortals_TI12_Limited_Tradeability"
+				"tradable after date"		"1735725600"
+			}
+			"tool"
+			{
+				"type"		"supply_crate"
+				"restriction"		"no_key"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"entity_model"
+					"asset"		"npc_dota_loadout_generic"
+					"modifier"		"models/ui/battle_pass/team_loadscreen_treasure.vmdl"
+				}
+				"asset_modifier"
+				{
+					"type"		"entity_scale"
+					"asset"		"npc_dota_loadout_generic"
+					"scale_size"		"0.600000"
+				}
+			}
+		}
+		"25598"
+		{
+			"name"		"Taur Rider Arms"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/items/alchemist/alchemist_minotaur_champion_arms_regal/alchemist_minotaur_champion_arms_regal"
+			"item_name"		"#DOTA_Item_Taur_Rider_Arms"
+			"item_rarity"		"mythical"
+			"item_slot"		"arms"
+			"model_player"		"models/items/alchemist/alchemist_minotaur_champion_arms_regal/alchemist_minotaur_champion_arms_regal.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"129.509995 -47.090000 210.860001"
+					"PortraitLightAngles"		"39.737549 152.028809 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"142"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-0.850 75.650 30.680"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"304.897736 -246.872238 247.095749"
+							"PortraitAngles"		"23.307495 140.537109 0.000000"
+							"PortraitFOV"		"33"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_alchemist"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/alchemist/alch_2023_cc/alch_2023_cc_arms.vpcf"
+				}
+			}
+		}
+		"25599"
+		{
+			"name"		"International 2023 Effects"
+			"prefab"		"tool"
+			"creation_date"		"2023-08-28"
+			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
+			"image_inventory"		"econ/tools/ti2023_effects"
+			"item_class"		"dota_item_wearable"
+			"item_name"		"#DOTA_Item_International_2023_Effects"
+			"item_rarity"		"mythical"
+			"static_attributes"
+			{
+				"featured_until"		"1697007600"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/generic_gameplay/radiant_fountain_regen.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/regen/fountain_regen_fall2022_lvl1.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 0, 2 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/generic_gameplay/radiant_fountain_regen.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/regen/fountain_regen_fall2022_lvl2.vpcf"
+					"criteria"		"isbetween( effects_mask, 2, 3, 0, 2 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/generic_gameplay/radiant_fountain_regen.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/regen/fountain_regen_fall2022_lvl3.vpcf"
+					"criteria"		"isbetween( effects_mask, 4, 7, 0, 2 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/teleport_start.vpcf"
+					"modifier"		"particles/econ/events/compendium_2023/compendium_2023_teleport_lvl1.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 3, 5 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/teleport_end.vpcf"
+					"modifier"		"particles/econ/events/compendium_2023/compendium_2023_teleport_lvl1_end.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 3, 5 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/teleport_start.vpcf"
+					"modifier"		"particles/econ/events/compendium_2023/compendium_2023_teleport_lvl2.vpcf"
+					"criteria"		"isbetween( effects_mask, 2, 3, 3, 5 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/teleport_end.vpcf"
+					"modifier"		"particles/econ/events/compendium_2023/compendium_2023_teleport_lvl2_end.vpcf"
+					"criteria"		"isbetween( effects_mask, 2, 3, 3, 5 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/teleport_start.vpcf"
+					"modifier"		"particles/econ/events/compendium_2023/compendium_2023_teleport_lvl3.vpcf"
+					"criteria"		"isbetween( effects_mask, 4, 7, 3, 5 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/teleport_end.vpcf"
+					"modifier"		"particles/econ/events/compendium_2023/compendium_2023_teleport_lvl3_end.vpcf"
+					"criteria"		"isbetween( effects_mask, 4, 7, 3, 5 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items_fx/blink_dagger_start.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/blink/blink_dagger_fall_2022_start_lvl1.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 6, 7 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items_fx/blink_dagger_end.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/blink/blink_dagger_end_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 6, 7 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items_fx/blink_dagger_start.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/blink/blink_dagger_fall_2022_start.vpcf"
+					"criteria"		"isbetween( effects_mask, 2, 3, 6, 7 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items_fx/blink_dagger_end.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/blink/blink_dagger_end_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 2, 3, 6, 7 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items_fx/force_staff.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/forcestaff/forcestaff_base_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 9, 9 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items_fx/cyclone.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/cyclone/cyclone_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 10, 10 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items_fx/bottle.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/bottle/bottle_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 11, 11 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/generic_hero_status/hero_levelup.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/level_up/hero_levelup_godray_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 12, 12 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/radiance_owner.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/radiance/radiance_owner_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 13, 13 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/radiance.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/radiance_target_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 13, 13 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/mekanism.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/mekanism/mekanism_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 14, 14 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/mekanism_recipient.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/mekanism/mekanism_recipient_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 14, 14 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items_fx/chain_lightning.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/maelstrom/maelstrom_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 16, 16 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/mjollnir_shield.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/mjollnir/mjollnir_shield_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 16, 16 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/msg_fx/msg_deny.vpcf"
+					"control_point_number"		"4"
+					"cp_position"		"30 0 0"
+					"criteria"		"isbetween( effects_mask, 1, 7, 19, 22 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/msg_fx/msg_deny.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/deny/deny_fall2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 21, 21 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_control_point"
+					"asset"		"particles/msg_fx/msg_deny.vpcf"
+					"control_point_number"		"4"
+					"cp_position"		"30 0 0"
+					"criteria"		"isbetween( effects_mask, 1, 1, 21, 21 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"model_skin"
+					"asset"		"models/props_consumables/balloons/donkey_2022/donkey_2022.vmdl"
+					"skin"		"1"
+					"criteria"		"isbetween( effects_mask, 1, 1, 20, 20 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"model_skin"
+					"asset"		"models/props_consumables/balloons/donkey_dire_2022/donkey_dire_2022.vmdl"
+					"skin"		"1"
+					"criteria"		"isbetween( effects_mask, 1, 1, 20, 20 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"consumables/seasonal_ti11_balloon_radiant"
+					"modifier"		"consumables/seasonal_ti11_balloon_radiant_upgraded"
+					"criteria"		"isbetween( effects_mask, 1, 1, 20, 20 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"consumables/seasonal_ti11_balloon_dire"
+					"modifier"		"consumables/seasonal_ti11_balloon_dire_upgraded"
+					"criteria"		"isbetween( effects_mask, 1, 1, 20, 20 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/econ/events/plus/high_five/high_five_lvl1_overhead.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/high_five/high_five_foam_hand_overhead.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 25, 26 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/econ/events/plus/high_five/high_five_lvl1_travel.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/high_five/high_five_foam_hand_travel.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 25, 26 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/econ/events/plus/high_five/high_five_impact.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/high_five/high_five_foam_hand_impact.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 25, 26 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/econ/events/plus/high_five/high_five_lvl1_overhead.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/high_five/high_five_fall_2022_overhead.vpcf"
+					"criteria"		"isbetween( effects_mask, 2, 3, 25, 26 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/econ/events/plus/high_five/high_five_lvl1_travel.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/high_five/high_five_fall2022_travel.vpcf"
+					"criteria"		"isbetween( effects_mask, 2, 3, 25, 26 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/econ/events/plus/high_five/high_five_impact.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/high_five/high_five_fall2022_impact.vpcf"
+					"criteria"		"isbetween( effects_mask, 2, 3, 25, 26 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/econ/attack/attack_modifier_empty.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/attack2/attack2_modifier_fall2022_base.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 27, 27 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items4_fx/scepter_aura.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/agh/agh_aura_fall2022_lvl1.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 28, 29 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items4_fx/scepter_aura.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/agh/agh_aura_fall2022_lvl2.vpcf"
+					"criteria"		"isbetween( effects_mask, 2, 3, 28, 29 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/phase_boots.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/phase_boots/phase_boots_fall_2022.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 30, 31 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/phase_boots.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/phase_boots/phase_boots_fall_2022_v2.vpcf"
+					"criteria"		"isbetween( effects_mask, 2, 3, 30, 31 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/shivas_guard_active.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/shivas/shivas_guard_fall2022_active.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 17, 17 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/shivas_guard_impact.vpcf"
+					"modifier"		"particles/econ/events/fall_2022/shivas/shivas_guard_fall2022_impact.vpcf"
+					"criteria"		"isbetween( effects_mask, 1, 1, 17, 17 )"
+				}
+			}
+		}
+		"25600"
+		{
+			"name"		"Taur Rider Back"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-25"
+			"image_inventory"		"econ/items/alchemist/alchemist_minotaur_champion_back_regal/alchemist_minotaur_champion_back_regal"
+			"item_name"		"#DOTA_Item_Taur_Rider_Back"
+			"item_rarity"		"mythical"
+			"item_slot"		"back"
+			"model_player"		"models/items/alchemist/alchemist_minotaur_champion_back_regal/alchemist_minotaur_champion_back_regal.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"129.509995 -47.090000 210.860001"
+					"PortraitLightAngles"		"41.529999 118.080002 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"142"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-0.850 75.650 30.680"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"225.487015 -103.108772 274.860077"
+							"PortraitAngles"		"22.505493 153.424072 0.000000"
+							"PortraitFOV"		"25"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_alchemist"		"1"
+			}
+		}
+		"25601"
+		{
+			"name"		"Road to TI Challenge Reroll Token - International 2023"
+			"prefab"		"misc"
+			"capabilities"
+			{
+				"can_gift_wrap"		"0"
+			}
+			"creation_date"		"2023-08-30"
+			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
+			"expiration_date"		"2023-12-01 12:00:00"
+			"hide_in_store"		"1"
+			"image_inventory"		"econ/tools/rerolltoken_econ"
+			"item_class"		"tool"
+			"item_name"		"#DOTA_Item_Road_to_TI_Challenge_Reroll_Token__International_2023"
+			"item_rarity"		"seasonal"
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+		}
+		"25602"
+		{
+			"name"		"Taur Rider Offhand"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/items/alchemist/alchemist_minotaur_champion_offhand_regal/alchemist_minotaur_champion_offhand_regal"
+			"item_name"		"#DOTA_Item_Taur_Rider_Offhand"
+			"item_rarity"		"mythical"
+			"item_slot"		"offhand_weapon"
+			"model_player"		"models/items/alchemist/alchemist_minotaur_champion_offhand_regal/alchemist_minotaur_champion_offhand_regal.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"129.509995 -47.090000 210.860001"
+					"PortraitLightAngles"		"41.529999 118.080002 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"142"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_DIE"
+					"PortraitAnimationCycle"		"0.781250"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-0.850 75.650 30.680"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"33.062408 85.881355 256.588959"
+							"PortraitAngles"		"40.682373 190.519409 225.906372"
+							"PortraitFOV"		"8"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_alchemist"		"1"
+			}
+		}
+		"25603"
+		{
+			"name"		"Road to TI Challenge Culling Blade - International 2023"
+			"prefab"		"misc"
+			"capabilities"
+			{
+				"can_gift_wrap"		"0"
+			}
+			"creation_date"		"2023-08-30"
+			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
+			"expiration_date"		"2023-12-01 12:00:00"
+			"hide_in_store"		"1"
+			"image_inventory"		"econ/tools/cullingblade_econ"
+			"item_class"		"tool"
+			"item_name"		"#DOTA_Item_Road_to_TI_Challenge_Culling_Blade__International_2023"
+			"item_rarity"		"seasonal"
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+		}
+		"25604"
+		{
+			"name"		"Taur Rider Head"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/items/alchemist/alchemist_minotaur_champion_head_regal/alchemist_minotaur_champion_head_regal"
+			"item_name"		"#DOTA_Item_Taur_Rider_Head"
+			"item_rarity"		"mythical"
+			"item_slot"		"neck"
+			"model_player"		"models/items/alchemist/alchemist_minotaur_champion_head_regal/alchemist_minotaur_champion_head_regal.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"72.844185 -52.127960 258.354248"
+					"PortraitLightAngles"		"38.831177 137.878418 0.000000"
+					"PortraitLightFOV"		"44"
+					"PortraitLightDistance"		"142"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-0.850 75.650 30.680"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"435.650543 169.337860 241.936050"
+							"PortraitAngles"		"4.037476 201.126709 0.000000"
+							"PortraitFOV"		"9"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_alchemist"		"1"
+			}
+		}
+		"25606"
+		{
+			"name"		"Highly Toxic Lump of Coal"
+			"prefab"		"tool"
+			"capabilities"
+			{
+				"can_gift_wrap"		"0"
+			}
+			"creation_date"		"2023-12-12"
+			"event_id"		"EVENT_ID_FROSTIVUS_2023"
+			"expiration_date"		"2024-01-17 22:00:00"
+			"hide_in_store"		"1"
+			"image_inventory"		"econ/tools/toxic_coal"
+			"item_description"		"#DOTA_Item_Desc_Highly_Toxic_Lump_of_Coal"
+			"item_name"		"#DOTA_Item_Highly_Toxic_Lump_of_Coal"
+			"item_rarity"		"seasonal"
+			"item_type_name"		"#DOTA_WearableType_Gift"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 403.187500"
+							"PortraitAngles"		"28.490007 212.830048 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"static_attributes"
+			{
+				"not marketable"		"1"
+				"cannot trade"		"1"
+				"show description in popup"		"1"
+			}
+		}
+		"25607"
+		{
+			"name"		"Taur Rider Shoulders"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/items/alchemist/alchemist_minotaur_champion_shoulders_crimson_2/alchemist_minotaur_champion_shoulders_crimson_2"
+			"item_name"		"#DOTA_Item_Taur_Rider_Shoulders"
+			"item_rarity"		"mythical"
+			"item_slot"		"shoulder"
+			"model_player"		"models/items/alchemist/alchemist_minotaur_champion_shoulders_crimson_2/alchemist_minotaur_champion_shoulders_crimson_2.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"105.969826 -75.597984 218.838470"
+					"PortraitLightAngles"		"41.529999 118.080002 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"142"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-0.850 75.650 30.680"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"163.223145 -220.152435 168.332703"
+							"PortraitAngles"		"3.339844 129.353027 0.444946"
+							"PortraitFOV"		"32"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_alchemist"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/alchemist/alch_2023_cc/alch_2023_cc_shoulders.vpcf"
+				}
+			}
+		}
+		"25609"
+		{
+			"name"		"Awful Quality Frostivus Gift"
+			"prefab"		"tool"
+			"capabilities"
+			{
+				"can_gift_wrap"		"0"
+			}
+			"creation_date"		"2023-12-12"
+			"event_id"		"EVENT_ID_FROSTIVUS_2023"
+			"expiration_date"		"2024-01-17 22:00:00"
+			"hide_in_store"		"1"
+			"image_inventory"		"econ/tools/frostivus_gift_nice"
+			"item_description"		"#DOTA_Item_Desc_Copy_of_Bad_Quality_Frostivus_Gift"
+			"item_name"		"#DOTA_Item_Awful_Quality_Frostivus_Gift"
+			"item_rarity"		"seasonal"
+			"item_type_name"		"#DOTA_WearableType_Gift"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 403.187500"
+							"PortraitAngles"		"28.490007 212.830048 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"static_attributes"
+			{
+				"not marketable"		"1"
+				"cannot trade"		"1"
+				"show description in popup"		"1"
+				"cannot delete"		"1"
+			}
+			"tool"
+			{
+				"type"		"claim_event_action"
+				"use_string"		"#OpenGift"
+				"usage"
+				{
+					"event_id"		"48"
+					"action_id"		"104"
+				}
+			}
+		}
+		"25611"
+		{
+			"name"		"Taur Rider Weapons"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/items/alchemist/alchemist_minotaur_champion_weapon_regal/alchemist_minotaur_champion_weapon_regal"
+			"item_name"		"#DOTA_Item_Taur_Rider_Weapons"
+			"item_rarity"		"mythical"
+			"model_player"		"models/items/alchemist/alchemist_minotaur_champion_weapon_regal/alchemist_minotaur_champion_weapon_regal.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-132.828934 -15.227607 229.558273"
+					"PortraitLightAngles"		"34.101563 8.272705 0.000000"
+					"PortraitLightFOV"		"63"
+					"PortraitLightDistance"		"271"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-0.850 75.650 30.680"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-246.822754 52.152809 185.590088"
+							"PortraitAngles"		"167.849121 169.024658 181.829224"
+							"PortraitFOV"		"55"
+							"PortraitFar"		"995"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_alchemist"		"1"
+			}
+		}
+		"25613"
+		{
+			"name"		"Taur Rider Loading Screen"
+			"prefab"		"loading_screen"
+			"creation_date"		"2022-10-24"
+			"image_inventory"		"econ/loading_screens/alchemist_minotaur_champion_ls_regal"
+			"item_name"		"#DOTA_Item_Taur_Rider_Loading_Screen"
+			"item_rarity"		"mythical"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 403.187500"
+							"PortraitAngles"		"28.490007 212.830048 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"panorama/images/loadingscreens/alchemist_minotaur_champion_ls_regal/loadingscreen"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"loading_screen"
+					"asset"		"loadingscreens/alchemist_minotaur_champion_ls_regal/loadingscreen.vtex"
+					"modifier"		"loadingscreens/alchemist_minotaur_champion_ls_regal/loadingscreen.vtex"
+					"frequency"		"1"
+				}
+			}
+		}
+		"25614"
+		{
+			"name"		"Servant of Scree'Auk Baby Roshan"
+			"prefab"		"courier"
+			"capabilities"
+			{
+				"can_gift_wrap"		"1"
+			}
+			"creation_date"		"2024-04-18"
+			"event_id"		"EVENT_ID_CROWNFALL"
+			"forced_item_quality"		"unique"
+			"image_inventory"		"econ/courier/baby_rosh/babyroshan_crownfall"
+			"item_name"		"#DOTA_Item_Servant_of_ScreeAuk_Baby_Roshan"
+			"item_rarity"		"legendary"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"161.957916 -139.716171 141.286057"
+					"PortraitLightAngles"		"11.293945 139.383545 0.000000"
+					"PortraitLightFOV"		"69"
+					"PortraitLightDistance"		"377"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.125984"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"450.968903 -155.015930 201.142212"
+							"PortraitAngles"		"16.105543 161.146011 0.000000"
+							"PortraitFOV"		"25"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"static_attributes"
+			{
+				"can roll unusual"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier2"
+				{
+					"type"		"courier"
+					"modifier"		"models/courier/baby_rosh/babyroshan_crownfall.vmdl"
+					"asset"		"radiant"
+				}
+				"asset_modifier0"
+				{
+					"type"		"courier"
+					"modifier"		"models/courier/baby_rosh/babyroshan_crownfall.vmdl"
+					"asset"		"dire"
+				}
+				"asset_modifier1"
+				{
+					"type"		"courier_flying"
+					"modifier"		"models/courier/baby_rosh/babyroshan_crownfall_flying.vmdl"
+					"asset"		"radiant"
+				}
+				"asset_modifier3"
+				{
+					"type"		"courier_flying"
+					"modifier"		"models/courier/baby_rosh/babyroshan_crownfall_flying.vmdl"
+					"asset"		"dire"
+				}
+				"skip_model_combine"		"0"
+				"skin"		"1"
+			}
+		}
+		"25652"
+		{
+			"name"		"BOOM Esports Bronze Tier Support - DPC Summer Tour - 2023"
+			"item_name"		"#DOTA_Item_BOOM_Esports_Bronze_Tier_Support_-_DPC_Summer_Tour_-_2023"
+			"image_inventory"		"teamfancontent/season_9/7732977/teamlogo"
+			"prefab"		"tool"
+			"event_id"		"EVENT_ID_TEAM_2023_TOUR3"
+			"creation_date"		"2023-05-22"
+			"expiration_date"		"2023-08-15"
+			"price_info"
+			{
+				"category_tags"		"Tools"
+				"date"		"09/01/2022"
+				"price"		"49"
+				"regional_prices"
+				{
+					"gbp"		"37"
+					"eur"		"43"
+					"chf"		"46"
+					"rub"		"1625"
+					"pln"		"206"
+					"brl"		"198"
+					"jpy"		"5700"
+					"nok"		"450"
+					"idr"		"474900"
+					"myr"		"150"
+					"php"		"1500"
+					"sgd"		"56"
+					"thb"		"1100"
+					"vnd"		"650000"
+					"krw"		"58000"
+					"try"		"398"
+					"uah"		"800"
+					"mxn"		"773"
+					"cad"		"62"
+					"aud"		"68"
+					"nzd"		"72"
+					"cny"		"275"
+					"rmb"		"275"
+					"inr"		"2400"
+					"clp"		"31200"
+					"pen"		"145"
+					"cop"		"133700"
+					"zar"		"562"
+					"hkd"		"350"
+					"twd"		"800"
+					"sar"		"134"
+					"aed"		"187"
+					"ars"		"3224"
+					"ils"		"156"
+					"kzt"		"15600"
+					"kwd"		"13"
+					"qar"		"181"
+					"crc"		"24000"
+					"uyu"		"1400"
+				}
+			}
+			"hide_in_store"		"1"
+			"static_attributes"
+			{
+				"not marketable"		"1"
+				"cannot delete"		"1"
+				"cannot trade"		"1"
+			}
+			"tool"
+			{
+				"type"		"claim_event_action"
+				"use_string"		"#ConsumeItem"
+				"usage"
+				{
+					"event_id"		"43"
+					"action_id"		"10217"
+				}
+			}
+		}
+		"25653"
+		{
+			"name"		"BOOM Esports Bronze to Silver Tier Support - DPC Summer Tour - 2023"
+			"item_name"		"#DOTA_Item_BOOM_Esports_Bronze_to_Silver_Tier_Support_-_DPC_Summer_Tour_-_2023"
+			"image_inventory"		"teamfancontent/season_9/7732977/teamlogo"
+			"prefab"		"tool"
+			"event_id"		"EVENT_ID_TEAM_2023_TOUR3"
+			"creation_date"		"2023-05-22"
+			"expiration_date"		"2023-08-15"
+			"price_info"
+			{
+				"category_tags"		"Tools"
+				"date"		"09/01/2022"
+				"price"		"199"
+				"regional_prices"
+				{
+					"gbp"		"149"
+					"eur"		"173"
+					"chf"		"187"
+					"rub"		"6500"
+					"pln"		"823"
+					"brl"		"798"
+					"jpy"		"22500"
+					"nok"		"1800"
+					"idr"		"1899900"
+					"myr"		"600"
+					"php"		"6000"
+					"sgd"		"223"
+					"thb"		"4375"
+					"vnd"		"2700000"
+					"krw"		"236000"
+					"try"		"1600"
+					"uah"		"3200"
+					"mxn"		"3073"
+					"cad"		"248"
+					"aud"		"281"
+					"nzd"		"292"
+					"cny"		"1150"
+					"rmb"		"1150"
+					"inr"		"9700"
+					"clp"		"124700"
+					"pen"		"581"
+					"cop"		"538700"
+					"zar"		"2250"
+					"hkd"		"1400"
+					"twd"		"3300"
+					"sar"		"537"
+					"aed"		"737"
+					"ars"		"12949"
+					"ils"		"623"
+					"kzt"		"62500"
+					"kwd"		"53"
+					"qar"		"725"
+					"crc"		"96000"
+					"uyu"		"5800"
+				}
+			}
+			"hide_in_store"		"1"
+			"static_attributes"
+			{
+				"not marketable"		"1"
+				"cannot delete"		"1"
+				"cannot trade"		"1"
+			}
+			"tool"
+			{
+				"type"		"claim_event_action"
+				"use_string"		"#ConsumeItem"
+				"usage"
+				{
+					"event_id"		"43"
+					"action_id"		"10218"
+				}
+			}
+		}
+		"25654"
+		{
+			"name"		"BOOM Esports Silver to Gold Tier Support - DPC Summer Tour - 2023"
+			"item_name"		"#DOTA_Item_BOOM_Esports_Silver_to_Gold_Tier_Support_-_DPC_Summer_Tour_-_2023"
+			"image_inventory"		"teamfancontent/season_9/7732977/teamlogo"
+			"prefab"		"tool"
+			"event_id"		"EVENT_ID_TEAM_2023_TOUR3"
+			"creation_date"		"2023-05-22"
+			"expiration_date"		"2023-08-15"
+			"price_info"
+			{
+				"category_tags"		"Tools"
+				"date"		"09/01/2022"
+				"price"		"249"
+				"regional_prices"
+				{
+					"gbp"		"187"
+					"eur"		"218"
+					"chf"		"231"
+					"rub"		"8000"
+					"pln"		"1023"
+					"brl"		"998"
+					"jpy"		"28700"
+					"nok"		"2250"
+					"idr"		"2374900"
+					"myr"		"750"
+					"php"		"7500"
+					"sgd"		"281"
+					"thb"		"5500"
+					"vnd"		"3400000"
+					"krw"		"295000"
+					"try"		"2000"
+					"uah"		"4000"
+					"mxn"		"3848"
+					"cad"		"318"
+					"aud"		"348"
+					"nzd"		"364"
+					"cny"		"1400"
+					"rmb"		"1400"
+					"inr"		"12200"
+					"clp"		"156200"
+					"pen"		"725"
+					"cop"		"673700"
+					"zar"		"2875"
+					"hkd"		"1700"
+					"twd"		"4100"
+					"sar"		"674"
+					"aed"		"912"
+					"ars"		"16199"
+					"ils"		"787"
+					"kzt"		"78700"
+					"kwd"		"67"
+					"qar"		"900"
+					"crc"		"121000"
+					"uyu"		"7300"
+				}
+			}
+			"hide_in_store"		"1"
+			"static_attributes"
+			{
+				"not marketable"		"1"
+				"cannot delete"		"1"
+				"cannot trade"		"1"
+			}
+			"tool"
+			{
+				"type"		"claim_event_action"
+				"use_string"		"#ConsumeItem"
+				"usage"
+				{
+					"event_id"		"43"
+					"action_id"		"10219"
+				}
+			}
+		}
+		"25658"
+		{
+			"name"		"Team Wallpaper - BOOM Esports, Season 9, #1"
+			"prefab"		"loading_screen"
+			"image_inventory"		"teamfancontent/season_9/7732977/wallpaper0"
+			"item_rarity"		"uncommon"
+			"item_name"		"#DOTA_Item_Team_Wallpaper_-_BOOM_Esports_Season_9__1"
+			"creation_date"		"2023-05-22"
+			"expiration_date"		"2023-08-15"
+			"hide_in_store"		"1"
+			"static_attributes"
+			{
+				"not marketable"		"1"
+				"cannot delete"		"1"
+				"cannot trade"		"1"
+			}
+			"price_info"
+			{
+				"category_tags"		"Loading Screens"
+				"date"		"09/01/2022"
+				"price"		"0"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"loading_screen"
+					"asset"		"teamfancontent/season_9/7732977/wallpaper0.png"
+					"modifier"		"teamfancontent/season_9/7732977/wallpaper0.png"
+					"frequency"		"1"
+				}
+			}
+		}
+		"25659"
+		{
+			"name"		"Team Wallpaper - BOOM Esports, Season 9, #2"
+			"prefab"		"loading_screen"
+			"image_inventory"		"teamfancontent/season_9/7732977/wallpaper1"
+			"item_rarity"		"uncommon"
+			"item_name"		"#DOTA_Item_Team_Wallpaper_-_BOOM_Esports_Season_9__2"
+			"creation_date"		"2023-05-22"
+			"expiration_date"		"2023-08-15"
+			"hide_in_store"		"1"
+			"static_attributes"
+			{
+				"not marketable"		"1"
+				"cannot delete"		"1"
+				"cannot trade"		"1"
+			}
+			"price_info"
+			{
+				"category_tags"		"Loading Screens"
+				"date"		"09/01/2022"
+				"price"		"0"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"loading_screen"
+					"asset"		"teamfancontent/season_9/7732977/wallpaper1.png"
+					"modifier"		"teamfancontent/season_9/7732977/wallpaper1.png"
+					"frequency"		"1"
+				}
+			}
+		}
+		"25660"
+		{
+			"name"		"BOOM Esports Card Pack - DPC Summer Tour - 2023"
+			"item_name"		"#DOTA_Item_BOOM_Esports_Card_Pack_-_DPC_Summer_Tour_-_2023"
+			"image_inventory"		"teamfancontent/season_9/7732977/teamlogo"
+			"hide_in_inventory"		"1"
+			"prefab"		"tool"
+			"event_id"		"EVENT_ID_TEAM_2023_TOUR3"
+			"creation_date"		"2023-05-22"
+			"expiration_date"		"2023-08-15"
+			"price_info"
+			{
+				"category_tags"		"Tools"
+				"date"		"09/01/2022"
+				"price"		"49"
+				"regional_prices"
+				{
+					"gbp"		"39"
+					"eur"		"45"
+					"chf"		"45"
+					"rub"		"1700"
+					"pln"		"195"
+					"brl"		"195"
+					"jpy"		"5500"
+					"nok"		"450"
+					"idr"		"464900"
+					"myr"		"150"
+					"php"		"1500"
+					"sgd"		"55"
+					"thb"		"1100"
+					"vnd"		"700000"
+					"krw"		"58000"
+					"try"		"395"
+					"uah"		"800"
+					"mxn"		"750"
+					"cad"		"65"
+					"aud"		"65"
+					"nzd"		"69"
+					"cny"		"300"
+					"rmb"		"300"
+					"inr"		"2400"
+					"clp"		"30000"
+					"pen"		"145"
+					"cop"		"132000"
+					"zar"		"550"
+					"hkd"		"400"
+					"twd"		"800"
+					"sar"		"129"
+					"aed"		"180"
+					"ars"		"3199"
+					"ils"		"155"
+					"kzt"		"15500"
+					"kwd"		"15"
+					"qar"		"180"
+					"crc"		"23500"
+					"uyu"		"1500"
+				}
+			}
+			"hide_in_store"		"1"
+			"static_attributes"
+			{
+				"not marketable"		"1"
+				"cannot delete"		"1"
+				"cannot trade"		"1"
+				"team ID"		"7732977"
+			}
+			"tool"
+			{
+				"type"		"player_card_pack"
+				"use_string"		"#ConsumeItem"
+				"usage"
+				{
+					"card_count"		"5"
+					"gold_rarity"		"10"
+					"premium"		"0"
+				}
+			}
+		}
+		"25679"
+		{
+			"name"		"Seed of Sorrow"
+			"prefab"		"bundle"
+			"bundle"
+			{
+				"Seed of Sorrow - Back"		"1"
+				"Seed of Sorrow - Head"		"1"
+				"Seed of Sorrow - Misc"		"1"
+				"Seed of Sorrow - Tail"		"1"
+				"Seed of Sorrow - Weapon"		"1"
+			}
+			"creation_date"		"2022-10-25"
+			"image_inventory"		"econ/sets/DOTA_Item_Leshrac_Keeper_of_the_Caves"
+			"item_name"		"#DOTA_Item_Seed_of_Sorrow"
+			"item_rarity"		"rare"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"733.883545 826.464661 151.275116"
+							"PortraitAngles"		"0.414369 229.681503 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"2311.540039"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitAnimationActivity"		"ACT_DOTA_LOADOUT"
+					"PortraitAnimationCycle"		"0.648485"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"0"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_leshrac"		"1"
+			}
+		}
+		"25680"
+		{
+			"name"		"Cannonroar Confessor - Arms"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-25"
+			"image_inventory"		"econ/items/lion/lion_dungeon_poacher_arms/lion_dungeon_poacher_arms"
+			"item_name"		"#DOTA_Item_Cannonroar_Confessor__Arms"
+			"item_rarity"		"immortal"
+			"item_slot"		"arms"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/lion/lion_dungeon_poacher_arms/lion_dungeon_poacher_arms.vmdl"
+			"override_attack_attachments"		"1"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"123.649033 4.270319 150.146118"
+					"PortraitLightAngles"		"37.941284 160.988159 0.000000"
+					"PortraitLightFOV"		"46"
+					"PortraitLightDistance"		"148"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"2.100000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.725000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 0.300000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 0.200000"
+					"PortraitBackgroundColor3"		"1.000000 0.300000 0.300000"
+					"PortraitBackgroundColor4"		"1.000000 0.200000 0.100000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-9.030 40.530 42.700"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"261.441772 74.003723 132.442230"
+							"PortraitAngles"		"16.759644 187.926636 -4.707642"
+							"PortraitFOV"		"34"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"1"
+				"tradable after date"		"1763683200"
+				"can_equip_as_ability_effects"
+				{
+					"attribute_class"		"can_equip_as_ability_effects"
+					"value"		"4"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_lion"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"activity"
+					"asset"		"ALL"
+					"modifier"		"dungeon_poacher"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/lion/dungeon_poacher/dungeon_poacher_arms_ambient.vpcf"
+				}
+				"asset_modifier"
+				{
+					"type"		"ability_icon"
+					"asset"		"lion_finger_of_death"
+					"modifier"		"lion/dungeon_poacher/dungeon_poacher_finger_of_death"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_lion/lion_spell_finger_of_death_charge.vpcf"
+					"modifier"		"particles/econ/items/lion/dungeon_poacher/dungeon_poacher_finger_charge.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_lion/lion_spell_finger_of_death.vpcf"
+					"modifier"		"particles/econ/items/lion/dungeon_poacher/dungeon_poacher_finger.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"sound"
+					"asset"		"Hero_Lion.FingerOfDeath.Precast"
+					"modifier"		"Hero_Lion.FingerOfDeath.Precast.2025"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+				"asset_modifier"
+				{
+					"type"		"sound"
+					"asset"		"Hero_Lion.FingerOfDeath"
+					"modifier"		"Hero_Lion.FingerOfDeath.2025"
+					"apply_when_equipped_in_ability_effects_slot"		"4"
+				}
+			}
+		}
+		"25681"
+		{
+			"name"		"Cannonroar Confessor - Back"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-25"
+			"image_inventory"		"econ/items/lion/lion_dungeon_poacher_back/lion_dungeon_poacher_back"
+			"item_name"		"#DOTA_Item_Cannonroar_Confessor__Back"
+			"item_rarity"		"mythical"
+			"item_slot"		"back"
+			"model_player"		"models/items/lion/lion_dungeon_poacher_back/lion_dungeon_poacher_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"116.608223 -39.271309 198.093063"
+					"PortraitLightAngles"		"24.169922 163.333740 0.000000"
+					"PortraitLightFOV"		"53"
+					"PortraitLightDistance"		"148"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"2.100000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.725000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 0.300000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 0.200000"
+					"PortraitBackgroundColor3"		"1.000000 0.300000 0.300000"
+					"PortraitBackgroundColor4"		"1.000000 0.200000 0.100000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-9.030 40.530 42.700"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"151.647171 -91.527916 166.447952"
+							"PortraitAngles"		"6.981812 149.831543 0.000000"
+							"PortraitFOV"		"49"
+							"PortraitFar"		"237"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"1"
+				"tradable after date"		"1763683200"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_lion"		"1"
+			}
+		}
+		"25700"
+		{
+			"name"		"Cannonroar Confessor - Head"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-25"
+			"image_inventory"		"econ/items/lion/lion_dungeon_poacher_wearable/lion_dungeon_poacher_wearable"
+			"item_name"		"#DOTA_Item_Cannonroar_Confessor__Head"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/lion/lion_dungeon_poacher_wearable/lion_dungeon_poacher_wearable.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 403.187500"
+							"PortraitAngles"		"28.490007 212.830048 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"1"
+				"tradable after date"		"1763683200"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_lion"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+			}
+		}
+		"25701"
+		{
+			"name"		"Cannonroar Confessor - Shoulder"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-25"
+			"image_inventory"		"econ/items/lion/lion_dungeon_poacher_shoulder/lion_dungeon_poacher_shoulder"
+			"item_name"		"#DOTA_Item_Cannonroar_Confessor__Shoulder"
+			"item_rarity"		"mythical"
+			"item_slot"		"shoulder"
+			"match_cycle_to_parent"		"0"
+			"model_player"		"models/items/lion/lion_dungeon_poacher_shoulder/lion_dungeon_poacher_shoulder.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"116.608223 -39.271309 198.093063"
+					"PortraitLightAngles"		"24.169922 163.333740 0.000000"
+					"PortraitLightFOV"		"53"
+					"PortraitLightDistance"		"148"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"2.100000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.725000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 0.300000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 0.200000"
+					"PortraitBackgroundColor3"		"1.000000 0.300000 0.300000"
+					"PortraitBackgroundColor4"		"1.000000 0.200000 0.100000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-9.030 40.530 42.700"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-116.336678 101.922081 88.995270"
+							"PortraitAngles"		"11.193039 318.092834 0.000000"
+							"PortraitFOV"		"46"
+							"PortraitFar"		"5000"
+						}
+					}
+					"hero_presets"
+					{
+						"Default"
+						{
+							"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+						}
+					}
+					"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+					"GodraysFXColor"		"1.000000 1.000000 1.000000"
+					"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+					"PortraitPlayIdleExpression"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+					"PortraitVignetteItem"		"0"
+					"PortraitAllowAnimatedPortrait"		"1"
+				}
+			}
+			"static_attributes"
+			{
+				"workshop accepted"		"1"
+				"tradable after date"		"1763683200"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_lion"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+				"asset_modifier"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/lion/dungeon_poacher/dungeon_poacher_shoulder_ambient.vpcf"
+				}
+			}
+		}
+		"25702"
+		{
+			"name"		"Seed of Sorrow - Back"
+			"prefab"		"wearable"
+			"creation_date"		"2022-10-25"
+			"image_inventory"		"econ/items/leshrac/leshrac_keeper_of_the_caves_back/leshrac_keeper_of_the_caves_back"
+			"item_name"		"#DOTA_Item_Seed_of_Sorrow__Back"
+			"item_rarity"		"rare"
+			"item_slot"		"back"
+			"model_player"		"models/items/leshrac/leshrac_keeper_of_the_caves_back/leshrac_keeper_of_the_caves_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"105.330002 -9.830000 232.940002"
+					"PortraitLightAngles"		"147.690002 330.489990 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"91"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.200000 0.400000 0.600000"
+					"PortraitBackgroundColor2"		"0.100000 0.000000 0.100000"
+					"PortraitBackgroundColor3"		"0.100000 0.000000 0.100000"
+					"PortraitBackgroundColor4"		"0.100000 0.200000 0.400000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-29.340 -20.790 57.410"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-46.725456 -58.162937 208.986298"
+							"PortraitAngles"		"19.599609 31.212158 359.802246"
+							"PortraitFOV"		"50"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_leshrac"		"1"
+			}
+			"visuals"
+			{
+				"skip_model_combine"		"1"
+			}
+		}
 		"25703"
 		{
 			"name"		"Cannonroar Confessor - Weapon"
@@ -142855,7 +145819,7 @@
 				{
 					"type"		"particle"
 					"asset"		"particles/units/heroes/hero_furion/furion_wrath_of_nature.vpcf"
-					"modifier"		"particles/_2econ/items/natures_prophet/natures_prophet_ti9_immortal/natures_prophet_ti9_wrath_crimson.vpcf"
+					"modifier"		"particles/econ/items/natures_prophet/natures_prophet_ti9_immortal/natures_prophet_ti9_wrath_crimson.vpcf"
 					"apply_when_equipped_in_ability_effects_slot"		"4"
 				}
 				"asset_modifier"
@@ -148793,3602 +151757,6 @@
 				"type"		"dynamic_sticker"
 				"sticker_type"		"talent"
 				"id"		"665124"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29702"
-		{
-			"name"		"Ares Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_136780564"
-			"image_inventory"		"talentcontent/season_10/photos/136780564_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_136780564_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_136780564_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_136780564_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_136780564_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_136780564_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"136780564"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29703"
-		{
-			"name"		"Nomad Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_41475731"
-			"image_inventory"		"talentcontent/season_10/photos/41475731_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_41475731_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_41475731_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_41475731_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_41475731_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_41475731_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"41475731"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29704"
-		{
-			"name"		"TeaGuvnor Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_270293472"
-			"image_inventory"		"talentcontent/season_10/photos/270293472_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_270293472_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_270293472_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_270293472_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_270293472_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_270293472_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"270293472"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29705"
-		{
-			"name"		"MLPDotA Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_87024653"
-			"image_inventory"		"talentcontent/season_10/photos/87024653_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_87024653_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_87024653_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_87024653_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_87024653_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_87024653_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"87024653"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29706"
-		{
-			"name"		"johnxfire Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_37899842"
-			"image_inventory"		"talentcontent/season_10/photos/37899842_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_37899842_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_37899842_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_37899842_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_37899842_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_37899842_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"37899842"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29707"
-		{
-			"name"		"Moxxi Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_181866849"
-			"image_inventory"		"talentcontent/season_10/photos/181866849_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_181866849_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_181866849_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_181866849_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_181866849_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_181866849_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"181866849"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29708"
-		{
-			"name"		"Wagamama Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_32995405"
-			"image_inventory"		"talentcontent/season_10/photos/32995405_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_32995405_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_32995405_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_32995405_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_32995405_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_32995405_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"32995405"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29709"
-		{
-			"name"		"Sheever Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_37147003"
-			"image_inventory"		"talentcontent/season_10/photos/37147003_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_37147003_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_37147003_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_37147003_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_37147003_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_37147003_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"37147003"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29710"
-		{
-			"name"		"NatTea Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_242846025"
-			"image_inventory"		"talentcontent/season_10/photos/242846025_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_242846025_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_242846025_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_242846025_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_242846025_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_242846025_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"242846025"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29711"
-		{
-			"name"		"Pyrion Flax Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_9332911"
-			"image_inventory"		"talentcontent/season_10/photos/9332911_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_9332911_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_9332911_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_9332911_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_9332911_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_9332911_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"9332911"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29712"
-		{
-			"name"		"Sheepsticked Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_97577101"
-			"image_inventory"		"talentcontent/season_10/photos/97577101_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_97577101_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_97577101_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_97577101_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_97577101_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_97577101_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"97577101"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29713"
-		{
-			"name"		"Jenkins Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_95145869"
-			"image_inventory"		"talentcontent/season_10/photos/95145869_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_95145869_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_95145869_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_95145869_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_95145869_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_95145869_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"95145869"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29714"
-		{
-			"name"		"Resolution Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_86725175"
-			"image_inventory"		"talentcontent/season_10/photos/86725175_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_86725175_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_86725175_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_86725175_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_86725175_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_86725175_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"86725175"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29715"
-		{
-			"name"		"Ephey Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_196628643"
-			"image_inventory"		"talentcontent/season_10/photos/196628643_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_196628643_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_196628643_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_196628643_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_196628643_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_196628643_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"196628643"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29716"
-		{
-			"name"		"Purge Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_256125365"
-			"image_inventory"		"talentcontent/season_10/photos/256125365_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_256125365_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_256125365_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_256125365_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_256125365_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_256125365_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"256125365"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29717"
-		{
-			"name"		"tsunami Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_2744346"
-			"image_inventory"		"talentcontent/season_10/photos/2744346_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_2744346_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_2744346_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_2744346_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_2744346_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_2744346_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"2744346"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29718"
-		{
-			"name"		"Fogged Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_5448108"
-			"image_inventory"		"talentcontent/season_10/photos/5448108_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_5448108_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_5448108_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_5448108_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_5448108_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_5448108_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"5448108"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29719"
-		{
-			"name"		"SUNSfan Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_690740"
-			"image_inventory"		"talentcontent/season_10/photos/690740_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_690740_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_690740_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_690740_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_690740_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_690740_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"690740"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29720"
-		{
-			"name"		"syndereN Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_4281729"
-			"image_inventory"		"talentcontent/season_10/photos/4281729_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_4281729_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_4281729_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_4281729_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_4281729_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_4281729_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"4281729"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29721"
-		{
-			"name"		"Cap Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_58380135"
-			"image_inventory"		"talentcontent/season_10/photos/58380135_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_58380135_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_58380135_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_58380135_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_58380135_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_58380135_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"58380135"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29722"
-		{
-			"name"		"SVG Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_47434686"
-			"image_inventory"		"talentcontent/season_10/photos/47434686_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_47434686_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_47434686_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_47434686_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_47434686_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_47434686_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"47434686"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29723"
-		{
-			"name"		"Trent Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_70090192"
-			"image_inventory"		"talentcontent/season_10/photos/70090192_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_70090192_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_70090192_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_70090192_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_70090192_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_70090192_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"70090192"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29724"
-		{
-			"name"		"Lyrical Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_193673646"
-			"image_inventory"		"talentcontent/season_10/photos/193673646_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_193673646_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_193673646_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_193673646_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_193673646_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_193673646_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"193673646"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29725"
-		{
-			"name"		"Snare Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_112035603"
-			"image_inventory"		"talentcontent/season_10/photos/112035603_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_112035603_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_112035603_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_112035603_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_112035603_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_112035603_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"112035603"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29726"
-		{
-			"name"		"lizZard Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_110155287"
-			"image_inventory"		"talentcontent/season_10/photos/110155287_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_110155287_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_110155287_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_110155287_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_110155287_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_110155287_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"110155287"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29727"
-		{
-			"name"		"WinteR Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_86762037"
-			"image_inventory"		"talentcontent/season_10/photos/86762037_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_86762037_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_86762037_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_86762037_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_86762037_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_86762037_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"86762037"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29728"
-		{
-			"name"		"Slacks Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_68186278"
-			"image_inventory"		"talentcontent/season_10/photos/68186278_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_68186278_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_68186278_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_68186278_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_68186278_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_68186278_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"68186278"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29729"
-		{
-			"name"		"Tokki Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_104324194"
-			"image_inventory"		"talentcontent/season_10/photos/104324194_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_104324194_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_104324194_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_104324194_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_104324194_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_104324194_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"104324194"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29730"
-		{
-			"name"		"Jin Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_78601976"
-			"image_inventory"		"talentcontent/season_10/photos/78601976_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_78601976_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_78601976_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_78601976_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_78601976_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_78601976_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"78601976"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29731"
-		{
-			"name"		"Tainim Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_123127736"
-			"image_inventory"		"talentcontent/season_10/photos/123127736_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_123127736_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123127736_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123127736_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123127736_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123127736_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"123127736"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29732"
-		{
-			"name"		"Nela Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_1222248677"
-			"image_inventory"		"talentcontent/season_10/photos/1222248677_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_1222248677_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_1222248677_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_1222248677_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_1222248677_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_1222248677_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"1222248677"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29733"
-		{
-			"name"		"Necca Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_123156879"
-			"image_inventory"		"talentcontent/season_10/photos/123156879_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_123156879_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123156879_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123156879_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123156879_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123156879_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"123156879"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29734"
-		{
-			"name"		"Nois Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_198163645"
-			"image_inventory"		"talentcontent/season_10/photos/198163645_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_198163645_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_198163645_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_198163645_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_198163645_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_198163645_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"198163645"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29735"
-		{
-			"name"		"MiHawk Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_125455301"
-			"image_inventory"		"talentcontent/season_10/photos/125455301_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_125455301_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_125455301_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_125455301_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_125455301_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_125455301_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"125455301"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29736"
-		{
-			"name"		"Er-Kratos Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_59690707"
-			"image_inventory"		"talentcontent/season_10/photos/59690707_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_59690707_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_59690707_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_59690707_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_59690707_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_59690707_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"59690707"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29737"
-		{
-			"name"		"TaO Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_314468507"
-			"image_inventory"		"talentcontent/season_10/photos/314468507_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_314468507_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_314468507_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_314468507_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_314468507_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_314468507_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"314468507"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29738"
-		{
-			"name"		"Maverick Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_121604932"
-			"image_inventory"		"talentcontent/season_10/photos/121604932_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_121604932_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_121604932_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_121604932_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_121604932_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_121604932_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"121604932"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29739"
-		{
-			"name"		"Tio Inka Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_128947109"
-			"image_inventory"		"talentcontent/season_10/photos/128947109_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_128947109_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_128947109_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_128947109_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_128947109_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_128947109_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"128947109"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29740"
-		{
-			"name"		"Giulio Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_116326606"
-			"image_inventory"		"talentcontent/season_10/photos/116326606_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_116326606_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_116326606_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_116326606_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_116326606_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_116326606_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"116326606"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29741"
-		{
-			"name"		"Blue Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_40936819"
-			"image_inventory"		"talentcontent/season_10/photos/40936819_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_40936819_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_40936819_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_40936819_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_40936819_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_40936819_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"40936819"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29742"
-		{
-			"name"		"Flapjack Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_74378317"
-			"image_inventory"		"talentcontent/season_10/photos/74378317_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_74378317_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_74378317_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_74378317_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_74378317_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_74378317_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"74378317"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29743"
-		{
-			"name"		"Avo+ Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_49036093"
-			"image_inventory"		"talentcontent/season_10/photos/49036093_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_49036093_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_49036093_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_49036093_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_49036093_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_49036093_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"49036093"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29744"
-		{
-			"name"		"Mr.Choco Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_104196230"
-			"image_inventory"		"talentcontent/season_10/photos/104196230_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_104196230_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_104196230_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_104196230_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_104196230_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_104196230_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"104196230"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29745"
-		{
-			"name"		"Caosfenix Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_99431452"
-			"image_inventory"		"talentcontent/season_10/photos/99431452_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_99431452_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_99431452_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_99431452_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_99431452_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_99431452_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"99431452"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29746"
-		{
-			"name"		"Patrick Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_97629760"
-			"image_inventory"		"talentcontent/season_10/photos/97629760_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_97629760_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_97629760_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_97629760_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_97629760_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_97629760_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"97629760"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29747"
-		{
-			"name"		"AxL- Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_49310752"
-			"image_inventory"		"talentcontent/season_10/photos/49310752_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_49310752_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_49310752_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_49310752_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_49310752_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_49310752_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"49310752"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29748"
-		{
-			"name"		"Vadare Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_322364182"
-			"image_inventory"		"talentcontent/season_10/photos/322364182_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_322364182_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_322364182_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_322364182_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_322364182_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_322364182_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"322364182"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29749"
-		{
-			"name"		"Lucky Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_123044675"
-			"image_inventory"		"talentcontent/season_10/photos/123044675_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_123044675_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123044675_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123044675_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123044675_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123044675_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"123044675"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29750"
-		{
-			"name"		"Masoku Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_94923783"
-			"image_inventory"		"talentcontent/season_10/photos/94923783_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_94923783_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_94923783_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_94923783_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_94923783_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_94923783_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"94923783"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29751"
-		{
-			"name"		"Cutipo Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_112151448"
-			"image_inventory"		"talentcontent/season_10/photos/112151448_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_112151448_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_112151448_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_112151448_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_112151448_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_112151448_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"112151448"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29752"
-		{
-			"name"		"Dkgamer Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_102556298"
-			"image_inventory"		"talentcontent/season_10/photos/102556298_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_102556298_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_102556298_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_102556298_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_102556298_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_102556298_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"102556298"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29753"
-		{
-			"name"		"Judro Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_122501532"
-			"image_inventory"		"talentcontent/season_10/photos/122501532_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_122501532_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_122501532_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_122501532_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_122501532_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_122501532_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"122501532"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29754"
-		{
-			"name"		"DoRaYaKi Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_1112008831"
-			"image_inventory"		"talentcontent/season_10/photos/1112008831_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_1112008831_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_1112008831_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_1112008831_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_1112008831_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_1112008831_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"1112008831"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29755"
-		{
-			"name"		"Study Caster Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_187871574"
-			"image_inventory"		"talentcontent/season_10/photos/187871574_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_187871574_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_187871574_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_187871574_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_187871574_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_187871574_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"187871574"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29756"
-		{
-			"name"		"Sdn Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_86750861"
-			"image_inventory"		"talentcontent/season_10/photos/86750861_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_86750861_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_86750861_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_86750861_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_86750861_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_86750861_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"86750861"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29757"
-		{
-			"name"		"LavenderAA Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_103386764"
-			"image_inventory"		"talentcontent/season_10/photos/103386764_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_103386764_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_103386764_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_103386764_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_103386764_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_103386764_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"103386764"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29758"
-		{
-			"name"		"FreeAgain Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_123697330"
-			"image_inventory"		"talentcontent/season_10/photos/123697330_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_123697330_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123697330_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123697330_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123697330_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_123697330_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"123697330"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29759"
-		{
-			"name"		"Xxr Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_286580656"
-			"image_inventory"		"talentcontent/season_10/photos/286580656_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_286580656_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_286580656_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_286580656_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_286580656_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_286580656_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"286580656"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29760"
-		{
-			"name"		"Yuno Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_92607797"
-			"image_inventory"		"talentcontent/season_10/photos/92607797_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_92607797_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_92607797_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_92607797_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_92607797_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_92607797_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"92607797"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29761"
-		{
-			"name"		"Wind Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_96877519"
-			"image_inventory"		"talentcontent/season_10/photos/96877519_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_96877519_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_96877519_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_96877519_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_96877519_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_96877519_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"96877519"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29762"
-		{
-			"name"		"M4 Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_136356404"
-			"image_inventory"		"talentcontent/season_10/photos/136356404_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_136356404_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_136356404_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_136356404_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_136356404_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_136356404_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"136356404"
-				"sticker_qualities"
-				{
-					"4"		"unique"
-					"22"		"glitter"
-					"23"		"holo"
-					"24"		"gold"
-				}
-			}
-			"static_attributes"
-			{
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-		}
-		"29763"
-		{
-			"name"		"Ero Talent Sticker - TI 2023"
-			"item_name"		"#DOTA_Item_TalentSticker_Season10_182379128"
-			"image_inventory"		"talentcontent/season_10/photos/182379128_photo"
-			"prefab"		"sticker"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2023"
-			"creation_date"		"2023-10-05"
-			"item_description"		"#DOTA_Item_TalentSticker_Season10_182379128_desc"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"4"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_182379128_0_mat.vmat"
-				}
-				"asset_modifier1"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"22"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_182379128_1_mat.vmat"
-				}
-				"asset_modifier2"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"23"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_182379128_2_mat.vmat"
-				}
-				"asset_modifier3"
-				{
-					"type"		"dynamic_sticker"
-					"StickerQuality"		"24"
-					"modifier"		"materials/stickers/season_10/talent/materials/sticker_10_182379128_3_mat.vmat"
-				}
-			}
-			"tool"
-			{
-				"type"		"dynamic_sticker"
-				"sticker_type"		"talent"
-				"id"		"182379128"
 				"sticker_qualities"
 				{
 					"4"		"unique"

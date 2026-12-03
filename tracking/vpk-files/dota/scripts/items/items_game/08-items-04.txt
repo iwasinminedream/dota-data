@@ -1,3 +1,2106 @@
+		"8903"
+		{
+			"name"		"Belt of the Jade General"
+			"prefab"		"wearable"
+			"creation_date"		"2017-01-05"
+			"image_inventory"		"econ/items/earth_spirit/the_jade_general_belt/the_jade_general_belt"
+			"item_name"		"#DOTA_Item_Belt_of_the_Jade_General"
+			"item_rarity"		"rare"
+			"item_slot"		"belt"
+			"item_type_name"		"#DOTA_WearableType_Belt"
+			"model_player"		"models/items/earth_spirit/the_jade_general_belt/the_jade_general_belt.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"259.639862 -104.956139 212.561157"
+					"PortraitLightAngles"		"28.284302 155.720215 0.000000"
+					"PortraitLightFOV"		"36"
+					"PortraitLightDistance"		"351"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"4.025000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.900000 0.100000 0.000000"
+					"PortraitBackgroundColor2"		"0.900000 0.300000 0.000000"
+					"PortraitBackgroundColor3"		"0.900000 0.500000 1.000000"
+					"PortraitBackgroundColor4"		"0.900000 0.300000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-3.070 17.250 4.660"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"337.605957 39.834736 127.653366"
+							"PortraitAngles"		"10.568848 186.838989 0.000000"
+							"PortraitFOV"		"30"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_earth_spirit"		"1"
+			}
+		}
+		"8904"
+		{
+			"name"		"Style of the Jade General"
+			"prefab"		"wearable"
+			"creation_date"		"2017-01-05"
+			"image_inventory"		"econ/items/earth_spirit/the_jade_general_head/the_jade_general_head"
+			"item_name"		"#DOTA_Item_Style_of_the_Jade_General"
+			"item_rarity"		"rare"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_Head"
+			"model_player"		"models/items/earth_spirit/the_jade_general_head/the_jade_general_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"143.794876 -70.278282 226.372162"
+					"PortraitLightAngles"		"24.543457 155.917969 0.000000"
+					"PortraitLightFOV"		"27"
+					"PortraitLightDistance"		"222"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"4.025000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.900000 0.100000 0.000000"
+					"PortraitBackgroundColor2"		"0.900000 0.300000 0.000000"
+					"PortraitBackgroundColor3"		"0.900000 0.500000 1.000000"
+					"PortraitBackgroundColor4"		"0.900000 0.300000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-3.070 17.250 4.660"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"209.856049 -53.400875 252.938766"
+							"PortraitAngles"		"21.086853 163.754318 0.000000"
+							"PortraitFOV"		"19"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_earth_spirit"		"1"
+			}
+		}
+		"8905"
+		{
+			"name"		"Armor of the Jade General"
+			"prefab"		"wearable"
+			"creation_date"		"2017-01-05"
+			"image_inventory"		"econ/items/earth_spirit/the_jade_general_neck/the_jade_general_neck"
+			"item_name"		"#DOTA_Item_Armor_of_the_Jade_General"
+			"item_rarity"		"rare"
+			"item_slot"		"neck"
+			"item_type_name"		"#DOTA_WearableType_neck"
+			"model_player"		"models/items/earth_spirit/the_jade_general_neck/the_jade_general_neck.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"232.478699 -94.809067 265.134796"
+					"PortraitLightAngles"		"28.284302 155.720215 0.000000"
+					"PortraitLightFOV"		"36"
+					"PortraitLightDistance"		"351"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"4.025000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.900000 0.100000 0.000000"
+					"PortraitBackgroundColor2"		"0.900000 0.300000 0.000000"
+					"PortraitBackgroundColor3"		"0.900000 0.500000 1.000000"
+					"PortraitBackgroundColor4"		"0.900000 0.300000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-3.070 17.250 4.660"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"331.787079 300.561951 192.863708"
+							"PortraitAngles"		"13.632950 215.016800 0.000000"
+							"PortraitFOV"		"14.439000"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_earth_spirit"		"1"
+			}
+		}
+		"8906"
+		{
+			"name"		"Staff of the Jade General"
+			"prefab"		"wearable"
+			"creation_date"		"2017-01-05"
+			"image_inventory"		"econ/items/earth_spirit/the_jade_general_weapon/the_jade_general_weapon"
+			"item_name"		"#DOTA_Item_Staff_of_the_Jade_General"
+			"item_rarity"		"rare"
+			"item_type_name"		"#DOTA_WearableType_Staff"
+			"model_player"		"models/items/earth_spirit/the_jade_general_weapon/the_jade_general_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-220.176712 -119.329781 378.517212"
+					"PortraitLightAngles"		"77.294312 44.719849 0.000000"
+					"PortraitLightFOV"		"48"
+					"PortraitLightDistance"		"374.170013"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.500000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"4.366000"
+					"PortraitAmbientDirection"		"-26.570 -12.970 -12.360"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"231.523956 131.843719 338.029205"
+							"PortraitAngles"		"49.756672 239.039124 -81.360001"
+							"PortraitFOV"		"29.924999"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"1"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_earth_spirit"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/units/heroes/hero_earth_spirit/espirit_ambient_weapon.vpcf"
+				}
+			}
+		}
+		"8907"
+		{
+			"name"		"Bracers of the Shattered Vanguard"
+			"prefab"		"wearable"
+			"creation_date"		"2017-01-05"
+			"image_inventory"		"econ/items/axe/armor_of_the_wrought_legion_misc/armor_of_the_wrought_legion_misc"
+			"item_name"		"#DOTA_Item_Bracers_of_the_Shattered_Vanguard"
+			"item_rarity"		"mythical"
+			"item_slot"		"misc"
+			"item_type_name"		"#DOTA_WearableType_Misc"
+			"model_player"		"models/items/axe/armor_of_the_wrought_legion_misc/armor_of_the_wrought_legion_misc.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"cameras"
+					{
+						"Default"
+						{
+							"PortraitPosition"		"480.132111 302.748627 403.187500"
+							"PortraitAngles"		"28.490007 212.830048 0.000000"
+							"PortraitFOV"		"16"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
+					"PortraitLightAngles"		"54.790001 171.699997 0.000000"
+					"PortraitLightFOV"		"120"
+					"PortraitLightDistance"		"336"
+					"PortraitLightColor"		"254 248 242"
+					"PortraitLightScale"		"2"
+					"PortraitShadowColor"		"74 74 74"
+					"PortraitShadowScale"		"1"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"PortraitAmbientColor"		"79 108 108"
+					"PortraitAmbientScale"		"1"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"1"
+					"PortraitHideHero"		"0"
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_axe"		"1"
+			}
+		}
+		"8908"
+		{
+			"name"		"Belt of the Shattered Vanguard"
+			"prefab"		"wearable"
+			"creation_date"		"2017-01-05"
+			"image_inventory"		"econ/items/axe/armor_of_the_wrought_legion_belt/armor_of_the_wrought_legion_belt"
+			"item_name"		"#DOTA_Item_Belt_of_the_Shattered_Vanguard"
+			"item_rarity"		"mythical"
+			"item_slot"		"belt"
+			"item_type_name"		"#DOTA_WearableType_Belt"
+			"model_player"		"models/items/axe/armor_of_the_wrought_legion_belt/armor_of_the_wrought_legion_belt.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"126.381096 -155.780991 13.436218"
+					"PortraitLightAngles"		"336.555176 132.555542 0.000000"
+					"PortraitLightFOV"		"69"
+					"PortraitLightDistance"		"235"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 0.500000 0.500000"
+					"PortraitBackgroundColor2"		"1.000000 0.800000 0.900000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.500000 0.500000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.483333"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"189.124222 -188.267868 -1.476883"
+							"PortraitAngles"		"347.634888 137.213745 0.000000"
+							"PortraitFOV"		"27"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"visuals"
+			{
+				"asset_modifier"
+				{
+					"type"		"additional_wearable"
+					"asset"		"models/items/axe/ti9_jungle_axe/axe_ti9__undie.vmdl"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_axe"		"1"
+			}
+		}
+		"8909"
+		{
+			"name"		"Pauldrons of the Shattered Vanguard"
+			"prefab"		"wearable"
+			"creation_date"		"2017-01-05"
+			"image_inventory"		"econ/items/axe/armor_of_the_wrought_legion_armor/armor_of_the_wrought_legion_armor"
+			"item_name"		"#DOTA_Item_Pauldrons_of_the_Shattered_Vanguard"
+			"item_rarity"		"mythical"
+			"item_slot"		"armor"
+			"item_type_name"		"#DOTA_WearableType_Armor"
+			"model_player"		"models/items/axe/armor_of_the_wrought_legion_armor/armor_of_the_wrought_legion_armor.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"75.442070 -107.394630 222.934769"
+					"PortraitLightAngles"		"33.305054 135.977783 0.000000"
+					"PortraitLightFOV"		"63"
+					"PortraitLightDistance"		"262"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.025000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 0.500000 0.500000"
+					"PortraitBackgroundColor2"		"1.000000 0.800000 0.900000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.500000 0.500000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.383333"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-76.520 7.960 38.340"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"138.184586 -123.953865 203.573318"
+							"PortraitAngles"		"19.995117 144.536133 0.000000"
+							"PortraitFOV"		"38"
+							"PortraitFar"		"785"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_axe"		"1"
+			}
+		}
+		"8910"
+		{
+			"name"		"Helm of the Shattered Vanguard"
+			"prefab"		"wearable"
+			"creation_date"		"2017-01-05"
+			"image_inventory"		"econ/items/axe/armor_of_the_wrought_legion_head/armor_of_the_wrought_legion_head"
+			"item_name"		"#DOTA_Item_Helm_of_the_Shattered_Vanguard"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_Head"
+			"model_player"		"models/items/axe/armor_of_the_wrought_legion_head/armor_of_the_wrought_legion_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"128.820908 -36.531082 223.903809"
+					"PortraitLightAngles"		"56.509998 182.289993 0.000000"
+					"PortraitLightFOV"		"63"
+					"PortraitLightDistance"		"207"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.025000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 0.500000 0.500000"
+					"PortraitBackgroundColor2"		"1.000000 0.800000 0.900000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.500000 0.500000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-76.520 7.960 38.340"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"122.499413 -105.354866 133.245224"
+							"PortraitAngles"		"347.387695 145.585327 0.000000"
+							"PortraitFOV"		"30"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_axe"		"1"
+			}
+		}
+		"8911"
+		{
+			"name"		"Tricorn of the Roving Pathfinder"
+			"prefab"		"wearable"
+			"creation_date"		"2016-09-14"
+			"event_id"		"EVENT_ID_WINTER_MAJOR_2017"
+			"image_inventory"		"econ/items/windrunner/the_swift_pathfinder_swift_pathfinders_hat_v2/the_swift_pathfinder_swift_pathfinders_hat_v2"
+			"item_name"		"#DOTA_Item_Tricorn_of_the_Roving_Pathfinder"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_Head"
+			"model_player"		"models/items/windrunner/the_swift_pathfinder_swift_pathfinders_hat_v2/the_swift_pathfinder_swift_pathfinders_hat_v2.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"58.592731 -36.769268 158.361969"
+					"PortraitLightAngles"		"33.129272 162.273560 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"120"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"0.100000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.700000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"1.830 -13.960 -6.470"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"48.272015 -43.053707 141.095306"
+							"PortraitAngles"		"357.745422 138.786316 2.296143"
+							"PortraitFOV"		"46.479000"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_windrunner"		"1"
+			}
+		}
+		"8912"
+		{
+			"name"		"Scarf of the Roving Pathfinder"
+			"prefab"		"wearable"
+			"creation_date"		"2016-09-14"
+			"event_id"		"EVENT_ID_WINTER_MAJOR_2017"
+			"image_inventory"		"econ/items/windrunner/the_swift_pathfinder_swift_pathfinders_cape/the_swift_pathfinder_swift_pathfinders_cape"
+			"item_name"		"#DOTA_Item_Scarf_of_the_Roving_Pathfinder"
+			"item_rarity"		"mythical"
+			"item_slot"		"back"
+			"item_type_name"		"#DOTA_WearableType_Back"
+			"model_player"		"models/items/windrunner/the_swift_pathfinder_swift_pathfinders_cape/the_swift_pathfinder_swift_pathfinders_cape.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-403.439484 -33.612396 103.770721"
+					"PortraitLightAngles"		"21.278416 -7.107557 0.377038"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"120"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"0.100000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.700000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"1.830 -13.960 -6.470"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-58.959755 96.783020 110.519493"
+							"PortraitAngles"		"22.217939 299.324982 0.477905"
+							"PortraitFOV"		"90"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_windrunner"		"1"
+			}
+		}
+		"8913"
+		{
+			"name"		"Flow of the Flowering Shade"
+			"prefab"		"wearable"
+			"creation_date"		"2015-05-29"
+			"event_id"		"EVENT_ID_FALL_MAJOR_2015"
+			"image_inventory"		"econ/items/spectre/phantasmal_disruptions_belt/phantasmal_disruptions_belt"
+			"item_description"		"#DOTA_Item_Desc_Flow_of_the_Flowering_Shade"
+			"item_name"		"#DOTA_Item_Flow_of_the_Flowering_Shade"
+			"item_rarity"		"mythical"
+			"item_slot"		"belt"
+			"item_type_name"		"#DOTA_WearableType_Dress"
+			"model_player"		"models/items/spectre/phantasmal_disruptions_belt/phantasmal_disruptions_belt.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"88.099358 -10.352940 168.862015"
+					"PortraitLightAngles"		"36.419678 174.765015 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"196"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.160000"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-14.590 42.120 -5.590"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"325.977051 -110.057716 29.898968"
+							"PortraitAngles"		"355.061646 168.052368 357.901611"
+							"PortraitFOV"		"47"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_spectre"		"1"
+			}
+			"branding"
+			{
+				"corporation_id"		"88508515"
+			}
+		}
+		"8914"
+		{
+			"name"		"Drape of the Flowering Shade"
+			"prefab"		"wearable"
+			"creation_date"		"2015-05-29"
+			"event_id"		"EVENT_ID_FALL_MAJOR_2015"
+			"image_inventory"		"econ/items/spectre/phantasmal_disruptions_shoulder/phantasmal_disruptions_shoulder"
+			"item_description"		"#DOTA_Item_Desc_Drape_of_the_Flowering_Shade"
+			"item_name"		"#DOTA_Item_Drape_of_the_Flowering_Shade"
+			"item_rarity"		"mythical"
+			"item_slot"		"shoulder"
+			"item_type_name"		"#DOTA_WearableType_Drape"
+			"model_player"		"models/items/spectre/phantasmal_disruptions_shoulder/phantasmal_disruptions_shoulder.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"88.099358 -10.352940 168.862015"
+					"PortraitLightAngles"		"36.419678 174.765015 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"196"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.160000"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-14.590 42.120 -5.590"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"352.617432 -100.780342 102.485649"
+							"PortraitAngles"		"355.061646 168.052368 357.901611"
+							"PortraitFOV"		"47"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_spectre"		"1"
+			}
+			"branding"
+			{
+				"corporation_id"		"88508515"
+			}
+		}
+		"8915"
+		{
+			"name"		"Edge of the Flowering Shade"
+			"prefab"		"wearable"
+			"branding"
+			{
+				"corporation_id"		"88508515"
+			}
+			"creation_date"		"2015-05-29"
+			"event_id"		"EVENT_ID_FALL_MAJOR_2015"
+			"image_inventory"		"econ/items/spectre/phantasmal_disruptions_weapon/phantasmal_disruptions_weapon"
+			"item_description"		"#DOTA_Item_Desc_Edge_of_the_Flowering_Shade"
+			"item_name"		"#DOTA_Item_Edge_of_the_Flowering_Shade"
+			"item_rarity"		"mythical"
+			"item_type_name"		"#DOTA_WearableType_Blade"
+			"model_player"		"models/items/spectre/phantasmal_disruptions_weapon/phantasmal_disruptions_weapon.vmdl"
+			"particle_folder"		"particles/econ/items/spectre/spectre_phantasmal"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"71.389999 -3.180000 204.179993"
+					"PortraitLightAngles"		"54.110001 166.169998 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"99"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.332000"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-14.590 42.120 -5.590"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-158.170242 -388.543579 250.253082"
+							"PortraitAngles"		"24.082031 66.983643 17.545166"
+							"PortraitFOV"		"28"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_spectre"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/spectre/spectre_phantasmal/spectre_phantasmal_weapon_base_ambient.vpcf"
+					"style"		"0"
+				}
+				"asset_modifier1"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/spectre/spectre_phantasmal/spectre_phantasmal_weapon_ambient.vpcf"
+					"style"		"1"
+				}
+				"styles"
+				{
+					"0"
+					{
+						"name"		"#Flowering_Shade_Weapon_Default"
+						"alternate_icon"		"0"
+					}
+					"1"
+					{
+						"name"		"#Flowering_Shade_Weapon_Particle"
+						"alternate_icon"		"1"
+						"unlock"
+						{
+							"price"		"1"
+							"item_def"		"16735"
+						}
+					}
+				}
+				"alternate_icons"
+				{
+					"0"
+					{
+						"icon_path"		"econ/items/spectre/phantasmal_disruptions_weapon/phantasmal_disruptions_weapon"
+					}
+					"1"
+					{
+						"icon_path"		"econ/items/spectre/phantasmal_disruptions_weapon/phantasmal_disruptions_weapon_particle"
+					}
+				}
+				"skin"		"0"
+			}
+		}
+		"8916"
+		{
+			"name"		"Crest of the Flowering Shade"
+			"prefab"		"wearable"
+			"branding"
+			{
+				"corporation_id"		"88508515"
+			}
+			"creation_date"		"2015-05-29"
+			"event_id"		"EVENT_ID_FALL_MAJOR_2015"
+			"image_inventory"		"econ/items/spectre/phantasmal_disruptions_head/phantasmal_disruptions_head"
+			"item_description"		"#DOTA_Item_Desc_Crest_of_the_Flowering_Shade"
+			"item_name"		"#DOTA_Item_Crest_of_the_Flowering_Shade"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_Head"
+			"model_player"		"models/items/spectre/phantasmal_disruptions_head/phantasmal_disruptions_head.vmdl"
+			"particle_folder"		"particles/econ/items/spectre/spectre_phantasmal"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"227.647919 36.782967 155.828598"
+					"PortraitLightAngles"		"355.138550 193.079224 0.000000"
+					"PortraitLightFOV"		"41"
+					"PortraitLightDistance"		"294"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor3"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-14.590 42.120 -5.590"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"189.802338 -119.735092 203.785690"
+							"PortraitAngles"		"9.898682 146.365356 357.901611"
+							"PortraitFOV"		"37"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_spectre"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/spectre/spectre_phantasmal/spectre_phantasmal_head_ambient.vpcf"
+					"style"		"1"
+				}
+				"styles"
+				{
+					"0"
+					{
+						"name"		"#Flowering_Shade_Head_Default"
+						"alternate_icon"		"0"
+					}
+					"1"
+					{
+						"name"		"#Flowering_Shade_Head_Particle"
+						"alternate_icon"		"1"
+						"unlock"
+						{
+							"price"		"1"
+							"item_def"		"16735"
+						}
+					}
+				}
+				"alternate_icons"
+				{
+					"0"
+					{
+						"icon_path"		"econ/items/spectre/phantasmal_disruptions_head/phantasmal_disruptions_head"
+					}
+					"1"
+					{
+						"icon_path"		"econ/items/spectre/phantasmal_disruptions_head/phantasmal_disruptions_head_particle"
+					}
+				}
+				"skin"		"0"
+			}
+		}
+		"8917"
+		{
+			"name"		"Quiver of the Roving Pathfinder"
+			"prefab"		"wearable"
+			"creation_date"		"2016-09-14"
+			"event_id"		"EVENT_ID_WINTER_MAJOR_2017"
+			"image_inventory"		"econ/items/windrunner/the_swift_pathfinder_swift_pathfinders_quiver/the_swift_pathfinder_swift_pathfinders_quiver"
+			"item_name"		"#DOTA_Item_Quiver_of_the_Roving_Pathfinder"
+			"item_rarity"		"mythical"
+			"item_slot"		"offhand_weapon"
+			"item_type_name"		"#DOTA_WearableType_offhand_weapon"
+			"model_player"		"models/items/windrunner/the_swift_pathfinder_swift_pathfinders_quiver/the_swift_pathfinder_swift_pathfinders_quiver.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-345.220947 108.315468 175.795944"
+					"PortraitLightAngles"		"-5.505505 2.169037 -64.685417"
+					"PortraitLightFOV"		"51"
+					"PortraitLightDistance"		"94"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"0.100000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.700000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"1.830 -13.960 -6.470"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-150.969894 -78.097183 86.585556"
+							"PortraitAngles"		"8.036670 28.746758 -4.746094"
+							"PortraitFOV"		"34.108002"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_windrunner"		"1"
+			}
+		}
+		"8918"
+		{
+			"name"		"Sigil of Echoes"
+			"prefab"		"wearable"
+			"creation_date"		"2015-05-29"
+			"image_inventory"		"econ/items/vengefulspirit/echoes_eyrie_shoulder/echoes_eyrie_shoulder"
+			"item_name"		"#DOTA_Item_Sigil_of_Echoes"
+			"item_rarity"		"uncommon"
+			"item_slot"		"shoulder"
+			"item_type_name"		"#DOTA_WearableType_Wings"
+			"model_player"		"models/items/vengefulspirit/echoes_eyrie_shoulder/echoes_eyrie_shoulder.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"39.689999 -14.630000 186.050003"
+					"PortraitLightAngles"		"58.529999 137.720001 0.000000"
+					"PortraitLightFOV"		"90.000000"
+					"PortraitLightDistance"		"124.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"0.300000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5.000000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor3"		"0.600000 0.200000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.100000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.000000"
+					"PortraitAnimationRate"		"0.000000"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-73.210 165.240 14.040"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"248.926788 -70.187004 207.207611"
+							"PortraitAngles"		"15.172119 165.108032 0.296631"
+							"PortraitFOV"		"39.000000"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_vengefulspirit"		"1"
+			}
+		}
+		"8919"
+		{
+			"name"		"Helm of Echoes"
+			"prefab"		"wearable"
+			"creation_date"		"2015-05-29"
+			"image_inventory"		"econ/items/vengefulspirit/echoes_eyrie_head/echoes_eyrie_head"
+			"item_name"		"#DOTA_Item_Helm_of_Echoes"
+			"item_rarity"		"rare"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_Helmet"
+			"model_player"		"models/items/vengefulspirit/echoes_eyrie_head/echoes_eyrie_head.vmdl"
+			"particle_folder"		"particles/econ/items/vengeful/vengeful_echoes_eyrie"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"39.689999 -14.630000 186.050003"
+					"PortraitLightAngles"		"58.529999 137.720001 0.000000"
+					"PortraitLightFOV"		"90.000000"
+					"PortraitLightDistance"		"124.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"0.300000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5.000000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor3"		"0.600000 0.200000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.100000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.000000"
+					"PortraitAnimationRate"		"0.000000"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-73.210 165.240 14.040"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"291.499176 -94.191048 221.713226"
+							"PortraitAngles"		"11.343384 162.377930 0.296631"
+							"PortraitFOV"		"20.000000"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_vengefulspirit"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/vengeful/vengeful_echoes_eyrie/vengeful_echoes_eyrie_head.vpcf"
+				}
+			}
+		}
+		"8920"
+		{
+			"name"		"Greaves of Echoes"
+			"prefab"		"wearable"
+			"creation_date"		"2015-05-29"
+			"image_inventory"		"econ/items/vengefulspirit/echoes_eyrie_legs/echoes_eyrie_legs"
+			"item_name"		"#DOTA_Item_Greaves_of_Echoes"
+			"item_slot"		"legs"
+			"item_type_name"		"#DOTA_WearableType_Legs"
+			"model_player"		"models/items/vengefulspirit/echoes_eyrie_legs/echoes_eyrie_legs.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"39.689999 -14.630000 186.050003"
+					"PortraitLightAngles"		"58.529999 137.720001 0.000000"
+					"PortraitLightFOV"		"90.000000"
+					"PortraitLightDistance"		"124.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"0.300000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5.000000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor2"		"0.000000 0.000000 0.200000"
+					"PortraitBackgroundColor3"		"0.600000 0.200000 0.000000"
+					"PortraitBackgroundColor4"		"1.000000 0.100000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_CAPTURE"
+					"PortraitAnimationCycle"		"0.284000"
+					"PortraitAnimationRate"		"0.000000"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-73.210 165.240 14.040"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"271.408661 -611.833862 263.561523"
+							"PortraitAngles"		"17.847290 115.361938 0.296631"
+							"PortraitFOV"		"16.000000"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_vengefulspirit"		"1"
+			}
+		}
+		"8921"
+		{
+			"name"		"Mantle of the Roving Pathfinder"
+			"prefab"		"wearable"
+			"creation_date"		"2016-09-14"
+			"event_id"		"EVENT_ID_WINTER_MAJOR_2017"
+			"image_inventory"		"econ/items/windrunner/the_swift_pathfinder_swift_pathfinders_coat/the_swift_pathfinder_swift_pathfinders_coat"
+			"item_name"		"#DOTA_Item_Mantle_of_the_Roving_Pathfinder"
+			"item_rarity"		"mythical"
+			"item_slot"		"shoulder"
+			"item_type_name"		"#DOTA_WearableType_Shoulder"
+			"model_player"		"models/items/windrunner/the_swift_pathfinder_swift_pathfinders_coat/the_swift_pathfinder_swift_pathfinders_coat.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"74.636513 12.648621 149.327591"
+					"PortraitLightAngles"		"25.600000 201.360001 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"120"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"0.100000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.700000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"1.830 -13.960 -6.470"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"85.374588 -21.107449 140.665771"
+							"PortraitAngles"		"25.425097 159.905991 2.296143"
+							"PortraitFOV"		"58.404999"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_windrunner"		"1"
+			}
+		}
+		"8922"
+		{
+			"name"		"Longbow of the Roving Pathfinder"
+			"prefab"		"wearable"
+			"creation_date"		"2016-09-14"
+			"event_id"		"EVENT_ID_WINTER_MAJOR_2017"
+			"image_inventory"		"econ/items/windrunner/the_swift_pathfinder_swift_pathfinders_bow/the_swift_pathfinder_swift_pathfinders_bow"
+			"item_name"		"#DOTA_Item_Longbow_of_the_Roving_Pathfinder"
+			"item_rarity"		"mythical"
+			"item_type_name"		"#DOTA_WearableType_Weapon"
+			"model_player"		"models/items/windrunner/the_swift_pathfinder_swift_pathfinders_bow/the_swift_pathfinder_swift_pathfinders_bow.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"107.771370 58.272099 157.103699"
+					"PortraitLightAngles"		"25.600000 201.360001 0.000000"
+					"PortraitLightFOV"		"90"
+					"PortraitLightDistance"		"120"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"0.100000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.700000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"1.830 -13.960 -6.470"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"131.128433 120.034714 230.631256"
+							"PortraitAngles"		"40.638428 224.066162 -9.360001"
+							"PortraitFOV"		"50.661999"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"0"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_windrunner"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/units/heroes/hero_windrunner/windrunner_bowstring.vpcf"
+				}
+			}
+		}
+		"8923"
+		{
+			"name"		"Blade of the Dreadborn Regent"
+			"prefab"		"wearable"
+			"creation_date"		"2016-09-14"
+			"event_id"		"EVENT_ID_FALL_MAJOR_2016"
+			"image_inventory"		"econ/items/wraith_king/wraith_king_the_immortal_glory_weapon/wraith_king_the_immortal_glory_weapon"
+			"item_description"		"#DOTA_Item_Desc_Blade_of_the_Dreadborn_Regent"
+			"item_name"		"#DOTA_Item_Blade_of_the_Dreadborn_Regent"
+			"item_rarity"		"mythical"
+			"item_type_name"		"#DOTA_WearableType_Weapon"
+			"model_player"		"models/items/wraith_king/wraith_king_the_immortal_glory_weapon/wraith_king_the_immortal_glory_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-145.430862 -111.047630 209.936920"
+					"PortraitLightAngles"		"42.868576 18.018822 -19.719103"
+					"PortraitLightFOV"		"68.830002"
+					"PortraitLightDistance"		"282.630005"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"0 0 0"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"0.650000 0.350000 0.000000"
+					"PortraitBackgroundColor2"		"0.650000 0.350000 0.000000"
+					"PortraitBackgroundColor3"		"0.650000 0.350000 0.000000"
+					"PortraitBackgroundColor4"		"0.650000 0.350000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_bounty_hunter/portrait_bounty_hunter.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-22.890 -24.590 72.430"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-38.541859 -226.492706 146.470123"
+							"PortraitAngles"		"34.410107 74.467827 62.639999"
+							"PortraitFOV"		"76"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"1"
+					"PortraitHideDropShadow"		"1"
+					"PortraitDesaturateParticles"		"0"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_skeleton_king"		"1"
+			}
+		}
+		"8924"
+		{
+			"name"		"Kabuto of the Dreadborn Regent"
+			"prefab"		"wearable"
+			"creation_date"		"2016-09-14"
+			"event_id"		"EVENT_ID_FALL_MAJOR_2016"
+			"image_inventory"		"econ/items/wraith_king/wraith_king_the_immortal_glory_head/wraith_king_the_immortal_glory_head"
+			"item_description"		"#DOTA_Item_Desc_Kabuto_of_the_Dreadborn_Regent"
+			"item_name"		"#DOTA_Item_Kabuto_of_the_Dreadborn_Regent"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_Head"
+			"model_player"		"models/items/wraith_king/wraith_king_the_immortal_glory_head/wraith_king_the_immortal_glory_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"155.299133 -15.964019 174.610199"
+					"PortraitLightAngles"		"5.537109 175.874634 0.000000"
+					"PortraitLightFOV"		"75"
+					"PortraitLightDistance"		"99"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.500000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-26.570 -12.970 -12.360"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"144.230637 -95.801567 274.550781"
+							"PortraitAngles"		"27.761396 147.391479 -3.471680"
+							"PortraitFOV"		"22"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"1"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_skeleton_king"		"1"
+			}
+		}
+		"8925"
+		{
+			"name"		"Cape of the Dreadborn Regent"
+			"prefab"		"wearable"
+			"creation_date"		"2016-09-14"
+			"event_id"		"EVENT_ID_FALL_MAJOR_2016"
+			"image_inventory"		"econ/items/wraith_king/wraith_king_the_immortal_glory_back/wraith_king_the_immortal_glory_back"
+			"item_description"		"#DOTA_Item_Desc_Cape_of_the_Dreadborn_Regent"
+			"item_name"		"#DOTA_Item_Cape_of_the_Dreadborn_Regent"
+			"item_rarity"		"mythical"
+			"item_slot"		"back"
+			"item_type_name"		"#DOTA_WearableType_Back"
+			"model_player"		"models/items/wraith_king/wraith_king_the_immortal_glory_back/wraith_king_the_immortal_glory_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-112.475517 75.826820 197.271317"
+					"PortraitLightAngles"		"34.469604 311.638184 0.000000"
+					"PortraitLightFOV"		"75"
+					"PortraitLightDistance"		"99"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.500000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-26.570 -12.970 -12.360"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-123.854187 102.441254 187.193405"
+							"PortraitAngles"		"31.091309 320.778809 2.576294"
+							"PortraitFOV"		"82"
+							"PortraitFar"		"1000"
+						}
+					}
+					"PortraitHideParticles"		"1"
+					"PortraitHideDropShadow"		"0"
+					"PortraitDesaturateParticles"		"0"
+					"PortraitDesaturateHero"		"1"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_skeleton_king"		"1"
+			}
+		}
+		"8926"
+		{
+			"name"		"Midas Knuckles"
+			"prefab"		"wearable"
+			"creation_date"		"2015-06-01"
+			"image_inventory"		"econ/items/alchemist/midas_knuckles/midas_knuckles"
+			"item_description"		"#DOTA_Item_Desc_Midas_Knuckles"
+			"item_name"		"#DOTA_Item_Midas_Knuckles"
+			"item_quality"		"genuine"
+			"item_rarity"		"immortal"
+			"item_slot"		"arms"
+			"item_type_name"		"#DOTA_WearableType_Gauntlets"
+			"model_player"		"models/items/alchemist/midasknuckles/midasknuckles.vmdl"
+			"particle_folder"		"particles/econ/items/alchemist/alchemist_midas_knuckles"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"142.518661 -33.260910 189.658783"
+					"PortraitLightAngles"		"36.375732 168.250122 0.000000"
+					"PortraitLightFOV"		"90.000000"
+					"PortraitLightDistance"		"142.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5.000000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5.000000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.000000"
+					"PortraitAnimationRate"		"0.000000"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-0.850 75.650 30.680"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"93.199760 7.573359 270.148743"
+							"PortraitAngles"		"60.688477 229.729614 274.960327"
+							"PortraitFOV"		"26.000000"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"international tag"
+				{
+					"attribute_class"		"international_tag"
+					"value"		"2015"
+				}
+				"can_equip_as_ability_effects"
+				{
+					"attribute_class"		"can_equip_as_ability_effects"
+					"value"		"3"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_alchemist"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_alchemist/alchemist_lasthit_coins.vpcf"
+					"modifier"		"particles/econ/items/alchemist/alchemist_midas_knuckles/alch_knuckles_lasthit_coins.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"3"
+				}
+				"skip_model_combine"		"1"
+				"asset_modifier1"
+				{
+					"type"		"ability_icon"
+					"asset"		"alchemist_goblins_greed"
+					"modifier"		"alchemist/midas_knuckles/alchemist_goblins_greed"
+					"apply_when_equipped_in_ability_effects_slot"		"3"
+				}
+				"asset_modifier2"
+				{
+					"type"		"particle"
+					"asset"		"particles/items2_fx/hand_of_midas.vpcf"
+					"modifier"		"particles/econ/items/alchemist/alchemist_midas_knuckles/alch_hand_of_midas.vpcf"
+					"apply_when_equipped_in_ability_effects_slot"		"3"
+				}
+				"asset_modifier3"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/econ/items/alchemist/alchemist_midas_knuckles/alch_ambient_knuckles.vpcf"
+				}
+			}
+		}
+		"8927"
+		{
+			"name"		"Hood of Decay"
+			"prefab"		"wearable"
+			"creation_date"		"2015-06-01"
+			"image_inventory"		"econ/items/necrolyte/apostle_of_decay_head/apostle_of_decay_head"
+			"item_name"		"#DOTA_Item_Hood_of_Decay"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_Hood"
+			"model_player"		"models/items/necrolyte/apostle_of_decay_head/apostle_of_decay_head.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"171.769791 -61.663151 168.396729"
+					"PortraitLightAngles"		"39.759521 155.950928 0.000000"
+					"PortraitLightFOV"		"61"
+					"PortraitLightDistance"		"159"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"1.200000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.650000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16"
+					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.172000"
+					"PortraitAnimationRate"		"0"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-32.150 68.820 -47.150"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"455.457794 -120.762550 336.437195"
+							"PortraitAngles"		"20.286255 164.234619 0.000000"
+							"PortraitFOV"		"10"
+							"PortraitFar"		"1000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"static socket 1"
+				{
+					"attribute_class"		"socket"
+					"value"		"socket { required_hero: 'npc_dota_hero_necrolyte' gem_def_index: 3005 } asset_modifier: 144"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_necrolyte"		"1"
+			}
+		}
+		"8928"
+		{
+			"name"		"Mask of Decay"
+			"prefab"		"wearable"
+			"creation_date"		"2015-06-01"
+			"image_inventory"		"econ/items/necrolyte/apostle_of_decay_mask/apostle_of_decay_mask"
+			"item_description"		"#DOTA_Item_Desc_Mask_of_Decay"
+			"item_name"		"#DOTA_Item_Mask_of_Decay"
+			"item_rarity"		"uncommon"
+			"item_slot"		"body_head"
+			"item_type_name"		"#DOTA_WearableType_Mask"
+			"model_player"		"models/items/necrolyte/apostle_of_decay_mask/apostle_of_decay_mask.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"119.283623 34.435383 199.843414"
+					"PortraitLightAngles"		"34.205933 191.705933 0.000000"
+					"PortraitLightFOV"		"64.000000"
+					"PortraitLightDistance"		"194.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5.000000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"3.475000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"0.500000 1.000000 0.000000"
+					"PortraitBackgroundColor3"		"0.500000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.624000"
+					"PortraitAnimationRate"		"0.000000"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-11.840 -39.190 20.650"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"350.635803 -70.379440 156.905563"
+							"PortraitAngles"		"4.301147 166.558228 339.999390"
+							"PortraitFOV"		"19.000000"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"static socket 1"
+				{
+					"attribute_class"		"socket"
+					"value"		"socket { required_hero: 'npc_dota_hero_necrolyte' gem_def_index: 3005 } asset_modifier: 143"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_necrolyte"		"1"
+			}
+		}
+		"8929"
+		{
+			"name"		"Scythe of Decay"
+			"prefab"		"wearable"
+			"creation_date"		"2015-06-01"
+			"image_inventory"		"econ/items/necrolyte/apostle_of_decay_weapon/apostle_of_decay_weapon"
+			"item_name"		"#DOTA_Item_Scythe_of_Decay"
+			"item_rarity"		"rare"
+			"item_type_name"		"#DOTA_WearableType_Scythe"
+			"model_player"		"models/items/necrolyte/apostle_of_decay_weapon/apostle_of_decay_weapon.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"206.282410 144.415817 31.789789"
+					"PortraitLightAngles"		"341.405640 210.520020 0.000000"
+					"PortraitLightFOV"		"58.000000"
+					"PortraitLightDistance"		"239.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5.000000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"2.275000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"0.900000 0.200000 0.200000"
+					"PortraitBackgroundColor2"		"0.300000 0.150000 0.150000"
+					"PortraitBackgroundColor3"		"0.300000 0.150000 0.150000"
+					"PortraitBackgroundColor4"		"0.300000 0.150000 0.150000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitParticle"		"particles/units/heroes/hero_spirit_breaker/spirit_breaker_portrait.vpcf"
+					"PortraitAnimationActivity"		"ACT_DOTA_DIE"
+					"PortraitAnimationCycle"		"0.668000"
+					"PortraitAnimationRate"		"0.000000"
+					"PortraitHideHero"		"1"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"197.590 -236.880 -23.980"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"257.322601 98.249329 31.128307"
+							"PortraitAngles"		"341.592407 188.629761 352.408447"
+							"PortraitFOV"		"69.000000"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"static socket 1"
+				{
+					"attribute_class"		"socket"
+					"value"		"socket { required_hero: 'npc_dota_hero_necrolyte' gem_def_index: 3005 } asset_modifier: 146"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_necrolyte"		"1"
+			}
+		}
+		"8930"
+		{
+			"name"		"Vestments of Decay"
+			"prefab"		"wearable"
+			"creation_date"		"2015-06-01"
+			"image_inventory"		"econ/items/necrolyte/apostle_of_decay_shoulder/apostle_of_decay_shoulder"
+			"item_name"		"#DOTA_Item_Vestments_of_Decay"
+			"item_slot"		"shoulder"
+			"item_type_name"		"#DOTA_WearableType_Vestments"
+			"model_player"		"models/items/necrolyte/apostle_of_decay_shoulder/apostle_of_decay_shoulder.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-24.433287 -53.886719 197.133835"
+					"PortraitLightAngles"		"57.315674 81.727295 0.000000"
+					"PortraitLightFOV"		"90.000000"
+					"PortraitLightDistance"		"138.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5.000000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"3.475000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"0.500000 1.000000 0.000000"
+					"PortraitBackgroundColor3"		"0.500000 0.000000 0.000000"
+					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.000000"
+					"PortraitAnimationRate"		"0.000000"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-11.840 -39.190 20.650"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-248.554810 -229.769211 235.088760"
+							"PortraitAngles"		"21.016846 42.780762 339.999390"
+							"PortraitFOV"		"32.000000"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+				}
+			}
+			"static_attributes"
+			{
+				"static socket 1"
+				{
+					"attribute_class"		"socket"
+					"value"		"socket { required_hero: 'npc_dota_hero_necrolyte' gem_def_index: 3005 } asset_modifier: 145"
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_necrolyte"		"1"
+			}
+		}
+		"8931"
+		{
+			"name"		"Bracers of Cerulean Light"
+			"prefab"		"wearable"
+			"creation_date"		"2015-06-01"
+			"image_inventory"		"econ/items/skywrath_mage/guiding_lights_arms/guiding_lights_arms"
+			"item_name"		"#DOTA_Item_Bracers_of_Cerulean_Light"
+			"item_slot"		"arms"
+			"item_type_name"		"#DOTA_WearableType_Bracers"
+			"model_player"		"models/items/skywrath_mage/guiding_lights_arms/guiding_lights_arms.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"70.206467 -84.976051 359.859100"
+					"PortraitLightAngles"		"39.644165 124.909058 0.000000"
+					"PortraitLightFOV"		"69.000000"
+					"PortraitLightDistance"		"138.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5.000000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5.000000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"0.300000 0.600000 1.000000"
+					"PortraitBackgroundColor2"		"0.700000 0.900000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.000000"
+					"PortraitAnimationRate"		"0.000000"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-3.140 9.860 1.520"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"44.266766 -178.578156 323.201660"
+							"PortraitAngles"		"13.749390 103.947144 0.000000"
+							"PortraitFOV"		"34.000000"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_skywrath_mage"		"1"
+			}
+		}
+		"8932"
+		{
+			"name"		"Span of Cerulean Light"
+			"prefab"		"wearable"
+			"creation_date"		"2015-06-01"
+			"image_inventory"		"econ/items/skywrath_mage/guiding_lights_back/guiding_lights_back"
+			"item_name"		"#DOTA_Item_Span_of_Cerulean_Light"
+			"item_rarity"		"rare"
+			"item_slot"		"back"
+			"item_type_name"		"#DOTA_WearableType_Wings"
+			"model_player"		"models/items/skywrath_mage/guiding_lights_back/guiding_lights_back.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"130.941986 -61.308071 375.399628"
+					"PortraitLightAngles"		"30.531006 145.662231 0.000000"
+					"PortraitLightFOV"		"69.000000"
+					"PortraitLightDistance"		"138.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5.000000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5.000000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"0.300000 0.600000 1.000000"
+					"PortraitBackgroundColor2"		"0.700000 0.900000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.000000"
+					"PortraitAnimationRate"		"0.000000"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-3.140 9.860 1.520"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-173.023392 264.056885 660.034302"
+							"PortraitAngles"		"49.597778 301.827393 0.093384"
+							"PortraitFOV"		"64.000000"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_skywrath_mage"		"1"
+			}
+		}
+		"8933"
+		{
+			"name"		"Girdle of Cerulean Light"
+			"prefab"		"wearable"
+			"creation_date"		"2015-06-01"
+			"image_inventory"		"econ/items/skywrath_mage/guiding_lights_belt/guiding_lights_belt"
+			"item_name"		"#DOTA_Item_Girdle_of_Cerulean_Light"
+			"item_rarity"		"uncommon"
+			"item_slot"		"belt"
+			"item_type_name"		"#DOTA_WearableType_Belt"
+			"model_player"		"models/items/skywrath_mage/guiding_lights_belt/guiding_lights_belt.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-148.658875 0.572783 339.406006"
+					"PortraitLightAngles"		"46.906128 278.437500 0.000000"
+					"PortraitLightFOV"		"69.000000"
+					"PortraitLightDistance"		"138.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5.000000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5.000000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"0.300000 0.600000 1.000000"
+					"PortraitBackgroundColor2"		"0.700000 0.900000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.000000"
+					"PortraitAnimationRate"		"0.000000"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-3.140 9.860 1.520"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"-227.018677 247.545044 420.400635"
+							"PortraitAngles"		"29.448853 313.786011 0.000000"
+							"PortraitFOV"		"30.000000"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_skywrath_mage"		"1"
+			}
+		}
+		"8934"
+		{
+			"name"		"Mask of Cerulean Light"
+			"prefab"		"wearable"
+			"creation_date"		"2015-06-01"
+			"image_inventory"		"econ/items/skywrath_mage/guiding_lights_head1/guiding_lights_head1"
+			"item_name"		"#DOTA_Item_Mask_of_Cerulean_Light"
+			"item_rarity"		"mythical"
+			"item_slot"		"head"
+			"item_type_name"		"#DOTA_WearableType_Mask"
+			"model_player"		"models/items/skywrath_mage/guiding_lights_head1/guiding_lights_head1.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"-133.660522 75.459885 348.731781"
+					"PortraitLightAngles"		"46.906128 278.437500 0.000000"
+					"PortraitLightFOV"		"69.000000"
+					"PortraitLightDistance"		"138.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5.000000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"5.000000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"0.300000 0.600000 1.000000"
+					"PortraitBackgroundColor2"		"0.700000 0.900000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"0.300000 0.500000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.000000"
+					"PortraitAnimationRate"		"0.000000"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"-3.140 9.860 1.520"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"398.606934 180.118118 333.322876"
+							"PortraitAngles"		"356.781006 204.147949 0.000000"
+							"PortraitFOV"		"13.000000"
+							"PortraitFar"		"1000.000000"
+						}
+					}
+				}
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_skywrath_mage"		"1"
+			}
+			"visuals"
+			{
+				"styles"
+				{
+					"0"
+					{
+						"model_player"		"models/items/skywrath_mage/guiding_lights_head1/guiding_lights_head1.vmdl"
+						"name"		"#DOTA_Item_guiding_lights_head_Style0"
+						"alternate_icon"		"0"
+					}
+					"1"
+					{
+						"model_player"		"models/items/skywrath_mage/guiding_lights_head2/guiding_lights_head2.vmdl"
+						"name"		"#DOTA_Item_guiding_lights_head_Style1"
+						"alternate_icon"		"1"
+					}
+				}
+				"alternate_icons"
+				{
+					"0"
+					{
+						"icon_path"		"econ/items/skywrath_mage/guiding_lights_head1/guiding_lights_head1"
+					}
+					"1"
+					{
+						"icon_path"		"econ/items/skywrath_mage/guiding_lights_head2/guiding_lights_head2"
+					}
+				}
+			}
+		}
 		"8935"
 		{
 			"name"		"Pauldron of the Dreadborn Regent"
@@ -131210,2594 +133313,6 @@
 					"asset"		"loadingscreens/echoes_eyrie_loading_screen/loadingscreen"
 					"modifier"		"loadingscreens/echoes_eyrie_loading_screen/loadingscreen"
 					"frequency"		"1"
-				}
-			}
-		}
-		"10924"
-		{
-			"name"		"The International 2015 Collector's Cache"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2015-06-01"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2015"
-			"image_inventory"		"econ/tools/2015_collectors_cache_icon"
-			"item_description"		"#DOTA_Item_Desc_The_International_2015_Collectors_Cache"
-			"item_name"		"#DOTA_Item_The_International_2015_Collectors_Cache"
-			"item_rarity"		"mythical"
-			"item_type_name"		"#DOTA_WearableType_Treasure"
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"treasure_chest_113_ti5_collectors_cache"
-				}
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-				"giftable"
-				{
-					"attribute_class"		"giftable"
-					"value"		"0"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-				"restriction"		"no_key"
-				"event_id"		"8"
-				"open_action_id"		"110"
-			}
-		}
-		"10925"
-		{
-			"name"		"Compendium Bindings of the Trapper Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2015-01-25"
-			"image_inventory"		"econ/loading_screens/promo_trapper_loading_screen"
-			"item_name"		"#DOTA_Item_Compendium_Bindings_of_the_Trapper_Loading_Screen"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/promo_trapper_loading_screen/loadingscreen"
-					"modifier"		"loadingscreens/promo_trapper_loading_screen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10926"
-		{
-			"name"		"Compendium Rider of Avarice Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-11-26"
-			"image_inventory"		"econ/loading_screens/promo_gilded_loading_screen"
-			"item_name"		"#DOTA_Item_Compendium_Rider_of_Avarice_Loading_Screen"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/promo_gilded_loading_screen/loadingscreen"
-					"modifier"		"loadingscreens/promo_gilded_loading_screen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10927"
-		{
-			"name"		"Virulent Matriarch Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2015-01-27"
-			"image_inventory"		"econ/loading_screens/virulent_matriarch_loading_screen"
-			"item_name"		"#DOTA_Item_Virulent_Matriarch_Loading_Screen"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"2/18/2015"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/virulent_matriarch_loading_screen/loadingscreen"
-					"modifier"		"loadingscreens/virulent_matriarch_loading_screen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10929"
-		{
-			"name"		"i-League Season 2 HUD Skin"
-			"prefab"		"hud_skin"
-			"creation_date"		"2014-12-02"
-			"image_inventory"		"econ/huds/hud_dancing_butterfly_loading_screen"
-			"item_name"		"#DOTA_Item_iLeague_Season_2_HUD_Skin"
-			"item_type_name"		"#DOTA_WearableType_HUD_Skin"
-			"price_info"
-			{
-				"category_tags"		"HUD Skins"
-				"date"		"12/2/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"hud_skin"
-					"asset"		"dancing_butterfly_loading_screen"
-					"modifier"		"dancing_butterfly_loading_screen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10930"
-		{
-			"name"		"Treasure of the Defender's Vision"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2014-10-21"
-			"image_inventory"		"econ/tools/treasure_of_the_defenders_vision"
-			"item_description"		"#DOTA_Item_Desc_Treasure_of_the_Defenders_Vision"
-			"item_name"		"#DOTA_Item_Treasure_of_the_Defenders_Vision"
-			"item_rarity"		"mythical"
-			"item_type_name"		"#DOTA_WearableType_Treasure"
-			"price_info"
-			{
-				"category_tags"		"Treasure Keys"
-				"date"		"11/11/2014"
-				"price"		"249"
-			}
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"treasure_chest_84_defenders_vision"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-				"restriction"		"no_key"
-			}
-			"treasure_chest"
-			{
-				"unusual_courier"
-				{
-					"name"		"#DOTA_UnusualCourier"
-					"text"		"#DOTA_UnusualCourier_Text"
-					"icon"		"econ/tools/special_courier"
-					"desc"		"#DOTA_UnusualCourier_Desc"
-					"desc_color"		"desc_legendary"
-				}
-				"treasure_chest_84_unusual_courier"
-				{
-					"name"		"#DOTA_UnusualCourier"
-					"text"		"#DOTA_UnusualCourier_Desc"
-					"icon"		"econ/tools/special_courier"
-					"desc"		"#DOTA_UnusualCourier_Desc"
-					"desc_color"		"desc_legendary"
-				}
-			}
-		}
-		"10931"
-		{
-			"name"		"Sapphire Sabre-Lynx Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-10-21"
-			"image_inventory"		"econ/loading_screens/betaloadingscreenmiri"
-			"item_name"		"#DOTA_Item_Sapphire_SabreLynx_Loading_Screen"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"10/28/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/betaloadingscreenmiri/loadingscreen"
-					"modifier"		"loadingscreens/betaloadingscreenmiri/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10932"
-		{
-			"name"		"i-League Season 2 Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-02"
-			"image_inventory"		"econ/loading_screens/i_league_season2_loading_screen"
-			"item_name"		"#DOTA_Item_iLeague_Season_2_Loading_Screen"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/2/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/i_league_season2_loading_screen/loadingscreen"
-					"modifier"		"loadingscreens/i_league_season2_loading_screen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10933"
-		{
-			"name"		"Noble and Imperial Pride"
-			"prefab"		"courier"
-			"creation_date"		"2014-12-02"
-			"image_inventory"		"econ/items/courier/guardians_of_justice/guardians_of_justice"
-			"item_description"		"#DOTA_Item_Desc_Guardians_of_Justice"
-			"item_name"		"#DOTA_Item_Noble_and_Imperial_Pride"
-			"item_rarity"		"mythical"
-			"portraits"
-			{
-				"models/items/courier/guardians_of_justice_enix/guardians_of_justice_enix_flying.vmdl"
-				{
-					"PortraitLightPosition"		"117.439125 161.889023 317.599945"
-					"PortraitLightAngles"		"35.678909 -152.720947 0.000001"
-					"PortraitLightFOV"		"63.000000"
-					"PortraitLightDistance"		"470.716492"
-					"PortraitLightColor"		"202 228 254"
-					"PortraitShadowColor"		"134 126 124"
-					"PortraitShadowScale"		"1.025000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"87 87 87"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.100000 0.100000"
-					"PortraitBackgroundColor2"		"0.250000 0.250000 0.250000"
-					"PortraitBackgroundColor3"		"0.500000 0.500000 0.500000"
-					"PortraitBackgroundColor4"		"0.700000 0.700000 0.700000"
-					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_moon.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"1.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.131190"
-					"PortraitAmbientDirection"		"-0.033 0.968 -0.249"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"174.767975 -62.495167 102.399986"
-							"PortraitAngles"		"9.294425 157.148422 0.000000"
-							"PortraitFOV"		"27.974072"
-							"PortraitFar"		"1500.000000"
-						}
-					}
-				}
-				"models/items/courier/guardians_of_justice_phoe/guardians_of_justice_phoe_flying.vmdl"
-				{
-					"PortraitLightPosition"		"117.439133 161.889023 317.599945"
-					"PortraitLightAngles"		"35.678909 -152.720947 -0.000001"
-					"PortraitLightFOV"		"63.000000"
-					"PortraitLightDistance"		"470.716492"
-					"PortraitLightColor"		"161 209 254"
-					"PortraitShadowColor"		"122 122 122"
-					"PortraitShadowScale"		"1.025000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"87 87 87"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.100000 0.100000"
-					"PortraitBackgroundColor2"		"0.250000 0.250000 0.250000"
-					"PortraitBackgroundColor3"		"0.500000 0.500000 0.500000"
-					"PortraitBackgroundColor4"		"0.700000 0.700000 0.700000"
-					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_moon.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"1.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.953120"
-					"PortraitAmbientDirection"		"-0.033 0.968 -0.249"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"174.767975 -62.495167 102.399986"
-							"PortraitAngles"		"9.294425 157.148422 0.000000"
-							"PortraitFOV"		"27.974072"
-							"PortraitFar"		"1500.000000"
-						}
-					}
-				}
-				"models/items/courier/guardians_of_justice_phoe/guardians_of_justice_phoe.vmdl"
-				{
-					"PortraitLightPosition"		"117.439133 161.889023 317.599945"
-					"PortraitLightAngles"		"35.678909 -152.720947 -0.000001"
-					"PortraitLightFOV"		"63.000000"
-					"PortraitLightDistance"		"470.716492"
-					"PortraitLightColor"		"161 209 254"
-					"PortraitShadowColor"		"122 122 122"
-					"PortraitShadowScale"		"1.025000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"87 87 87"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.100000 0.100000"
-					"PortraitBackgroundColor2"		"0.250000 0.250000 0.250000"
-					"PortraitBackgroundColor3"		"0.500000 0.500000 0.500000"
-					"PortraitBackgroundColor4"		"0.700000 0.700000 0.700000"
-					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluebloom.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"1.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.953120"
-					"PortraitAmbientDirection"		"-0.033 0.968 -0.249"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"163.119659 -65.033485 37.400078"
-							"PortraitAngles"		"-4.182962 153.934937 0.000000"
-							"PortraitFOV"		"27.974072"
-							"PortraitFar"		"1500.000000"
-						}
-					}
-				}
-				"models/items/courier/guardians_of_justice_enix/guardians_of_justice_enix.vmdl"
-				{
-					"PortraitLightPosition"		"117.439133 161.889023 317.599945"
-					"PortraitLightAngles"		"35.678909 -152.720947 -0.000001"
-					"PortraitLightFOV"		"63.000000"
-					"PortraitLightDistance"		"470.716492"
-					"PortraitLightColor"		"202 228 254"
-					"PortraitShadowColor"		"134 126 124"
-					"PortraitShadowScale"		"1.025000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"87 87 87"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.100000 0.100000 0.100000"
-					"PortraitBackgroundColor2"		"0.250000 0.250000 0.250000"
-					"PortraitBackgroundColor3"		"0.500000 0.500000 0.500000"
-					"PortraitBackgroundColor4"		"0.700000 0.700000 0.700000"
-					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluebloom.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"1.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.131190"
-					"PortraitAmbientDirection"		"-0.033 0.968 -0.249"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"163.119659 -65.033485 37.400078"
-							"PortraitAngles"		"-4.182962 153.934937 -0.000000"
-							"PortraitFOV"		"27.974072"
-							"PortraitFar"		"1500.000000"
-						}
-					}
-				}
-			}
-			"price_info"
-			{
-				"category_tags"		"Couriers"
-				"date"		"12/11/2014"
-				"price"		"499"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"courier"
-					"asset"		"radiant"
-					"modifier"		"models/items/courier/guardians_of_justice_phoe/guardians_of_justice_phoe.vmdl"
-					"frequency"		"1"
-				}
-				"asset_modifier1"
-				{
-					"type"		"courier"
-					"asset"		"dire"
-					"modifier"		"models/items/courier/guardians_of_justice_enix/guardians_of_justice_enix.vmdl"
-					"frequency"		"1"
-				}
-				"asset_modifier2"
-				{
-					"type"		"courier_flying"
-					"asset"		"radiant"
-					"modifier"		"models/items/courier/guardians_of_justice_phoe/guardians_of_justice_phoe_flying.vmdl"
-					"frequency"		"1"
-				}
-				"asset_modifier3"
-				{
-					"type"		"courier_flying"
-					"asset"		"dire"
-					"modifier"		"models/items/courier/guardians_of_justice_enix/guardians_of_justice_enix_flying.vmdl"
-					"frequency"		"1"
-				}
-			}
-			"branding"
-			{
-				"team_id"		"1148284"
-			}
-		}
-		"10934"
-		{
-			"name"		"Featherhutch Ward Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-10-21"
-			"image_inventory"		"econ/loading_screens/chicken_hut_ward_screen"
-			"item_name"		"#DOTA_Item_Featherhutch_Ward_Loading_Screen"
-			"item_rarity"		"uncommon"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/chicken_hut_ward_screen/loadingscreen"
-					"modifier"		"loadingscreens/chicken_hut_ward_screen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10935"
-		{
-			"name"		"Featherhutch"
-			"prefab"		"ward"
-			"creation_date"		"2014-10-24"
-			"image_inventory"		"econ/items/wards/chicken_hut_ward/chicken_hut_ward_npc_dota_observer_wards"
-			"item_description"		"#DOTA_Item_Desc_Featherhutch"
-			"item_name"		"#DOTA_Item_Featherhutch"
-			"item_rarity"		"mythical"
-			"portraits"
-			{
-				"models/items/wards/chicken_hut_ward/chicken_hut_ward.vmdl"
-				{
-					"PortraitLightPosition"		"190.177933 -129.353577 268.000092"
-					"PortraitLightAngles"		"49.660904 160.441177 0.000000"
-					"PortraitLightFOV"		"65.446373"
-					"PortraitLightDistance"		"408.266785"
-					"PortraitLightColor"		"254 226 243"
-					"PortraitShadowColor"		"247 254 246"
-					"PortraitShadowScale"		"1.025000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"64 71 67"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.494904 0.801442 0.439916"
-					"PortraitBackgroundColor2"		"1.000000 0.198558 0.198558"
-					"PortraitBackgroundColor3"		"0.500000 0.500000 0.500000"
-					"PortraitBackgroundColor4"		"0.700000 0.700000 0.700000"
-					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_slark.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"1.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"2.158310"
-					"PortraitAmbientDirection"		"-0.509 -0.708 -0.490"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"333.168457 -124.315018 152.030121"
-							"PortraitAngles"		"8.465903 158.140533 -0.000000"
-							"PortraitFOV"		"20.805187"
-							"PortraitFar"		"1500.000000"
-						}
-					}
-				}
-				"icon"
-				{
-					"PortraitLightPosition"		"202.699997 -23.150000 308.170013"
-					"PortraitLightAngles"		"45.802002 173.062134 0.000000"
-					"PortraitLightFOV"		"27.000000"
-					"PortraitLightDistance"		"377.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor2"		"0.500000 0.500000 0.500000"
-					"PortraitBackgroundColor3"		"0.500000 0.500000 0.500000"
-					"PortraitBackgroundColor4"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.696000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"317.118561 -273.932739 236.376862"
-							"PortraitAngles"		"20.830078 138.488159 333.056030"
-							"PortraitFOV"		"32.000000"
-							"PortraitFar"		"521.000000"
-						}
-					}
-				}
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"entity_model"
-					"asset"		"npc_dota_observer_wards"
-					"modifier"		"models/items/wards/chicken_hut_ward/chicken_hut_ward.vmdl"
-					"frequency"		"1"
-				}
-				"asset_modifier1"
-				{
-					"type"		"entity_model"
-					"asset"		"npc_dota_sentry_wards"
-					"modifier"		"models/items/wards/chicken_hut_ward/chicken_hut_ward.vmdl"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10936"
-		{
-			"name"		"Babka the Bewitcher"
-			"prefab"		"courier"
-			"creation_date"		"2014-10-21"
-			"image_inventory"		"econ/items/courier/babka_bewitcher/babka_bewitcher"
-			"item_description"		"#DOTA_Item_Desc_Babka_the_Bewitcher"
-			"item_name"		"#DOTA_Item_Babka_the_Bewitcher"
-			"item_rarity"		"mythical"
-			"portraits"
-			{
-				"models/items/courier/babka_bewitcher/babka_bewitcher.vmdl"
-				{
-					"PortraitLightPosition"		"259.90 12.94 301.19"
-					"PortraitLightAngles"		"44.79 172.42 0.00"
-					"PortraitLightFOV"		"63"
-					"PortraitLightDistance"		"471"
-					"PortraitLightColor"		"210 195 195"
-					"PortraitShadowColor"		"108 111 134"
-					"PortraitShadowScale"		"1.025000"
-					"PortraitAmbientColor"		"175 153 123"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.432388 0.224219 0.379659"
-					"PortraitBackgroundColor2"		"0.650032 0.359454 0.197309"
-					"PortraitBackgroundColor3"		"0.694949 0.860326 0.900505"
-					"PortraitBackgroundColor4"		"0.873066 0.620618 0.168868"
-					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_forest_two.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"1.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientDirection"		"0.220 0.880 0.420"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"325.31 -143.64 103.23"
-							"PortraitAngles"		"0.55 156.63 0.00"
-							"PortraitFOV"		"11"
-						}
-					}
-				}
-				"models/items/courier/babka_bewitcher/babka_bewitcher_flying.vmdl"
-				{
-					"PortraitLightPosition"		"234.04 -17.97 309.32"
-					"PortraitLightAngles"		"53.26 179.08 0.00"
-					"PortraitLightFOV"		"49"
-					"PortraitLightDistance"		"402"
-					"PortraitLightColor"		"254 243 243"
-					"PortraitShadowColor"		"93 104 114"
-					"PortraitShadowScale"		"1.025000"
-					"PortraitAmbientColor"		"100 93 74"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.478948 0.248363 0.420542"
-					"PortraitBackgroundColor2"		"0.650032 0.359454 0.197309"
-					"PortraitBackgroundColor3"		"0.694949 0.860326 0.900505"
-					"PortraitBackgroundColor4"		"0.873066 0.620618 0.168868"
-					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_forest_two.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"1.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.450000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientDirection"		"0.180 0.790 0.580"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"352.71 -45.26 144.63"
-							"PortraitAngles"		"8.62 172.68 0.00"
-							"PortraitFOV"		"13"
-						}
-					}
-				}
-				"models/items/courier/babka_bewitcher_blue/babka_bewitcher_blue.vmdl"
-				{
-					"PortraitLightPosition"		"259.90 12.94 301.19"
-					"PortraitLightAngles"		"44.79 172.42 0.00"
-					"PortraitLightFOV"		"63"
-					"PortraitLightDistance"		"471"
-					"PortraitLightColor"		"210 195 195"
-					"PortraitShadowColor"		"108 111 134"
-					"PortraitShadowScale"		"1.025000"
-					"PortraitAmbientColor"		"175 153 123"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.432388 0.224219 0.379659"
-					"PortraitBackgroundColor2"		"0.650032 0.359454 0.197309"
-					"PortraitBackgroundColor3"		"0.694949 0.860326 0.900505"
-					"PortraitBackgroundColor4"		"0.873066 0.620618 0.168868"
-					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_forest_two.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"1.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientDirection"		"0.220 0.880 0.420"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"325.31 -143.64 103.23"
-							"PortraitAngles"		"0.55 156.63 0.00"
-							"PortraitFOV"		"11"
-						}
-					}
-				}
-				"models/items/courier/babka_bewitcher_blue/babka_bewitcher_blue_flying.vmdl"
-				{
-					"PortraitLightPosition"		"234.04 -17.97 309.32"
-					"PortraitLightAngles"		"53.26 179.08 0.00"
-					"PortraitLightFOV"		"49"
-					"PortraitLightDistance"		"402"
-					"PortraitLightColor"		"254 243 243"
-					"PortraitShadowColor"		"93 104 114"
-					"PortraitShadowScale"		"1.025000"
-					"PortraitAmbientColor"		"100 93 74"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.478948 0.248363 0.420542"
-					"PortraitBackgroundColor2"		"0.650032 0.359454 0.197309"
-					"PortraitBackgroundColor3"		"0.694949 0.860326 0.900505"
-					"PortraitBackgroundColor4"		"0.873066 0.620618 0.168868"
-					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_forest_two.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"1.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.450000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientDirection"		"0.180 0.790 0.580"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"352.71 -45.26 144.63"
-							"PortraitAngles"		"8.62 172.68 0.00"
-							"PortraitFOV"		"13"
-						}
-					}
-				}
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"courier"
-					"asset"		"radiant"
-					"modifier"		"models/items/courier/babka_bewitcher/babka_bewitcher.vmdl"
-					"frequency"		"1"
-				}
-				"asset_modifier1"
-				{
-					"type"		"courier"
-					"asset"		"dire"
-					"modifier"		"models/items/courier/babka_bewitcher_blue/babka_bewitcher_blue.vmdl"
-					"frequency"		"1"
-				}
-				"asset_modifier2"
-				{
-					"type"		"courier_flying"
-					"asset"		"radiant"
-					"modifier"		"models/items/courier/babka_bewitcher/babka_bewitcher_flying.vmdl"
-					"frequency"		"1"
-				}
-				"asset_modifier3"
-				{
-					"type"		"courier_flying"
-					"asset"		"dire"
-					"modifier"		"models/items/courier/babka_bewitcher_blue/babka_bewitcher_blue_flying.vmdl"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10937"
-		{
-			"name"		"Babka the Bewitcher Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-10-21"
-			"image_inventory"		"econ/loading_screens/babka_bewitcher_screen"
-			"item_name"		"#DOTA_Item_Babka_the_Bewitcher_Loading_Screen"
-			"item_rarity"		"uncommon"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/babka_bewitcher_screen/loadingscreen"
-					"modifier"		"loadingscreens/babka_bewitcher_screen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10938"
-		{
-			"name"		"Krane the Enlightened"
-			"prefab"		"courier"
-			"creation_date"		"2014-12-03"
-			"image_inventory"		"econ/items/courier/xianhe_stork/xianhe_stork"
-			"item_description"		"#DOTA_Item_Desc_Krane_the_Enlightened"
-			"item_name"		"#DOTA_Item_Krane_the_Enlightened"
-			"item_quality"		"genuine"
-			"item_rarity"		"legendary"
-			"particle_folder"		"particles/econ/courier/courier_xianhe_stork_lantern"
-			"portraits"
-			{
-				"models/items/courier/xianhe_stork/xianhe_stork.vmdl"
-				{
-					"PortraitLightPosition"		"59.06 -222.13 197.43"
-					"PortraitLightAngles"		"21.71 109.96 0.00"
-					"PortraitLightFOV"		"63"
-					"PortraitLightDistance"		"471"
-					"PortraitLightColor"		"195 181 254"
-					"PortraitShadowColor"		"241 212 212"
-					"PortraitShadowScale"		"1.025000"
-					"PortraitAmbientColor"		"63 25 25"
-					"PortraitAmbientScale"		"5"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16"
-					"PortraitBackgroundColor1"		"0.100000 0.100000 0.100000"
-					"PortraitBackgroundColor2"		"0.250000 0.250000 0.250000"
-					"PortraitBackgroundColor3"		"0.500000 0.500000 0.500000"
-					"PortraitBackgroundColor4"		"0.700000 0.700000 0.700000"
-					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_forest.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0"
-					"PortraitAnimationRate"		"1"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"3.650000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientDirection"		"-0.030 0.970 -0.250"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"292.48 -148.05 123.67"
-							"PortraitAngles"		"7.69 150.81 0.00"
-							"PortraitFOV"		"19"
-						}
-					}
-				}
-				"models/items/courier/xianhe_stork/xianhe_stork_flying.vmdl"
-				{
-					"PortraitLightPosition"		"227.47 -183.13 270.31"
-					"PortraitLightAngles"		"33.20 126.25 0.00"
-					"PortraitLightFOV"		"63"
-					"PortraitLightDistance"		"471"
-					"PortraitLightColor"		"195 181 254"
-					"PortraitShadowColor"		"237 237 237"
-					"PortraitShadowScale"		"1.025000"
-					"PortraitAmbientColor"		"63 25 25"
-					"PortraitAmbientScale"		"5"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16"
-					"PortraitBackgroundColor1"		"0.100000 0.100000 0.100000"
-					"PortraitBackgroundColor2"		"0.250000 0.250000 0.250000"
-					"PortraitBackgroundColor3"		"0.500000 0.500000 0.500000"
-					"PortraitBackgroundColor4"		"0.700000 0.700000 0.700000"
-					"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_moon.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0"
-					"PortraitAnimationRate"		"1"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"3.650000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientDirection"		"-0.030 0.970 -0.250"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"308.27 -153.54 113.87"
-							"PortraitAngles"		"3.61 151.73 0.00"
-							"PortraitFOV"		"19"
-						}
-					}
-				}
-				"icon"
-				{
-					"PortraitLightPosition"		"85.461472 -86.357414 173.089371"
-					"PortraitLightAngles"		"53.519897 126.881104 0.000000"
-					"PortraitLightFOV"		"72"
-					"PortraitLightDistance"		"226"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"5"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"5"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16"
-					"PortraitBackgroundColor1"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0"
-					"PortraitAnimationRate"		"0"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"3.063725"
-					"PortraitAmbientDirection"		"-15.180 33.370 -28.140"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"447.239136 -401.070740 417.295349"
-							"PortraitAngles"		"30.327759 136.889648 0.000000"
-							"PortraitFOV"		"16"
-							"PortraitFar"		"1000"
-						}
-					}
-				}
-			}
-			"static_attributes"
-			{
-				"tradable after date"
-				{
-					"attribute_class"		"tradable_after_date"
-					"value"		"1425168000"
-				}
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"courier"
-					"asset"		"radiant"
-					"modifier"		"models/items/courier/xianhe_stork/xianhe_stork.vmdl"
-					"frequency"		"1"
-				}
-				"asset_modifier1"
-				{
-					"type"		"courier"
-					"asset"		"dire"
-					"modifier"		"models/items/courier/xianhe_stork/xianhe_stork.vmdl"
-					"frequency"		"1"
-				}
-				"asset_modifier2"
-				{
-					"type"		"courier_flying"
-					"asset"		"radiant"
-					"modifier"		"models/items/courier/xianhe_stork/xianhe_stork_flying.vmdl"
-					"frequency"		"1"
-				}
-				"asset_modifier3"
-				{
-					"type"		"courier_flying"
-					"asset"		"dire"
-					"modifier"		"models/items/courier/xianhe_stork/xianhe_stork_flying.vmdl"
-					"frequency"		"1"
-				}
-				"styles"
-				{
-					"0"
-					{
-						"name"		"#Krane_Style_Default"
-						"skin"		"0"
-						"alternate_icon"		"0"
-					}
-					"1"
-					{
-						"name"		"#Krane_Style_Upgrade"
-						"skin"		"1"
-						"alternate_icon"		"1"
-						"unlock"
-						{
-							"price"		"1"
-							"item_def"		"16199"
-						}
-					}
-				}
-				"alternate_icons"
-				{
-					"0"
-					{
-						"icon_path"		"econ/items/courier/xianhe_stork/xianhe_stork"
-					}
-					"1"
-					{
-						"icon_path"		"econ/items/courier/xianhe_stork_upgrade/xianhe_stork_upgrade3"
-					}
-				}
-				"skin"		"0"
-				"asset_modifier4"
-				{
-					"type"		"particle_create"
-					"modifier"		"particles/econ/courier/courier_xianhe_stork_lantern/courier_xianhe_stork_lantern.vpcf"
-					"style"		"0"
-				}
-				"asset_modifier5"
-				{
-					"type"		"particle_create"
-					"modifier"		"particles/econ/courier/courier_xianhe_stork_lantern/courier_xianhe_stork_lantern.vpcf"
-					"style"		"1"
-				}
-			}
-		}
-		"10939"
-		{
-			"name"		"Treasure of the Rotted Gallows"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2014-10-21"
-			"image_inventory"		"econ/tools/rotted_gallows"
-			"item_description"		"#DOTA_Item_Desc_Treasure_of_the_Rotted_Gallows"
-			"item_name"		"#DOTA_Item_Treasure_of_the_Rotted_Gallows"
-			"item_rarity"		"mythical"
-			"item_type_name"		"#DOTA_WearableType_Treasure"
-			"price_info"
-			{
-				"category_tags"		"Treasure Keys"
-				"date"		"10/28/2014"
-				"price"		"249"
-			}
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"treasure_chest_85_rotted_gallows"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-				"restriction"		"no_key"
-			}
-			"treasure_chest"
-			{
-				"unusual_courier"
-				{
-					"name"		"#DOTA_UnusualCourier"
-					"text"		"#DOTA_UnusualCourier_Text"
-					"icon"		"econ/tools/special_courier"
-					"desc"		"#DOTA_UnusualCourier_Desc"
-					"desc_color"		"desc_legendary"
-				}
-				"treasure_chest_85_unusual_courier"
-				{
-					"name"		"#DOTA_UnusualCourier"
-					"text"		"#DOTA_UnusualCourier_Desc"
-					"icon"		"econ/tools/special_courier"
-					"desc"		"#DOTA_UnusualCourier_Desc"
-					"desc_color"		"desc_legendary"
-				}
-			}
-		}
-		"10940"
-		{
-			"name"		"Ghastly Matriarch Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-10-22"
-			"image_inventory"		"econ/loading_screens/awakened_thirst_loading_screen"
-			"item_name"		"#DOTA_Item_Ghastly_Matriarch_Loading_Screen"
-			"item_rarity"		"uncommon"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/awakened_thirst_loading_screen/loadingscreen"
-					"modifier"		"loadingscreens/awakened_thirst_loading_screen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10941"
-		{
-			"name"		"Keen Machine Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-10-23"
-			"image_inventory"		"econ/loading_screens/keen_machine_loading_screen"
-			"item_name"		"#DOTA_Item_Keen_Machine_Loading_Screen"
-			"item_rarity"		"rare"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/16/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/keen_machine_loading_screen/loadingscreen"
-					"modifier"		"loadingscreens/keen_machine_loading_screen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10942"
-		{
-			"name"		"Soul Devourer Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-04"
-			"image_inventory"		"econ/loading_screens/hs_abysm_dominator_loadingscreen"
-			"item_name"		"#DOTA_Item_Soul_Devourer_Loading_Screen"
-			"item_quality"		"genuine"
-			"item_rarity"		"rare"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/hs_abysm_dominator_loadingscreen/loadingscreen"
-					"modifier"		"loadingscreens/hs_abysm_dominator_loadingscreen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10943"
-		{
-			"name"		"Blueheart Maiden Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-04"
-			"image_inventory"		"econ/loading_screens/hs_blueheart_maiden_loadingscreen"
-			"item_name"		"#DOTA_Item_Blueheart_Maiden_Loading_Screen"
-			"item_quality"		"genuine"
-			"item_rarity"		"rare"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/hs_blueheart_maiden_loadingscreen/loadingscreen"
-					"modifier"		"loadingscreens/hs_blueheart_maiden_loadingscreen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10944"
-		{
-			"name"		"Scavenger of Basilisk Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-10-24"
-			"image_inventory"		"econ/loading_screens/scavenger_of_basilisk"
-			"item_name"		"#DOTA_Item_Scavenger_of_Basilisk_Loading_Screen"
-			"item_rarity"		"uncommon"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/16/2015"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/scavenger_of_basilisk/loadingscreen"
-					"modifier"		"loadingscreens/scavenger_of_basilisk/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10945"
-		{
-			"name"		"Fiend Summoner Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-04"
-			"image_inventory"		"econ/loading_screens/hs_fiend_summoner_loadingscreen"
-			"item_name"		"#DOTA_Item_Fiend_Summoner_Loading_Screen"
-			"item_quality"		"genuine"
-			"item_rarity"		"rare"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/hs_fiend_summoner_loadingscreen/loadingscreen"
-					"modifier"		"loadingscreens/hs_fiend_summoner_loadingscreen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10946"
-		{
-			"name"		"Fiery Slayer Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-04"
-			"image_inventory"		"econ/loading_screens/hs_fiery_slayer_loadingscreen"
-			"item_name"		"#DOTA_Item_Fiery_Slayer_Loading_Screen"
-			"item_quality"		"genuine"
-			"item_rarity"		"rare"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/hs_fiery_slayer_loadingscreen/loadingscreen"
-					"modifier"		"loadingscreens/hs_fiery_slayer_loadingscreen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10947"
-		{
-			"name"		"Charm of the Defender's Vision"
-			"prefab"		"misc"
-			"additional_info"
-			{
-				"display_msg"		"#Econ_NoEquipToUse_Msg"
-			}
-			"capabilities"
-			{
-				"no_equip_to_use"		"1"
-			}
-			"creation_date"		"2014-11-03"
-			"image_inventory"		"econ/tools/auspex_charm"
-			"item_description"		"#DOTA_Item_Desc_Charm_of_the_Defenders_Vision"
-			"item_name"		"#DOTA_Item_Charm_of_the_Defenders_Vision"
-			"item_rarity"		"mythical"
-			"item_type_name"		"#DOTA_WearableType_Treasure_Charm"
-			"price_info"
-			{
-				"category_tags"		"Treasure Keys"
-				"date"		"2/18/2015"
-				"price"		"79"
-			}
-			"tool"
-			{
-				"type"		"victory_prediction"
-				"usage"
-				{
-					"sell_on_charm_dialog"		"0"
-					"track_failure"		"1"
-					"reset_on_failure"		"0"
-					"destroy_after_failures"		"2"
-					"reward_after_wins"		"3"
-					"reward_item_def"		"10930"
-					"notify_server"		"1"
-					"failure_loot_list"		"charm_of_offerings_renewal_failure"
-					"wins_event_type"		"218"
-					"all_pick_only"		"1"
-				}
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"speech"
-					"asset"		"TLK_DOTA_INTHEBAG"
-					"modifier"		"#DOTA_Chat_InTheBag"
-				}
-			}
-		}
-		"10948"
-		{
-			"name"		"Teacher of the Flame Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-04"
-			"image_inventory"		"econ/loading_screens/hs_flared_master_loadingscreen"
-			"item_name"		"#DOTA_Item_Teacher_of_the_Flame_Loading_Screen"
-			"item_quality"		"genuine"
-			"item_rarity"		"rare"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/hs_flared_master_loadingscreen/loadingscreen"
-					"modifier"		"loadingscreens/hs_flared_master_loadingscreen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10949"
-		{
-			"name"		"Flying Arrow Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-04"
-			"image_inventory"		"econ/loading_screens/hs_flying_arrow_loadingscreen"
-			"item_name"		"#DOTA_Item_Flying_Arrow_Loading_Screen"
-			"item_quality"		"genuine"
-			"item_rarity"		"rare"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/hs_flying_arrow_loadingscreen/loadingscreen"
-					"modifier"		"loadingscreens/hs_flying_arrow_loadingscreen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10950"
-		{
-			"name"		"Hidden Mysteries Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-04"
-			"image_inventory"		"econ/loading_screens/hs_hidden_assassin_loadingscreen"
-			"item_name"		"#DOTA_Item_Hidden_Mysteries_Loading_Screen"
-			"item_quality"		"genuine"
-			"item_rarity"		"rare"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/hs_hidden_assassin_loadingscreen/loadingscreen"
-					"modifier"		"loadingscreens/hs_hidden_assassin_loadingscreen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10951"
-		{
-			"name"		"Crack Shot Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-04"
-			"image_inventory"		"econ/loading_screens/hs_sharpeyes_talent"
-			"item_name"		"#DOTA_Item_Crack_Shot_Loading_Screen"
-			"item_quality"		"genuine"
-			"item_rarity"		"rare"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/hs_sharpeyes_talent/loadingscreen"
-					"modifier"		"loadingscreens/hs_sharpeyes_talent/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10952"
-		{
-			"name"		"Sweet Toxin Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-04"
-			"image_inventory"		"econ/loading_screens/hs_sweet_toxin_loadingscreen"
-			"item_name"		"#DOTA_Item_Sweet_Toxin_Loading_Screen"
-			"item_quality"		"genuine"
-			"item_rarity"		"rare"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/hs_sweet_toxin_loadingscreen/loadingscreen"
-					"modifier"		"loadingscreens/hs_sweet_toxin_loadingscreen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10953"
-		{
-			"name"		"Trove Carafe 2015"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-				"can_have_signatures"		"1"
-			}
-			"creation_date"		"2015-07-29"
-			"image_inventory"		"econ/tools/trove_carafe_ti5"
-			"item_description"		"#DOTA_Item_Desc_Copy_of_Lockless_Luckvase_2015"
-			"item_name"		"#DOTA_Item_Trove_Carafe_2015"
-			"item_rarity"		"immortal"
-			"item_type_name"		"#DOTA_WearableType_Treasure"
-			"price_info"
-			{
-				"category_tags"		"Treasure Keys"
-				"date"		"7/30/2015"
-				"price"		"0"
-			}
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"treasure_chest_119_trove_carafe_courier"
-				}
-				"international tag"
-				{
-					"attribute_class"		"international_tag"
-					"value"		"2015"
-				}
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-				"restriction"		"no_key"
-				"event_id"		"8"
-				"open_action_id"		"30"
-				"no_dupe_loot_list_override"		"treasure_chest_119_trove_carafe_2015"
-			}
-			"event_id"		"EVENT_ID_INTERNATIONAL_2015"
-		}
-		"10954"
-		{
-			"name"		"Fantasy S2 Gold Teleport"
-			"prefab"		"teleport_effect"
-			"creation_date"		"2014-12-04"
-			"expiration_date"		"2015-06-01"
-			"image_inventory"		"econ/tools/fantasy_s2_tp_gold"
-			"item_description"		"#DOTA_Item_Desc_Fantasy_S2_Gold_Teleport"
-			"item_name"		"#DOTA_Item_Fantasy_S2_Gold_Teleport"
-			"item_rarity"		"rare"
-			"particle_folder"		"particles/econ/events/league_teleport_2014"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-			}
-			"visuals"
-			{
-				"asset_modifier2"
-				{
-					"type"		"particle"
-					"asset"		"particles/items2_fx/teleport_start.vpcf"
-					"modifier"		"particles/econ/events/league_teleport_2014/teleport_start_league_gold.vpcf"
-				}
-				"asset_modifier3"
-				{
-					"type"		"particle"
-					"asset"		"particles/items2_fx/teleport_end.vpcf"
-					"modifier"		"particles/econ/events/league_teleport_2014/teleport_end_league_gold.vpcf"
-				}
-			}
-		}
-		"10955"
-		{
-			"name"		"Treasure of Fearless Splendor"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2014-12-05"
-			"image_inventory"		"econ/tools/treasure_of_fearless_splendor"
-			"item_description"		"#DOTA_Item_Desc_Treasure_of_Fearless_Splendor"
-			"item_name"		"#DOTA_Item_Treasure_of_Fearless_Splendor"
-			"item_quality"		"genuine"
-			"item_rarity"		"rare"
-			"item_type_name"		"#DOTA_WearableType_DAC_Season_1_Treasure"
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"treasure_chest_86_fearless_splendor"
-				}
-				"tradable after date"
-				{
-					"attribute_class"		"tradable_after_date"
-					"value"		"1425168000"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-				"items_per_treasure"		"3"
-			}
-		}
-		"10956"
-		{
-			"name"		"Azure Constellation Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-05"
-			"image_inventory"		"econ/loading_screens/zodiac_sigils_loading_screen"
-			"item_name"		"#DOTA_Item_Azure_Constellation_Loading_Screen"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/16/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/zodiac_sigils/loadingscreen"
-					"modifier"		"loadingscreens/zodiac_sigils/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10957"
-		{
-			"name"		"Azure Constellation HUD"
-			"prefab"		"hud_skin"
-			"creation_date"		"2014-12-05"
-			"image_inventory"		"econ/huds/hud_zodiac_hud"
-			"item_name"		"#DOTA_Item_Azure_Constellation_HUD"
-			"item_type_name"		"#DOTA_WearableType_HUD_Skin"
-			"price_info"
-			{
-				"category_tags"		"HUD Skins"
-				"date"		"12/16/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"hud_skin"
-					"asset"		"zodiac_hud"
-					"modifier"		"zodiac_hud"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10958"
-		{
-			"name"		"Lockless Luckvase 2015 Autographed by Kaci Aitchison"
-			"prefab"		"treasure_chest"
-			"autograph"
-			{
-				"name"		"Kaci Aitchison"
-				"workshoplink"		"280668731"
-				"language"		"1"
-				"icon_path"		"econ/autographs/280668731.png"
-			}
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2015-07-29"
-			"image_inventory"		"econ/tools/autographed_treasures/a280668731"
-			"item_description"		"#DOTA_Item_Desc_Copy_of_Lockless_Luckvase_2015_Autographed_by_David_LD_Gorman"
-			"item_name"		"#DOTA_Item_Lockless_Luckvase_2015_Autographed_by_Kaci_Aitchison"
-			"item_rarity"		"immortal"
-			"item_type_name"		"#DOTA_WearableType_Treasure"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2015"
-			"static_attributes"
-			{
-				"ignore socket quality"
-				{
-					"attribute_class"		"ignore socket quality"
-					"value"		"1"
-				}
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"autographed_lockless_luckvase_2015_kaci"
-				}
-				"international tag"
-				{
-					"attribute_class"		"international_tag"
-					"value"		"2015"
-				}
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-			"price_info"
-			{
-				"category_tags"		"Treasure Keys"
-				"date"		"7/30/2015"
-				"price"		"0"
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-				"restriction"		"no_key"
-				"event_id"		"8"
-				"open_action_id"		"35"
-				"no_dupe_loot_list_override"		"treasure_chest_119_lockless_luckvase_2015"
-			}
-			"treasure_chest"
-			{
-				"unusual_courier"
-				{
-					"name"		"#DOTA_UnusualCourier"
-					"text"		"#DOTA_UnusualCourier_Text"
-					"icon"		"econ/tools/special_courier"
-					"desc"		"#DOTA_UnusualCourier_Desc"
-					"desc_color"		"desc_legendary"
-				}
-				"treasure_chest_119_lockless_luckvase_2015"
-				{
-					"name"		"#DOTA_Lockless_Luckvase_2015"
-					"text"		"#DOTA_Lockless_Luckvase_2015_Text"
-					"desc"		"#DOTA_Lockless_Luckvase_2015_Desc"
-					"icon"		"econ/tools/lockless_luckvase_ti5"
-					"desc_color"		"desc_legendary"
-				}
-			}
-		}
-		"10959"
-		{
-			"name"		"Fantasy S2 Silver Teleport"
-			"prefab"		"teleport_effect"
-			"creation_date"		"2014-12-05"
-			"expiration_date"		"2015-06-01"
-			"image_inventory"		"econ/tools/fantasy_s2_tp_silver"
-			"item_description"		"#DOTA_Item_Desc_Fantasy_S2_Silver_Teleport"
-			"item_name"		"#DOTA_Item_Fantasy_S2_Silver_Teleport"
-			"item_rarity"		"rare"
-			"particle_folder"		"particles/econ/events/league_teleport_2014"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-			}
-			"visuals"
-			{
-				"asset_modifier2"
-				{
-					"type"		"particle"
-					"asset"		"particles/items2_fx/teleport_start.vpcf"
-					"modifier"		"particles/econ/events/league_teleport_2014/teleport_start_league_silver.vpcf"
-				}
-				"asset_modifier3"
-				{
-					"type"		"particle"
-					"asset"		"particles/items2_fx/teleport_end.vpcf"
-					"modifier"		"particles/econ/events/league_teleport_2014/teleport_end_league_silver.vpcf"
-				}
-			}
-		}
-		"10960"
-		{
-			"name"		"Fantasy S2 Bronze Teleport"
-			"prefab"		"teleport_effect"
-			"creation_date"		"2014-12-05"
-			"expiration_date"		"2015-06-01"
-			"image_inventory"		"econ/tools/fantasy_s2_tp_bronze"
-			"item_description"		"#DOTA_Item_Desc_Fantasy_S2_Bronze_Teleport"
-			"item_name"		"#DOTA_Item_Fantasy_S2_Bronze_Teleport"
-			"item_rarity"		"rare"
-			"particle_folder"		"particles/econ/events/league_teleport_2014"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-			}
-			"visuals"
-			{
-				"asset_modifier2"
-				{
-					"type"		"particle"
-					"asset"		"particles/items2_fx/teleport_start.vpcf"
-					"modifier"		"particles/econ/events/league_teleport_2014/teleport_start_league_bronze.vpcf"
-				}
-				"asset_modifier3"
-				{
-					"type"		"particle"
-					"asset"		"particles/items2_fx/teleport_end.vpcf"
-					"modifier"		"particles/econ/events/league_teleport_2014/teleport_end_league_bronze.vpcf"
-				}
-			}
-		}
-		"10961"
-		{
-			"name"		"Errant Soldier Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-05"
-			"image_inventory"		"econ/loading_screens/errant_commander_loading_screen"
-			"item_name"		"#DOTA_Item_Errant_Soldier_Loading_Screen"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/16/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/errant_commander/loadingscreen"
-					"modifier"		"loadingscreens/errant_commander/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10962"
-		{
-			"name"		"Gruesome Embrace Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2015-07-02"
-			"image_inventory"		"econ/loading_screens/ancient_evil_ls"
-			"item_name"		"#DOTA_Item_Gruesome_Embrace_Loading_Screen"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/ancient_evil_ls/loadingscreen"
-					"modifier"		"loadingscreens/ancient_evil_ls/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10963"
-		{
-			"name"		"Winged Bolt Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-05"
-			"image_inventory"		"econ/loading_screens/envious_archer_loading_screen"
-			"item_name"		"#DOTA_Item_Winged_Bolt_Loading_Screen"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/16/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/envious_archer/loadingscreen"
-					"modifier"		"loadingscreens/envious_archer/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10964"
-		{
-			"name"		"Trove Carafe 2015 Autographed by Kaci Aitchison"
-			"prefab"		"treasure_chest"
-			"autograph"
-			{
-				"name"		"Kaci Aitchison"
-				"workshoplink"		"280668731"
-				"language"		"1"
-				"icon_path"		"econ/autographs/280668731.png"
-			}
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2015-07-29"
-			"image_inventory"		"econ/tools/autographed_treasures/a280668731"
-			"item_description"		"#DOTA_Item_Desc_Copy_of_Trove_Carafe_2015_Autographed_by_David_LD_Gorman"
-			"item_name"		"#DOTA_Item_Trove_Carafe_2015_Autographed_by_Kaci_Aitchison"
-			"item_rarity"		"immortal"
-			"item_type_name"		"#DOTA_WearableType_Treasure_Chest"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2015"
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"autographed_trove_carafe_2015_kaci"
-				}
-				"ignore socket quality"
-				{
-					"attribute_class"		"ignore socket quality"
-					"value"		"1"
-				}
-				"international tag"
-				{
-					"attribute_class"		"international_tag"
-					"value"		"2015"
-				}
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-			"price_info"
-			{
-				"category_tags"		"Treasure Keys"
-				"date"		"7/30/2015"
-				"price"		"0"
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-				"restriction"		"no_key"
-				"event_id"		"8"
-				"open_action_id"		"30"
-				"no_dupe_loot_list_override"		"treasure_chest_119_trove_carafe_2015"
-			}
-		}
-		"10965"
-		{
-			"name"		"Heroic Effigy of Frost"
-			"prefab"		"misc"
-			"capabilities"
-			{
-				"usable_gc"		"1"
-				"usable_out_of_game"		"1"
-			}
-			"creation_date"		"2014-12-08"
-			"image_inventory"		"econ/tools/effigystatue_frost"
-			"item_class"		"tool"
-			"item_description"		"#DOTA_Item_Desc_Copy_of_Heroic_Effigy_of_Triumph"
-			"item_name"		"#DOTA_Item_Heroic_Effigy_of_Frost"
-			"item_rarity"		"rare"
-			"item_slot"		"heroic_statue"
-			"item_type_name"		"#DOTA_WearableType_Misc"
-			"player_loadout"		"1"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-			}
-			"tool"
-			{
-				"type"		"hero_statue_reforge"
-			}
-		}
-		"10966"
-		{
-			"name"		"True Crow Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-08"
-			"image_inventory"		"econ/loading_screens/true_crow_loading_screen"
-			"item_name"		"#DOTA_Item_True_Crow_Loading_Screen"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/16/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/true_crow/loadingscreen"
-					"modifier"		"loadingscreens/true_crow/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10967"
-		{
-			"name"		"Lockless Luckvase 2015 Autographed by William Chobra Cho"
-			"prefab"		"treasure_chest"
-			"autograph"
-			{
-				"name"		"William Chobra Cho"
-				"workshoplink"		"490237753"
-				"language"		"1"
-				"icon_path"		"econ/autographs/chobra.png"
-			}
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2015-07-29"
-			"image_inventory"		"econ/tools/autographed_treasures/chobra_autograph_chest"
-			"item_description"		"#DOTA_Item_Desc_Copy_of_Lockless_Luckvase_2015_Autographed_by_Kaci_Aitchison"
-			"item_name"		"#DOTA_Item_Lockless_Luckvase_2015_Autographed_by_William_Chobra_Cho"
-			"item_rarity"		"immortal"
-			"item_type_name"		"#DOTA_WearableType_Treasure"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2015"
-			"static_attributes"
-			{
-				"ignore socket quality"
-				{
-					"attribute_class"		"ignore socket quality"
-					"value"		"1"
-				}
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"autographed_lockless_luckvase_2015_chobra"
-				}
-				"international tag"
-				{
-					"attribute_class"		"international_tag"
-					"value"		"2015"
-				}
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-			"price_info"
-			{
-				"category_tags"		"Treasure Keys"
-				"date"		"7/30/2015"
-				"price"		"0"
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-				"restriction"		"no_key"
-				"event_id"		"8"
-				"open_action_id"		"35"
-				"no_dupe_loot_list_override"		"treasure_chest_119_lockless_luckvase_2015"
-			}
-			"treasure_chest"
-			{
-				"treasure_chest_119_lockless_luckvase_2015"
-				{
-					"name"		"#DOTA_Lockless_Luckvase_2015"
-					"text"		"#DOTA_Lockless_Luckvase_2015_Text"
-					"desc"		"#DOTA_Lockless_Luckvase_2015_Desc"
-					"icon"		"econ/tools/lockless_luckvase_ti5"
-					"desc_color"		"desc_legendary"
-				}
-			}
-		}
-		"10968"
-		{
-			"name"		"DAC 2015 Chaos Knight Cursor Pack"
-			"prefab"		"cursor_pack"
-			"creation_date"		"2014-12-10"
-			"image_inventory"		"econ/cursor_pack/pw_chaos_cursors"
-			"item_description"		"#DOTA_Item_Desc_DAC_2015_Chaos_Knight_Cursor_Pack"
-			"item_name"		"#DOTA_Item_DAC_2015_Chaos_Knight_Cursor_Pack"
-			"item_quality"		"genuine"
-			"item_rarity"		"mythical"
-			"static_attributes"
-			{
-				"tradable after date"
-				{
-					"attribute_class"		"tradable_after_date"
-					"value"		"1425168000"
-				}
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"cursor_pack"
-					"asset"		"resource/cursor/workshop/pw_chaos_cursors"
-					"modifier"		"resource/cursor/workshop/pw_chaos_cursors"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10969"
-		{
-			"name"		"DAC 2015 Mirana Cursor Pack"
-			"prefab"		"cursor_pack"
-			"creation_date"		"2014-12-10"
-			"image_inventory"		"econ/cursor_pack/pw_mirana_cursors"
-			"item_description"		"#DOTA_Item_Desc_DAC_2015_Mirana_Cursor_Pack"
-			"item_name"		"#DOTA_Item_DAC_2015_Mirana_Cursor_Pack"
-			"item_quality"		"genuine"
-			"item_rarity"		"mythical"
-			"static_attributes"
-			{
-				"tradable after date"
-				{
-					"attribute_class"		"tradable_after_date"
-					"value"		"1425168000"
-				}
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"cursor_pack"
-					"asset"		"resource/cursor/workshop/pw_mirana_cursors"
-					"modifier"		"resource/cursor/workshop/pw_mirana_cursors"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10970"
-		{
-			"name"		"Trove Carafe 2015 Autographed by William Chobra Cho"
-			"prefab"		"treasure_chest"
-			"autograph"
-			{
-				"name"		"William Chobra Cho"
-				"workshoplink"		"490237753"
-				"language"		"1"
-				"icon_path"		"econ/autographs/chobra.png"
-			}
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2015-07-29"
-			"image_inventory"		"econ/tools/autographed_treasures/chobra_autograph_chest"
-			"item_description"		"#DOTA_Item_Desc_Copy_of_Trove_Carafe_2015_Autographed_by_Kaci_Aitchison"
-			"item_name"		"#DOTA_Item_Trove_Carafe_2015_Autographed_by_William_Chobra_Cho"
-			"item_rarity"		"immortal"
-			"item_type_name"		"#DOTA_WearableType_Treasure_Chest"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2015"
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"autographed_trove_carafe_2015_chobra"
-				}
-				"ignore socket quality"
-				{
-					"attribute_class"		"ignore socket quality"
-					"value"		"1"
-				}
-				"international tag"
-				{
-					"attribute_class"		"international_tag"
-					"value"		"2015"
-				}
-				"is commodity"
-				{
-					"attribute_class"		"is commodity"
-					"value"		"1"
-				}
-			}
-			"price_info"
-			{
-				"category_tags"		"Treasure Keys"
-				"date"		"7/30/2015"
-				"price"		"0"
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-				"restriction"		"no_key"
-				"event_id"		"8"
-				"open_action_id"		"30"
-				"no_dupe_loot_list_override"		"treasure_chest_119_trove_carafe_2015"
-			}
-		}
-		"10971"
-		{
-			"name"		"Ghostly Silence"
-			"prefab"		"hud_skin"
-			"creation_date"		"2014-12-08"
-			"image_inventory"		"econ/huds/hud_ghostly_silence"
-			"item_name"		"#DOTA_Item_Ghostly_Silence"
-			"item_rarity"		"uncommon"
-			"item_type_name"		"#DOTA_WearableType_HUD_Skin"
-			"price_info"
-			{
-				"category_tags"		"HUD Skins"
-				"date"		"12/12/2014"
-				"price"		"249"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"hud_skin"
-					"asset"		"ghostly_silence"
-					"modifier"		"ghostly_silence"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10972"
-		{
-			"name"		"Flopjaw the Boxhound"
-			"prefab"		"courier"
-			"creation_date"		"2015-07-29"
-			"image_inventory"		"econ/courier/flopjaw/flopjaw2"
-			"item_description"		"#DOTA_Item_Desc_Flopjaw"
-			"item_name"		"#DOTA_Item_Flopjaw_the_Boxhound"
-			"item_quality"		"genuine"
-			"item_rarity"		"legendary"
-			"particle_folder"		"particles/econ/courier/courier_flopjaw"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"118.409752 -37.286705 256.503052"
-					"PortraitLightAngles"		"65.846558 178.286133 0.000000"
-					"PortraitLightFOV"		"49.670189"
-					"PortraitLightDistance"		"310.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"163 163 163"
-					"PortraitShadowScale"		"5.000000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"143 143 143"
-					"PortraitAmbientScale"		"5.000000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
-					"PortraitBackgroundColor2"		"0.971771 0.971771 0.971771"
-					"PortraitBackgroundColor3"		"0.500000 0.500000 0.500000"
-					"PortraitBackgroundColor4"		"0.311646 0.706265 0.903340"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_RUN"
-					"PortraitAnimationCycle"		"0.584000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.921570"
-					"PortraitAmbientDirection"		"2067.800 218.666 -414.851"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"355.720276 -319.400543 295.492828"
-							"PortraitAngles"		"27.388916 138.109131 350.216675"
-							"PortraitFOV"		"18.000000"
-							"PortraitFar"		"1500.000000"
-						}
-					}
-				}
-			}
-			"used_by_heroes"		"1"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"courier"
-					"modifier"		"models/courier/flopjaw/flopjaw.vmdl"
-					"asset"		"radiant"
-				}
-				"asset_modifier1"
-				{
-					"type"		"courier"
-					"modifier"		"models/courier/flopjaw/flopjaw.vmdl"
-					"asset"		"dire"
-				}
-				"asset_modifier2"
-				{
-					"type"		"courier_flying"
-					"modifier"		"models/courier/flopjaw/flopjaw_flying.vmdl"
-					"asset"		"radiant"
-				}
-				"asset_modifier3"
-				{
-					"type"		"courier_flying"
-					"modifier"		"models/courier/flopjaw/flopjaw_flying.vmdl"
-					"asset"		"dire"
-				}
-				"skin"		"0"
-				"asset_modifier4"
-				{
-					"type"		"particle_create"
-					"modifier"		"particles/econ/courier/courier_flopjaw/courier_flopjaw_ambient.vpcf"
-				}
-			}
-		}
-		"10973"
-		{
-			"name"		"Winged Guardian"
-			"prefab"		"hud_skin"
-			"creation_date"		"2014-12-08"
-			"image_inventory"		"econ/huds/hud_guardian_angel"
-			"item_name"		"#DOTA_Item_Winged_Guardian"
-			"item_rarity"		"uncommon"
-			"item_type_name"		"#DOTA_WearableType_HUD_Skin"
-			"price_info"
-			{
-				"category_tags"		"HUD Skins"
-				"date"		"12/12/2014"
-				"price"		"249"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"hud_skin"
-					"asset"		"guardian_angel"
-					"modifier"		"guardian_angel"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10974"
-		{
-			"name"		"Iron Thorn"
-			"prefab"		"hud_skin"
-			"creation_date"		"2014-12-08"
-			"image_inventory"		"econ/huds/hud_iron_thorn"
-			"item_name"		"#DOTA_Item_Iron_Thorn"
-			"item_rarity"		"uncommon"
-			"item_type_name"		"#DOTA_WearableType_HUD_Skin"
-			"price_info"
-			{
-				"category_tags"		"HUD Skins"
-				"date"		"12/12/2014"
-				"price"		"249"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"hud_skin"
-					"asset"		"iron_thorn"
-					"modifier"		"iron_thorn"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10975"
-		{
-			"name"		"Brood Hunter"
-			"prefab"		"hud_skin"
-			"creation_date"		"2014-12-08"
-			"image_inventory"		"econ/huds/hud_tarantula"
-			"item_name"		"#DOTA_Item_Brood_Hunter"
-			"item_rarity"		"uncommon"
-			"item_type_name"		"#DOTA_WearableType_HUD_Skin"
-			"price_info"
-			{
-				"category_tags"		"HUD Skins"
-				"date"		"12/12/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"hud_skin"
-					"asset"		"tarantula"
-					"modifier"		"tarantula"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10976"
-		{
-			"name"		"Good Day Sir"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-08"
-			"image_inventory"		"econ/loading_screens/artgerm_axe"
-			"item_name"		"#DOTA_Item_Good_Day_Sir"
-			"item_rarity"		"uncommon"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/12/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/artgerm_axe/loadingscreen"
-					"modifier"		"loadingscreens/artgerm_axe/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10977"
-		{
-			"name"		"Quake and Fissure"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-08"
-			"image_inventory"		"econ/loading_screens/artgerm_es"
-			"item_name"		"#DOTA_Item_Quake_and_Fissure"
-			"item_rarity"		"uncommon"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/12/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/artgerm_es/loadingscreen"
-					"modifier"		"loadingscreens/artgerm_es/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10978"
-		{
-			"name"		"Invokation"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-08"
-			"image_inventory"		"econ/loading_screens/artgerm_invoker"
-			"item_name"		"#DOTA_Item_Invokation"
-			"item_rarity"		"uncommon"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/12/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/artgerm_invoker/loadingscreen"
-					"modifier"		"loadingscreens/artgerm_invoker/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10979"
-		{
-			"name"		"Phantasm"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-08"
-			"image_inventory"		"econ/loading_screens/artgerm_pa"
-			"item_name"		"#DOTA_Item_Phantasm"
-			"item_rarity"		"uncommon"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/12/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/artgerm_pa/loadingscreen"
-					"modifier"		"loadingscreens/artgerm_pa/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10980"
-		{
-			"name"		"Reap the Whirlwind"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-08"
-			"image_inventory"		"econ/loading_screens/artgerm_wr"
-			"item_name"		"#DOTA_Item_Reap_the_Whirlwind"
-			"item_rarity"		"uncommon"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/12/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/artgerm_wr/loadingscreen"
-					"modifier"		"loadingscreens/artgerm_wr/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10981"
-		{
-			"name"		"Treasure of the Frosted Flame"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2014-12-09"
-			"image_inventory"		"econ/tools/fronzen_flame"
-			"item_description"		"#DOTA_Item_Desc_Treasure_of_the_Frosted_Flame"
-			"item_name"		"#DOTA_Item_Treasure_of_the_Frosted_Flame"
-			"item_rarity"		"mythical"
-			"item_type_name"		"#DOTA_WearableType_Treasure"
-			"price_info"
-			{
-				"category_tags"		"Treasure Keys"
-				"date"		"12/10/2014"
-				"price"		"249"
-			}
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"treasure_chest_87_frosted_flame"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-				"restriction"		"no_key"
-			}
-			"treasure_chest"
-			{
-				"unusual_courier"
-				{
-					"name"		"#DOTA_UnusualCourier"
-					"text"		"#DOTA_UnusualCourier_Text"
-					"icon"		"econ/tools/special_courier"
-					"desc"		"#DOTA_UnusualCourier_Desc"
-					"desc_color"		"desc_legendary"
-				}
-				"treasure_chest_87_unusual_courier"
-				{
-					"name"		"#DOTA_UnusualCourier"
-					"text"		"#DOTA_UnusualCourier_Desc"
-					"icon"		"econ/tools/special_courier"
-					"desc"		"#DOTA_UnusualCourier_Desc"
-					"desc_color"		"desc_legendary"
-				}
-			}
-		}
-		"10982"
-		{
-			"name"		"Treasure of the Nested Cache"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2014-12-10"
-			"image_inventory"		"econ/tools/nested_cache"
-			"item_description"		"#DOTA_Item_Desc_Treasure_of_the_Nested_Cache"
-			"item_name"		"#DOTA_Item_Treasure_of_the_Nested_Cache"
-			"item_rarity"		"rare"
-			"price_info"
-			{
-				"category_tags"		"Treasure Keys"
-				"date"		"12/11/2014"
-				"price"		"175"
-			}
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"treasure_chest_88_nested_cache"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-			}
-		}
-		"10983"
-		{
-			"name"		"Bloody Ripper Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2015-03-17"
-			"image_inventory"		"econ/loading_screens/bloody_ripper_loadingscreen"
-			"item_name"		"#DOTA_Item_Bloody_Ripper_Loading_Screen"
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/bloody_ripper_loadingscreen/loadingscreen"
-					"modifier"		"loadingscreens/bloody_ripper_loadingscreen/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10984"
-		{
-			"name"		"Blessed Luckvessel"
-			"prefab"		"treasure_chest"
-			"capabilities"
-			{
-				"decodable"		"1"
-				"no_key_required"		"1"
-			}
-			"creation_date"		"2014-12-10"
-			"image_inventory"		"econ/tools/blessed_luckvessel"
-			"item_description"		"#DOTA_Item_Desc_Blessed_Luckvessel"
-			"item_name"		"#DOTA_Item_Blessed_Luckvessel"
-			"item_quality"		"genuine"
-			"item_rarity"		"mythical"
-			"item_type_name"		"#DOTA_WearableType_DAC_2015_Treasure"
-			"static_attributes"
-			{
-				"treasure loot list"
-				{
-					"attribute_class"		"treasure loot list"
-					"value"		"treasure_chest_89_blessed_luckvessel"
-				}
-				"tradable after date"
-				{
-					"attribute_class"		"tradable_after_date"
-					"value"		"1425168000"
-				}
-			}
-			"tool"
-			{
-				"type"		"supply_crate"
-				"restriction"		"no_key"
-			}
-		}
-		"10985"
-		{
-			"name"		"DAC 2015 Crystal Maiden Cursor Pack"
-			"prefab"		"cursor_pack"
-			"creation_date"		"2014-12-12"
-			"image_inventory"		"econ/cursor_pack/pw_crystal_maiden_cursors"
-			"item_description"		"#DOTA_Item_Desc_DAC_2015_Crystal_Maiden_Cursor_Pack"
-			"item_name"		"#DOTA_Item_DAC_2015_Crystal_Maiden_Cursor_Pack"
-			"item_quality"		"genuine"
-			"item_rarity"		"mythical"
-			"static_attributes"
-			{
-				"tradable after date"
-				{
-					"attribute_class"		"tradable_after_date"
-					"value"		"1425168000"
-				}
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"cursor_pack"
-					"asset"		"resource/cursor/workshop/pw_crystal_maiden_cursors"
-					"modifier"		"resource/cursor/workshop/pw_crystal_maiden_cursors"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10986"
-		{
-			"name"		"Brood Hunter Loading Screen"
-			"prefab"		"loading_screen"
-			"creation_date"		"2014-12-12"
-			"image_inventory"		"econ/loading_screens/tarantula_loading"
-			"item_name"		"#DOTA_Item_Brood_Hunter_Loading_Screen"
-			"item_rarity"		"uncommon"
-			"price_info"
-			{
-				"category_tags"		"Loading Screens"
-				"date"		"12/12/2014"
-				"price"		"0"
-			}
-			"visuals"
-			{
-				"asset_modifier0"
-				{
-					"type"		"loading_screen"
-					"asset"		"loadingscreens/tarantula_loading/loadingscreen"
-					"modifier"		"loadingscreens/tarantula_loading/loadingscreen"
-					"frequency"		"1"
-				}
-			}
-		}
-		"10987"
-		{
-			"name"		"Dota 2 Asia Championship 2015 Teleport"
-			"prefab"		"teleport_effect"
-			"creation_date"		"2014-12-15"
-			"expiration_date"		"2015-06-01"
-			"image_inventory"		"econ/tools/pw_compendium_2015_tp"
-			"item_name"		"#DOTA_Item_Dota_2_Asia_Championship_2015_Teleport"
-			"item_quality"		"genuine"
-			"item_rarity"		"rare"
-			"particle_folder"		"particles/econ/events/pw_compendium_2014"
-			"static_attributes"
-			{
-				"cannot trade"
-				{
-					"attribute_class"		"cannot_trade"
-					"value"		"1"
-				}
-				"not marketable"
-				{
-					"attribute_class"		"not marketable"
-					"value"		"1"
-				}
-			}
-			"visuals"
-			{
-				"asset_modifier2"
-				{
-					"type"		"particle"
-					"asset"		"particles/items2_fx/teleport_start.vpcf"
-					"modifier"		"particles/econ/events/pw_compendium_2014/teleport_start_pw2014.vpcf"
-				}
-				"asset_modifier3"
-				{
-					"type"		"particle"
-					"asset"		"particles/items2_fx/teleport_end.vpcf"
-					"modifier"		"particles/econ/events/pw_compendium_2014/teleport_end_pw2014.vpcf"
 				}
 			}
 		}

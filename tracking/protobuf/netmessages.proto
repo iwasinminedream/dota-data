@@ -191,7 +191,7 @@ message CCLCMsg_RconServerDetails {
 }
 
 message CCLCMsg_Diagnostic {
-	option (50000) = 16384;
+	option (50000) = 65536;
 	optional .CMsgSource2SystemSpecs system_specs = 1;
 	optional .CMsgSource2VProfLiteReport vprof_report = 2;
 	optional .CMsgSource2NetworkFlowQuality downstream_flow = 3;

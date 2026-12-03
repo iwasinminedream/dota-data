@@ -22,19 +22,19 @@
  {"name":"m_flBiasAndClampPitchOffset","type":"float32","offset":220,"metadata":[]},
  {"name":"m_biasAndClampBlendCurve","type":"CBlendCurve","offset":224,"metadata":[]}]},
 {"name":"AnimComponentID","size":4,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_id","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_id","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"AnimNodeID","size":4,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_id","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_id","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"AnimNodeOutputID","size":4,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_id","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_id","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"AnimParamID","size":4,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_id","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_id","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"AnimScriptHandle","size":4,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_id","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_id","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"AnimStateID","size":4,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_id","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_id","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"AnimTagID","size":4,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_id","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_id","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"AnimationDecodeDebugDumpElement_t","size":112,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nEntityIndex","type":"int32","offset":0,"metadata":[]},
  {"name":"m_modelName","type":"CUtlString","offset":8,"metadata":[]},
@@ -94,7 +94,7 @@
  {"name":"m_opFixedSettings","type":"AimCameraOpFixedSettings_t","offset":128,"metadata":[]}]},
 {"name":"CAimConstraint","size":128,"align":16,"flags":[262433,0],"bases":[{"name":"CBaseConstraint","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_qAimOffset","type":"Quaternion","offset":96,"metadata":[]},
- {"name":"m_nUpType","type":"?","offset":112,"metadata":[]}]},
+ {"name":"m_nUpType","type":"uint32","offset":112,"metadata":[]}]},
 {"name":"CAimMatrixUpdateNode","size":384,"align":16,"flags":[262433,0],"bases":[{"name":"CUnaryUpdateNode","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_opFixedSettings","type":"AimMatrixOpFixedSettings_t","offset":112,"metadata":[]},
  {"name":"m_target","type":"AnimVectorSource","offset":360,"metadata":[]},
@@ -231,7 +231,7 @@
  {"name":"m_segmentIndexArray","type":"CUtlVector< int32 >","offset":8,"metadata":[]}]},
 {"name":"CAnimFrameSegment","size":32,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nUniqueFrameIndex","type":"int32","offset":0,"metadata":[]},
- {"name":"m_nLocalElementMasks","type":"?","offset":4,"metadata":[]},
+ {"name":"m_nLocalElementMasks","type":"uint32","offset":4,"metadata":[]},
  {"name":"m_nLocalChannel","type":"int32","offset":8,"metadata":[]},
  {"name":"m_container","type":"CUtlBinaryBlock","offset":16,"metadata":[]}]},
 {"name":"CAnimGraphDebugReplay","size":112,"align":8,"flags":[262433,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
@@ -386,7 +386,7 @@
  {"name":"m_Color","type":"Color","offset":80,"metadata":[]},
  {"name":"m_Text","type":"CUtlString","offset":88,"metadata":[]}]},
 {"name":"CAnimationGroup","size":320,"align":8,"flags":[289,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_nFlags","type":"?","offset":12,"metadata":[]},
+ {"name":"m_nFlags","type":"uint32","offset":12,"metadata":[]},
  {"name":"m_name","type":"CBufferString","offset":16,"metadata":[]},
  {"name":"m_localHAnimArray_Handle","type":"CUtlVector< CStrongHandle< InfoForResourceTypeCAnimData > >","offset":88,"metadata":[{"name":"MKV3TransferName","value":"m_localHAnimArray"}]},
  {"name":"m_includedGroupArray_Handle","type":"CUtlVector< CStrongHandle< InfoForResourceTypeCAnimationGroup > >","offset":112,"metadata":[{"name":"MKV3TransferName","value":"m_includedGroupArray"}]},
@@ -568,13 +568,13 @@
 {"name":"CConstraintSlave","size":80,"align":16,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_qBaseOrientation","type":"Quaternion","offset":0,"metadata":[]},
  {"name":"m_vBasePosition","type":"Vector","offset":16,"metadata":[]},
- {"name":"m_nBoneHash","type":"?","offset":28,"metadata":[]},
+ {"name":"m_nBoneHash","type":"uint32","offset":28,"metadata":[]},
  {"name":"m_flWeight","type":"float32","offset":32,"metadata":[]},
  {"name":"m_sName","type":"CUtlString","offset":40,"metadata":[]}]},
 {"name":"CConstraintTarget","size":96,"align":16,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_qOffset","type":"Quaternion","offset":32,"metadata":[]},
  {"name":"m_vOffset","type":"Vector","offset":48,"metadata":[]},
- {"name":"m_nBoneHash","type":"?","offset":60,"metadata":[]},
+ {"name":"m_nBoneHash","type":"uint32","offset":60,"metadata":[]},
  {"name":"m_sName","type":"CUtlString","offset":64,"metadata":[]},
  {"name":"m_flWeight","type":"float32","offset":72,"metadata":[]},
  {"name":"m_bIsAttachment","type":"bool","offset":89,"metadata":[]}]},
@@ -618,7 +618,7 @@
  {"name":"m_flInterpEndTime","type":"float32","offset":16,"metadata":[]},
  {"name":"m_weights","type":"float32[4]","offset":20,"metadata":[]},
  {"name":"m_sequences","type":"SequenceData[4]","offset":36,"metadata":[]},
- {"name":"m_currentSequenceIndex","type":"?","offset":260,"metadata":[]},
+ {"name":"m_currentSequenceIndex","type":"uint32","offset":260,"metadata":[]},
  {"name":"m_currentSequenceData","type":"CAnimNetVar< uint64 >","offset":264,"metadata":[]},
  {"name":"m_flFadeInTime","type":"float32","offset":280,"metadata":[]},
  {"name":"m_flFadeOutTime","type":"float32","offset":284,"metadata":[]},
@@ -823,16 +823,16 @@
  {"name":"m_vMinBounds","type":"Vector","offset":24,"metadata":[]},
  {"name":"m_vMaxBounds","type":"Vector","offset":36,"metadata":[]},
  {"name":"m_flShapeRadius","type":"float32","offset":48,"metadata":[]},
- {"name":"m_nBoneNameHash","type":"?","offset":52,"metadata":[]},
+ {"name":"m_nBoneNameHash","type":"uint32","offset":52,"metadata":[]},
  {"name":"m_nGroupId","type":"int32","offset":56,"metadata":[]},
  {"name":"m_nShapeType","type":"uint8","offset":60,"metadata":[]},
  {"name":"m_bTranslationOnly","type":"bool","offset":61,"metadata":[]},
- {"name":"m_CRC","type":"?","offset":64,"metadata":[]},
+ {"name":"m_CRC","type":"uint32","offset":64,"metadata":[]},
  {"name":"m_cRenderColor","type":"Color","offset":68,"metadata":[]},
  {"name":"m_nHitBoxIndex","type":"uint16","offset":72,"metadata":[]}]},
 {"name":"CHitBoxSet","size":48,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_name","type":"CUtlString","offset":0,"metadata":[]},
- {"name":"m_nNameHash","type":"?","offset":8,"metadata":[]},
+ {"name":"m_nNameHash","type":"uint32","offset":8,"metadata":[]},
  {"name":"m_HitBoxes","type":"CUtlVector< CHitBox >","offset":16,"metadata":[]},
  {"name":"m_SourceFilename","type":"CUtlString","offset":40,"metadata":[]}]},
 {"name":"CHitBoxSetList","size":24,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
@@ -905,9 +905,9 @@
  {"name":"m_flUvDensity","type":"float32","offset":0,"metadata":[]},
  {"name":"m_vTintColor","type":"Vector","offset":4,"metadata":[]},
  {"name":"m_flAlpha","type":"float32","offset":16,"metadata":[]},
- {"name":"m_nNumMeshlets","type":"?","offset":24,"metadata":[]},
- {"name":"m_nFirstMeshlet","type":"?","offset":32,"metadata":[]},
- {"name":"m_nAppliedIndexOffset","type":"?","offset":36,"metadata":[]},
+ {"name":"m_nNumMeshlets","type":"uint32","offset":24,"metadata":[]},
+ {"name":"m_nFirstMeshlet","type":"uint32","offset":32,"metadata":[]},
+ {"name":"m_nAppliedIndexOffset","type":"uint32","offset":36,"metadata":[]},
  {"name":"m_nEmissivePrimitiveCount","type":"int32","offset":40,"metadata":[]},
  {"name":"m_nDepthVertexBufferIndex","type":"uint8","offset":44,"metadata":[]},
  {"name":"m_nMeshletPackedIVBIndex","type":"uint8","offset":45,"metadata":[]},
@@ -924,13 +924,13 @@
 {"name":"CMaterialDrawDescriptor::RigidMeshPart_t","size":12,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nRigidBLASIndex","type":"uint16","offset":0,"metadata":[]},
  {"name":"m_nBoneIndex","type":"int16","offset":2,"metadata":[]},
- {"name":"m_nStartIndexOffset","type":"?","offset":4,"metadata":[]},
- {"name":"m_nPrimitiveCount","type":"?","offset":8,"metadata":[]}]},
+ {"name":"m_nStartIndexOffset","type":"uint32","offset":4,"metadata":[]},
+ {"name":"m_nPrimitiveCount","type":"uint32","offset":8,"metadata":[]}]},
 {"name":"CMeshletDescriptor","size":24,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_PackedAABB","type":"PackedAABB_t","offset":0,"metadata":[]},
  {"name":"m_CullingData","type":"CDrawCullingData","offset":8,"metadata":[]},
- {"name":"m_nVertexOffset","type":"?","offset":12,"metadata":[]},
- {"name":"m_nTriangleOffset","type":"?","offset":16,"metadata":[]},
+ {"name":"m_nVertexOffset","type":"uint32","offset":12,"metadata":[]},
+ {"name":"m_nTriangleOffset","type":"uint32","offset":16,"metadata":[]},
  {"name":"m_nVertexCount","type":"uint8","offset":20,"metadata":[]},
  {"name":"m_nTriangleCount","type":"uint8","offset":21,"metadata":[]},
  {"name":"m_nBoneIndex","type":"uint16","offset":22,"metadata":[]}]},
@@ -984,10 +984,6 @@
  {"name":"m_bHideMaterialGroupInTools","type":"bool","offset":0,"metadata":[]},
  {"name":"m_bHideRenderColorInTools","type":"bool","offset":1,"metadata":[]},
  {"name":"m_Configs","type":"CUtlVector< CModelConfig* >","offset":8,"metadata":[]}]},
-{"name":"CMoodVData","size":256,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MVDataRoot"},{"name":"MVDataOverlayType"}],"fields":[
- {"name":"m_sModelName","type":"CResourceNameTyped< CWeakHandle< InfoForResourceTypeCModel > >","offset":0,"metadata":[{"name":"MPropertyDescription","value":"Model to get the animation list from"},{"name":"MPropertyProvidesEditContextString","value":"ToolEditContext_ID_VMDL"}]},
- {"name":"m_nMoodType","type":"MoodType_t","offset":224,"metadata":[{"name":"MPropertyDescription","value":"Type of mood"}]},
- {"name":"m_animationLayers","type":"CUtlVector< MoodAnimationLayer_t >","offset":232,"metadata":[{"name":"MPropertyDescription","value":"Layers for this mood"}]}]},
 {"name":"CMorphBundleData","size":56,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_flULeftSrc","type":"float32","offset":0,"metadata":[]},
  {"name":"m_flVTopSrc","type":"float32","offset":4,"metadata":[]},
@@ -1176,7 +1172,7 @@
  {"name":"m_flUserSpecifiedTime","type":"float32","offset":24,"metadata":[]},
  {"name":"m_bUseFramesAsInput","type":"bool","offset":28,"metadata":[]}]},
 {"name":"CNmBitFlags","size":4,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_flags","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_flags","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"CNmBlend1DNode::CDefinition","size":128,"align":8,"flags":[262433,0],"bases":[{"name":"CNmParameterizedBlendNode::CDefinition","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_parameterization","type":"CNmParameterizedBlendNode::Parameterization_t","offset":48,"metadata":[]}]},
 {"name":"CNmBlend2DNode::CDefinition","size":200,"align":8,"flags":[262433,0],"bases":[{"name":"CNmPoseNode::CDefinition","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
@@ -1255,7 +1251,7 @@
 {"name":"CNmChainLookatTask","size":272,"align":16,"flags":[289,0],"bases":[{"name":"CNmPoseTask","offset":0}],"metadata":[],"fields":[]},
 {"name":"CNmClip","size":512,"align":16,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_skeleton","type":"CStrongHandle< InfoForResourceTypeCNmSkeleton >","offset":0,"metadata":[]},
- {"name":"m_nNumFrames","type":"?","offset":8,"metadata":[]},
+ {"name":"m_nNumFrames","type":"uint32","offset":8,"metadata":[]},
  {"name":"m_flDuration","type":"float32","offset":12,"metadata":[]},
  {"name":"m_compressedPoseData","type":"CUtlBinaryBlock","offset":16,"metadata":[]},
  {"name":"m_trackCompressionSettings","type":"CUtlVector< NmCompressionSettings_t >","offset":32,"metadata":[]},
@@ -1317,6 +1313,12 @@
 {"name":"CNmCurrentSyncEventNode::CDefinition","size":16,"align":8,"flags":[262433,0],"bases":[{"name":"CNmFloatValueNode::CDefinition","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nSourceStateNodeIdx","type":"int16","offset":10,"metadata":[]},
  {"name":"m_infoType","type":"CNmCurrentSyncEventNode::InfoType_t","offset":12,"metadata":[]}]},
+{"name":"CNmDestructiblePartDestroyEvent","size":56,"align":8,"flags":[262433,0],"bases":[{"name":"CNmEvent","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
+ {"name":"m_target","type":"CNmEventTargetEntity_t","offset":24,"metadata":[]},
+ {"name":"m_hitGroup","type":"CUtlString","offset":32,"metadata":[]},
+ {"name":"m_nDamageLevel","type":"int32","offset":40,"metadata":[]},
+ {"name":"m_flForce","type":"float32","offset":44,"metadata":[]},
+ {"name":"m_flForceRadius","type":"float32","offset":48,"metadata":[]}]},
 {"name":"CNmDurationScaleNode::CDefinition","size":24,"align":8,"flags":[262433,0],"bases":[{"name":"CNmSpeedScaleBaseNode::CDefinition","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[]},
 {"name":"CNmEntityAttributeEventBase","size":56,"align":8,"flags":[262433,0],"bases":[{"name":"CNmEvent","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_target","type":"CNmEventTargetEntity_t","offset":24,"metadata":[]},
@@ -1411,11 +1413,13 @@
  {"name":"m_flFalseValue","type":"float32","offset":16,"metadata":[]},
  {"name":"m_flTrueValue","type":"float32","offset":20,"metadata":[]}]},
 {"name":"CNmFloatValueNode::CDefinition","size":16,"align":255,"flags":[35,0],"bases":[{"name":"CNmValueNode::CDefinition","offset":0}],"metadata":[],"fields":[]},
-{"name":"CNmFollowBoneNode::CDefinition","size":40,"align":8,"flags":[262433,0],"bases":[{"name":"CNmPassthroughNode::CDefinition","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
+{"name":"CNmFollowBoneNode::CDefinition","size":48,"align":8,"flags":[262433,0],"bases":[{"name":"CNmPassthroughNode::CDefinition","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_bone","type":"CGlobalSymbol","offset":16,"metadata":[]},
  {"name":"m_followTargetBone","type":"CGlobalSymbol","offset":24,"metadata":[]},
  {"name":"m_nEnabledNodeIdx","type":"int16","offset":32,"metadata":[]},
- {"name":"m_mode","type":"NmFollowBoneMode_t","offset":34,"metadata":[]}]},
+ {"name":"m_nBlendTimeNodeIdx","type":"int16","offset":34,"metadata":[]},
+ {"name":"m_flBlendTimeSeconds","type":"float32","offset":36,"metadata":[]},
+ {"name":"m_mode","type":"NmFollowBoneMode_t","offset":40,"metadata":[]}]},
 {"name":"CNmFollowBoneTask","size":128,"align":16,"flags":[289,0],"bases":[{"name":"CNmPoseTask","offset":0}],"metadata":[],"fields":[]},
 {"name":"CNmFootEvent","size":32,"align":8,"flags":[262433,0],"bases":[{"name":"CNmEvent","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_phase","type":"NmFootPhase_t","offset":24,"metadata":[]}]},
@@ -1454,28 +1458,27 @@
  {"name":"m_eventConditionRules","type":"CNmBitFlags","offset":16,"metadata":[]}]},
 {"name":"CNmFrameSnapEvent","size":32,"align":8,"flags":[262433,0],"bases":[{"name":"CNmEvent","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_frameSnapMode","type":"NmFrameSnapEventMode_t","offset":24,"metadata":[]}]},
-{"name":"CNmGraphDefinition","size":440,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
+{"name":"CNmGraphDefinition","size":416,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_variationID","type":"CGlobalSymbol","offset":0,"metadata":[]},
  {"name":"m_skeleton","type":"CStrongHandle< InfoForResourceTypeCNmSkeleton >","offset":8,"metadata":[]},
  {"name":"m_supportedSecondarySkeletons","type":"CUtlVector< CStrongHandle< InfoForResourceTypeCNmSkeleton > >","offset":16,"metadata":[]},
  {"name":"m_pUserData","type":"CNmGraphVariationUserData*","offset":40,"metadata":[]},
- {"name":"m_persistentNodeIndices","type":"CUtlVector< int16 >","offset":48,"metadata":[]},
- {"name":"m_nRootNodeIdx","type":"int16","offset":72,"metadata":[]},
- {"name":"m_controlParameterIDs","type":"CUtlVector< CGlobalSymbol >","offset":80,"metadata":[]},
- {"name":"m_virtualParameterIDs","type":"CUtlVector< CGlobalSymbol >","offset":104,"metadata":[]},
- {"name":"m_virtualParameterNodeIndices","type":"CUtlVector< int16 >","offset":128,"metadata":[]},
- {"name":"m_referencedGraphSlots","type":"CUtlVector< CNmGraphDefinition::ReferencedGraphSlot_t >","offset":152,"metadata":[]},
- {"name":"m_externalGraphSlots","type":"CUtlVector< CNmGraphDefinition::ExternalGraphSlot_t >","offset":176,"metadata":[]},
- {"name":"m_externalPoseSlots","type":"CUtlVector< CNmGraphDefinition::ExternalPoseSlot_t >","offset":200,"metadata":[]},
- {"name":"m_nodePaths","type":"CUtlVector< CUtlString >","offset":336,"metadata":[]},
- {"name":"m_resources","type":"CUtlVector< CStrongHandleVoid >","offset":360,"metadata":[]}]},
+ {"name":"m_nRootNodeIdx","type":"int16","offset":48,"metadata":[]},
+ {"name":"m_controlParameterIDs","type":"CUtlVector< CGlobalSymbol >","offset":56,"metadata":[]},
+ {"name":"m_virtualParameterIDs","type":"CUtlVector< CGlobalSymbol >","offset":80,"metadata":[]},
+ {"name":"m_virtualParameterNodeIndices","type":"CUtlVector< int16 >","offset":104,"metadata":[]},
+ {"name":"m_internalGraphSlots","type":"CUtlVector< CNmGraphDefinition::InternalGraphSlot_t >","offset":128,"metadata":[]},
+ {"name":"m_externalGraphSlots","type":"CUtlVector< CNmGraphDefinition::ExternalGraphSlot_t >","offset":152,"metadata":[]},
+ {"name":"m_externalPoseSlots","type":"CUtlVector< CNmGraphDefinition::ExternalPoseSlot_t >","offset":176,"metadata":[]},
+ {"name":"m_nodePaths","type":"CUtlVector< CUtlString >","offset":312,"metadata":[]},
+ {"name":"m_resources","type":"CUtlVector< CStrongHandleVoid >","offset":336,"metadata":[]}]},
 {"name":"CNmGraphDefinition::ExternalGraphSlot_t","size":16,"align":8,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nNodeIdx","type":"int16","offset":0,"metadata":[]},
  {"name":"m_slotID","type":"CGlobalSymbol","offset":8,"metadata":[]}]},
 {"name":"CNmGraphDefinition::ExternalPoseSlot_t","size":16,"align":8,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nNodeIdx","type":"int16","offset":0,"metadata":[]},
  {"name":"m_slotID","type":"CGlobalSymbol","offset":8,"metadata":[]}]},
-{"name":"CNmGraphDefinition::ReferencedGraphSlot_t","size":4,"align":2,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
+{"name":"CNmGraphDefinition::InternalGraphSlot_t","size":4,"align":2,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nNodeIdx","type":"int16","offset":0,"metadata":[]},
  {"name":"m_dataSlotIdx","type":"int16","offset":2,"metadata":[]}]},
 {"name":"CNmGraphEventConditionNode::CDefinition","size":120,"align":8,"flags":[262433,0],"bases":[{"name":"CNmBoolValueNode::CDefinition","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
@@ -1485,7 +1488,7 @@
 {"name":"CNmGraphEventConditionNode::Condition_t","size":16,"align":8,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_eventID","type":"CGlobalSymbol","offset":0,"metadata":[]},
  {"name":"m_eventTypeCondition","type":"NmGraphEventTypeCondition_t","offset":8,"metadata":[]}]},
-{"name":"CNmGraphInstance","size":896,"align":255,"flags":[32,0],"bases":[],"metadata":[],"fields":[]},
+{"name":"CNmGraphInstance","size":928,"align":255,"flags":[32,0],"bases":[],"metadata":[],"fields":[]},
 {"name":"CNmGraphNode::CDefinition","size":16,"align":255,"flags":[262435,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nNodeIdx","type":"int16","offset":8,"metadata":[]}]},
 {"name":"CNmGraphVariationUserData","size":8,"align":8,"flags":[262433,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[]},
@@ -1577,8 +1580,7 @@
  {"name":"m_bIsOffsetNode","type":"bool","offset":14,"metadata":[]},
  {"name":"m_bIsOffsetRelativeToCharacter","type":"bool","offset":15,"metadata":[]},
  {"name":"m_bWarpTranslation","type":"bool","offset":16,"metadata":[]},
- {"name":"m_alignmentMode","type":"CNmOrientationWarpNode::AlignmentMode_t","offset":17,"metadata":[]},
- {"name":"m_samplingMode","type":"CNmRootMotionData::SamplingMode_t","offset":18,"metadata":[]}]},
+ {"name":"m_alignmentMode","type":"CNmOrientationWarpNode::AlignmentMode_t","offset":17,"metadata":[]}]},
 {"name":"CNmOverlayBlendTask","size":240,"align":16,"flags":[289,0],"bases":[{"name":"CNmBlendTaskBase","offset":0}],"metadata":[],"fields":[]},
 {"name":"CNmParameterizedBlendNode::BlendRange_t","size":12,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nInputIdx0","type":"int16","offset":0,"metadata":[]},
@@ -1621,13 +1623,20 @@
  {"name":"m_effectForConfig","type":"CUtlString","offset":104,"metadata":[]}]},
 {"name":"CNmPassthroughNode::CDefinition","size":16,"align":8,"flags":[262433,0],"bases":[{"name":"CNmPoseNode::CDefinition","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nChildNodeIdx","type":"int16","offset":10,"metadata":[]}]},
+{"name":"CNmPlayResponseEvent","size":64,"align":8,"flags":[262433,0],"bases":[{"name":"CNmEvent","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
+ {"name":"m_target","type":"CNmEventTargetEntity_t","offset":24,"metadata":[]},
+ {"name":"m_concept","type":"CUtlString","offset":32,"metadata":[]},
+ {"name":"m_vecCriteria","type":"CUtlVector< CNmPlayResponseEvent::ResponseCriteria_t >","offset":40,"metadata":[]}]},
+{"name":"CNmPlayResponseEvent::ResponseCriteria_t","size":16,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
+ {"name":"m_criteria","type":"CUtlString","offset":0,"metadata":[]},
+ {"name":"m_value","type":"CUtlString","offset":8,"metadata":[]}]},
 {"name":"CNmPoseNode::CDefinition","size":16,"align":255,"flags":[35,0],"bases":[{"name":"CNmGraphNode::CDefinition","offset":0}],"metadata":[],"fields":[]},
 {"name":"CNmPoseTask","size":96,"align":255,"flags":[35,0],"bases":[],"metadata":[],"fields":[]},
 {"name":"CNmReferencePoseNode::CDefinition","size":16,"align":8,"flags":[262433,0],"bases":[{"name":"CNmPoseNode::CDefinition","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[]},
 {"name":"CNmReferencePoseTask","size":96,"align":16,"flags":[289,0],"bases":[{"name":"CNmPoseTask","offset":0}],"metadata":[],"fields":[]},
 {"name":"CNmReferencedGraphNode::CDefinition","size":16,"align":8,"flags":[262433,0],"bases":[{"name":"CNmPoseNode::CDefinition","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_nReferencedGraphIdx","type":"int16","offset":10,"metadata":[]},
- {"name":"m_nFallbackNodeIdx","type":"int16","offset":12,"metadata":[]}]},
+ {"name":"m_nFallbackNodeIdx","type":"int16","offset":10,"metadata":[]},
+ {"name":"m_bIsInternalGraphSlot","type":"bool","offset":12,"metadata":[]}]},
 {"name":"CNmRootMotionData","size":80,"align":16,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_transforms","type":"CUtlVector< CTransform >","offset":0,"metadata":[]},
  {"name":"m_nNumFrames","type":"int32","offset":24,"metadata":[]},
@@ -1799,7 +1808,7 @@
  {"name":"m_timeOffsetOverrideNodeIdx","type":"int16","offset":14,"metadata":[]},
  {"name":"m_startBoneMaskNodeIdx","type":"int16","offset":16,"metadata":[]},
  {"name":"m_flDuration","type":"float32","offset":20,"metadata":[]},
- {"name":"m_boneMaskBlendInTimePercentage","type":"NmPercent_t","offset":24,"metadata":[]},
+ {"name":"m_maskHoldTimePercentage","type":"NmPercent_t","offset":24,"metadata":[]},
  {"name":"m_flTimeOffset","type":"float32","offset":28,"metadata":[]},
  {"name":"m_transitionOptions","type":"CNmBitFlags","offset":32,"metadata":[]},
  {"name":"m_targetSyncIDNodeIdx","type":"int16","offset":36,"metadata":[]},
@@ -1994,8 +2003,8 @@
 {"name":"CPerParticleVecInput","size":1712,"align":8,"flags":[289,0],"bases":[{"name":"CParticleVecInput","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MPropertyCustomEditor","value":"PerParticleVecInput()"}],"fields":[]},
 {"name":"CPhysSurfaceProperties","size":200,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_name","type":"CUtlString","offset":0,"metadata":[{"name":"MKV3TransferName","value":"surfacePropertyName"}]},
- {"name":"m_nameHash","type":"?","offset":8,"metadata":[]},
- {"name":"m_baseNameHash","type":"?","offset":12,"metadata":[]},
+ {"name":"m_nameHash","type":"uint32","offset":8,"metadata":[]},
+ {"name":"m_baseNameHash","type":"uint32","offset":12,"metadata":[]},
  {"name":"m_bHidden","type":"bool","offset":24,"metadata":[{"name":"MKV3TransferName","value":"hidden"}]},
  {"name":"m_description","type":"CUtlString","offset":32,"metadata":[{"name":"MKV3TransferName","value":"description"}]},
  {"name":"m_physics","type":"CPhysSurfacePropertiesPhysics","offset":40,"metadata":[{"name":"MKV3TransferName","value":"physics"}]},
@@ -2196,13 +2205,14 @@
  {"name":"m_BlackboardReferences","type":"CUtlVector< CPulse_BlackboardReference >","offset":296,"metadata":[]},
  {"name":"m_LambdaDefs","type":"CUtlVector< CPulse_LambdaDef >","offset":320,"metadata":[]},
  {"name":"m_OutputConnections","type":"CUtlVector< CPulse_OutputConnection* >","offset":344,"metadata":[]}]},
-{"name":"CPulseGraphExecutionHistory","size":168,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
+{"name":"CPulseGraphExecutionHistory","size":192,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nInstanceID","type":"PulseGraphInstanceID_t","offset":0,"metadata":[]},
  {"name":"m_strFileName","type":"CUtlString","offset":8,"metadata":[]},
  {"name":"m_mapCellDesc","type":"CUtlOrderedMap< PulseDocNodeID_t, PulseGraphExecutionHistoryNodeDesc_t* >","offset":16,"metadata":[]},
  {"name":"m_mapCursorDesc","type":"CUtlOrderedMap< PulseCursorID_t, PulseGraphExecutionHistoryCursorDesc_t* >","offset":56,"metadata":[]},
  {"name":"m_mapNodeToNewCursorCount","type":"CUtlOrderedMap< PulseDocNodeID_t, CUtlVector< int32 > >","offset":96,"metadata":[]},
- {"name":"m_nCulledCursorCount","type":"int32","offset":160,"metadata":[]}]},
+ {"name":"m_vecHighCursorLoadNodes","type":"CUtlVector< PulseDocNodeID_t >","offset":136,"metadata":[]},
+ {"name":"m_nCulledCursorCount","type":"int32","offset":184,"metadata":[]}]},
 {"name":"CPulseRuntimeMethodArg","size":128,"align":16,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_Name","type":"CKV3MemberNameWithStorage","offset":0,"metadata":[]},
  {"name":"m_Description","type":"CUtlString","offset":56,"metadata":[]},
@@ -2318,7 +2328,7 @@
  {"name":"m_flMaxOutputValue","type":"float32","offset":16,"metadata":[]}]},
 {"name":"CRenderBufferBinding","size":32,"align":8,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_hBuffer","type":"uint64","offset":0,"metadata":[]},
- {"name":"m_nBindOffsetBytes","type":"?","offset":16,"metadata":[]}]},
+ {"name":"m_nBindOffsetBytes","type":"uint32","offset":16,"metadata":[]}]},
 {"name":"CRenderGroom","size":176,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_hairs","type":"CUtlVector< RenderHairStrandInfo_t >","offset":0,"metadata":[]},
  {"name":"m_hairPositionOffsets","type":"CUtlVector< uint32 >","offset":24,"metadata":[]},
@@ -2360,7 +2370,7 @@
  {"name":"m_rtProxyDrawCalls","type":"CUtlLeanVector< CSceneObjectData::RTProxyDrawDescriptor_t >","offset":72,"metadata":[]},
  {"name":"m_vTintColor","type":"Vector4D","offset":88,"metadata":[]}]},
 {"name":"CSceneObjectData::RTProxyDrawDescriptor_t","size":368,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_materialGroupToken","type":"?","offset":0,"metadata":[]},
+ {"name":"m_materialGroupToken","type":"uint32","offset":0,"metadata":[]},
  {"name":"m_nSrcDrawIndex","type":"int32","offset":4,"metadata":[]},
  {"name":"m_drawDesc","type":"CMaterialDrawDescriptor","offset":8,"metadata":[]},
  {"name":"m_mWorldFromLocal","type":"matrix3x4_t","offset":296,"metadata":[]},
@@ -2514,7 +2524,7 @@
  {"name":"m_sequenceName","type":"CUtlString","offset":88,"metadata":[{"name":"MPropertyFriendlyName","value":"Sequence"},{"name":"MPropertyAttributeChoiceName","value":"Sequence"}]}]},
 {"name":"CSequenceGroupData","size":312,"align":8,"flags":[289,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_sName","type":"CBufferString","offset":16,"metadata":[]},
- {"name":"m_nFlags","type":"?","offset":32,"metadata":[]},
+ {"name":"m_nFlags","type":"uint32","offset":32,"metadata":[]},
  {"name":"m_localSequenceNameArray","type":"CUtlVector< CBufferString >","offset":40,"metadata":[]},
  {"name":"m_localS1SeqDescArray","type":"CUtlVector< CSeqS1SeqDesc >","offset":64,"metadata":[]},
  {"name":"m_localMultiSeqDescArray","type":"CUtlVector< CSeqS1SeqDesc >","offset":88,"metadata":[]},
@@ -2894,12 +2904,12 @@
 {"name":"ModelBoneFlexDriverControl_t","size":32,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nBoneComponent","type":"ModelBoneFlexComponent_t","offset":0,"metadata":[]},
  {"name":"m_flexController","type":"CUtlString","offset":8,"metadata":[]},
- {"name":"m_flexControllerToken","type":"?","offset":16,"metadata":[]},
+ {"name":"m_flexControllerToken","type":"uint32","offset":16,"metadata":[]},
  {"name":"m_flMin","type":"float32","offset":20,"metadata":[]},
  {"name":"m_flMax","type":"float32","offset":24,"metadata":[]}]},
 {"name":"ModelBoneFlexDriver_t","size":40,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_boneName","type":"CUtlString","offset":0,"metadata":[]},
- {"name":"m_boneNameToken","type":"?","offset":8,"metadata":[]},
+ {"name":"m_boneNameToken","type":"uint32","offset":8,"metadata":[]},
  {"name":"m_controls","type":"CUtlVector< ModelBoneFlexDriverControl_t >","offset":16,"metadata":[]}]},
 {"name":"ModelEmbeddedMesh_t","size":136,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_Name","type":"CUtlString","offset":0,"metadata":[]},
@@ -2914,8 +2924,8 @@
  {"name":"m_nToolsVBBlock","type":"int32","offset":132,"metadata":[]}]},
 {"name":"ModelMeshBufferData_t","size":48,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nBlockIndex","type":"int32","offset":0,"metadata":[]},
- {"name":"m_nElementCount","type":"?","offset":4,"metadata":[]},
- {"name":"m_nElementSizeInBytes","type":"?","offset":8,"metadata":[]},
+ {"name":"m_nElementCount","type":"uint32","offset":4,"metadata":[]},
+ {"name":"m_nElementSizeInBytes","type":"uint32","offset":8,"metadata":[]},
  {"name":"m_bMeshoptCompressed","type":"bool","offset":12,"metadata":[]},
  {"name":"m_bMeshoptIndexSequence","type":"bool","offset":13,"metadata":[]},
  {"name":"m_nMeshoptMeshletEncodeVersion","type":"int8","offset":14,"metadata":[]},
@@ -2939,27 +2949,11 @@
  {"name":"m_bonePosParent","type":"CUtlVector< Vector >","offset":96,"metadata":[]},
  {"name":"m_boneRotParent","type":"CUtlVector< QuaternionStorage >","offset":120,"metadata":[]},
  {"name":"m_boneScaleParent","type":"CUtlVector< float32 >","offset":144,"metadata":[]}]},
-{"name":"MoodAnimationLayer_t","size":96,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MPropertyArrayElementNameKey","value":"m_sName"}],"fields":[
- {"name":"m_sName","type":"CUtlString","offset":0,"metadata":[{"name":"MPropertyFriendlyName","value":"Name"},{"name":"MPropertyDescription","value":"Name of the layer"}]},
- {"name":"m_bActiveListening","type":"bool","offset":8,"metadata":[{"name":"MPropertyFriendlyName","value":"Active When Listening"},{"name":"MPropertyDescription","value":"Sets the mood's animation buckets to be active when the character is listening"}]},
- {"name":"m_bActiveTalking","type":"bool","offset":9,"metadata":[{"name":"MPropertyFriendlyName","value":"Active When Talking"},{"name":"MPropertyDescription","value":"Sets the mood's animation buckets to be active when the character is talking"}]},
- {"name":"m_layerAnimations","type":"CUtlVector< MoodAnimation_t >","offset":16,"metadata":[{"name":"MPropertyDescription","value":"List of animations to choose from"}]},
- {"name":"m_flIntensity","type":"CRangeFloat","offset":40,"metadata":[{"name":"MPropertyDescription","value":"Intensity of the animation"},{"name":"MPropertyAttributeRange","value":"0 1"}]},
- {"name":"m_flDurationScale","type":"CRangeFloat","offset":48,"metadata":[{"name":"MPropertyDescription","value":"Multiplier of the animation duration"}]},
- {"name":"m_bScaleWithInts","type":"bool","offset":56,"metadata":[{"name":"MPropertyDescription","value":"When scaling an animation, grab the scale value as in int. Used for gestures/postures to control number of looping sections"}]},
- {"name":"m_flNextStart","type":"CRangeFloat","offset":60,"metadata":[{"name":"MPropertyDescription","value":"Time before the next animation can start"}]},
- {"name":"m_flStartOffset","type":"CRangeFloat","offset":68,"metadata":[{"name":"MPropertyDescription","value":"Time from the start of the mood before an animation can start"}]},
- {"name":"m_flEndOffset","type":"CRangeFloat","offset":76,"metadata":[{"name":"MPropertyDescription","value":"Time from the end of the mood when an animation cannot play"}]},
- {"name":"m_flFadeIn","type":"float32","offset":84,"metadata":[{"name":"MPropertyDescription","value":"Fade in time of the animation"}]},
- {"name":"m_flFadeOut","type":"float32","offset":88,"metadata":[{"name":"MPropertyDescription","value":"Fade out time of the animation"}]}]},
-{"name":"MoodAnimation_t","size":16,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MPropertyArrayElementNameKey","value":"m_sName"}],"fields":[
- {"name":"m_sName","type":"CModelAnimNameWithDeltas","offset":0,"metadata":[{"name":"MPropertyDescription","value":"Name of the animation"}]},
- {"name":"m_flWeight","type":"float32","offset":8,"metadata":[{"name":"MPropertyDescription","value":"Weight of the animation, higher numbers get picked more"}]}]},
 {"name":"MotionBlendItem","size":16,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_pChild","type":"CSmartPtr< CMotionNode >","offset":0,"metadata":[]},
  {"name":"m_flKeyValue","type":"float32","offset":8,"metadata":[]}]},
 {"name":"MotionDBIndex","size":4,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_nIndex","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_nIndex","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"MotionIndex","size":4,"align":2,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nGroup","type":"uint16","offset":0,"metadata":[]},
  {"name":"m_nMotion","type":"uint16","offset":2,"metadata":[]}]},
@@ -3124,7 +3118,7 @@
  {"name":"m_nParent","type":"int32","offset":40,"metadata":[]},
  {"name":"m_refModel","type":"CStrongHandle< InfoForResourceTypeCModel >","offset":48,"metadata":[]}]},
 {"name":"PermModelInfo_t","size":88,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_nFlags","type":"?","offset":0,"metadata":[]},
+ {"name":"m_nFlags","type":"uint32","offset":0,"metadata":[]},
  {"name":"m_vHullMin","type":"Vector","offset":4,"metadata":[]},
  {"name":"m_vHullMax","type":"Vector","offset":16,"metadata":[]},
  {"name":"m_vViewMin","type":"Vector","offset":28,"metadata":[]},
@@ -3165,19 +3159,20 @@
  {"name":"m_vecHistory","type":"CUtlVector< PulseGraphExecutionHistoryEntry_t* >","offset":48,"metadata":[]},
  {"name":"flLastReferenced","type":"float32","offset":72,"metadata":[]},
  {"name":"bWasAnObservableComputation","type":"bool","offset":76,"metadata":[]},
- {"name":"bOverflowedInstructionHistoryLimit","type":"bool","offset":77,"metadata":[]}]},
+ {"name":"bOverflowedInstructionHistoryLimit","type":"bool","offset":77,"metadata":[]},
+ {"name":"bCausedHighLoadNode","type":"bool","offset":78,"metadata":[]}]},
 {"name":"PulseGraphExecutionHistoryEntry_t","size":56,"align":8,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"nEditorID","type":"PulseDocNodeID_t","offset":0,"metadata":[]},
  {"name":"seqPoint","type":"PulseSymbol_t","offset":8,"metadata":[]},
  {"name":"flExecTime","type":"float32","offset":24,"metadata":[]},
- {"name":"unFlags","type":"?","offset":28,"metadata":[]},
+ {"name":"unFlags","type":"uint32","offset":28,"metadata":[]},
  {"name":"tagName","type":"PulseSymbol_t","offset":32,"metadata":[]},
  {"name":"childID","type":"PulseCursorID_t","offset":48,"metadata":[]}]},
 {"name":"PulseGraphExecutionHistoryNodeDesc_t","size":32,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"strCellDesc","type":"CBufferString","offset":0,"metadata":[]},
  {"name":"strBindingName","type":"PulseSymbol_t","offset":16,"metadata":[]}]},
 {"name":"PulseGraphInstanceID_t","size":4,"align":255,"flags":[168,0],"bases":[],"metadata":[{"name":"MIsBoxedIntegerType"}],"fields":[
- {"name":"m_Value","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_Value","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"PulseNodeDynamicOutflows_t","size":24,"align":8,"flags":[352,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_Outflows","type":"CUtlVector< PulseNodeDynamicOutflows_t::DynamicOutflow_t >","offset":0,"metadata":[]}]},
 {"name":"PulseNodeDynamicOutflows_t::DynamicOutflow_t","size":80,"align":8,"flags":[352,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
@@ -3224,9 +3219,9 @@
  {"name":"m_vGuideBary_vBaseBary","type":"uint16[4]","offset":8,"metadata":[]},
  {"name":"m_vRootOffset_flLengthScale","type":"uint16[4]","offset":16,"metadata":[]},
  {"name":"m_nPackedBaseUv","type":"uint16[2]","offset":24,"metadata":[]},
- {"name":"m_nPackedSurfaceNormalOs","type":"?","offset":28,"metadata":[]},
- {"name":"m_nPackedSurfaceTangentOs","type":"?","offset":32,"metadata":[]},
- {"name":"m_nDataOffset_Segments","type":"?","offset":36,"metadata":[]}]},
+ {"name":"m_nPackedSurfaceNormalOs","type":"uint32","offset":28,"metadata":[]},
+ {"name":"m_nPackedSurfaceTangentOs","type":"uint32","offset":32,"metadata":[]},
+ {"name":"m_nDataOffset_Segments","type":"uint32","offset":36,"metadata":[]}]},
 {"name":"RenderInputLayoutField_t","size":76,"align":255,"flags":[40,0],"bases":[],"metadata":[],"fields":[
  {"name":"m_pSemanticName","type":"char[32]","offset":0,"metadata":[]},
  {"name":"m_nSemanticIndex","type":"int8","offset":32,"metadata":[]},
@@ -3258,7 +3253,7 @@
  {"name":"m_hSequence","type":"HSequence","offset":0,"metadata":[]},
  {"name":"m_cycle","type":"CNetworkedCycle","offset":4,"metadata":[]}]},
 {"name":"SheetSequenceIntegerId_t","size":4,"align":255,"flags":[168,0],"bases":[],"metadata":[{"name":"MIsBoxedIntegerType"}],"fields":[
- {"name":"m_Value","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_Value","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"SignatureOutflow_Continue","size":72,"align":255,"flags":[96,0],"bases":[{"name":"CPulse_OutflowConnection","offset":0}],"metadata":[],"fields":[]},
 {"name":"SignatureOutflow_Resume","size":72,"align":255,"flags":[96,0],"bases":[{"name":"CPulse_ResumePoint","offset":0}],"metadata":[],"fields":[]},
 {"name":"SkeletonAnimCapture_t","size":192,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
@@ -3361,7 +3356,7 @@
  {"name":"m_debugPartNames","type":"CUtlVector< CUtlString >","offset":304,"metadata":[]},
  {"name":"m_embeddedKeyvalues","type":"CUtlString","offset":328,"metadata":[]}]},
 {"name":"VPhysXBodyPart_t","size":152,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_nFlags","type":"?","offset":0,"metadata":[]},
+ {"name":"m_nFlags","type":"uint32","offset":0,"metadata":[]},
  {"name":"m_flMass","type":"float32","offset":4,"metadata":[]},
  {"name":"m_rnShape","type":"VPhysics2ShapeDef_t","offset":8,"metadata":[]},
  {"name":"m_nCollisionAttributeIndex","type":"uint16","offset":112,"metadata":[]},
@@ -3375,7 +3370,7 @@
  {"name":"m_vMassCenterOverride","type":"Vector","offset":140,"metadata":[]}]},
 {"name":"VPhysXCollisionAttributes_t","size":208,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nIncludeDetailLayerCount","type":"int32","offset":0,"metadata":[]},
- {"name":"m_CollisionGroup","type":"?","offset":4,"metadata":[]},
+ {"name":"m_CollisionGroup","type":"uint32","offset":4,"metadata":[]},
  {"name":"m_InteractAs","type":"CUtlVector< uint32 >","offset":8,"metadata":[]},
  {"name":"m_InteractWith","type":"CUtlVector< uint32 >","offset":32,"metadata":[]},
  {"name":"m_InteractExclude","type":"CUtlVector< uint32 >","offset":56,"metadata":[]},
@@ -3386,7 +3381,7 @@
  {"name":"m_InteractExcludeStrings","type":"CUtlVector< CUtlString >","offset":160,"metadata":[]},
  {"name":"m_DetailLayerStrings","type":"CUtlVector< CUtlString >","offset":184,"metadata":[]}]},
 {"name":"VPhysXConstraint2_t","size":256,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_nFlags","type":"?","offset":0,"metadata":[]},
+ {"name":"m_nFlags","type":"uint32","offset":0,"metadata":[]},
  {"name":"m_nParent","type":"uint16","offset":4,"metadata":[]},
  {"name":"m_nChild","type":"uint16","offset":6,"metadata":[]},
  {"name":"m_params","type":"VPhysXConstraintParams_t","offset":8,"metadata":[]}]},
@@ -3528,7 +3523,7 @@
 {"name":"CNmTargetWarpNode::TargetUpdateRule_t","size":1,"metadata":[],"enumerators":[{"name":"None","value":0,"metadata":[]},{"name":"Recalculate","value":1,"metadata":[{"name":"MPropertyFriendlyName","value":"Recalculate Warped Root Motion"}]},{"name":"Offset","value":2,"metadata":[{"name":"MPropertyFriendlyName","value":"Offset Warped Root Motion"}]},{"name":"RecalculateOrOffset","value":3,"metadata":[{"name":"MPropertyFriendlyName","value":"Recalculate Or Offset Warped Root Motion"},{"name":"MPropertyDescription","value":"Will offset the warped root motion if we are pass warp events"}]}]},
 {"name":"CNmTimeConditionNode::ComparisonType_t","size":1,"metadata":[],"enumerators":[{"name":"PercentageThroughState","value":0,"metadata":[]},{"name":"PercentageThroughSyncEvent","value":1,"metadata":[]},{"name":"ElapsedTime","value":2,"metadata":[]}]},
 {"name":"CNmTimeConditionNode::Operator_t","size":1,"metadata":[],"enumerators":[{"name":"LessThan","value":0,"metadata":[]},{"name":"LessThanEqual","value":1,"metadata":[]},{"name":"GreaterThan","value":2,"metadata":[]},{"name":"GreaterThanEqual","value":3,"metadata":[]}]},
-{"name":"CNmTransitionNode::TransitionOptions_t","size":1,"metadata":[],"enumerators":[{"name":"None","value":0,"metadata":[]},{"name":"ClampDuration","value":1,"metadata":[]},{"name":"Synchronized","value":2,"metadata":[]},{"name":"MatchSourceTime","value":3,"metadata":[]},{"name":"MatchSyncEventIndex","value":4,"metadata":[]},{"name":"MatchSyncEventID","value":5,"metadata":[]},{"name":"MatchSyncEventPercentage","value":6,"metadata":[]},{"name":"PreferClosestSyncEventID","value":7,"metadata":[]},{"name":"MatchTimeInSeconds","value":8,"metadata":[]},{"name":"OffsetTimeInSeconds","value":9,"metadata":[]}]},
+{"name":"CNmTransitionNode::TransitionOptions_t","size":1,"metadata":[],"enumerators":[{"name":"None","value":0,"metadata":[]},{"name":"ClampDuration","value":1,"metadata":[]},{"name":"Synchronized","value":2,"metadata":[]},{"name":"MatchSourceTime","value":3,"metadata":[]},{"name":"MatchSyncEventIndex","value":4,"metadata":[]},{"name":"MatchSyncEventID","value":5,"metadata":[]},{"name":"MatchSyncEventPercentage","value":6,"metadata":[]},{"name":"PreferClosestSyncEventID","value":7,"metadata":[]},{"name":"MatchTimeInSeconds","value":8,"metadata":[]},{"name":"OffsetTimeInSeconds","value":9,"metadata":[]},{"name":"MaskModeIsSnapToTargetPose","value":10,"metadata":[]}]},
 {"name":"CNmVectorInfoNode::Info_t","size":1,"metadata":[],"enumerators":[{"name":"X","value":0,"metadata":[]},{"name":"Y","value":1,"metadata":[]},{"name":"Z","value":2,"metadata":[]},{"name":"Length","value":3,"metadata":[]},{"name":"AngleHorizontal","value":4,"metadata":[]},{"name":"AngleVertical","value":5,"metadata":[]}]},
 {"name":"ChoiceBlendMethod","size":4,"metadata":[],"enumerators":[{"name":"SingleBlendTime","value":0,"metadata":[{"name":"MPropertyFriendlyName","value":"Single Blend Time"}]},{"name":"PerChoiceBlendTimes","value":1,"metadata":[{"name":"MPropertyFriendlyName","value":"Per-Choice Blend Times"}]}]},
 {"name":"ChoiceChangeMethod","size":4,"metadata":[],"enumerators":[{"name":"OnReset","value":0,"metadata":[]},{"name":"OnCycleEnd","value":1,"metadata":[]},{"name":"OnResetOrCycleEnd","value":2,"metadata":[]}]},
@@ -3564,7 +3559,6 @@
 {"name":"ModelConfigAttachmentType_t","size":4,"metadata":[],"enumerators":[{"name":"MODEL_CONFIG_ATTACHMENT_INVALID","value":-1,"metadata":[]},{"name":"MODEL_CONFIG_ATTACHMENT_BONE_OR_ATTACHMENT","value":0,"metadata":[]},{"name":"MODEL_CONFIG_ATTACHMENT_ROOT_RELATIVE","value":1,"metadata":[]},{"name":"MODEL_CONFIG_ATTACHMENT_BONEMERGE","value":2,"metadata":[]},{"name":"MODEL_CONFIG_ATTACHMENT_COUNT","value":3,"metadata":[]}]},
 {"name":"ModelMeshBufferUsage_t","size":2,"metadata":[],"enumerators":[{"name":"MESH_BUFFER_USAGE_NONE","value":0,"metadata":[]},{"name":"MESH_BUFFER_USAGE_VB","value":1,"metadata":[]},{"name":"MESH_BUFFER_USAGE_IB","value":2,"metadata":[]},{"name":"MESH_BUFFER_USAGE_ADJACENCY","value":4,"metadata":[]},{"name":"MESH_BUFFER_USAGE_MESHLET_TRIS","value":8,"metadata":[]},{"name":"MESH_BUFFER_USAGE_RT_PROXY","value":16,"metadata":[]},{"name":"MESH_BUFFER_USAGE_VERTEX_ALBEDO","value":32,"metadata":[]},{"name":"MESH_BUFFER_USAGE_VERTEX_EMISSIVE","value":64,"metadata":[]},{"name":"MESH_BUFFER_USAGE_MESHLETS","value":128,"metadata":[]},{"name":"MESH_BUFFER_USAGE_ALIAS_TABLE","value":256,"metadata":[]}]},
 {"name":"ModelSkeletonData_t::BoneFlags_t","size":4,"metadata":[],"enumerators":[{"name":"FLAG_NO_BONE_FLAGS","value":0,"metadata":[]},{"name":"FLAG_BONEFLEXDRIVER","value":4,"metadata":[]},{"name":"FLAG_CLOTH","value":8,"metadata":[]},{"name":"FLAG_PHYSICS","value":16,"metadata":[]},{"name":"FLAG_ATTACHMENT","value":32,"metadata":[]},{"name":"FLAG_ANIMATION","value":64,"metadata":[]},{"name":"FLAG_MESH","value":128,"metadata":[]},{"name":"FLAG_HITBOX","value":256,"metadata":[]},{"name":"FLAG_BONE_USED_BY_VERTEX_LOD0","value":1024,"metadata":[]},{"name":"FLAG_BONE_USED_BY_VERTEX_LOD1","value":2048,"metadata":[]},{"name":"FLAG_BONE_USED_BY_VERTEX_LOD2","value":4096,"metadata":[]},{"name":"FLAG_BONE_USED_BY_VERTEX_LOD3","value":8192,"metadata":[]},{"name":"FLAG_BONE_USED_BY_VERTEX_LOD4","value":16384,"metadata":[]},{"name":"FLAG_BONE_USED_BY_VERTEX_LOD5","value":32768,"metadata":[]},{"name":"FLAG_BONE_USED_BY_VERTEX_LOD6","value":65536,"metadata":[]},{"name":"FLAG_BONE_USED_BY_VERTEX_LOD7","value":131072,"metadata":[]},{"name":"FLAG_BONE_MERGE_READ","value":262144,"metadata":[]},{"name":"FLAG_BONE_MERGE_WRITE","value":524288,"metadata":[]},{"name":"FLAG_ALL_BONE_FLAGS","value":1048575,"metadata":[]},{"name":"BLEND_PREALIGNED","value":1048576,"metadata":[]},{"name":"FLAG_RIGIDLENGTH","value":2097152,"metadata":[]},{"name":"FLAG_PROCEDURAL","value":4194304,"metadata":[]}]},
-{"name":"MoodType_t","size":4,"metadata":[],"enumerators":[{"name":"eMoodType_Head","value":0,"metadata":[{"name":"MPropertyFriendlyName","value":"Head"}]},{"name":"eMoodType_Body","value":1,"metadata":[{"name":"MPropertyFriendlyName","value":"Body"}]}]},
 {"name":"MorphBundleType_t","size":4,"metadata":[],"enumerators":[{"name":"MORPH_BUNDLE_TYPE_NONE","value":0,"metadata":[]},{"name":"MORPH_BUNDLE_TYPE_POSITION_SPEED","value":1,"metadata":[]},{"name":"MORPH_BUNDLE_TYPE_NORMAL_WRINKLE","value":2,"metadata":[]},{"name":"MORPH_BUNDLE_TYPE_COUNT","value":3,"metadata":[]}]},
 {"name":"MorphFlexControllerRemapType_t","size":4,"metadata":[],"enumerators":[{"name":"MORPH_FLEXCONTROLLER_REMAP_PASSTHRU","value":0,"metadata":[]},{"name":"MORPH_FLEXCONTROLLER_REMAP_2WAY","value":1,"metadata":[]},{"name":"MORPH_FLEXCONTROLLER_REMAP_NWAY","value":2,"metadata":[]},{"name":"MORPH_FLEXCONTROLLER_REMAP_EYELID","value":3,"metadata":[]}]},
 {"name":"MovementCapability_t","size":4,"metadata":[],"enumerators":[{"name":"eStrafe","value":0,"metadata":[{"name":"MPropertyFriendlyName","value":"Strafe"}]},{"name":"eIdleTurn","value":1,"metadata":[{"name":"MPropertyFriendlyName","value":"Turn"}]},{"name":"eStart","value":2,"metadata":[{"name":"MPropertyFriendlyName","value":"Start"}]},{"name":"eStop","value":3,"metadata":[{"name":"MPropertyFriendlyName","value":"Stop"}]},{"name":"eInstantStop","value":4,"metadata":[{"name":"MPropertyFriendlyName","value":"Instant Stop"}]},{"name":"eShuffle","value":5,"metadata":[{"name":"MPropertyFriendlyName","value":"Shuffle"}]},{"name":"ePlantedTurn","value":6,"metadata":[{"name":"MPropertyFriendlyName","value":"Planted Turn"}]},{"name":"eUseStartAsPlantedTurn","value":7,"metadata":[{"name":"MPropertyFriendlyName","value":"Stop/Start Planted Turn"}]},{"name":"eLean","value":8,"metadata":[{"name":"MPropertyFriendlyName","value":"Lean"}]},{"name":"eTurnToStart","value":9,"metadata":[{"name":"MPropertyFriendlyName","value":"Turn To Start"}]},{"name":"eAim","value":10,"metadata":[{"name":"MPropertyFriendlyName","value":"Aim"}]},{"name":"eForwardStopOnly","value":11,"metadata":[{"name":"MPropertyFriendlyName","value":"Forward Stop Only"}]},{"name":"eCount","value":12,"metadata":[{"name":"MPropertySuppressEnumerator"}]}]},
@@ -3620,7 +3614,7 @@
 {"name":"PulseValueType_t","size":4,"metadata":[],"enumerators":[{"name":"PVAL_VOID","value":-1,"metadata":[{"name":"MPropertyFriendlyName","value":"Void"}]},{"name":"PVAL_BOOL","value":0,"metadata":[{"name":"MPropertyFriendlyName","value":"Boolean"}]},{"name":"PVAL_INT","value":1,"metadata":[{"name":"MPropertyFriendlyName","value":"Integer"}]},{"name":"PVAL_FLOAT","value":2,"metadata":[{"name":"MPropertyFriendlyName","value":"Float"}]},{"name":"PVAL_STRING","value":3,"metadata":[{"name":"MPropertyFriendlyName","value":"String"}]},{"name":"PVAL_VEC2","value":4,"metadata":[{"name":"MPropertyFriendlyName","value":"Vector2D"}]},{"name":"PVAL_VEC3","value":5,"metadata":[{"name":"MPropertyFriendlyName","value":"Vector"}]},{"name":"PVAL_QANGLE","value":6,"metadata":[{"name":"MPropertyFriendlyName","value":"Angle"}]},{"name":"PVAL_VEC3_WORLDSPACE","value":7,"metadata":[{"name":"MPropertyFriendlyName","value":"World Vector"}]},{"name":"PVAL_VEC4","value":8,"metadata":[{"name":"MPropertyFriendlyName","value":"Vector4D"}]},{"name":"PVAL_TRANSFORM","value":9,"metadata":[{"name":"MPropertyFriendlyName","value":"Transform"}]},{"name":"PVAL_TRANSFORM_WORLDSPACE","value":10,"metadata":[{"name":"MPropertyFriendlyName","value":"World Transform"}]},{"name":"PVAL_COLOR_RGB","value":11,"metadata":[{"name":"MPropertyFriendlyName","value":"Color"}]},{"name":"PVAL_GAMETIME","value":12,"metadata":[{"name":"MPropertyFriendlyName","value":"Game Time"}]},{"name":"PVAL_EHANDLE","value":13,"metadata":[{"name":"MPropertyFriendlyName","value":"Entity Handle"}]},{"name":"PVAL_RESOURCE","value":14,"metadata":[{"name":"MPropertyFriendlyName","value":"Resource"}]},{"name":"PVAL_RESOURCE_NAME","value":15,"metadata":[{"name":"MPropertyFriendlyName","value":"Resource Name"}]},{"name":"PVAL_SNDEVT_GUID","value":16,"metadata":[{"name":"MPropertyFriendlyName","value":"SoundEvent Instance Handle"}]},{"name":"PVAL_SNDEVT_NAME","value":17,"metadata":[{"name":"MPropertyFriendlyName","value":"SoundEvent"}]},{"name":"PVAL_ENTITY_NAME","value":18,"metadata":[{"name":"MPropertyFriendlyName","value":"Entity Targetname"}]},{"name":"PVAL_LEAF","value":19,"metadata":[{"name":"MPropertyFriendlyName","value":"Leaf Type"}]},{"name":"PVAL_MODEL_MATERIAL_GROUP","value":20,"metadata":[{"name":"MPropertyFriendlyName","value":"Material Group"}]},{"name":"PVAL_CURSOR_FLOW","value":21,"metadata":[{"name":"MPropertySuppressEnumerator"}]},{"name":"PVAL_VARIANT","value":22,"metadata":[{"name":"MPropertyFriendlyName","value":"Variant"},{"name":"MPropertySuppressEnumerator"}]},{"name":"PVAL_UNKNOWN","value":23,"metadata":[{"name":"MPropertyFriendlyName","value":"Unknown"},{"name":"MPropertySuppressEnumerator"}]},{"name":"PVAL_ENUM","value":24,"metadata":[{"name":"MPropertyFriendlyName","value":"Enum"}]},{"name":"PVAL_PANORAMA_PANEL_HANDLE","value":25,"metadata":[{"name":"MPropertyFriendlyName","value":"Panorama Panel Handle"}]},{"name":"PVAL_ARRAY","value":26,"metadata":[{"name":"MPropertyFriendlyName","value":"Array"}]},{"name":"PVAL_PARTICLE_EHANDLE","value":27,"metadata":[{"name":"MPropertySuppressEnumerator"},{"name":"MPropertyFriendlyName","value":"Particle Object"}]},{"name":"PVAL_ANIM_SEQUENCE","value":28,"metadata":[{"name":"MPropertyFriendlyName","value":"Anim Sequence"}]},{"name":"PVAL_VDATA_CHOICE","value":29,"metadata":[{"name":"MPropertyFriendlyName","value":"VData Choice"}]},{"name":"PVAL_LAMBDA","value":30,"metadata":[{"name":"MPropertySuppressEnumerator"}]},{"name":"PVAL_COUNT","value":31,"metadata":[{"name":"MPropertySuppressEnumerator"}]}]},
 {"name":"PulseVariableKeysSource_t","size":4,"metadata":[],"enumerators":[{"name":"PRIVATE","value":0,"metadata":[{"name":"MPropertyFriendlyName","value":"Private"}]},{"name":"CPP","value":1,"metadata":[{"name":"MPropertyFriendlyName","value":"Code"}]},{"name":"VMAP","value":2,"metadata":[{"name":"MPropertyFriendlyName","value":"Parent Map"}]},{"name":"VMDL","value":3,"metadata":[{"name":"MPropertyFriendlyName","value":"Parent VMDL"}]},{"name":"XML","value":4,"metadata":[{"name":"MPropertyFriendlyName","value":"Parent XML"}]},{"name":"VDATA","value":5,"metadata":[{"name":"MPropertyFriendlyName","value":"Parent VData"}]},{"name":"VMAP_AND_VDATA","value":6,"metadata":[{"name":"MPropertyFriendlyName","value":"Parent Map + VData"}]},{"name":"COUNT","value":7,"metadata":[{"name":"MPropertySuppressEnumerator"}]}]},
 {"name":"RagdollPoseControl","size":4,"metadata":[],"enumerators":[{"name":"Absolute","value":0,"metadata":[]}]},
-{"name":"RenderBufferFlags_t","size":4,"metadata":[],"enumerators":[{"name":"RENDER_BUFFER_USAGE_NONE","value":0,"metadata":[]},{"name":"RENDER_BUFFER_USAGE_VERTEX_BUFFER","value":1,"metadata":[]},{"name":"RENDER_BUFFER_USAGE_INDEX_BUFFER","value":2,"metadata":[]},{"name":"RENDER_BUFFER_USAGE_SHADER_RESOURCE","value":4,"metadata":[]},{"name":"RENDER_BUFFER_USAGE_UNORDERED_ACCESS","value":8,"metadata":[]},{"name":"RENDER_BUFFER_BYTEADDRESS_BUFFER","value":16,"metadata":[]},{"name":"RENDER_BUFFER_STRUCTURED_BUFFER","value":32,"metadata":[]},{"name":"RENDER_BUFFER_UAV_DRAW_INDIRECT_ARGS","value":256,"metadata":[]},{"name":"RENDER_BUFFER_ACCELERATION_STRUCTURE","value":512,"metadata":[]},{"name":"RENDER_BUFFER_SHADER_BINDING_TABLE","value":1024,"metadata":[]},{"name":"RENDER_BUFFER_POOL_ALLOCATED","value":2048,"metadata":[]},{"name":"RENDER_BUFFER_USAGE_CONDITIONAL_RENDERING","value":4096,"metadata":[]},{"name":"RENDER_BUFFER_IMMOVABLE_ALLOCATION","value":8192,"metadata":[]},{"name":"RENDER_BUFFER_DYNAMIC_ZERO_COPY","value":16384,"metadata":[]}]},
+{"name":"RenderBufferFlags_t","size":4,"metadata":[],"enumerators":[{"name":"RENDER_BUFFER_USAGE_NONE","value":0,"metadata":[]},{"name":"RENDER_BUFFER_USAGE_VERTEX_BUFFER","value":1,"metadata":[]},{"name":"RENDER_BUFFER_USAGE_INDEX_BUFFER","value":2,"metadata":[]},{"name":"RENDER_BUFFER_USAGE_SHADER_RESOURCE","value":4,"metadata":[]},{"name":"RENDER_BUFFER_USAGE_UNORDERED_ACCESS","value":8,"metadata":[]},{"name":"RENDER_BUFFER_BYTEADDRESS_BUFFER","value":16,"metadata":[]},{"name":"RENDER_BUFFER_STRUCTURED_BUFFER","value":32,"metadata":[]},{"name":"RENDER_BUFFER_UAV_DRAW_INDIRECT_ARGS","value":256,"metadata":[]},{"name":"RENDER_BUFFER_ACCELERATION_STRUCTURE","value":512,"metadata":[]},{"name":"RENDER_BUFFER_SHADER_BINDING_TABLE","value":1024,"metadata":[]},{"name":"RENDER_BUFFER_POOL_ALLOCATED","value":2048,"metadata":[]},{"name":"RENDER_BUFFER_USAGE_CONDITIONAL_RENDERING","value":4096,"metadata":[]},{"name":"RENDER_BUFFER_IMMOVABLE_ALLOCATION","value":8192,"metadata":[]},{"name":"RENDER_BUFFER_DYNAMIC_ZERO_COPY","value":16384,"metadata":[]},{"name":"RENDER_BUFFER_SPARSE_RESIDENCY","value":32768,"metadata":[]}]},
 {"name":"RenderMeshSlotType_t","size":1,"metadata":[],"enumerators":[{"name":"RENDERMESH_SLOT_INVALID","value":-1,"metadata":[]},{"name":"RENDERMESH_SLOT_PER_VERTEX","value":0,"metadata":[]},{"name":"RENDERMESH_SLOT_PER_INSTANCE","value":1,"metadata":[]}]},
 {"name":"RenderMultisampleType_t","size":1,"metadata":[],"enumerators":[{"name":"RENDER_MULTISAMPLE_INVALID","value":-1,"metadata":[]},{"name":"RENDER_MULTISAMPLE_NONE","value":0,"metadata":[]},{"name":"RENDER_MULTISAMPLE_2X","value":1,"metadata":[]},{"name":"RENDER_MULTISAMPLE_4X","value":2,"metadata":[]},{"name":"RENDER_MULTISAMPLE_6X","value":3,"metadata":[]},{"name":"RENDER_MULTISAMPLE_8X","value":4,"metadata":[]},{"name":"RENDER_MULTISAMPLE_16X","value":5,"metadata":[]},{"name":"RENDER_MULTISAMPLE_TYPE_COUNT","value":6,"metadata":[]}]},
 {"name":"RenderPrimitiveType_t","size":4,"metadata":[],"enumerators":[{"name":"RENDER_PRIM_POINTS","value":0,"metadata":[]},{"name":"RENDER_PRIM_LINES","value":1,"metadata":[]},{"name":"RENDER_PRIM_LINES_WITH_ADJACENCY","value":2,"metadata":[]},{"name":"RENDER_PRIM_LINE_STRIP","value":3,"metadata":[]},{"name":"RENDER_PRIM_LINE_STRIP_WITH_ADJACENCY","value":4,"metadata":[]},{"name":"RENDER_PRIM_TRIANGLES","value":5,"metadata":[]},{"name":"RENDER_PRIM_TRIANGLES_WITH_ADJACENCY","value":6,"metadata":[]},{"name":"RENDER_PRIM_TRIANGLE_STRIP","value":7,"metadata":[]},{"name":"RENDER_PRIM_TRIANGLE_STRIP_WITH_ADJACENCY","value":8,"metadata":[]},{"name":"RENDER_PRIM_INSTANCED_QUADS","value":9,"metadata":[]},{"name":"RENDER_PRIM_HETEROGENOUS","value":10,"metadata":[]},{"name":"RENDER_PRIM_COMPUTE_SHADER","value":11,"metadata":[]},{"name":"RENDER_PRIM_MESH_SHADER","value":12,"metadata":[]},{"name":"RENDER_PRIM_TYPE_COUNT","value":13,"metadata":[]}]},

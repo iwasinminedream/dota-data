@@ -81,7 +81,7 @@
  {"name":"m_flRelease","type":"float32","offset":44,"metadata":[]},
  {"name":"m_bBeatEnvelopes","type":"bool","offset":48,"metadata":[]},
  {"name":"m_nNextVoiceSlot","type":"uint8","offset":212,"metadata":[]},
- {"name":"m_hSoundEventHash","type":"?","offset":216,"metadata":[]}]},
+ {"name":"m_hSoundEventHash","type":"uint32","offset":216,"metadata":[]}]},
 {"name":"CSndSeqInstSndEvtSchema","size":32,"align":8,"flags":[262433,0],"bases":[{"name":"CSndSeqInstBaseSchema","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MPropertyFriendlyName","value":"SoundEvent on Start"}],"fields":[]},
 {"name":"CSndSeqInstruments","size":40,"align":255,"flags":[33,0],"bases":[{"name":"ISndSeqInstruments","offset":0}],"metadata":[],"fields":[]},
 {"name":"CSosGroupActionLimitSchema","size":24,"align":8,"flags":[262433,0],"bases":[{"name":"CSosGroupActionSchema","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MPropertyFriendlyName","value":"Limiter"}],"fields":[
@@ -180,7 +180,7 @@
 {"name":"CVMixAudioMeter","size":24,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_name","type":"CUtlString","offset":0,"metadata":[]},
  {"name":"m_displayName","type":"CUtlString","offset":8,"metadata":[]},
- {"name":"m_nDebugId","type":"?","offset":16,"metadata":[]}]},
+ {"name":"m_nDebugId","type":"uint32","offset":16,"metadata":[]}]},
 {"name":"CVMixAutoFilterProcessorDesc","size":88,"align":8,"flags":[262433,0],"bases":[{"name":"CVMixBaseProcessorDesc","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_desc","type":"VMixAutoFilterDesc_t","offset":40,"metadata":[]}]},
 {"name":"CVMixAutomaticControlInput","size":24,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
@@ -205,7 +205,7 @@
  {"name":"m_automaticControlInputs","type":"CUtlLeanVector< CVMixAutomaticControlInput >","offset":192,"metadata":[]}]},
 {"name":"CVMixBaseProcessorDesc","size":40,"align":255,"flags":[262435,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_name","type":"CUtlString","offset":8,"metadata":[]},
- {"name":"m_nDebugId","type":"?","offset":16,"metadata":[]},
+ {"name":"m_nDebugId","type":"uint32","offset":16,"metadata":[]},
  {"name":"m_flxfade","type":"float32","offset":20,"metadata":[]},
  {"name":"m_nChannels","type":"int32","offset":24,"metadata":[]},
  {"name":"m_bDebugBypass","type":"bool","offset":28,"metadata":[]},
@@ -217,7 +217,7 @@
  {"name":"m_desc","type":"VMixBoxverbDesc_t","offset":40,"metadata":[]}]},
 {"name":"CVMixCommand","size":32,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_nCommand","type":"VMixGraphCommandID_t","offset":0,"metadata":[{"name":"MKV3TransferName","value":"command"}]},
- {"name":"m_nParameterNameHash","type":"?","offset":4,"metadata":[{"name":"MKV3TransferName","value":"paramName"}]},
+ {"name":"m_nParameterNameHash","type":"uint32","offset":4,"metadata":[{"name":"MKV3TransferName","value":"paramName"}]},
  {"name":"m_nOutputSubmix","type":"CVMixDataOffset","offset":8,"metadata":[{"name":"MKV3TransferName","value":"outputSubmix"}]},
  {"name":"m_nInputSubmix0","type":"CVMixDataOffset","offset":12,"metadata":[{"name":"MKV3TransferName","value":"inputSubmix0"}]},
  {"name":"m_nInputSubmix1","type":"CVMixDataOffset","offset":16,"metadata":[{"name":"MKV3TransferName","value":"inputSubmix1"}]},
@@ -234,7 +234,7 @@
  {"name":"m_desc","type":"VMixConvolutionDesc_t","offset":40,"metadata":[]},
  {"name":"m_paramImpulseResponse","type":"CVMixDataOffset","offset":72,"metadata":[]}]},
 {"name":"CVMixDataOffset","size":4,"align":255,"flags":[40,0],"bases":[],"metadata":[],"fields":[
- {"name":"m_nOffset","type":"?","offset":0,"metadata":[]}]},
+ {"name":"m_nOffset","type":"uint32","offset":0,"metadata":[]}]},
 {"name":"CVMixDelayProcessorDesc","size":88,"align":8,"flags":[262433,0],"bases":[{"name":"CVMixBaseProcessorDesc","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_desc","type":"VMixDelayDesc_t","offset":40,"metadata":[]},
  {"name":"m_paramCutoffFrequency","type":"CVMixParameterFloat","offset":80,"metadata":[]},
@@ -243,7 +243,7 @@
  {"name":"m_submixList","type":"CUtlLeanVector< CSubmix >","offset":208,"metadata":[{"name":"MKV3TransferName","value":"m_Submixes"}]},
  {"name":"m_sources","type":"CUtlLeanVector< std::unique_ptr< CVoiceContainerBase > >","offset":224,"metadata":[]},
  {"name":"m_impulseResponseValues","type":"CUtlLeanVector< uint64 >","offset":240,"metadata":[]},
- {"name":"m_nNameHashCode","type":"?","offset":256,"metadata":[]}]},
+ {"name":"m_nNameHashCode","type":"uint32","offset":256,"metadata":[]}]},
 {"name":"CVMixDiffusorProcessorDesc","size":56,"align":8,"flags":[262433,0],"bases":[{"name":"CVMixBaseProcessorDesc","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_desc","type":"VMixDiffusorDesc_t","offset":40,"metadata":[]}]},
 {"name":"CVMixDualCompressorProcessorDesc","size":104,"align":8,"flags":[262433,0],"bases":[{"name":"CVMixBaseProcessorDesc","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
@@ -253,11 +253,9 @@
  {"name":"m_outParamReduction","type":"CVMixParameterFloat","offset":100,"metadata":[]}]},
 {"name":"CVMixDynamics3BandProcessorDesc","size":184,"align":8,"flags":[262433,0],"bases":[{"name":"CVMixBaseProcessorDesc","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_desc","type":"VMixDynamics3BandDesc_t","offset":40,"metadata":[]}]},
-{"name":"CVMixDynamicsCompressorProcessorDesc","size":96,"align":8,"flags":[262433,0],"bases":[{"name":"CVMixBaseProcessorDesc","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
+{"name":"CVMixDynamicsCompressorProcessorDesc","size":104,"align":8,"flags":[262433,0],"bases":[{"name":"CVMixBaseProcessorDesc","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_desc","type":"VMixDynamicsCompressorDesc_t","offset":40,"metadata":[]},
- {"name":"m_outParamLevel","type":"CVMixParameterFloat","offset":80,"metadata":[]},
- {"name":"m_outParamdBLevel","type":"CVMixParameterFloat","offset":84,"metadata":[]},
- {"name":"m_outParamReduction","type":"CVMixParameterFloat","offset":88,"metadata":[]}]},
+ {"name":"m_outParamReduction","type":"CVMixParameterFloat","offset":96,"metadata":[]}]},
 {"name":"CVMixDynamicsProcessorDesc","size":96,"align":8,"flags":[262433,0],"bases":[{"name":"CVMixBaseProcessorDesc","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_desc","type":"VMixDynamicsDesc_t","offset":40,"metadata":[]},
  {"name":"m_outParamLevel","type":"CVMixParameterFloat","offset":88,"metadata":[]},
@@ -388,7 +386,7 @@
 {"name":"CVMixSubmix","size":56,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_name","type":"CUtlString","offset":0,"metadata":[]},
  {"name":"m_SendNames","type":"CUtlString[4]","offset":8,"metadata":[]},
- {"name":"m_nSoloNameHash","type":"?","offset":44,"metadata":[]},
+ {"name":"m_nSoloNameHash","type":"uint32","offset":44,"metadata":[]},
  {"name":"m_nChannels","type":"int32","offset":48,"metadata":[]},
  {"name":"m_nSendOperator","type":"VMixSendOperator_t","offset":52,"metadata":[{"name":"MPropertyFriendlyName","value":"Send Operator"}]},
  {"name":"m_nMixDownRule","type":"VMixMixDownRule_t","offset":54,"metadata":[]},
@@ -404,12 +402,15 @@
  {"name":"m_Sentences","type":"CUtlLeanVector< CAudioSentence >","offset":0,"metadata":[]},
  {"name":"m_nRate","type":"int32","offset":16,"metadata":[]},
  {"name":"m_nFormat","type":"CVSoundFormat_t","offset":20,"metadata":[]},
- {"name":"m_nChannels","type":"?","offset":24,"metadata":[]},
+ {"name":"m_nChannels","type":"uint32","offset":24,"metadata":[]},
  {"name":"m_nLoopStart","type":"int32","offset":28,"metadata":[]},
- {"name":"m_nSampleCount","type":"?","offset":32,"metadata":[]},
+ {"name":"m_nSampleCount","type":"uint32","offset":32,"metadata":[]},
  {"name":"m_flDuration","type":"float32","offset":36,"metadata":[]},
- {"name":"m_nStreamingSize","type":"?","offset":40,"metadata":[]},
+ {"name":"m_nStreamingSize","type":"uint32","offset":40,"metadata":[]},
  {"name":"m_nLoopEnd","type":"int32","offset":44,"metadata":[]}]},
+{"name":"CVSoundMarker","size":16,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
+ {"name":"m_name","type":"CUtlString","offset":0,"metadata":[]},
+ {"name":"m_nSampleOffset","type":"int32","offset":8,"metadata":[]}]},
 {"name":"CVoiceContainerAmpedDecayingSineWave","size":136,"align":8,"flags":[262433,0],"bases":[{"name":"CVoiceContainerDecayingSineWave","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MPropertyFriendlyName","value":"TESTBED: Amped Decaying Sine Wave Container"},{"name":"MPropertyDescription","value":"Bytecode instruction"}],"fields":[
  {"name":"m_flGainAmount","type":"float32","offset":128,"metadata":[{"name":"MPropertyFriendlyName","value":"Attenuation Amount (dB)"},{"name":"MPropertyDescription","value":"The amount of attenuation ."}]}]},
 {"name":"CVoiceContainerAnalysisBase","size":72,"align":8,"flags":[262433,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MVDataNodeType"},{"name":"MPropertyPolymorphicClass"},{"name":"MPropertyFriendlyName","value":"Analysis Container"},{"name":"MPropertyDescription","value":"Does Not Play Sound, member of CVoiceContainerDefaultDefault"}],"fields":[
@@ -429,6 +430,24 @@
  {"name":"m_flFrequency","type":"float32","offset":120,"metadata":[{"name":"MPropertyFriendlyName","value":"Frequency (Hz)"},{"name":"MPropertyDescription","value":"The frequency of this sine tone."}]},
  {"name":"m_flDecayTime","type":"float32","offset":124,"metadata":[{"name":"MPropertyFriendlyName","value":"Decay Time (Seconds)"},{"name":"MPropertyDescription","value":"The frequency of this sine tone."}]}]},
 {"name":"CVoiceContainerDefault","size":120,"align":8,"flags":[262433,0],"bases":[{"name":"CVoiceContainerBase","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MPropertyFriendlyName","value":"Default Container"},{"name":"MPropertyDescription","value":"Voice Container Default"}],"fields":[]},
+{"name":"CVoiceContainerDiffuseGranulator","size":304,"align":8,"flags":[262433,0],"bases":[{"name":"CVoiceContainerAsyncGenerator","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MPropertyFriendlyName","value":"Diffuse Granulator Container"}],"fields":[
+ {"name":"m_sourceAudio","type":"CStrongHandle< InfoForResourceTypeCVoiceContainerBase >","offset":136,"metadata":[]},
+ {"name":"m_flMaxSourceLength","type":"float32","offset":144,"metadata":[{"name":"MPropertyFriendlyName","value":"Max Source Length (seconds)"}]},
+ {"name":"m_flDensity","type":"float32","offset":148,"metadata":[]},
+ {"name":"m_flGrainMs","type":"float32","offset":152,"metadata":[]},
+ {"name":"m_flGrainVar","type":"float32","offset":156,"metadata":[]},
+ {"name":"m_flJitter","type":"float32","offset":160,"metadata":[]},
+ {"name":"m_flPosition","type":"float32","offset":164,"metadata":[]},
+ {"name":"m_flScatter","type":"float32","offset":168,"metadata":[]},
+ {"name":"m_flScan","type":"float32","offset":172,"metadata":[]},
+ {"name":"m_flPitch","type":"float32","offset":176,"metadata":[]},
+ {"name":"m_flPitchSpread","type":"float32","offset":180,"metadata":[]},
+ {"name":"m_flReverse","type":"float32","offset":184,"metadata":[]},
+ {"name":"m_flShape","type":"float32","offset":188,"metadata":[]},
+ {"name":"m_flShapeSpread","type":"float32","offset":192,"metadata":[]},
+ {"name":"m_flPan","type":"float32","offset":196,"metadata":[]},
+ {"name":"m_flSpread","type":"float32","offset":200,"metadata":[]},
+ {"name":"m_flOutputGain","type":"float32","offset":204,"metadata":[]}]},
 {"name":"CVoiceContainerEnum","size":184,"align":8,"flags":[262433,0],"bases":[{"name":"CVoiceContainerBase","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MPropertyFriendlyName","value":"VSND Enum"},{"name":"MPropertyDescription","value":"Switches between a selection of vsnds based on a provided index."}],"fields":[
  {"name":"m_soundsToPlay","type":"CSoundContainerReferenceArray","offset":120,"metadata":[{"name":"MPropertyFriendlyName","value":"Sounds To Play"}]},
  {"name":"m_iSelection","type":"int32","offset":176,"metadata":[{"name":"MPropertyFriendlyName","value":"Index"}]},
@@ -438,7 +457,7 @@
  {"name":"m_fAnalysisWindowMs","type":"float32","offset":76,"metadata":[{"name":"MPropertyFriendlyName","value":"Analysis Window"}]},
  {"name":"m_flThreshold","type":"float32","offset":80,"metadata":[{"name":"MPropertyFriendlyName","value":"Threshold"}]}]},
 {"name":"CVoiceContainerGenerator","size":120,"align":255,"flags":[262435,0],"bases":[{"name":"CVoiceContainerBase","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[]},
-{"name":"CVoiceContainerGranulator","size":376,"align":8,"flags":[262433,0],"bases":[{"name":"CVoiceContainerAsyncGenerator","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MPropertyFriendlyName","value":"Granulator Container"}],"fields":[
+{"name":"CVoiceContainerGranulator","size":416,"align":8,"flags":[262433,0],"bases":[{"name":"CVoiceContainerAsyncGenerator","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MPropertyFriendlyName","value":"Granulator Container"}],"fields":[
  {"name":"m_flGrainLength","type":"float32","offset":136,"metadata":[]},
  {"name":"m_flGrainCrossfadeAmount","type":"float32","offset":140,"metadata":[]},
  {"name":"m_flStartJitter","type":"float32","offset":144,"metadata":[]},
@@ -574,6 +593,8 @@
  {"name":"m_slot14","type":"CVsndTriggerSlot","offset":1896,"metadata":[{"name":"MPropertyFriendlyName","value":"Vsnd 14"}]},
  {"name":"m_slot15","type":"CVsndTriggerSlot","offset":2032,"metadata":[{"name":"MPropertyFriendlyName","value":"Vsnd 15"}]},
  {"name":"m_slot16","type":"CVsndTriggerSlot","offset":2168,"metadata":[{"name":"MPropertyFriendlyName","value":"Vsnd 16"}]}]},
+{"name":"CVoiceContainerWithMarkers","size":136,"align":8,"flags":[262433,0],"bases":[{"name":"CVoiceContainerDefault","offset":0}],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MPropertyFriendlyName","value":"Default Container With Markers"},{"name":"MPropertyDescription","value":"Voice Container Default that also carries the labeled markers from its source wav"}],"fields":[
+ {"name":"m_Markers","type":"CUtlLeanVector< CVSoundMarker >","offset":120,"metadata":[{"name":"MPropertySuppressField"}]}]},
 {"name":"CVsndRadioButtonSlot","size":136,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_bEnableVsnd","type":"bool","offset":0,"metadata":[{"name":"MPropertyGroupName","value":"Vsnd"},{"name":"MPropertyFriendlyName","value":"Enable Vsnd"}]},
  {"name":"m_vsnd","type":"CSoundContainerReference","offset":8,"metadata":[{"name":"MPropertyGroupName","value":"Vsnd"},{"name":"MPropertyFriendlyName","value":"Vsnd File"}]},
@@ -815,7 +836,7 @@
  {"name":"m_flReleaseTimeMS","type":"float32","offset":28,"metadata":[{"name":"MPropertyFriendlyName","value":"Release time (ms)"}]},
  {"name":"m_bEnable","type":"bool","offset":32,"metadata":[{"name":"MPropertyFriendlyName","value":"Enabled"}]},
  {"name":"m_bSolo","type":"bool","offset":33,"metadata":[{"name":"MPropertyFriendlyName","value":"Solo"}]}]},
-{"name":"VMixDynamicsCompressorDesc_t","size":40,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
+{"name":"VMixDynamicsCompressorDesc_t","size":56,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_fldbOutputGain","type":"float32","offset":0,"metadata":[{"name":"MPropertyFriendlyName","value":"Output Gain (dB)"}]},
  {"name":"m_fldbCompressionThreshold","type":"float32","offset":4,"metadata":[{"name":"MPropertyFriendlyName","value":"Threshold (dB)"}]},
  {"name":"m_fldbKneeWidth","type":"float32","offset":8,"metadata":[{"name":"MPropertyFriendlyName","value":"Knee Width (dB)"}]},
@@ -825,9 +846,14 @@
  {"name":"m_flRMSTimeMS","type":"float32","offset":24,"metadata":[{"name":"MPropertyFriendlyName","value":"Threshold detection time (ms)"}]},
  {"name":"m_flWetMix","type":"float32","offset":28,"metadata":[{"name":"MPropertyFriendlyName","value":"Dry/Wet"}]},
  {"name":"m_flSCHighPassFreq","type":"float32","offset":32,"metadata":[{"name":"MPropertyFriendlyName","value":"SideChain Highpass"}]},
- {"name":"m_nCompressorType","type":"VMixCompressorType_t","offset":36,"metadata":[{"name":"MPropertyFriendlyName","value":"Compressor Type"}]},
- {"name":"m_bPeakMode","type":"bool","offset":37,"metadata":[{"name":"MPropertyFriendlyName","value":"Peak mode"}]},
- {"name":"m_bAutoMakeupGain","type":"bool","offset":38,"metadata":[{"name":"MPropertyFriendlyName","value":"Auto Make-up Gain"}]}]},
+ {"name":"m_nCompressorMode","type":"VMixCompressorMode_t","offset":36,"metadata":[{"name":"MPropertyFriendlyName","value":"Compressor Mode"}]},
+ {"name":"m_flAttackTime2Scale","type":"float32","offset":40,"metadata":[{"name":"MPropertyFriendlyName","value":"Second Attack time Scale (>1)"}]},
+ {"name":"m_flReleaseTime2Scale","type":"float32","offset":44,"metadata":[{"name":"MPropertyFriendlyName","value":"Second Release time Scale (>1)"}]},
+ {"name":"m_fldbRange","type":"float32","offset":48,"metadata":[{"name":"MPropertyFriendlyName","value":"Maximum Compression (dB)"}]},
+ {"name":"m_bPeakMode","type":"bool","offset":52,"metadata":[{"name":"MPropertyFriendlyName","value":"Peak mode"}]},
+ {"name":"m_bLogDomain","type":"bool","offset":53,"metadata":[{"name":"MPropertyFriendlyName","value":"Log domain"}]},
+ {"name":"m_bSoftMaxMakeup","type":"bool","offset":54,"metadata":[{"name":"MPropertyFriendlyName","value":"Apply makeup gain for non-linear softmax input"}]},
+ {"name":"m_bAutoMakeupGain","type":"bool","offset":55,"metadata":[{"name":"MPropertyFriendlyName","value":"Auto Make-up Gain"}]}]},
 {"name":"VMixDynamicsDesc_t","size":48,"align":4,"flags":[300,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_fldbGain","type":"float32","offset":0,"metadata":[]},
  {"name":"m_fldbNoiseGateThreshold","type":"float32","offset":4,"metadata":[]},
@@ -904,7 +930,7 @@
  {"name":"m_flFeedbackDiffusion1","type":"float32","offset":20,"metadata":[]},
  {"name":"m_flFeedbackDiffusion2","type":"float32","offset":24,"metadata":[]}]},
 {"name":"VMixPointerFixupEntry_t","size":8,"align":4,"flags":[296,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
- {"name":"m_nIndex","type":"?","offset":0,"metadata":[]},
+ {"name":"m_nIndex","type":"uint32","offset":0,"metadata":[]},
  {"name":"m_offset","type":"CVMixDataOffset","offset":4,"metadata":[]}]},
 {"name":"VMixPresetDSPDesc_t","size":16,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"}],"fields":[
  {"name":"m_effectName","type":"CUtlString","offset":0,"metadata":[]}]},
@@ -967,7 +993,7 @@
 {"name":"SosGroupType_t","size":4,"metadata":[],"enumerators":[{"name":"SOS_GROUPTYPE_DYNAMIC","value":0,"metadata":[{"name":"MPropertyFriendlyName","value":"Dynamic"}]},{"name":"SOS_GROUPTYPE_STATIC","value":1,"metadata":[{"name":"MPropertyFriendlyName","value":"Static"}]}]},
 {"name":"VMixAutoControlType_t","size":1,"metadata":[],"enumerators":[{"name":"VMIX_AUTO_SEND_LEVEL","value":0,"metadata":[]},{"name":"VMIX_AUTO_STACK_VAR","value":1,"metadata":[]},{"name":"VMIX_AUTO_PLAYTIME","value":2,"metadata":[]},{"name":"VMIX_AUTO_DISTANCE","value":3,"metadata":[]},{"name":"VMIX_AUTO_POSITION_X","value":4,"metadata":[]},{"name":"VMIX_AUTO_POSITION_Y","value":5,"metadata":[]},{"name":"VMIX_AUTO_POSITION_Z","value":6,"metadata":[]},{"name":"VMIX_AUTO_POSITION_VECTOR","value":7,"metadata":[]},{"name":"VMIX_AUTO_LISTENER_YAW_SIN","value":8,"metadata":[]},{"name":"VMIX_AUTO_LISTENER_YAW_COS","value":9,"metadata":[]},{"name":"VMIX_AUTO_LISTENER_PITCH_SIN","value":10,"metadata":[]},{"name":"VMIX_AUTO_LISTENER_PITCH_COS","value":11,"metadata":[]},{"name":"VMIX_AUTO_LISTENER_ROLL_SIN","value":12,"metadata":[]},{"name":"VMIX_AUTO_LISTENER_ROLL_COS","value":13,"metadata":[]}]},
 {"name":"VMixChannelOperation_t","size":4,"metadata":[],"enumerators":[{"name":"VMIX_CHAN_STEREO","value":0,"metadata":[]},{"name":"VMIX_CHAN_LEFT","value":1,"metadata":[]},{"name":"VMIX_CHAN_RIGHT","value":2,"metadata":[]},{"name":"VMIX_CHAN_SWAP","value":3,"metadata":[]},{"name":"VMIX_CHAN_MONO","value":4,"metadata":[]},{"name":"VMIX_CHAN_MID_SIDE","value":5,"metadata":[]}]},
-{"name":"VMixCompressorType_t","size":1,"metadata":[],"enumerators":[{"name":"MixBus","value":0,"metadata":[]},{"name":"Smooth","value":1,"metadata":[]}]},
+{"name":"VMixCompressorMode_t","size":1,"metadata":[],"enumerators":[{"name":"Standard","value":0,"metadata":[]},{"name":"SmoothSingle","value":1,"metadata":[{"name":"MPropertyFriendlyName","value":"Smooth"}]},{"name":"SmoothDual","value":2,"metadata":[{"name":"MPropertyFriendlyName","value":"Smooth with Auto-release"}]}]},
 {"name":"VMixFilterChannelSet_t","size":1,"metadata":[],"enumerators":[{"name":"FILTER_ALL_CHANNELS","value":0,"metadata":[{"name":"MPropertyFriendlyName","value":"All Channels"}]},{"name":"FILTER_LEFT_ONLY","value":1,"metadata":[{"name":"MPropertyFriendlyName","value":"Left Only"}]},{"name":"FILTER_RIGHT_ONLY","value":2,"metadata":[{"name":"MPropertyFriendlyName","value":"Right Only"}]},{"name":"FILTER_MID_ONLY","value":3,"metadata":[{"name":"MPropertyFriendlyName","value":"Mid Only"}]},{"name":"FILTER_SIDE_ONLY","value":4,"metadata":[{"name":"MPropertyFriendlyName","value":"Side Only"}]},{"name":"FILTER_CHANNEL_SET_MAX","value":5,"metadata":[]}]},
 {"name":"VMixFilterSlope_t","size":1,"metadata":[],"enumerators":[{"name":"FILTER_SLOPE_1POLE_6dB","value":0,"metadata":[]},{"name":"FILTER_SLOPE_1POLE_12dB","value":1,"metadata":[]},{"name":"FILTER_SLOPE_1POLE_18dB","value":2,"metadata":[]},{"name":"FILTER_SLOPE_1POLE_24dB","value":3,"metadata":[]},{"name":"FILTER_SLOPE_12dB","value":4,"metadata":[]},{"name":"FILTER_SLOPE_24dB","value":5,"metadata":[]},{"name":"FILTER_SLOPE_36dB","value":6,"metadata":[]},{"name":"FILTER_SLOPE_48dB","value":7,"metadata":[]},{"name":"FILTER_SLOPE_MAX","value":7,"metadata":[]}]},
 {"name":"VMixFilterType_t","size":1,"metadata":[],"enumerators":[{"name":"FILTER_UNKNOWN","value":-1,"metadata":[]},{"name":"FILTER_LOWPASS","value":0,"metadata":[]},{"name":"FILTER_HIGHPASS","value":1,"metadata":[]},{"name":"FILTER_BANDPASS","value":2,"metadata":[]},{"name":"FILTER_NOTCH","value":3,"metadata":[]},{"name":"FILTER_PEAKING_EQ","value":4,"metadata":[]},{"name":"FILTER_LOW_SHELF","value":5,"metadata":[]},{"name":"FILTER_HIGH_SHELF","value":6,"metadata":[]},{"name":"FILTER_ALLPASS","value":7,"metadata":[]},{"name":"FILTER_PASSTHROUGH","value":8,"metadata":[]}]},
