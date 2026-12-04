@@ -52408,6 +52408,12 @@
 				}
 				"asset_modifier"
 				{
+					"type"		"model"
+					"asset"		"models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt.vmdl"
+					"modifier"		"models/items/windrunner/windranger_dark_carnival/windranger_dark_carnival_head_alt_refit.vmdl"
+				}
+				"asset_modifier"
+				{
 					"type"		"particle"
 					"asset"		"particles/econ/items/windrunner/fluttering_breeze/default/fluttering_breeze_weapon_ambient.vpcf"
 					"modifier"		"particles/econ/items/windrunner/fluttering_breeze/arcana/fluttering_breeze_arcana_weapon_ambient.vpcf"
@@ -136815,29 +136821,5 @@
 				}
 			}
 			"tournament_url"		"http://www.e-spotd2c.com/"
-			"used_by_heroes"		"1"
-		}
-		"15932"
-		{
-			"name"		"Krabick Cup Season 3"
-			"prefab"		"league"
-			"creation_date"		"2014-06-16"
-			"hide_in_store"		"1"
-			"item_description"		"#DOTA_Item_Desc_Krabick_Cup_3"
-			"item_name"		"#DOTA_Item_Krabick_Cup_Season_3"
-			"item_type_name"		"#DOTA_WearableType_Ticket"
-			"tool"
-			{
-				"type"		"league_view_pass"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"league_id"		"1504"
-					"order"		"447"
-					"tier"		"amateur"
-					"location"		"russia"
-				}
-			}
-			"tournament_url"		"http://lives-cheat.ru/blog"
 			"used_by_heroes"		"1"
 		}

@@ -1,0 +1,69 @@
+{
+  "version": "7007",
+  "date": "Dec 03 2026",
+  "time": "18:59:21",
+  "changes": {
+    "Localization": {
+      "added": [
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_void_spirit_resonant_pulse_dc_max_charges",
+          "value": "<span class='DarkCarnivalChange'>MAX CHARGES:</span>"
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_snapfire_mortimer_kisses_Description",
+          "changes": {
+            "value": {
+              "old": "Snapfire's friend launches a barrage of firespit globs over %duration_tooltip% seconds. Globs cause impact damage and create pools of firespit, which slow and apply damage over time. Snapfire has a reduced turn rate for the duration and a minimum launch range of %min_range%. Each glob can be targeted with a right click.",
+              "new": "Snapfire's friend launches a barrage of firespit globs over %duration_tooltip% seconds. Globs cause impact damage and create pools of firespit, which slow and apply damage over time. Snapfire has a reduced turn rate for the duration. Each glob can be targeted with a right click."
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_modifier_dark_carnival_tonko_cooldown_reduction",
+          "changes": {
+            "value": {
+              "old": "Tonko's Cooldown Reduction",
+              "new": "Keeno's Cooldown Reduction"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_modifier_dark_carnival_tonko_aoe_bonus",
+          "changes": {
+            "value": {
+              "old": "Tonko's Area of Effect",
+              "new": "Keeno's Area of Effect"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_Ability_item_dark_carnival_affix_event_npc_tonko_cooldown_reduction",
+          "changes": {
+            "value": {
+              "old": "Tonko's Cooldown Reduction",
+              "new": "Keeno's Cooldown Reduction"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_Ability_item_dark_carnival_affix_event_npc_tonko_aoe_bonus",
+          "changes": {
+            "value": {
+              "old": "Tonko's Area of Effect",
+              "new": "Keeno's Area of Effect"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
