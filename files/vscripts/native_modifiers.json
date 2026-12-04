@@ -1,5 +1,5 @@
 {
- "version": "7007",
+ "version": "7008",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -18001,7 +18001,7 @@
     "field_1b24": [
      {
       "in": "OnCreated",
-      "value": "6499443616 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
+      "value": "6499451808 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
      }
     ]
    }
@@ -37670,6 +37670,16 @@
    "bases": [],
    "functions": [
     {
+     "function": "MODIFIER_PROPERTY_PROJECTILE_SPEED_BONUS",
+     "handler": "GetModifierProjectileSpeedBonus",
+     "formula": "? > 0 ? 0 : 900",
+     "status": "partial",
+     "client": {
+      "formula": "self.field_1b24",
+      "status": "formula"
+     }
+    },
+    {
      "function": "MODIFIER_EVENT_ON_ATTACK_LANDED",
      "handler": "OnAttackLanded",
      "status": "event"
@@ -49798,7 +49808,7 @@
       "windwalk_bonus_damage"
      ],
      "client": {
-      "formula": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6548471128 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
+      "formula": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6548471192 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
       "status": "partial",
       "specials": [
        "windwalk_bonus_damage"
@@ -90571,7 +90581,7 @@
       "bonus_damage_for_range"
      ],
      "client": {
-      "formula": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6548471128 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
+      "formula": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6548471192 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
       "status": "partial",
       "specials": [
        "bonus_damage_distance",

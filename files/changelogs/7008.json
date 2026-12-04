@@ -1,0 +1,293 @@
+{
+  "version": "7008",
+  "date": "Dec 04 2026",
+  "time": "12:32:35",
+  "changes": {
+    "Lua Enums": {
+      "added": [],
+      "removed": [
+        {
+          "type": "enum_member",
+          "enum": "GameActivity_t",
+          "name": "ACT_DOTA_LOADOUT_STATUE",
+          "value": 1808
+        }
+      ],
+      "changed": []
+    },
+    "Native Modifier Functions": {
+      "added": [
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_eldwurms_heart.MODIFIER_PROPERTY_PROJECTILE_SPEED_BONUS",
+          "value": "? > 0 ? 0 : 900"
+        },
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_item_dark_carnival_relic_eldwurms_heart.MODIFIER_PROPERTY_PROJECTILE_SPEED_BONUS",
+          "value": "self.field_1b24"
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_item_invisibility_edge_windwalk.MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE_POST_CRIT",
+          "changes": {
+            "value": {
+              "old": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6548471128 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
+              "new": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6548471192 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%"
+            }
+          }
+        },
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_sniper_keen_scope.MODIFIER_PROPERTY_PROCATTACK_BONUS_DAMAGE_PHYSICAL",
+          "changes": {
+            "value": {
+              "old": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6548471128 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
+              "new": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6548471192 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0"
+            }
+          }
+        }
+      ]
+    },
+    "Localization": {
+      "added": [
+        {
+          "type": "localization",
+          "name": "npc_dota_slime_launcher",
+          "value": "Slime Launcher"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_Ability_item_dark_carnival_relic_sun_beam_str_heal_pct",
+          "value": "%STRENGTH AS HEALING:"
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "type": "localization",
+          "name": "combat_11_primal_beast",
+          "changes": {
+            "value": {
+              "old": "The Mane Attraction",
+              "new": "Pride and Predators"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_creature_primal_beast",
+          "changes": {
+            "value": {
+              "old": "Circus Lion",
+              "new": "Mane Attraction"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_frog_melee_creep",
+          "changes": {
+            "value": {
+              "old": "Ribbit",
+              "new": "Hoplite"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_stun_frog",
+          "changes": {
+            "value": {
+              "old": "Bullfrog",
+              "new": "Bullwhip"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_frog_shaman",
+          "changes": {
+            "value": {
+              "old": "Frog Shaman",
+              "new": "Polymorph Polliwog"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_submerge_frog",
+          "changes": {
+            "value": {
+              "old": "Submerge Frog",
+              "new": "Murklurk"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_death_prophet:n",
+          "changes": {
+            "value": {
+              "old": "Soulstealer",
+              "new": "Soultergeist"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_nyx_assassin:n",
+          "changes": {
+            "value": {
+              "old": "Outland Scarab",
+              "new": "Skewer Scarab"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_zealot_scarab",
+          "changes": {
+            "value": {
+              "old": "Scarab Zealot",
+              "new": "Chitin Crawler"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_zealot_mound",
+          "changes": {
+            "value": {
+              "old": "Scarab Mound",
+              "new": "Pupa Pod"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_cosmic_jelly",
+          "changes": {
+            "value": {
+              "old": "Cosmic Jelly",
+              "new": "Blob Lobber"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_splitting_horror_large",
+          "changes": {
+            "value": {
+              "old": "Greater Cosmic Horror",
+              "new": "Bloated Horror"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_splitting_horror_medium",
+          "changes": {
+            "value": {
+              "old": "Swollen Cosmic Horror",
+              "new": "Engorged Horror"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_undead_ogre_seal",
+          "changes": {
+            "value": {
+              "old": "Undead Ogre Seal",
+              "new": "Putriped"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_undead_tusk:n",
+          "changes": {
+            "value": {
+              "old": "Undead Tusk",
+              "new": "Rolling Revenant"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_faceless_void:n",
+          "changes": {
+            "value": {
+              "old": "Timestalker",
+              "new": "The Time Out of Space"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_broodmother",
+          "changes": {
+            "value": {
+              "old": "Matriarch",
+              "new": "Silk Spinner"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_broodmother_egg",
+          "changes": {
+            "value": {
+              "old": "Matriarch's Egg",
+              "new": "Silk Sac"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_broodmother_spiderling",
+          "changes": {
+            "value": {
+              "old": "Matriarch's Brood",
+              "new": "Silk Spawn"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_frog_mystic",
+          "changes": {
+            "value": {
+              "old": "Archamphibimage",
+              "new": "Amphibimancer"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_creature_bonus_chicken:n",
+          "changes": {
+            "value": {
+              "old": "Cluckles",
+              "new": "Prize Hen"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_item_dark_carnival_relic_sun_beam_Description",
+          "changes": {
+            "value": {
+              "old": "Casting a unit-targeted ability unleashes a %beam_length% unit beam in the direction you face, dealing %damage_per_second% + %str_damage_pct%%% of your Strength as magical damage per second to enemies and healing for %heal_per_second% health per second.<br><br>The beam lasts %beam_duration%s and has a cooldown of %AbilityCooldown%s.",
+              "new": "Casting a unit-targeted ability unleashes a %beam_length% unit beam in the direction you face, dealing %damage_per_second% + %str_damage_pct%%% of your Strength as magical damage per second to enemies and healing allies for %heal_per_second% + %str_heal_pct%%% of your Strength as health per second.<br><br>The beam lasts %beam_duration%s and has a cooldown of %AbilityCooldown%s."
+            }
+          }
+        }
+      ]
+    }
+  }
+}

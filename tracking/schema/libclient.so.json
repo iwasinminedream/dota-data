@@ -10160,7 +10160,8 @@
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_EldwurmsHeart","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"kill_count","type":"int32","offset":6936,"metadata":[]},
  {"name":"duration","type":"float32","offset":6940,"metadata":[]},
- {"name":"cooldown","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"cooldown","type":"float32","offset":6944,"metadata":[]},
+ {"name":"m_nDragonProjectileSpeedBonus","type":"int32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_EldwurmsHeart_Cooldown","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_EmberfallGauntlets","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
  {"name":"fireball_speed","type":"float32","offset":6936,"metadata":[]},
@@ -10682,7 +10683,7 @@
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunBeam","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
  {"name":"think_interval","type":"float32","offset":6936,"metadata":[]},
  {"name":"beam_duration","type":"float32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunBeam_Active","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunBeam_Active","size":6992,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"min_tick_interval","type":"float32","offset":6936,"metadata":[]},
  {"name":"m_nBeamFXIndex","type":"ParticleIndex_t","offset":6940,"metadata":[]},
  {"name":"m_vBeamDirection","type":"Vector","offset":6944,"metadata":[]},
@@ -10691,8 +10692,9 @@
  {"name":"damage_per_second","type":"float32","offset":6964,"metadata":[]},
  {"name":"str_damage_pct","type":"float32","offset":6968,"metadata":[]},
  {"name":"heal_per_second","type":"float32","offset":6972,"metadata":[]},
- {"name":"turn_rate_slow_pct","type":"float32","offset":6976,"metadata":[]},
- {"name":"tick_interval","type":"float32","offset":6980,"metadata":[]}]},
+ {"name":"str_heal_pct","type":"float32","offset":6976,"metadata":[]},
+ {"name":"turn_rate_slow_pct","type":"float32","offset":6980,"metadata":[]},
+ {"name":"tick_interval","type":"float32","offset":6984,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunBeam_Cooldown","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunbreezeTwine","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunburstQuiver","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
