@@ -1,5 +1,5 @@
 {
- "version": "7005",
+ "version": "7006",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -3184,6 +3184,12 @@
      "specials": [
       "attack_speed_bonus"
      ]
+    },
+    {
+     "function": "MODIFIER_PROPERTY_IGNORE_ATTACKSPEED_LIMIT",
+     "handler": "GetModifierAttackSpeed_Limit",
+     "formula": "caster:FindModifierByName(\"modifier_item_dark_carnival_relic_double_bubble\")",
+     "status": "formula"
     }
    ]
   },
@@ -16075,7 +16081,7 @@
     {
      "function": "MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT",
      "handler": "GetModifierMoveSpeedBonus_Constant",
-     "formula": "? ~= 0 ? (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?)) * ?) * ? + self:GetStackCount() : self:GetStackCount()",
+     "formula": "? ~= 0 ? (? <= 0 ? (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?), 0), 3.40282e+38 - math.max(?, ?)) * ? + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - 3.40282e+38) * ?) * ? + self:GetStackCount() : (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?), 0), math.max(math.max(?, ?), ?) - math.max(?, ?)) * ? + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - math.max(math.max(?, ?), ?)) * ?) * ? + self:GetStackCount()) : self:GetStackCount()",
      "status": "partial"
     }
    ],
@@ -16087,6 +16093,11 @@
     {
      "state": "MODIFIER_STATE_INVULNERABLE",
      "value": true
+    },
+    {
+     "state": "MODIFIER_STATE_FLYING",
+     "value": true,
+     "when": "? ~= 0 and not (0 >= ?) and self:GetDuration() - (self:GetDieTime() - ?) >= ?"
     },
     {
      "state": "MODIFIER_STATE_NO_UNIT_COLLISION",
@@ -16352,7 +16363,7 @@
     "field_1b24": [
      {
       "in": "OnCreated",
-      "value": "6499427232 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
+      "value": "6499443616 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
      }
     ]
    }
@@ -36902,21 +36913,15 @@
    ],
    "functions": [
     {
-     "function": "MODIFIER_PROPERTY_CHANGE_ABILITY_VALUE",
-     "handler": "GetModifierChangeAbilityValue",
-     "formula": "? | ?",
-     "status": "partial"
-    },
-    {
      "function": "MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL",
      "handler": "GetModifierOverrideAbilitySpecial",
-     "formula": "params.ability:GetCaster() ~= parent ? 0 : params[0xb0] == \"is_unfocused\" ? 1 : ? - ? ~= 0 ? (params[0xb0] == \"bonus_attack_speed\" ? 1 : ? - ? ~= 0 ? (params[0xb0] == \"attacks_per_second\" ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= 0 ? 0 | 1 : ? - ? ~= 0 ? (params[0xb0] == \"bonus_range\" ? 0 | 1 : ? ~= ? ? 0 | 1 : ? == 0 ? 0 | 1 : 1) : 0 | 1) : 1) : 1",
+     "formula": "params.ability:GetCaster() ~= parent ? 0 | 1 : params.ability:GetAbilityName() == \"windrunner_focusfire_dc\" ? (params[0xb0] == \"attacks_per_second\" ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= ? ? 0 | 1 : ? - ? ~= 0 ? (params[0xb0] == \"bonus_range\" ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= 0 ? (? ~= ? ? 0 | 1 : ? ~= 0 ? (? ~= ? ? 0 | 1 : ? == 0 ? 0 | 1 : 1) : ? == 0 ? 0 | 1 : 1) : ? == 0 ? 0 | 1 : 1) : 0 | 1) : ? == 0 ? 0 | 1 : 1",
      "status": "partial"
     },
     {
      "function": "MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL_VALUE",
      "handler": "GetModifierOverrideAbilitySpecialValue",
-     "formula": "? == 0 ? 0 : params[0xb0] == \"is_unfocused\" ? 1 : ? == 0 ? 1 : params[0xb0] == \"bonus_attack_speed\" ? 0 : ? == 0 ? 0 : params[0xb0] == \"attacks_per_second\" ? ability:GetLevelSpecialValueFor(\"attacks_per_second\", params.ability_special_level) : ? == 0 ? ability:GetLevelSpecialValueFor(\"attacks_per_second\", params.ability_special_level) : params[0xb0] == \"bonus_range\" ? ability:GetLevelSpecialValueFor(\"bonus_range\", params.ability_special_level) : ? ~= 0 ? 0 : ability:GetLevelSpecialValueFor(\"bonus_range\", params.ability_special_level)",
+     "formula": "params.ability:GetCaster() ~= parent ? 0 : params.ability:GetAbilityName() == \"windrunner_focusfire_dc\" ? (params[0xb0] == \"attacks_per_second\" ? ability:GetLevelSpecialValueFor(\"attacks_per_second\", params.ability_special_level) : ? == 0 ? ability:GetLevelSpecialValueFor(\"attacks_per_second\", params.ability_special_level) : params[0xb0] == \"bonus_range\" ? ability:GetLevelSpecialValueFor(\"bonus_range\", params.ability_special_level) : ? == 0 ? ability:GetLevelSpecialValueFor(\"bonus_range\", params.ability_special_level) : 0) : ? ~= 0 ? 0 : params[0xb0] == \"attacks_per_second\" ? ability:GetLevelSpecialValueFor(\"attacks_per_second\", params.ability_special_level) : ? == 0 ? ability:GetLevelSpecialValueFor(\"attacks_per_second\", params.ability_special_level) : params[0xb0] == \"bonus_range\" ? ability:GetLevelSpecialValueFor(\"bonus_range\", params.ability_special_level) : ? == 0 ? ability:GetLevelSpecialValueFor(\"bonus_range\", params.ability_special_level) : 0",
      "status": "partial",
      "specials": [
       "attacks_per_second",
@@ -37130,7 +37135,24 @@
    "bases": [
     "CDOTA_Buff_Souvenir"
    ],
-   "functions": []
+   "functions": [
+    {
+     "function": "MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL",
+     "handler": "GetModifierOverrideAbilitySpecial",
+     "formula": "params.ability:GetCaster() ~= parent ? 0 : params.ability:GetAbilityName() == \"techies_reactive_tazer_dc\" ? (params[0xb0] == \"explosion_radius\" ? 1 : ? ~= 0 ? 0 : 1) : ? ~= 0 ? 0 : params[0xb0] == \"explosion_radius\" ? 1 : ? ~= 0 ? 0 : 1",
+     "status": "partial"
+    },
+    {
+     "function": "MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL_VALUE",
+     "handler": "GetModifierOverrideAbilitySpecialValue",
+     "formula": "params.ability:GetCaster() ~= parent ? 0 : params.ability:GetAbilityName() == \"techies_reactive_tazer_dc\" ? (params[0xb0] == \"explosion_radius\" ? params.ability:GetLevelSpecialValueFor(\"explosion_radius\", params.ability_special_level) + %bonus_explosion_radius% : ? ~= 0 ? 0 : params.ability:GetLevelSpecialValueFor(\"explosion_radius\", params.ability_special_level) + %bonus_explosion_radius%) : ? ~= 0 ? 0 : params[0xb0] == \"explosion_radius\" ? params.ability:GetLevelSpecialValueFor(\"explosion_radius\", params.ability_special_level) + %bonus_explosion_radius% : ? ~= 0 ? 0 : params.ability:GetLevelSpecialValueFor(\"explosion_radius\", params.ability_special_level) + %bonus_explosion_radius%",
+     "status": "partial",
+     "specials": [
+      "bonus_explosion_radius",
+      "explosion_radius"
+     ]
+    }
+   ]
   },
   "modifier_item_dark_carnival_relic_spectral_prowlers": {
    "class": "CDOTA_Modifier_Item_DarkCarnival_Relic_SpectralProwlers",
@@ -92954,7 +92976,7 @@
     "field_1b1c": [
      {
       "in": "OnCreated",
-      "value": "%pull_destination% * math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / 100 / %pull_duration%"
+      "value": "%pull_destination% * math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / 100 / kv.duration"
      }
     ]
    },
@@ -93374,6 +93396,26 @@
      ]
     }
    ]
+  },
+  "modifier_void_spirit_resonant_pulse_astral_mark_dc": {
+   "class": "CDOTA_Modifier_VoidSpirit_ResonantPulse_AstralMark_DC",
+   "bases": [],
+   "functions": [
+    {
+     "function": "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE",
+     "handler": "GetModifierMoveSpeedBonus_Percentage",
+     "formula": "-self.field_1b18",
+     "status": "formula"
+    }
+   ],
+   "fields": {
+    "field_1b18": [
+     {
+      "in": "OnCreated",
+      "value": "? == 0 ? 0 : ?:GetLevelSpecialValueFor(\"scepter_mark_pct\", 0) / 100 * %movement_slow_pct%"
+     }
+    ]
+   }
   },
   "modifier_void_spirit_resonant_pulse_physical_buff": {
    "class": "CDOTA_Modifier_VoidSpirit_ResonantPulse_PhysicalBuff",
@@ -94530,6 +94572,21 @@
     {
      "state": "MODIFIER_STATE_STUNNED",
      "value": true
+    }
+   ]
+  },
+  "modifier_windrunner_shackleshot_damage_amp_dc": {
+   "class": "CDOTA_Modifier_Windrunner_ShackleShot_DamageAmp_DC",
+   "bases": [],
+   "functions": [
+    {
+     "function": "MODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE",
+     "handler": "GetModifierIncomingDamage_Percentage",
+     "formula": "%stun_damage_amp_pct%",
+     "status": "formula",
+     "specials": [
+      "stun_damage_amp_pct"
+     ]
     }
    ]
   },

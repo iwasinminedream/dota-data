@@ -1,13 +1,13 @@
-ClientVersion=7005
-ServerVersion=7005
+ClientVersion=7006
+ServerVersion=7006
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11302031
+SourceRevision=11305138
 VersionDate=Dec 03 2026
-VersionTime=10:39:05
+VersionTime=17:28:45
 $> script_reload
 Initializing script VM...
 ...done
@@ -892,6 +892,7 @@ Initializing script VM...
     "name":"EmitSoundOnLocationForPlayer",
     "returns":"void"
   },{
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "args":[{
         "type":"<unknown>"
       },{
@@ -948,7 +949,6 @@ Initializing script VM...
         "type":"handle"
       },{
         "type":"<unknown>"
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
       },{
         "type":"bool"
       }],
@@ -32077,7 +32077,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST5_STATUE",
-    "value":1807
+    "value":1811
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_ABILITY_1",
@@ -32193,7 +32193,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FENCE",
-    "value":1810
+    "value":1809
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FORGE_SPIRIT",
@@ -32833,7 +32833,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_IN",
-    "value":1808
+    "value":1807
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_LOOP",
@@ -32845,7 +32845,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_OUT",
-    "value":1809
+    "value":1808
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_START",
@@ -32953,7 +32953,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_SPWN",
-    "value":1811
+    "value":1810
   },{
     "kind":"constant",
     "name":"ACT_DOTA_STARTLE",
@@ -49926,6 +49926,7 @@ modifier_void_spirit_aether_remnant_thinker_dc
 modifier_void_spirit_aether_remnant_watch_thinker_dc
 modifier_void_spirit_aether_remnant_pull_dc
 modifier_void_spirit_resonant_pulse_ring_dc
+modifier_void_spirit_resonant_pulse_astral_mark_dc
 modifier_void_spirit_intrinsic_edge_dc
 modifier_item_dark_carnival_relic_dimensional_blade
 modifier_item_dark_carnival_relic_dimensional_blade_buff
@@ -49937,6 +49938,7 @@ modifier_windrunner_tailwind_intrinsic_dc
 modifier_windrunner_tailwind_dc
 modifier_windrunner_tailwind_counter_dc
 modifier_windrunner_shackle_shot_dc
+modifier_windrunner_shackleshot_damage_amp_dc
 modifier_windrunner_shackleshot_self_damage_buff_dc
 modifier_windrunner_powershot_slow_dc
 modifier_windrunner_windrun_charge_counter_dc
@@ -53911,7 +53913,7 @@ modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.440889
+Time: 0.376710
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list

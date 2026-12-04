@@ -1,0 +1,380 @@
+{
+  "version": "7006",
+  "date": "Dec 03 2026",
+  "time": "17:28:45",
+  "changes": {
+    "Modifiers": {
+      "added": [
+        {
+          "type": "modifier",
+          "category": "void_spirit",
+          "name": "modifier_void_spirit_resonant_pulse_astral_mark_dc"
+        },
+        {
+          "type": "modifier",
+          "category": "windrunner",
+          "name": "modifier_windrunner_shackleshot_damage_amp_dc"
+        }
+      ],
+      "removed": [],
+      "changed": []
+    },
+    "Native Modifier Functions": {
+      "added": [
+        {
+          "type": "modifier_function",
+          "name": "modifier_arc_warden_magnetic_field_attack_speed_dc.MODIFIER_PROPERTY_IGNORE_ATTACKSPEED_LIMIT",
+          "value": "caster:FindModifierByName(\"modifier_item_dark_carnival_relic_double_bubble\")"
+        },
+        {
+          "type": "modifier_state",
+          "name": "modifier_dark_carnival_roshan_moving.MODIFIER_STATE_FLYING",
+          "value": "true when ? ~= 0 and not (0 >= ?) and self:GetDuration() - (self:GetDieTime() - ?) >= ?"
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_spare_coil.MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL",
+          "value": "params.ability:GetCaster() ~= parent ? 0 : params.ability:GetAbilityName() == \"techies_reactive_tazer_dc\" ? (params[0xb0] == \"explosion_radius\" ? 1 : ? ~= 0 ? 0 : 1) : ? ~= 0 ? 0 : params[0xb0] == \"explosion_radius\" ? 1 : ? ~= 0 ? 0 : 1"
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_spare_coil.MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL_VALUE",
+          "value": "params.ability:GetCaster() ~= parent ? 0 : params.ability:GetAbilityName() == \"techies_reactive_tazer_dc\" ? (params[0xb0] == \"explosion_radius\" ? params.ability:GetLevelSpecialValueFor(\"explosion_radius\", params.ability_special_level) + %bonus_explosion_radius% : ? ~= 0 ? 0 : params.ability:GetLevelSpecialValueFor(\"explosion_radius\", params.ability_special_level) + %bonus_explosion_radius%) : ? ~= 0 ? 0 : params[0xb0] == \"explosion_radius\" ? params.ability:GetLevelSpecialValueFor(\"explosion_radius\", params.ability_special_level) + %bonus_explosion_radius% : ? ~= 0 ? 0 : params.ability:GetLevelSpecialValueFor(\"explosion_radius\", params.ability_special_level) + %bonus_explosion_radius%"
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_void_spirit_resonant_pulse_astral_mark_dc.MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE",
+          "value": "-self.field_1b18"
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_windrunner_shackleshot_damage_amp_dc.MODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE",
+          "value": "%stun_damage_amp_pct%"
+        }
+      ],
+      "removed": [
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_scattering_prism.MODIFIER_PROPERTY_CHANGE_ABILITY_VALUE",
+          "value": "? | ?"
+        }
+      ],
+      "changed": [
+        {
+          "type": "modifier_function",
+          "name": "modifier_dark_carnival_roshan_moving.MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT",
+          "changes": {
+            "value": {
+              "old": "? ~= 0 ? (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?)) * ?) * ? + self:GetStackCount() : self:GetStackCount()",
+              "new": "? ~= 0 ? (? <= 0 ? (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?), 0), 3.40282e+38 - math.max(?, ?)) * ? + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - 3.40282e+38) * ?) * ? + self:GetStackCount() : (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?), 0), math.max(math.max(?, ?), ?) - math.max(?, ?)) * ? + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - math.max(math.max(?, ?), ?)) * ?) * ? + self:GetStackCount()) : self:GetStackCount()"
+            }
+          }
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_scattering_prism.MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL",
+          "changes": {
+            "value": {
+              "old": "params.ability:GetCaster() ~= parent ? 0 : params[0xb0] == \"is_unfocused\" ? 1 : ? - ? ~= 0 ? (params[0xb0] == \"bonus_attack_speed\" ? 1 : ? - ? ~= 0 ? (params[0xb0] == \"attacks_per_second\" ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= 0 ? 0 | 1 : ? - ? ~= 0 ? (params[0xb0] == \"bonus_range\" ? 0 | 1 : ? ~= ? ? 0 | 1 : ? == 0 ? 0 | 1 : 1) : 0 | 1) : 1) : 1",
+              "new": "params.ability:GetCaster() ~= parent ? 0 | 1 : params.ability:GetAbilityName() == \"windrunner_focusfire_dc\" ? (params[0xb0] == \"attacks_per_second\" ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= ? ? 0 | 1 : ? - ? ~= 0 ? (params[0xb0] == \"bonus_range\" ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= 0 ? (? ~= ? ? 0 | 1 : ? ~= 0 ? (? ~= ? ? 0 | 1 : ? == 0 ? 0 | 1 : 1) : ? == 0 ? 0 | 1 : 1) : ? == 0 ? 0 | 1 : 1) : 0 | 1) : ? == 0 ? 0 | 1 : 1"
+            }
+          }
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_scattering_prism.MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL_VALUE",
+          "changes": {
+            "value": {
+              "old": "? == 0 ? 0 : params[0xb0] == \"is_unfocused\" ? 1 : ? == 0 ? 1 : params[0xb0] == \"bonus_attack_speed\" ? 0 : ? == 0 ? 0 : params[0xb0] == \"attacks_per_second\" ? ability:GetLevelSpecialValueFor(\"attacks_per_second\", params.ability_special_level) : ? == 0 ? ability:GetLevelSpecialValueFor(\"attacks_per_second\", params.ability_special_level) : params[0xb0] == \"bonus_range\" ? ability:GetLevelSpecialValueFor(\"bonus_range\", params.ability_special_level) : ? ~= 0 ? 0 : ability:GetLevelSpecialValueFor(\"bonus_range\", params.ability_special_level)",
+              "new": "params.ability:GetCaster() ~= parent ? 0 : params.ability:GetAbilityName() == \"windrunner_focusfire_dc\" ? (params[0xb0] == \"attacks_per_second\" ? ability:GetLevelSpecialValueFor(\"attacks_per_second\", params.ability_special_level) : ? == 0 ? ability:GetLevelSpecialValueFor(\"attacks_per_second\", params.ability_special_level) : params[0xb0] == \"bonus_range\" ? ability:GetLevelSpecialValueFor(\"bonus_range\", params.ability_special_level) : ? == 0 ? ability:GetLevelSpecialValueFor(\"bonus_range\", params.ability_special_level) : 0) : ? ~= 0 ? 0 : params[0xb0] == \"attacks_per_second\" ? ability:GetLevelSpecialValueFor(\"attacks_per_second\", params.ability_special_level) : ? == 0 ? ability:GetLevelSpecialValueFor(\"attacks_per_second\", params.ability_special_level) : params[0xb0] == \"bonus_range\" ? ability:GetLevelSpecialValueFor(\"bonus_range\", params.ability_special_level) : ? == 0 ? ability:GetLevelSpecialValueFor(\"bonus_range\", params.ability_special_level) : 0"
+            }
+          }
+        },
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_item_invisibility_edge_windwalk.MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE_POST_CRIT",
+          "changes": {
+            "value": {
+              "old": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6548453912 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
+              "new": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6548471128 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%"
+            }
+          }
+        },
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_sniper_keen_scope.MODIFIER_PROPERTY_PROCATTACK_BONUS_DAMAGE_PHYSICAL",
+          "changes": {
+            "value": {
+              "old": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6548453912 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
+              "new": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6548471128 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0"
+            }
+          }
+        }
+      ]
+    },
+    "Abilities": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "type": "ability",
+          "name": "seasonal_dark_carnival_pie",
+          "changes": {
+            "AbilityUnitTargetFlags": {
+              "old": null,
+              "new": "DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD"
+            }
+          }
+        }
+      ]
+    },
+    "Localization": {
+      "added": [
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_Ability_item_dark_carnival_relic_spare_coil_bonus_explosion_radius",
+          "value": "BONUS TAZER RADIUS:"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_void_spirit_aether_remnant_dc_remnant_watch_radius",
+          "value": "WATCH RADIUS:"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_void_spirit_resonant_pulse_dc_scepter_mark_pct",
+          "value": "%<span class='DarkCarnivalChange'>MARK STRENGTH:</span>"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_modifier_void_spirit_resonant_pulse_astral_mark_dc",
+          "value": "Astral Step"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_modifier_void_spirit_resonant_pulse_astral_mark_dc_Description",
+          "value": "Slowed by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% and will take damage on expiration."
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_windrunner_shackleshot_dc_stun_damage_amp_pct",
+          "value": "%STUNNED DAMAGE AMP:"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_windrunner_shackleshot_dc_stun_damage_amp_duration",
+          "value": "STUNNED DAMAGE AMP DURATION:"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_modifier_windrunner_shackleshot_damage_amp_dc",
+          "value": "Shackleshot"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_modifier_windrunner_shackleshot_damage_amp_dc_Description",
+          "value": "Taking %dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%% increased damage."
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_ServersFull_DialogText",
+          "value": "All servers are currently used in the regions you have selected for matchmaking. It may take a very long time to confirm your match."
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_ServersFull_Button_QueueAnyway",
+          "value": "Queue Anyway"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_ServersFull_Button_SelectRegions",
+          "value": "Select Regions"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_ServersFull_TooltipInfo",
+          "value": "All servers are currently used in this region. It may take a very long time to confirm your match."
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_ServersFull_MatchFormationTimeout",
+          "value": "No servers are currently available. Please try again in a few minutes or select alternate regions."
+        }
+      ],
+      "removed": [
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_Ability_item_dark_carnival_relic_spare_coil_zap_radius",
+          "value": "ZAP RADIUS:"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_void_spirit_resonant_pulse_dc_silence_duration_scepter",
+          "value": "SILENCE DURATION:"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_windrunner_focusfire_dc_bonus_range",
+          "value": "BONUS ATTACK RANGE:"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_windrunner_shackleshot_dc_shackle_distance",
+          "value": "SHACKLE DISTANCE:"
+        }
+      ],
+      "changed": [
+        {
+          "type": "localization",
+          "name": "DOTA_Hud_EventTonko_CooldownReduction",
+          "changes": {
+            "value": {
+              "old": "{s:player_name} traded area of effect for cooldown reduction with Tonko!",
+              "new": "{s:player_name} traded area of effect for cooldown reduction with Keeno!"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Hud_EventTonko_AoEBonus",
+          "changes": {
+            "value": {
+              "old": "{s:player_name} traded cooldown reduction for area of effect with Tonko!",
+              "new": "{s:player_name} traded cooldown reduction for area of effect with Keeno!"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Hud_EventTonko_Gold",
+          "changes": {
+            "value": {
+              "old": "{s:player_name} took {d:int_value} <panel class='CombatEventGoldIcon'/> from Tonko.",
+              "new": "{s:player_name} took {d:int_value} <panel class='CombatEventGoldIcon'/> from Keeno."
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_funhouse_event_npc_life_broker_trade_shop_discount_Description",
+          "changes": {
+            "value": {
+              "old": "Trade 1 max life slot for a Hexed Bargin augment: -10% Shop Cost, -15% Max Mana.",
+              "new": "Trade 1 max life slot for a Hexed Bargain augment: -10% Shop Cost, -15% Max Mana."
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_item_dark_carnival_relic_arcane_bolt_Description",
+          "changes": {
+            "value": {
+              "old": "Every %AbilityCooldown%s, fires an Arcane Bolt at a random enemy within %radius% units. The bolt deals %base_damage% + %int_damage_pct%%% of your Intelligence as magical damage.",
+              "new": "Every %AbilityCooldown%s, fires an Arcane Bolt at the closest enemy within %radius% units. The bolt deals %base_damage% + %int_damage_pct%%% of your Intelligence as magical damage."
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_item_dark_carnival_relic_spare_coil_Description",
+          "changes": {
+            "value": {
+              "old": "Reactive Tazer can also target the ground to place a Tesla Coil that shocks the closest enemy within %zap_radius% units every %attack_rate% seconds, dealing Reactive Tazer's damage, disarming it, and applying a Basic Dispel. The coil lasts twice as long as Reactive Tazer's duration. A hero affected by Reactive Tazer also shocks nearby enemies the same way.",
+              "new": "Reactive Tazer's explosion radius is increased by %bonus_explosion_radius% and causes it to periodically shock nearby enemies within Reactive Tazer's explosion radius every %attack_rate% second(s).<br><br>Reactive Tazer can also target the ground to place a Tesla Coil that shocks enemies and that lasts twice as long as Reactive Tazer's duration, exploding when it expires."
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_item_dark_carnival_relic_double_bubble_Description",
+          "changes": {
+            "value": {
+              "old": "Magnetic Field has %bonus_charges% charges. Magnetic Field Attack Speed Bonus stacks with itself. ",
+              "new": "Magnetic Field has %bonus_charges% charges. Magnetic Field Attack Speed Bonus stacks with itself and ignores the max attack speed limit."
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_item_dark_carnival_relic_attunement_core_Description",
+          "changes": {
+            "value": {
+              "old": "Tempest Double no longer has any penalties and lasts %additional_duration%s longer.",
+              "new": "Tempest Double can be learned at level 1 and gains +1 max level.<br><br>Tempest Double no longer has any penalties and lasts %additional_duration%s longer."
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_item_dark_carnival_relic_scattering_prism_Description",
+          "changes": {
+            "value": {
+              "old": "Focus Fire no longer requires a target, instead firing at random enemies within Windranger's attack range + %bonus_range%. Fires a fixed number of attacks per second, and can only hit the same enemy every 4 shots. Prioritizes Heroes.<br><br>Focus Fire's duration is halved.",
+              "new": "Focus Fire can be self-cast to cast Whirlwind, firing at random enemies within her attack range + %bonus_range% instead of a single target. Whirlwind fires a fixed number of attacks per second, can only hit the same enemy every 4 shots, and prioritizes Heroes.<br><br>Whirlwind lasts half as long as Focus Fire."
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_void_spirit_aether_remnant_dc_Description",
+          "changes": {
+            "value": {
+              "old": "Void Spirit dispatches a remnant to the target location. The remnant stands watch over the region, facing the direction of his vector. When a unit crosses its gaze, the remnant <span class='DarkCarnivalChange'>pulls in and damages all enemies around that unit.</span>",
+              "new": "Void Spirit dispatches a remnant to the target location. The remnant stands watch over the region, facing the direction of his vector. When a unit crosses its gaze, the remnant <span class='DarkCarnivalChange'>pulls in and damages all enemies around that unit. The remnant keeps pulling for the full pull duration.</span>"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_void_spirit_resonant_pulse_dc_scepter_description",
+          "changes": {
+            "value": {
+              "old": "Causes Resonant Pulse to silence and gain %max_charges% charges.",
+              "new": "Resonant Pulse gains %max_charges% charges <span class='DarkCarnivalChange'>and leaves an Astral Step mark with %scepter_mark_pct%%% strength on every unit it hits.</span>"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_windrunner_focusfire_dc_attacks_per_second",
+          "changes": {
+            "value": {
+              "old": "ATTACKS PER SECOND:",
+              "new": "WHIRLWIND ARROWS PER SECOND:"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_windrunner_focusfire_cancel_dc_Description",
+          "changes": {
+            "value": {
+              "old": "End your Focus Fire early.",
+              "new": "End Whirlwind early."
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_windrunner_shackleshot_dc_Description",
+          "changes": {
+            "value": {
+              "old": "Shackles the target to <span class='DarkCarnivalChange'>all enemy units and trees</span> in a line directly behind it.  If no unit or tree is present, the stun duration is reduced to %fail_stun_duration%.",
+              "new": "Shackles the target to <span class='DarkCarnivalChange'>all enemy units and trees</span> in a line directly behind it.  If no unit or tree is present, the stun duration is reduced to %fail_stun_duration%.<br><br><span class='DarkCarnivalChange'>All units stunned by Shackleshot take %stun_damage_amp_pct%%% increased damage from all sources for %stun_damage_amp_duration% seconds.</span>"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "#DOTA_RP_EVENT_GAME",
+          "changes": {
+            "value": {
+              "old": "Aghanim's Labyrinth",
+              "new": "Midway of Madness"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
