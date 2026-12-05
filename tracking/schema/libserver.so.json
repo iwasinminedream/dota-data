@@ -7812,7 +7812,8 @@
  {"name":"m_bOverheadEffectOffset","type":"bool","offset":11,"metadata":[]}]},
 {"name":"CDOTA_Buff_Item","size":6936,"align":255,"flags":[99,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Buff_Souvenir","size":6944,"align":255,"flags":[99,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
- {"name":"m_hBonusLevelUltimate","type":"CHandle< CDOTABaseAbility >","offset":6936,"metadata":[]}]},
+ {"name":"m_hBonusLevelUltimate","type":"CHandle< CDOTABaseAbility >","offset":6936,"metadata":[]},
+ {"name":"m_hEarlyUltimate","type":"CHandle< CDOTABaseAbility >","offset":6940,"metadata":[]}]},
 {"name":"CDOTA_Buff_Wards","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_CombatLogQueryProgress","size":64,"align":255,"flags":[2145,0],"bases":[],"metadata":[],"fields":[
  {"name":"m_nPlayerID","type":"PlayerID_t","offset":48,"metadata":[]},
@@ -13053,19 +13054,19 @@
  {"name":"m_flDamageTaken","type":"float32","offset":6952,"metadata":[]}]},
 {"name":"CDOTA_Modifier_DarkCarnival_PugnaAutomaton_NetherWardTracking","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_DarkCarnival_Relic_MoonGlaive","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"range","type":"float32","offset":6940,"metadata":[]},
- {"name":"bounces","type":"int32","offset":6944,"metadata":[]},
- {"name":"damage_reduction_percent","type":"float32","offset":6948,"metadata":[]},
- {"name":"m_nMoonGlaiveFXIndex","type":"ParticleIndex_t","offset":6952,"metadata":[]}]},
+ {"name":"range","type":"float32","offset":6944,"metadata":[]},
+ {"name":"bounces","type":"int32","offset":6948,"metadata":[]},
+ {"name":"damage_reduction_percent","type":"float32","offset":6952,"metadata":[]},
+ {"name":"m_nMoonGlaiveFXIndex","type":"ParticleIndex_t","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_DarkCarnival_Relic_OyoMaltDraught","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"health_threshold","type":"int32","offset":6940,"metadata":[]},
- {"name":"status_resist","type":"float32","offset":6944,"metadata":[]},
- {"name":"min_speed","type":"int32","offset":6948,"metadata":[]},
- {"name":"max_speed","type":"int32","offset":6952,"metadata":[]},
- {"name":"max_hp_regen","type":"float32","offset":6956,"metadata":[]},
- {"name":"speed_toggle_time","type":"float32","offset":6960,"metadata":[]},
- {"name":"m_bMinimumSpeed","type":"bool","offset":6964,"metadata":[]},
- {"name":"m_nFXIndex","type":"ParticleIndex_t","offset":6968,"metadata":[]}]},
+ {"name":"health_threshold","type":"int32","offset":6944,"metadata":[]},
+ {"name":"status_resist","type":"float32","offset":6948,"metadata":[]},
+ {"name":"min_speed","type":"int32","offset":6952,"metadata":[]},
+ {"name":"max_speed","type":"int32","offset":6956,"metadata":[]},
+ {"name":"max_hp_regen","type":"float32","offset":6960,"metadata":[]},
+ {"name":"speed_toggle_time","type":"float32","offset":6964,"metadata":[]},
+ {"name":"m_bMinimumSpeed","type":"bool","offset":6968,"metadata":[]},
+ {"name":"m_nFXIndex","type":"ParticleIndex_t","offset":6972,"metadata":[]}]},
 {"name":"CDOTA_Modifier_DarkCarnival_Relic_Tether","size":7024,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_bInManaGained","type":"bool","offset":6936,"metadata":[]},
  {"name":"m_hTarget","type":"CHandle< CBaseEntity >","offset":6940,"metadata":[]},
@@ -16780,15 +16781,15 @@
  {"name":"bonus_mana","type":"int32","offset":6940,"metadata":[]},
  {"name":"bonus_health","type":"int32","offset":6944,"metadata":[]},
  {"name":"cast_range_bonus","type":"int32","offset":6948,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_AdmiralsCutlass","size":6992,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"m_bTidebringerAttack","type":"bool","offset":6940,"metadata":[]},
- {"name":"cleave_starting_width","type":"float32","offset":6944,"metadata":[]},
- {"name":"cleave_ending_width","type":"float32","offset":6948,"metadata":[]},
- {"name":"cleave_distance","type":"float32","offset":6952,"metadata":[]},
- {"name":"damage_bonus","type":"float32","offset":6956,"metadata":[]},
- {"name":"m_nFXIndex","type":"ParticleIndex_t","offset":6960,"metadata":[]},
- {"name":"cleave_damage","type":"float32","offset":6964,"metadata":[]},
- {"name":"cooldown_reduction_per_hero_hit","type":"float32","offset":6968,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_AdmiralsCutlass","size":7000,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"m_bTidebringerAttack","type":"bool","offset":6944,"metadata":[]},
+ {"name":"cleave_starting_width","type":"float32","offset":6948,"metadata":[]},
+ {"name":"cleave_ending_width","type":"float32","offset":6952,"metadata":[]},
+ {"name":"cleave_distance","type":"float32","offset":6956,"metadata":[]},
+ {"name":"damage_bonus","type":"float32","offset":6960,"metadata":[]},
+ {"name":"m_nFXIndex","type":"ParticleIndex_t","offset":6964,"metadata":[]},
+ {"name":"cleave_damage","type":"float32","offset":6968,"metadata":[]},
+ {"name":"cooldown_reduction_per_hero_hit","type":"float32","offset":6972,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Affix_ChangeAbilityValue","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Item","offset":0}],"metadata":[],"fields":[
  {"name":"unAffixAbilityID","type":"AbilityID_t","offset":6936,"metadata":[]},
  {"name":"nBonusPct","type":"int32","offset":6940,"metadata":[]}]},
@@ -16807,27 +16808,27 @@
  {"name":"bonus_agility","type":"int32","offset":6956,"metadata":[]},
  {"name":"bonus_attack_speed","type":"int32","offset":6960,"metadata":[]},
  {"name":"movement_speed_percent_bonus","type":"int32","offset":6964,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_AdeptsTalon","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"lifesteal_pct","type":"int32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_AetherEchoes","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"remnant_duration","type":"float32","offset":6940,"metadata":[]},
- {"name":"remnant_effectiveness_pct","type":"float32","offset":6944,"metadata":[]},
- {"name":"m_vLastOrigin","type":"VectorWS","offset":6948,"metadata":[]},
- {"name":"m_vDissimilateStart","type":"VectorWS","offset":6960,"metadata":[]},
- {"name":"m_bDissimilating","type":"bool","offset":6972,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_AdeptsTalon","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"lifesteal_pct","type":"int32","offset":6944,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_AetherEchoes","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"remnant_duration","type":"float32","offset":6944,"metadata":[]},
+ {"name":"remnant_effectiveness_pct","type":"float32","offset":6948,"metadata":[]},
+ {"name":"m_vLastOrigin","type":"VectorWS","offset":6952,"metadata":[]},
+ {"name":"m_vDissimilateStart","type":"VectorWS","offset":6964,"metadata":[]},
+ {"name":"m_bDissimilating","type":"bool","offset":6976,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_AggronsLuckyTibia","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"refresh_pct","type":"int32","offset":6940,"metadata":[]},
- {"name":"cast_delay","type":"float32","offset":6944,"metadata":[]},
- {"name":"m_hRefreshAbility","type":"CHandle< CBaseEntity >","offset":6948,"metadata":[]},
- {"name":"m_bWasJustRefreshed","type":"bool","offset":6952,"metadata":[]}]},
+ {"name":"refresh_pct","type":"int32","offset":6944,"metadata":[]},
+ {"name":"cast_delay","type":"float32","offset":6948,"metadata":[]},
+ {"name":"m_hRefreshAbility","type":"CHandle< CBaseEntity >","offset":6952,"metadata":[]},
+ {"name":"m_bWasJustRefreshed","type":"bool","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ArcaneBolt","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ArcticCoat","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_AttunementCore","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"additional_duration","type":"float32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Autocannon","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"radius","type":"float32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_AviatorsRadio","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"call_down_power_pct","type":"int32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_AttunementCore","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"additional_duration","type":"float32","offset":6944,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Autocannon","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"radius","type":"float32","offset":6944,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_AviatorsRadio","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"call_down_power_pct","type":"int32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_AviatorsRadio_CallDown","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_flRadius","type":"float32","offset":6936,"metadata":[]},
  {"name":"m_flDamage","type":"float32","offset":6940,"metadata":[]},
@@ -16837,36 +16838,36 @@
  {"name":"m_bDelayed","type":"bool","offset":6953,"metadata":[]},
  {"name":"m_nMarkerIndex","type":"ParticleIndex_t","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BanditsNet","size":7016,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"pulse_interval","type":"float32","offset":6940,"metadata":[]},
- {"name":"tree_duration","type":"float32","offset":6944,"metadata":[]},
+ {"name":"pulse_interval","type":"float32","offset":6944,"metadata":[]},
+ {"name":"tree_duration","type":"float32","offset":6948,"metadata":[]},
  {"name":"m_mapTrackedTreePulseTimes","type":"CUtlHashtable< CHandle< CDOTA_TempTree >, GameTime_t >","offset":6952,"metadata":[]},
  {"name":"m_bPlantingNetTree","type":"bool","offset":7008,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BarbedPlate","size":7024,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"spread_speed","type":"float32","offset":6940,"metadata":[]},
- {"name":"stacks_per_chakram","type":"int32","offset":6944,"metadata":[]},
- {"name":"damage_pct","type":"float32","offset":6948,"metadata":[]},
- {"name":"hit_radius","type":"float32","offset":6952,"metadata":[]},
- {"name":"orbit_radius","type":"float32","offset":6956,"metadata":[]},
- {"name":"rotation_time","type":"float32","offset":6960,"metadata":[]},
- {"name":"hit_interval","type":"float32","offset":6964,"metadata":[]},
- {"name":"m_flRotation","type":"float32","offset":6992,"metadata":[]},
- {"name":"m_bLoopSoundPlaying","type":"bool","offset":7020,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BarbedPlate","size":7032,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"spread_speed","type":"float32","offset":6944,"metadata":[]},
+ {"name":"stacks_per_chakram","type":"int32","offset":6948,"metadata":[]},
+ {"name":"damage_pct","type":"float32","offset":6952,"metadata":[]},
+ {"name":"hit_radius","type":"float32","offset":6956,"metadata":[]},
+ {"name":"orbit_radius","type":"float32","offset":6960,"metadata":[]},
+ {"name":"rotation_time","type":"float32","offset":6964,"metadata":[]},
+ {"name":"hit_interval","type":"float32","offset":6968,"metadata":[]},
+ {"name":"m_flRotation","type":"float32","offset":7000,"metadata":[]},
+ {"name":"m_bLoopSoundPlaying","type":"bool","offset":7028,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BearScoutsSash","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BehemothsSinew","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BehemothsSinew","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BehemothsSinew_Mark","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BerserkersBlood","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"health_regen_per_strength_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"burn_duration","type":"float32","offset":6944,"metadata":[]},
- {"name":"health_cost_multiplier","type":"float32","offset":6948,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BerserkersBlood","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"health_regen_per_strength_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"burn_duration","type":"float32","offset":6948,"metadata":[]},
+ {"name":"health_cost_multiplier","type":"float32","offset":6952,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BerserkersBlood_Burn","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"burn_damage_per_stack","type":"float32","offset":6936,"metadata":[]},
  {"name":"m_flTimeSinceBurn","type":"float32","offset":6968,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BerserkersKit","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"rage_effect_pct","type":"float32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"crit_chance","type":"int32","offset":6940,"metadata":[]},
- {"name":"agility_crit_multiplier","type":"float32","offset":6944,"metadata":[]},
- {"name":"swiftslash_duration","type":"float32","offset":6948,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BerserkersKit","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"rage_effect_pct","type":"float32","offset":6944,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"crit_chance","type":"int32","offset":6944,"metadata":[]},
+ {"name":"agility_crit_multiplier","type":"float32","offset":6948,"metadata":[]},
+ {"name":"swiftslash_duration","type":"float32","offset":6952,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"swiftslash_attack_speed","type":"float32","offset":6936,"metadata":[]},
  {"name":"swiftslash_radius","type":"float32","offset":6940,"metadata":[]},
@@ -16879,121 +16880,121 @@
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash_Cooldown","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance_SwiftSlash_Invulnerability","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BladedFletchettes","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BlastfireWraith","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"num_attacks","type":"int32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BlockOfCheese","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"health_to_barrier_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"barrier_regen_pct","type":"float32","offset":6944,"metadata":[]},
- {"name":"regen_delay","type":"float32","offset":6948,"metadata":[]},
- {"name":"m_flBarrier","type":"float32","offset":6952,"metadata":[]},
- {"name":"m_flLastDamageTime","type":"GameTime_t","offset":6956,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BlastfireWraith","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"num_attacks","type":"int32","offset":6944,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BlockOfCheese","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"health_to_barrier_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"barrier_regen_pct","type":"float32","offset":6948,"metadata":[]},
+ {"name":"regen_delay","type":"float32","offset":6952,"metadata":[]},
+ {"name":"m_flBarrier","type":"float32","offset":6956,"metadata":[]},
+ {"name":"m_flLastDamageTime","type":"GameTime_t","offset":6960,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BloodyStew","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BombasticOrdnance","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"think_interval","type":"float32","offset":6940,"metadata":[]},
- {"name":"trigger_radius","type":"float32","offset":6944,"metadata":[]},
- {"name":"aoe_pct","type":"int32","offset":6948,"metadata":[]},
- {"name":"launch_distance","type":"float32","offset":6952,"metadata":[]},
- {"name":"launch_duration","type":"float32","offset":6956,"metadata":[]},
- {"name":"launch_height","type":"float32","offset":6960,"metadata":[]},
- {"name":"knockback_distance","type":"float32","offset":6964,"metadata":[]},
- {"name":"knockback_duration","type":"float32","offset":6968,"metadata":[]},
- {"name":"knockback_height","type":"float32","offset":6972,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BombasticOrdnance","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"think_interval","type":"float32","offset":6944,"metadata":[]},
+ {"name":"trigger_radius","type":"float32","offset":6948,"metadata":[]},
+ {"name":"aoe_pct","type":"int32","offset":6952,"metadata":[]},
+ {"name":"launch_distance","type":"float32","offset":6956,"metadata":[]},
+ {"name":"launch_duration","type":"float32","offset":6960,"metadata":[]},
+ {"name":"launch_height","type":"float32","offset":6964,"metadata":[]},
+ {"name":"knockback_distance","type":"float32","offset":6968,"metadata":[]},
+ {"name":"knockback_duration","type":"float32","offset":6972,"metadata":[]},
+ {"name":"knockback_height","type":"float32","offset":6976,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BoneGuard","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"spawn_chance_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"skeleton_duration","type":"float32","offset":6944,"metadata":[]},
- {"name":"max_skeletons","type":"int32","offset":6948,"metadata":[]},
- {"name":"archer_chance_pct","type":"float32","offset":6952,"metadata":[]},
- {"name":"warrior_health","type":"int32","offset":6956,"metadata":[]},
- {"name":"warrior_damage","type":"int32","offset":6960,"metadata":[]},
- {"name":"archer_health","type":"int32","offset":6964,"metadata":[]},
- {"name":"archer_damage","type":"int32","offset":6968,"metadata":[]}]},
+ {"name":"spawn_chance_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"skeleton_duration","type":"float32","offset":6948,"metadata":[]},
+ {"name":"max_skeletons","type":"int32","offset":6952,"metadata":[]},
+ {"name":"archer_chance_pct","type":"float32","offset":6956,"metadata":[]},
+ {"name":"warrior_health","type":"int32","offset":6960,"metadata":[]},
+ {"name":"warrior_damage","type":"int32","offset":6964,"metadata":[]},
+ {"name":"archer_health","type":"int32","offset":6968,"metadata":[]},
+ {"name":"archer_damage","type":"int32","offset":6972,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BoneGuard_Skeleton","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"skeleton_acquire_radius","type":"float32","offset":6936,"metadata":[]},
  {"name":"skeleton_follow_distance","type":"float32","offset":6940,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Boomstick","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BottomlessGullet","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"strength_per_kill","type":"float32","offset":6940,"metadata":[]},
- {"name":"captain_strength_multiplier","type":"float32","offset":6944,"metadata":[]},
- {"name":"barrier_strength_multiplier","type":"float32","offset":6948,"metadata":[]},
- {"name":"barrier_duration","type":"float32","offset":6952,"metadata":[]},
- {"name":"max_model_scale_pct","type":"float32","offset":6956,"metadata":[]},
- {"name":"max_model_scale_strength","type":"float32","offset":6960,"metadata":[]},
- {"name":"m_flBonusStrength","type":"float32","offset":6964,"metadata":[]},
- {"name":"m_hLickTarget","type":"CHandle< CBaseEntity >","offset":6968,"metadata":[]}]},
+ {"name":"strength_per_kill","type":"float32","offset":6944,"metadata":[]},
+ {"name":"captain_strength_multiplier","type":"float32","offset":6948,"metadata":[]},
+ {"name":"barrier_strength_multiplier","type":"float32","offset":6952,"metadata":[]},
+ {"name":"barrier_duration","type":"float32","offset":6956,"metadata":[]},
+ {"name":"max_model_scale_pct","type":"float32","offset":6960,"metadata":[]},
+ {"name":"max_model_scale_strength","type":"float32","offset":6964,"metadata":[]},
+ {"name":"m_flBonusStrength","type":"float32","offset":6968,"metadata":[]},
+ {"name":"m_hLickTarget","type":"CHandle< CBaseEntity >","offset":6972,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BottomlessGullet_Barrier","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_nBarrier","type":"int32","offset":6936,"metadata":[]},
  {"name":"m_nDamageAbsorbed","type":"int32","offset":6940,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BrightestCore","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"projectile_count","type":"int32","offset":6940,"metadata":[]},
- {"name":"projectile_width","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"projectile_count","type":"int32","offset":6944,"metadata":[]},
+ {"name":"projectile_width","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BrightestCore_Thinker","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_nProjectileCount","type":"int32","offset":6936,"metadata":[]},
  {"name":"m_flProjectileWidth","type":"float32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Bristleback","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"m_flBackDamage","type":"float32","offset":6940,"metadata":[]},
- {"name":"side_damage_reduction","type":"float32","offset":6944,"metadata":[]},
- {"name":"back_damage_reduction","type":"float32","offset":6948,"metadata":[]},
- {"name":"side_angle","type":"float32","offset":6952,"metadata":[]},
- {"name":"back_angle","type":"float32","offset":6956,"metadata":[]},
- {"name":"quill_damage_threshold","type":"float32","offset":6960,"metadata":[]},
- {"name":"quill_base_damage","type":"float32","offset":6964,"metadata":[]},
- {"name":"quill_stack_damage","type":"float32","offset":6968,"metadata":[]},
- {"name":"quill_max_damage","type":"float32","offset":6972,"metadata":[]},
- {"name":"quill_stack_duration","type":"float32","offset":6976,"metadata":[]},
- {"name":"quill_radius","type":"float32","offset":6980,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Bristleback","size":6992,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"m_flBackDamage","type":"float32","offset":6944,"metadata":[]},
+ {"name":"side_damage_reduction","type":"float32","offset":6948,"metadata":[]},
+ {"name":"back_damage_reduction","type":"float32","offset":6952,"metadata":[]},
+ {"name":"side_angle","type":"float32","offset":6956,"metadata":[]},
+ {"name":"back_angle","type":"float32","offset":6960,"metadata":[]},
+ {"name":"quill_damage_threshold","type":"float32","offset":6964,"metadata":[]},
+ {"name":"quill_base_damage","type":"float32","offset":6968,"metadata":[]},
+ {"name":"quill_stack_damage","type":"float32","offset":6972,"metadata":[]},
+ {"name":"quill_max_damage","type":"float32","offset":6976,"metadata":[]},
+ {"name":"quill_stack_duration","type":"float32","offset":6980,"metadata":[]},
+ {"name":"quill_radius","type":"float32","offset":6984,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Bristleback_Quill","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BronzeLegionEmblem","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"odds_factor_pct","type":"int32","offset":6940,"metadata":[]},
- {"name":"strike_damage_pct","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"odds_factor_pct","type":"int32","offset":6944,"metadata":[]},
+ {"name":"strike_damage_pct","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BronzeLegionEmblem_Odds","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BronzeLegionEmblem_Shield","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"shield","type":"int32","offset":6936,"metadata":[]},
  {"name":"m_nDamageAbsorbed","type":"int32","offset":6940,"metadata":[]},
  {"name":"m_bStartedTimer","type":"bool","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CaptainsWheel","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"think_interval","type":"float32","offset":6940,"metadata":[]},
- {"name":"torrent_storm_duration","type":"float32","offset":6944,"metadata":[]},
- {"name":"torrent_storm_radius","type":"float32","offset":6948,"metadata":[]},
- {"name":"torrent_storm_interval","type":"float32","offset":6952,"metadata":[]}]},
+ {"name":"think_interval","type":"float32","offset":6944,"metadata":[]},
+ {"name":"torrent_storm_duration","type":"float32","offset":6948,"metadata":[]},
+ {"name":"torrent_storm_radius","type":"float32","offset":6952,"metadata":[]},
+ {"name":"torrent_storm_interval","type":"float32","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CaptainsWheel_Thinker","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_flRadius","type":"float32","offset":6936,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CausticFinale","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"venom_duration","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CausticFinale","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"venom_duration","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CausticFinale_Venom","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"explosion_damage","type":"float32","offset":6936,"metadata":[]},
  {"name":"explosion_pct","type":"float32","offset":6940,"metadata":[]},
  {"name":"radius","type":"float32","offset":6944,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CelestialSaddle","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"solar_bind_duration","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CelestialSaddle","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"solar_bind_duration","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ChaoticSacrifice","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
  {"name":"m_vecSpawnedGolems","type":"CUtlVector< CHandle< CBaseEntity > >","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ChillingCane","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"think_interval","type":"float32","offset":6940,"metadata":[]},
- {"name":"bonus_manacost_pct","type":"float32","offset":6944,"metadata":[]},
- {"name":"bonus_damage_pct","type":"int32","offset":6948,"metadata":[]},
- {"name":"m_bGrantedAbility","type":"bool","offset":6952,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CladdishCutlass","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"charge_cooldown","type":"float32","offset":6940,"metadata":[]},
  {"name":"think_interval","type":"float32","offset":6944,"metadata":[]},
- {"name":"tidebringer_charges","type":"int32","offset":6948,"metadata":[]},
- {"name":"buff_duration","type":"float32","offset":6952,"metadata":[]},
- {"name":"max_stacks","type":"int32","offset":6956,"metadata":[]},
- {"name":"m_bChargesEnabled","type":"bool","offset":6960,"metadata":[]}]},
+ {"name":"bonus_manacost_pct","type":"float32","offset":6948,"metadata":[]},
+ {"name":"bonus_damage_pct","type":"int32","offset":6952,"metadata":[]},
+ {"name":"m_bGrantedAbility","type":"bool","offset":6956,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CladdishCutlass","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"charge_cooldown","type":"float32","offset":6944,"metadata":[]},
+ {"name":"think_interval","type":"float32","offset":6948,"metadata":[]},
+ {"name":"tidebringer_charges","type":"int32","offset":6952,"metadata":[]},
+ {"name":"buff_duration","type":"float32","offset":6956,"metadata":[]},
+ {"name":"max_stacks","type":"int32","offset":6960,"metadata":[]},
+ {"name":"m_bChargesEnabled","type":"bool","offset":6964,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CladdishCutlass_Buff","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"bonus_pct_per_stack","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ClasuremeCloak","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"dodge_chance_pct","type":"int32","offset":6940,"metadata":[]},
- {"name":"speed_duration","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"dodge_chance_pct","type":"int32","offset":6944,"metadata":[]},
+ {"name":"speed_duration","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ClasuremeCloak_Speed","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"movement_speed","type":"int32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ClusterCharge","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Modifier_Item_DC_Sticky_Bomb_Tome","offset":0}],"metadata":[],"fields":[
  {"name":"damage_falloff_pct","type":"int32","offset":6960,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Colosseum","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CommandersWarhorn","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"trooper_count","type":"int32","offset":6940,"metadata":[]},
- {"name":"trooper_base_damage","type":"int32","offset":6944,"metadata":[]},
- {"name":"trooper_base_damage_multiplier","type":"int32","offset":6948,"metadata":[]},
- {"name":"trooper_movement_speed","type":"int32","offset":6952,"metadata":[]}]},
+ {"name":"trooper_count","type":"int32","offset":6944,"metadata":[]},
+ {"name":"trooper_base_damage","type":"int32","offset":6948,"metadata":[]},
+ {"name":"trooper_base_damage_multiplier","type":"int32","offset":6952,"metadata":[]},
+ {"name":"trooper_movement_speed","type":"int32","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CommandersWarhorn_Trooper","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"trooper_think_interval","type":"float32","offset":6936,"metadata":[]},
  {"name":"trooper_bat_reduction","type":"float32","offset":6940,"metadata":[]},
@@ -17002,23 +17003,23 @@
  {"name":"m_flRadius","type":"float32","offset":6968,"metadata":[]},
  {"name":"m_hGladiatorsUnite","type":"CHandle< CDOTABaseAbility >","offset":6972,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ConiferCaltrops","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"tree_distance","type":"float32","offset":6940,"metadata":[]},
- {"name":"m_vLastPos","type":"VectorWS","offset":6944,"metadata":[]},
- {"name":"m_flDistanceSinceTree","type":"float32","offset":6956,"metadata":[]},
- {"name":"m_bTrackingScurry","type":"bool","offset":6960,"metadata":[]}]},
+ {"name":"tree_distance","type":"float32","offset":6944,"metadata":[]},
+ {"name":"m_vLastPos","type":"VectorWS","offset":6948,"metadata":[]},
+ {"name":"m_flDistanceSinceTree","type":"float32","offset":6960,"metadata":[]},
+ {"name":"m_bTrackingScurry","type":"bool","offset":6964,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CounterHelix","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"spin_duration","type":"float32","offset":6940,"metadata":[]},
- {"name":"trigger_attacks","type":"int32","offset":6944,"metadata":[]},
- {"name":"damage_pct","type":"float32","offset":6948,"metadata":[]},
- {"name":"radius","type":"float32","offset":6952,"metadata":[]}]},
+ {"name":"spin_duration","type":"float32","offset":6944,"metadata":[]},
+ {"name":"trigger_attacks","type":"int32","offset":6948,"metadata":[]},
+ {"name":"damage_pct","type":"float32","offset":6952,"metadata":[]},
+ {"name":"radius","type":"float32","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_CounterHelix_Spin","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"spin_duration","type":"float32","offset":6936,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Curiosity","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"pickup_sound_volume","type":"float32","offset":6940,"metadata":[]},
- {"name":"curiosity_per_captain_kill","type":"int32","offset":6944,"metadata":[]},
- {"name":"curiosity_per_cast","type":"int32","offset":6948,"metadata":[]},
- {"name":"curiosity_radius","type":"float32","offset":6952,"metadata":[]},
- {"name":"curiosity_duration","type":"float32","offset":6956,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Curiosity","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"pickup_sound_volume","type":"float32","offset":6944,"metadata":[]},
+ {"name":"curiosity_per_captain_kill","type":"int32","offset":6948,"metadata":[]},
+ {"name":"curiosity_per_cast","type":"int32","offset":6952,"metadata":[]},
+ {"name":"curiosity_radius","type":"float32","offset":6956,"metadata":[]},
+ {"name":"curiosity_duration","type":"float32","offset":6960,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Curiosity_Counter","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"curiosity_attack_damage","type":"float32","offset":6936,"metadata":[]},
  {"name":"curiosity_modifier_amp","type":"float32","offset":6940,"metadata":[]},
@@ -17032,8 +17033,8 @@
  {"name":"m_vLastLocation","type":"VectorWS","offset":6948,"metadata":[]},
  {"name":"m_flPendingOverheadHeal","type":"float32","offset":6960,"metadata":[]},
  {"name":"m_flNextOverheadTime","type":"GameTime_t","offset":6964,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DancingDragon","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"bonus_cast_range","type":"int32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DancingDragon","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"bonus_cast_range","type":"int32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DarkRiftScythe","size":7008,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
  {"name":"m_flCleaveDistance","type":"float32","offset":6968,"metadata":[]},
  {"name":"cleave_damage_pct","type":"int32","offset":6972,"metadata":[]},
@@ -17044,19 +17045,19 @@
  {"name":"captain_kill_distance_multiplier","type":"float32","offset":6992,"metadata":[]},
  {"name":"max_distance","type":"float32","offset":6996,"metadata":[]},
  {"name":"stack_duration","type":"float32","offset":7000,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DeadeyeFlintlocks","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"bounce_strength_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"m_ProcAttackRecords","type":"CUtlVector< AttackRecord_t >","offset":6944,"metadata":[]},
- {"name":"m_nProcTick","type":"int32","offset":6968,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DeadeyeFlintlocks","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"bounce_strength_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"m_ProcAttackRecords","type":"CUtlVector< AttackRecord_t >","offset":6952,"metadata":[]},
+ {"name":"m_nProcTick","type":"int32","offset":6976,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DeathWard","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DeathWard_Ward","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"bonus_accuracy","type":"int32","offset":6936,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DeployTurrets","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"abilities_on_cooldown","type":"int32","offset":6940,"metadata":[]},
- {"name":"casts_per_drop","type":"int32","offset":6944,"metadata":[]},
- {"name":"m_nCasts","type":"int32","offset":6948,"metadata":[]},
- {"name":"drop_radius","type":"float32","offset":6952,"metadata":[]},
- {"name":"drop_delay","type":"float32","offset":6956,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DeployTurrets","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"abilities_on_cooldown","type":"int32","offset":6944,"metadata":[]},
+ {"name":"casts_per_drop","type":"int32","offset":6948,"metadata":[]},
+ {"name":"m_nCasts","type":"int32","offset":6952,"metadata":[]},
+ {"name":"drop_radius","type":"float32","offset":6956,"metadata":[]},
+ {"name":"drop_delay","type":"float32","offset":6960,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DeployTurrets_Drop","size":7048,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"bounds_radius","type":"float32","offset":6936,"metadata":[]},
  {"name":"think_interval","type":"float32","offset":6940,"metadata":[]},
@@ -17084,8 +17085,8 @@
  {"name":"missile_spawn_interval","type":"float32","offset":6952,"metadata":[]},
  {"name":"turret_hp","type":"int32","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DezunCharm","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"barrier_per_weave_stack","type":"float32","offset":6940,"metadata":[]},
- {"name":"barrier_duration","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"barrier_per_weave_stack","type":"float32","offset":6944,"metadata":[]},
+ {"name":"barrier_duration","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DezunCharm_Barrier","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_nBarrier","type":"int32","offset":6936,"metadata":[]},
  {"name":"m_nAbsorbed","type":"int32","offset":6940,"metadata":[]}]},
@@ -17096,20 +17097,20 @@
  {"name":"cleave_starting_width","type":"float32","offset":6944,"metadata":[]},
  {"name":"cleave_ending_width","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DirtyClaws","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"stacks_applied","type":"int32","offset":6940,"metadata":[]},
- {"name":"spell_lifesteal_pct","type":"float32","offset":6944,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DoubleBubble","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"bonus_charges","type":"int32","offset":6940,"metadata":[]},
- {"name":"m_bChargesEnabled","type":"bool","offset":6944,"metadata":[]},
- {"name":"m_nLastMaxCharges","type":"int32","offset":6948,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DragonShells","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"bonus_charges","type":"int32","offset":6940,"metadata":[]},
- {"name":"knockback_distance","type":"float32","offset":6944,"metadata":[]},
- {"name":"knockback_duration","type":"float32","offset":6948,"metadata":[]},
- {"name":"charge_cooldown","type":"float32","offset":6952,"metadata":[]},
- {"name":"charge_think_interval","type":"float32","offset":6956,"metadata":[]},
- {"name":"m_flActiveThinkInterval","type":"float32","offset":6960,"metadata":[]},
- {"name":"m_bChargesEnabled","type":"bool","offset":6964,"metadata":[]}]},
+ {"name":"stacks_applied","type":"int32","offset":6944,"metadata":[]},
+ {"name":"spell_lifesteal_pct","type":"float32","offset":6948,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DoubleBubble","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"bonus_charges","type":"int32","offset":6944,"metadata":[]},
+ {"name":"m_bChargesEnabled","type":"bool","offset":6948,"metadata":[]},
+ {"name":"m_nLastMaxCharges","type":"int32","offset":6952,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DragonShells","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"bonus_charges","type":"int32","offset":6944,"metadata":[]},
+ {"name":"knockback_distance","type":"float32","offset":6948,"metadata":[]},
+ {"name":"knockback_duration","type":"float32","offset":6952,"metadata":[]},
+ {"name":"charge_cooldown","type":"float32","offset":6956,"metadata":[]},
+ {"name":"charge_think_interval","type":"float32","offset":6960,"metadata":[]},
+ {"name":"m_flActiveThinkInterval","type":"float32","offset":6964,"metadata":[]},
+ {"name":"m_bChargesEnabled","type":"bool","offset":6968,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DrumMagazine","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_DrumMagazine_Buff","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"attack_speed_per_attack","type":"int32","offset":6936,"metadata":[]}]},
@@ -17119,12 +17120,12 @@
  {"name":"cooldown","type":"float32","offset":6944,"metadata":[]},
  {"name":"m_nDragonProjectileSpeedBonus","type":"int32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_EldwurmsHeart_Cooldown","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_EmberfallGauntlets","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"fireball_speed","type":"float32","offset":6940,"metadata":[]},
- {"name":"fireball_width","type":"float32","offset":6944,"metadata":[]},
- {"name":"fireball_distance","type":"float32","offset":6948,"metadata":[]},
- {"name":"attack_damage_pct","type":"float32","offset":6952,"metadata":[]},
- {"name":"bonus_alacrity_duration","type":"float32","offset":6956,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_EmberfallGauntlets","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"fireball_speed","type":"float32","offset":6944,"metadata":[]},
+ {"name":"fireball_width","type":"float32","offset":6948,"metadata":[]},
+ {"name":"fireball_distance","type":"float32","offset":6952,"metadata":[]},
+ {"name":"attack_damage_pct","type":"float32","offset":6956,"metadata":[]},
+ {"name":"bonus_alacrity_duration","type":"float32","offset":6960,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_EmberfallGauntlets_Attack","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_EmberfallGauntlets_Burn","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"burn_dps","type":"float32","offset":6936,"metadata":[]}]},
@@ -17134,10 +17135,10 @@
  {"name":"radius","type":"float32","offset":6944,"metadata":[]},
  {"name":"m_nWispFXIndex","type":"ParticleIndex_t","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_EnchantressWisps","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"damage_threshold","type":"float32","offset":6940,"metadata":[]},
- {"name":"wisp_duration","type":"float32","offset":6944,"metadata":[]},
- {"name":"wisp_max_count","type":"int32","offset":6948,"metadata":[]},
- {"name":"m_iAccumulatedDamage","type":"int32","offset":6952,"metadata":[]}]},
+ {"name":"damage_threshold","type":"float32","offset":6944,"metadata":[]},
+ {"name":"wisp_duration","type":"float32","offset":6948,"metadata":[]},
+ {"name":"wisp_max_count","type":"int32","offset":6952,"metadata":[]},
+ {"name":"m_iAccumulatedDamage","type":"int32","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ExecutionersWhetstone","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FalseProphetsManuscripts","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
  {"name":"m_vecReincarnatingHeroes","type":"CUtlVector< CHandle< CDOTA_BaseNPC > >","offset":6944,"metadata":[]}]},
@@ -17175,14 +17176,14 @@
  {"name":"radius","type":"float32","offset":6940,"metadata":[]},
  {"name":"damage_pct","type":"float32","offset":6944,"metadata":[]},
  {"name":"stun_duration","type":"float32","offset":6948,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FluxRepulsor","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"push_damage_multiplier","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FluxRepulsor","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"push_damage_multiplier","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FrenziedWhistle","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FrenziedWhistle_Speed","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"bonus_speed_per_charge","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FroglingFlippers","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"strength_step","type":"float32","offset":6940,"metadata":[]},
- {"name":"damage_pct_per_strength_step","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"strength_step","type":"float32","offset":6944,"metadata":[]},
+ {"name":"damage_pct_per_strength_step","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Froglings","size":7032,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
  {"name":"m_nNextSong","type":"int32","offset":6992,"metadata":[]},
  {"name":"frogling_duration","type":"float32","offset":6996,"metadata":[]},
@@ -17193,8 +17194,8 @@
  {"name":"movement_burst_duration","type":"float32","offset":7016,"metadata":[]},
  {"name":"slow_resistance_burst_duration","type":"float32","offset":7020,"metadata":[]},
  {"name":"heal_burst","type":"float32","offset":7024,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FrostbiteSkull","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"duration","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FrostbiteSkull","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"duration","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FrostbiteSkull_Counter","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"base_damage","type":"float32","offset":6936,"metadata":[]},
  {"name":"int_damage_pct","type":"float32","offset":6940,"metadata":[]},
@@ -17202,37 +17203,37 @@
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FrostbiteSkull_Stack","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"slow_pct","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FrostboundCompass","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"icicle_damage_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"icicle_speed","type":"float32","offset":6944,"metadata":[]},
- {"name":"icicle_width","type":"float32","offset":6948,"metadata":[]},
- {"name":"icicle_distance","type":"float32","offset":6952,"metadata":[]},
- {"name":"cold_snap_bounce_radius","type":"float32","offset":6956,"metadata":[]},
- {"name":"m_bFireCardinal","type":"bool","offset":6960,"metadata":[]}]},
+ {"name":"icicle_damage_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"icicle_speed","type":"float32","offset":6948,"metadata":[]},
+ {"name":"icicle_width","type":"float32","offset":6952,"metadata":[]},
+ {"name":"icicle_distance","type":"float32","offset":6956,"metadata":[]},
+ {"name":"cold_snap_bounce_radius","type":"float32","offset":6960,"metadata":[]},
+ {"name":"m_bFireCardinal","type":"bool","offset":6964,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FrostyLocket","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"global_cast_range","type":"int32","offset":6940,"metadata":[]},
- {"name":"nova_damage_pct","type":"int32","offset":6944,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_GatlingCore","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"bat_time","type":"float32","offset":6940,"metadata":[]},
- {"name":"duration","type":"float32","offset":6944,"metadata":[]},
- {"name":"grace_period","type":"float32","offset":6948,"metadata":[]},
- {"name":"attack_speed_per_stack","type":"int32","offset":6952,"metadata":[]},
- {"name":"max_stacks","type":"int32","offset":6956,"metadata":[]},
- {"name":"m_flMovingStartTime","type":"GameTime_t","offset":6960,"metadata":[]},
- {"name":"m_flTimeSinceLastMove","type":"GameTime_t","offset":6964,"metadata":[]},
- {"name":"m_bWasMoving","type":"bool","offset":6968,"metadata":[]},
- {"name":"m_flBaseAttackTime","type":"float32","offset":6972,"metadata":[]}]},
+ {"name":"global_cast_range","type":"int32","offset":6944,"metadata":[]},
+ {"name":"nova_damage_pct","type":"int32","offset":6948,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_GatlingCore","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"bat_time","type":"float32","offset":6944,"metadata":[]},
+ {"name":"duration","type":"float32","offset":6948,"metadata":[]},
+ {"name":"grace_period","type":"float32","offset":6952,"metadata":[]},
+ {"name":"attack_speed_per_stack","type":"int32","offset":6956,"metadata":[]},
+ {"name":"max_stacks","type":"int32","offset":6960,"metadata":[]},
+ {"name":"m_flMovingStartTime","type":"GameTime_t","offset":6964,"metadata":[]},
+ {"name":"m_flTimeSinceLastMove","type":"GameTime_t","offset":6968,"metadata":[]},
+ {"name":"m_bWasMoving","type":"bool","offset":6972,"metadata":[]},
+ {"name":"m_flBaseAttackTime","type":"float32","offset":6976,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_GoblinsGreed","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"min_bonus_gold","type":"int32","offset":6940,"metadata":[]},
- {"name":"max_bonus_gold","type":"int32","offset":6944,"metadata":[]}]},
+ {"name":"min_bonus_gold","type":"int32","offset":6944,"metadata":[]},
+ {"name":"max_bonus_gold","type":"int32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_GorgonsGem","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"str_to_int","type":"float32","offset":6940,"metadata":[]},
- {"name":"mana_leech_from_spells","type":"float32","offset":6944,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_GravediggersCloak","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"max_health_heal_pct","type":"float32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_GummyVitamin","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"zombie_damage","type":"int32","offset":6940,"metadata":[]},
- {"name":"zombie_damage_strength_pct","type":"float32","offset":6944,"metadata":[]},
- {"name":"zombie_count","type":"int32","offset":6948,"metadata":[]}]},
+ {"name":"str_to_int","type":"float32","offset":6944,"metadata":[]},
+ {"name":"mana_leech_from_spells","type":"float32","offset":6948,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_GravediggersCloak","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"max_health_heal_pct","type":"float32","offset":6944,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_GummyVitamin","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"zombie_damage","type":"int32","offset":6944,"metadata":[]},
+ {"name":"zombie_damage_strength_pct","type":"float32","offset":6948,"metadata":[]},
+ {"name":"zombie_count","type":"int32","offset":6952,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_GummyVitamin_Zombie","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"zombie_search_radius","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_HealingHammer","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
@@ -17242,19 +17243,19 @@
  {"name":"bonus_pure_damage_pct","type":"float32","offset":6968,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_HealingHammer_Zeal","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_HealingWard","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"m_vLastPosition","type":"VectorWS","offset":6940,"metadata":[]},
- {"name":"m_flStillTime","type":"float32","offset":6952,"metadata":[]},
- {"name":"m_bWasMotionControlled","type":"bool","offset":6956,"metadata":[]},
- {"name":"still_duration","type":"float32","offset":6960,"metadata":[]}]},
+ {"name":"m_vLastPosition","type":"VectorWS","offset":6944,"metadata":[]},
+ {"name":"m_flStillTime","type":"float32","offset":6956,"metadata":[]},
+ {"name":"m_bWasMotionControlled","type":"bool","offset":6960,"metadata":[]},
+ {"name":"still_duration","type":"float32","offset":6964,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_HealingWard_Form","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_HealingWard_Heal","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"heal_pct","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_HeavyDice","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_HeavyDice_Rebash","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_HexbloomOrchid","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"trigger_chance","type":"int32","offset":6940,"metadata":[]},
- {"name":"bonus_damage","type":"float32","offset":6944,"metadata":[]},
- {"name":"spread_radius","type":"float32","offset":6948,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_HexbloomOrchid","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"trigger_chance","type":"int32","offset":6944,"metadata":[]},
+ {"name":"bonus_damage","type":"float32","offset":6948,"metadata":[]},
+ {"name":"spread_radius","type":"float32","offset":6952,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_HolyPersuasion","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"bonus_move_speed","type":"float32","offset":6936,"metadata":[]},
  {"name":"bonus_health","type":"int32","offset":6940,"metadata":[]},
@@ -17262,13 +17263,13 @@
  {"name":"chance","type":"int32","offset":6948,"metadata":[]},
  {"name":"m_vecQueuedRevives","type":"CUtlVector< CHandle< CBaseEntity > >","offset":6952,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_HypnoticSalts","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"duration_per_kill","type":"float32","offset":6940,"metadata":[]},
- {"name":"duration_per_captain_kill","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"duration_per_kill","type":"float32","offset":6944,"metadata":[]},
+ {"name":"duration_per_captain_kill","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ImperatorsRegalia","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"m_vLastPosition","type":"VectorWS","offset":6940,"metadata":[]},
- {"name":"m_flDistanceTraveled","type":"float32","offset":6952,"metadata":[]},
- {"name":"distance_per_clone","type":"float32","offset":6956,"metadata":[]},
- {"name":"clone_duration","type":"float32","offset":6960,"metadata":[]}]},
+ {"name":"m_vLastPosition","type":"VectorWS","offset":6944,"metadata":[]},
+ {"name":"m_flDistanceTraveled","type":"float32","offset":6956,"metadata":[]},
+ {"name":"distance_per_clone","type":"float32","offset":6960,"metadata":[]},
+ {"name":"clone_duration","type":"float32","offset":6964,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ImperatorsRegalia_Clone","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"trigger_radius","type":"float32","offset":6936,"metadata":[]},
  {"name":"bash_radius","type":"float32","offset":6940,"metadata":[]},
@@ -17281,30 +17282,30 @@
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_IshkafelsKaleidoscope_Zone","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_flRadius","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_JawOfTheVile","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"lifesteal_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"creep_kills_per_health","type":"int32","offset":6944,"metadata":[]},
- {"name":"health_per_creep_kills","type":"int32","offset":6948,"metadata":[]},
- {"name":"health_per_captain_kill","type":"int32","offset":6952,"metadata":[]}]},
+ {"name":"lifesteal_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"creep_kills_per_health","type":"int32","offset":6948,"metadata":[]},
+ {"name":"health_per_creep_kills","type":"int32","offset":6952,"metadata":[]},
+ {"name":"health_per_captain_kill","type":"int32","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Juxtapose","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"proc_chance_pct","type":"int32","offset":6940,"metadata":[]},
- {"name":"illusion_proc_chance_pct","type":"int32","offset":6944,"metadata":[]},
- {"name":"max_illusions","type":"int32","offset":6948,"metadata":[]},
- {"name":"illusion_duration","type":"float32","offset":6952,"metadata":[]},
- {"name":"illusion_damage_out_pct","type":"int32","offset":6956,"metadata":[]},
- {"name":"illusion_damage_in_pct","type":"int32","offset":6960,"metadata":[]}]},
+ {"name":"proc_chance_pct","type":"int32","offset":6944,"metadata":[]},
+ {"name":"illusion_proc_chance_pct","type":"int32","offset":6948,"metadata":[]},
+ {"name":"max_illusions","type":"int32","offset":6952,"metadata":[]},
+ {"name":"illusion_duration","type":"float32","offset":6956,"metadata":[]},
+ {"name":"illusion_damage_out_pct","type":"int32","offset":6960,"metadata":[]},
+ {"name":"illusion_damage_in_pct","type":"int32","offset":6964,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_KazuraiKatana","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"katana_bleed_attack_damage_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"katana_bleed_duration","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"katana_bleed_attack_damage_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"katana_bleed_duration","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_KrakenShell","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"fish_model_scale","type":"float32","offset":6940,"metadata":[]},
- {"name":"m_flDamageTaken","type":"float32","offset":6944,"metadata":[]},
- {"name":"damage_block","type":"float32","offset":6948,"metadata":[]},
- {"name":"damage_cleanse","type":"float32","offset":6952,"metadata":[]},
- {"name":"fish_damage_block","type":"float32","offset":6956,"metadata":[]},
- {"name":"fish_attack_range","type":"float32","offset":6960,"metadata":[]}]},
+ {"name":"fish_model_scale","type":"float32","offset":6944,"metadata":[]},
+ {"name":"m_flDamageTaken","type":"float32","offset":6948,"metadata":[]},
+ {"name":"damage_block","type":"float32","offset":6952,"metadata":[]},
+ {"name":"damage_cleanse","type":"float32","offset":6956,"metadata":[]},
+ {"name":"fish_damage_block","type":"float32","offset":6960,"metadata":[]},
+ {"name":"fish_attack_range","type":"float32","offset":6964,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_KrawsOldFaithful","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"lifesteal_pct","type":"int32","offset":6940,"metadata":[]},
- {"name":"image_duration","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"lifesteal_pct","type":"int32","offset":6944,"metadata":[]},
+ {"name":"image_duration","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_KrawsOldFaithful_Grapple","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"image_duration","type":"float32","offset":6936,"metadata":[]},
  {"name":"slash_distance","type":"float32","offset":6940,"metadata":[]},
@@ -17353,8 +17354,8 @@
  {"name":"passenger_radius","type":"float32","offset":6984,"metadata":[]},
  {"name":"heal_pct","type":"int32","offset":6988,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MedicSpring_Passenger","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MeteoricLodestone","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"bonus_meteors","type":"int32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MeteoricLodestone","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"bonus_meteors","type":"int32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MiasmaFang","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MiasmaFang_Poison","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"magic_resist_reduction","type":"float32","offset":6936,"metadata":[]},
@@ -17368,10 +17369,10 @@
  {"name":"m_flCurrentRadius","type":"float32","offset":6956,"metadata":[]},
  {"name":"m_flLastThinkTime","type":"GameTime_t","offset":6960,"metadata":[]},
  {"name":"m_hHitUnits","type":"CUtlVector< CHandle< CBaseEntity > >","offset":6968,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MiniatureIgloo","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"bonus_duration","type":"float32","offset":6940,"metadata":[]},
- {"name":"heal_pct","type":"int32","offset":6944,"metadata":[]},
- {"name":"counter_duration_pct","type":"int32","offset":6948,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MiniatureIgloo","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"bonus_duration","type":"float32","offset":6944,"metadata":[]},
+ {"name":"heal_pct","type":"int32","offset":6948,"metadata":[]},
+ {"name":"counter_duration_pct","type":"int32","offset":6952,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MiniatureIgloo_Frostbite","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"tick_interval","type":"float32","offset":6936,"metadata":[]},
  {"name":"damage_per_second","type":"int32","offset":6940,"metadata":[]},
@@ -17383,22 +17384,22 @@
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MonkeysPaw","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_bGrantedTreeDance","type":"bool","offset":6936,"metadata":[]},
  {"name":"m_bGrantedSpring","type":"bool","offset":6937,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MoonlitFletching","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"damage_per_kill_pct","type":"int32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MoonlitFletching","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"damage_per_kill_pct","type":"int32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MoonstriderSaddle","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MoonstriderSaddle_Landing","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"ally_radius","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_MoonstriderSaddle_Moonlight","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Modifier_PersistentInvisibility","offset":0}],"metadata":[],"fields":[
  {"name":"magic_resistance","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_NapalmArray","size":7000,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"attack_damage_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"trail_duration","type":"float32","offset":6944,"metadata":[]},
- {"name":"burn_interval","type":"float32","offset":6948,"metadata":[]},
- {"name":"trail_radius","type":"float32","offset":6952,"metadata":[]},
- {"name":"napalm_volleys","type":"int32","offset":6956,"metadata":[]},
- {"name":"m_bNapalmVolley","type":"bool","offset":6960,"metadata":[]},
- {"name":"m_nVolleyCount","type":"int32","offset":6964,"metadata":[]},
- {"name":"m_flLastFlakAppliedTime","type":"GameTime_t","offset":6968,"metadata":[]},
+ {"name":"attack_damage_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"trail_duration","type":"float32","offset":6948,"metadata":[]},
+ {"name":"burn_interval","type":"float32","offset":6952,"metadata":[]},
+ {"name":"trail_radius","type":"float32","offset":6956,"metadata":[]},
+ {"name":"napalm_volleys","type":"int32","offset":6960,"metadata":[]},
+ {"name":"m_bNapalmVolley","type":"bool","offset":6964,"metadata":[]},
+ {"name":"m_nVolleyCount","type":"int32","offset":6968,"metadata":[]},
+ {"name":"m_flLastFlakAppliedTime","type":"GameTime_t","offset":6972,"metadata":[]},
  {"name":"m_hVolleyTargets","type":"CUtlVector< CHandle< CBaseEntity > >","offset":6976,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_NapalmArray_Burn","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_NapalmArray_Trail","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
@@ -17406,62 +17407,62 @@
  {"name":"m_flRadius","type":"float32","offset":6948,"metadata":[]},
  {"name":"m_flInterval","type":"float32","offset":6952,"metadata":[]},
  {"name":"m_flDamage","type":"float32","offset":6956,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_NestingUrn","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"absorb_radius","type":"float32","offset":6940,"metadata":[]},
- {"name":"health_pct","type":"float32","offset":6944,"metadata":[]},
- {"name":"damage_pct","type":"float32","offset":6948,"metadata":[]},
- {"name":"max_model_scale","type":"float32","offset":6952,"metadata":[]},
- {"name":"m_hNewestWard","type":"CHandle< CDOTA_BaseNPC >","offset":6956,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_NestingUrn","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"absorb_radius","type":"float32","offset":6944,"metadata":[]},
+ {"name":"health_pct","type":"float32","offset":6948,"metadata":[]},
+ {"name":"damage_pct","type":"float32","offset":6952,"metadata":[]},
+ {"name":"max_model_scale","type":"float32","offset":6956,"metadata":[]},
+ {"name":"m_hNewestWard","type":"CHandle< CDOTA_BaseNPC >","offset":6960,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_NishaiTotem","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"aftershock_range","type":"float32","offset":6940,"metadata":[]},
- {"name":"aftershock_damage","type":"float32","offset":6944,"metadata":[]},
- {"name":"stun_duration","type":"float32","offset":6948,"metadata":[]},
- {"name":"body_damage","type":"float32","offset":6952,"metadata":[]},
- {"name":"body_str_damage_pct","type":"float32","offset":6956,"metadata":[]},
- {"name":"body_speed","type":"float32","offset":6960,"metadata":[]},
- {"name":"body_distance","type":"float32","offset":6964,"metadata":[]},
- {"name":"body_width","type":"float32","offset":6968,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_NivanDice","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"random_pct","type":"int32","offset":6940,"metadata":[]}]},
+ {"name":"aftershock_range","type":"float32","offset":6944,"metadata":[]},
+ {"name":"aftershock_damage","type":"float32","offset":6948,"metadata":[]},
+ {"name":"stun_duration","type":"float32","offset":6952,"metadata":[]},
+ {"name":"body_damage","type":"float32","offset":6956,"metadata":[]},
+ {"name":"body_str_damage_pct","type":"float32","offset":6960,"metadata":[]},
+ {"name":"body_speed","type":"float32","offset":6964,"metadata":[]},
+ {"name":"body_distance","type":"float32","offset":6968,"metadata":[]},
+ {"name":"body_width","type":"float32","offset":6972,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_NivanDice","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"random_pct","type":"int32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_NothlSigil","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_NothlSigil_Soul","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"soul_attack_speed","type":"int32","offset":6936,"metadata":[]},
  {"name":"soul_lifesteal_pct","type":"int32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_OblivionPendant","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"radius","type":"float32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_OctarineWand","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"cooldown_reduction","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_OblivionPendant","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"radius","type":"float32","offset":6944,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_OctarineWand","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"cooldown_reduction","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_OldPebble","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"bonus_armor","type":"float32","offset":6940,"metadata":[]},
- {"name":"attack_speed_reduction","type":"float32","offset":6944,"metadata":[]},
- {"name":"bonus_damage","type":"float32","offset":6948,"metadata":[]},
- {"name":"move_speed","type":"float32","offset":6952,"metadata":[]},
- {"name":"model_scale_pct","type":"float32","offset":6956,"metadata":[]},
- {"name":"health_bar_offset_per_stack","type":"int32","offset":6960,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Overload","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"charges_per_cast","type":"int32","offset":6940,"metadata":[]}]},
+ {"name":"bonus_armor","type":"float32","offset":6944,"metadata":[]},
+ {"name":"attack_speed_reduction","type":"float32","offset":6948,"metadata":[]},
+ {"name":"bonus_damage","type":"float32","offset":6952,"metadata":[]},
+ {"name":"move_speed","type":"float32","offset":6956,"metadata":[]},
+ {"name":"model_scale_pct","type":"float32","offset":6960,"metadata":[]},
+ {"name":"health_bar_offset_per_stack","type":"int32","offset":6964,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Overload","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"charges_per_cast","type":"int32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Overload_Empowered","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"max_mana_pct_damage","type":"float32","offset":6936,"metadata":[]},
  {"name":"overload_aoe","type":"float32","offset":6940,"metadata":[]},
  {"name":"m_vecHitUnits","type":"CUtlVector< CHandle< CBaseEntity > >","offset":6944,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"ethereal_duration","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"ethereal_duration","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_PlaneshiftingGauntlets_Attack","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"bonus_attack_speed","type":"float32","offset":6936,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_PocketMirror","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"illusion_duration","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_PocketMirror","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"illusion_duration","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_PortersGauntlets","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"grab_radius","type":"float32","offset":6940,"metadata":[]},
- {"name":"bonus_throw_range","type":"float32","offset":6944,"metadata":[]},
- {"name":"hold_duration","type":"float32","offset":6948,"metadata":[]},
- {"name":"damage_per_thrown_enemy","type":"float32","offset":6952,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_PrayerBeads","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"additional_heroes","type":"int32","offset":6940,"metadata":[]}]},
+ {"name":"grab_radius","type":"float32","offset":6944,"metadata":[]},
+ {"name":"bonus_throw_range","type":"float32","offset":6948,"metadata":[]},
+ {"name":"hold_duration","type":"float32","offset":6952,"metadata":[]},
+ {"name":"damage_per_thrown_enemy","type":"float32","offset":6956,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_PrayerBeads","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"additional_heroes","type":"int32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ProximityMine","size":7008,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"max_step_distance","type":"float32","offset":6940,"metadata":[]},
- {"name":"think_interval","type":"float32","offset":6944,"metadata":[]},
- {"name":"m_vLastPosition","type":"VectorWS","offset":6948,"metadata":[]},
- {"name":"m_flDistanceWalked","type":"float32","offset":6960,"metadata":[]},
+ {"name":"max_step_distance","type":"float32","offset":6944,"metadata":[]},
+ {"name":"think_interval","type":"float32","offset":6948,"metadata":[]},
+ {"name":"m_vLastPosition","type":"VectorWS","offset":6952,"metadata":[]},
+ {"name":"m_flDistanceWalked","type":"float32","offset":6964,"metadata":[]},
  {"name":"m_vecMines","type":"CUtlVector< CHandle< CBaseEntity > >","offset":6968,"metadata":[]},
  {"name":"distance_per_mine","type":"float32","offset":6992,"metadata":[]},
  {"name":"mine_duration","type":"float32","offset":6996,"metadata":[]},
@@ -17477,10 +17478,10 @@
  {"name":"activation_delay","type":"float32","offset":6956,"metadata":[]},
  {"name":"debuff_duration","type":"float32","offset":6960,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Purification","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"m_bPurifying","type":"bool","offset":6940,"metadata":[]},
- {"name":"radius","type":"float32","offset":6944,"metadata":[]},
- {"name":"heal_to_damage_pct","type":"float32","offset":6948,"metadata":[]},
- {"name":"visual_duration","type":"float32","offset":6952,"metadata":[]}]},
+ {"name":"m_bPurifying","type":"bool","offset":6944,"metadata":[]},
+ {"name":"radius","type":"float32","offset":6948,"metadata":[]},
+ {"name":"heal_to_damage_pct","type":"float32","offset":6952,"metadata":[]},
+ {"name":"visual_duration","type":"float32","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Purification_Burn","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Purification_Glow","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Pyrebrand","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
@@ -17491,26 +17492,26 @@
  {"name":"m_flActiveThinkInterval","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_PyromancersFlint","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_QuantumKnuckles","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"int_per_enemy","type":"int32","offset":6940,"metadata":[]},
- {"name":"buff_duration","type":"float32","offset":6944,"metadata":[]},
- {"name":"m_flLastPullTime","type":"GameTime_t","offset":6948,"metadata":[]},
- {"name":"m_nPulledThisCast","type":"int32","offset":6952,"metadata":[]}]},
+ {"name":"int_per_enemy","type":"int32","offset":6944,"metadata":[]},
+ {"name":"buff_duration","type":"float32","offset":6948,"metadata":[]},
+ {"name":"m_flLastPullTime","type":"GameTime_t","offset":6952,"metadata":[]},
+ {"name":"m_nPulledThisCast","type":"int32","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_QuantumKnuckles_Buff","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"cleave_pct","type":"int32","offset":6936,"metadata":[]},
  {"name":"cleave_radius_pct","type":"int32","offset":6940,"metadata":[]},
  {"name":"cleave_starting_width","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RageBand","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"switch_stacks_kept_pct","type":"int32","offset":6940,"metadata":[]},
- {"name":"rage_attack_damage_pct","type":"int32","offset":6944,"metadata":[]},
- {"name":"m_hFervorTarget","type":"CHandle< CBaseEntity >","offset":6948,"metadata":[]},
- {"name":"m_nLastFervorStacks","type":"int32","offset":6952,"metadata":[]},
- {"name":"m_nPendingFervorStacks","type":"int32","offset":6956,"metadata":[]},
- {"name":"m_bCreatingRageAttack","type":"bool","offset":6960,"metadata":[]}]},
+ {"name":"switch_stacks_kept_pct","type":"int32","offset":6944,"metadata":[]},
+ {"name":"rage_attack_damage_pct","type":"int32","offset":6948,"metadata":[]},
+ {"name":"m_hFervorTarget","type":"CHandle< CBaseEntity >","offset":6952,"metadata":[]},
+ {"name":"m_nLastFervorStacks","type":"int32","offset":6956,"metadata":[]},
+ {"name":"m_nPendingFervorStacks","type":"int32","offset":6960,"metadata":[]},
+ {"name":"m_bCreatingRageAttack","type":"bool","offset":6964,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RagingRotor","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"trigger_casts","type":"int32","offset":6940,"metadata":[]},
- {"name":"trigger_window","type":"float32","offset":6944,"metadata":[]},
- {"name":"frenzy_duration","type":"float32","offset":6948,"metadata":[]},
- {"name":"landing_time","type":"float32","offset":6952,"metadata":[]},
+ {"name":"trigger_casts","type":"int32","offset":6944,"metadata":[]},
+ {"name":"trigger_window","type":"float32","offset":6948,"metadata":[]},
+ {"name":"frenzy_duration","type":"float32","offset":6952,"metadata":[]},
+ {"name":"landing_time","type":"float32","offset":6956,"metadata":[]},
  {"name":"m_vecActiveCastTimes","type":"CUtlVector< GameTime_t >","offset":6960,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RagingRotor_Frenzy","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"frenzy_duration","type":"float32","offset":6936,"metadata":[]},
@@ -17527,14 +17528,14 @@
  {"name":"m_vecTauntedEnemies","type":"CUtlVector< CHandle< CBaseEntity > >","offset":6936,"metadata":[]},
  {"name":"duration_per_taunt","type":"float32","offset":6960,"metadata":[]},
  {"name":"armor_per_taunt","type":"float32","offset":6964,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ResonantUchigatana","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"katana_radius","type":"float32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ResoundingGong","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"radial_count","type":"int32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RestlessRound","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"revenant_duration","type":"float32","offset":6940,"metadata":[]},
- {"name":"orbit_radius","type":"float32","offset":6944,"metadata":[]},
- {"name":"captain_revenant_count","type":"int32","offset":6948,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ResonantUchigatana","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"katana_radius","type":"float32","offset":6944,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ResoundingGong","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"radial_count","type":"int32","offset":6944,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RestlessRound","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"revenant_duration","type":"float32","offset":6944,"metadata":[]},
+ {"name":"orbit_radius","type":"float32","offset":6948,"metadata":[]},
+ {"name":"captain_revenant_count","type":"int32","offset":6952,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RestlessRound_Thinker","size":7016,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"revenant_height","type":"float32","offset":6936,"metadata":[]},
  {"name":"revenant_hits","type":"int32","offset":6940,"metadata":[]},
@@ -17554,25 +17555,25 @@
  {"name":"m_hTheCalling","type":"CHandle< CDOTABaseAbility >","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RevenantCharm_Slow","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"aura_movespeed_slow","type":"int32","offset":6936,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ReverberatingGloves","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"attack_speed_pct","type":"int32","offset":6940,"metadata":[]},
- {"name":"think_interval","type":"float32","offset":6944,"metadata":[]},
- {"name":"m_flActiveThinkInterval","type":"float32","offset":6948,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ReverberatingGloves","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"attack_speed_pct","type":"int32","offset":6944,"metadata":[]},
+ {"name":"think_interval","type":"float32","offset":6948,"metadata":[]},
+ {"name":"m_flActiveThinkInterval","type":"float32","offset":6952,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RiftAidKit","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"passenger_radius","type":"float32","offset":6940,"metadata":[]},
- {"name":"ally_hero_portals","type":"int32","offset":6944,"metadata":[]},
- {"name":"phase_duration","type":"float32","offset":6948,"metadata":[]},
- {"name":"heal_pct","type":"int32","offset":6952,"metadata":[]}]},
+ {"name":"passenger_radius","type":"float32","offset":6944,"metadata":[]},
+ {"name":"ally_hero_portals","type":"int32","offset":6948,"metadata":[]},
+ {"name":"phase_duration","type":"float32","offset":6952,"metadata":[]},
+ {"name":"heal_pct","type":"int32","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RiftAidKit_Passenger","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"heal_pct","type":"int32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RiftshadowCrystal","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_bGrantedClonesAbility","type":"bool","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RocketRig","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"bonus_duration","type":"float32","offset":6940,"metadata":[]},
- {"name":"cast_range","type":"int32","offset":6944,"metadata":[]}]},
+ {"name":"bonus_duration","type":"float32","offset":6944,"metadata":[]},
+ {"name":"cast_range","type":"int32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RoyalEscortSash","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"radius","type":"float32","offset":6940,"metadata":[]},
- {"name":"barrier_multiplier","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"radius","type":"float32","offset":6944,"metadata":[]},
+ {"name":"barrier_multiplier","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RunicInfusion","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
  {"name":"m_vecRuneBag","type":"CUtlVector< int32 >","offset":6944,"metadata":[]},
  {"name":"m_nLastRune","type":"int32","offset":6968,"metadata":[]}]},
@@ -17589,46 +17590,46 @@
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RunicInfusion_Next_Regen","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RunicInfusion_Next","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RunicInfusion_Next_Shield","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_RunicInfusion_Next","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SanctifiedShroud","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"evasion_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"duration_pct","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"evasion_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"duration_pct","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SanctifiedShroud_Evasion","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SawedOffBarrel","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ScatteringPrism","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SeaLegs","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"max_step_per_think","type":"float32","offset":6940,"metadata":[]},
- {"name":"think_interval","type":"float32","offset":6944,"metadata":[]},
- {"name":"torrent_distance","type":"float32","offset":6948,"metadata":[]},
- {"name":"torrent_power_pct","type":"int32","offset":6952,"metadata":[]},
- {"name":"m_bTracking","type":"bool","offset":6956,"metadata":[]},
- {"name":"m_vLastPosition","type":"VectorWS","offset":6960,"metadata":[]},
- {"name":"m_flDistanceMoved","type":"float32","offset":6972,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SeedRepeater","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"acorn_shot_chance_pct","type":"int32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SeaLegs","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"max_step_per_think","type":"float32","offset":6944,"metadata":[]},
+ {"name":"think_interval","type":"float32","offset":6948,"metadata":[]},
+ {"name":"torrent_distance","type":"float32","offset":6952,"metadata":[]},
+ {"name":"torrent_power_pct","type":"int32","offset":6956,"metadata":[]},
+ {"name":"m_bTracking","type":"bool","offset":6960,"metadata":[]},
+ {"name":"m_vLastPosition","type":"VectorWS","offset":6964,"metadata":[]},
+ {"name":"m_flDistanceMoved","type":"float32","offset":6976,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SeedRepeater","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"acorn_shot_chance_pct","type":"int32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SerpentLocket","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"burst_damage_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"dispel_count","type":"int32","offset":6944,"metadata":[]}]},
+ {"name":"burst_damage_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"dispel_count","type":"int32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SerpentLocket_Dispel","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ShadowWave","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"trigger_damage","type":"float32","offset":6940,"metadata":[]},
- {"name":"trigger_range","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"trigger_damage","type":"float32","offset":6944,"metadata":[]},
+ {"name":"trigger_range","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ShadowWave_Armor","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"armor_change","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ShadowhawksCharm","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"cooldown_reduction","type":"float32","offset":6940,"metadata":[]},
- {"name":"invis_duration","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"cooldown_reduction","type":"float32","offset":6944,"metadata":[]},
+ {"name":"invis_duration","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SharpShredders","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"base_stacks","type":"int32","offset":6940,"metadata":[]},
- {"name":"m_nPreCastOverpowerStacks","type":"int32","offset":6944,"metadata":[]}]},
+ {"name":"base_stacks","type":"int32","offset":6944,"metadata":[]},
+ {"name":"m_nPreCastOverpowerStacks","type":"int32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_ShopkeepersFavor","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Shukuchi","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Shukuchi_Cooldown","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SideGunner","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"num_sidegunners","type":"int32","offset":6940,"metadata":[]},
- {"name":"sidegunner_radius","type":"float32","offset":6944,"metadata":[]},
- {"name":"sidegunner_fire_rate","type":"float32","offset":6948,"metadata":[]},
- {"name":"m_vecSideGunners","type":"CUtlVector< CHandle< CBaseEntity > >","offset":6952,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SmolderingSoul","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"burn_power_pct_per_stack","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SideGunner","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"num_sidegunners","type":"int32","offset":6944,"metadata":[]},
+ {"name":"sidegunner_radius","type":"float32","offset":6948,"metadata":[]},
+ {"name":"sidegunner_fire_rate","type":"float32","offset":6952,"metadata":[]},
+ {"name":"m_vecSideGunners","type":"CUtlVector< CHandle< CBaseEntity > >","offset":6960,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SmolderingSoul","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"burn_power_pct_per_stack","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SolarMirror","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SolarMirror_BurnZone","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"radius","type":"float32","offset":6936,"metadata":[]},
@@ -17649,8 +17650,8 @@
  {"name":"chill_interval","type":"float32","offset":6960,"metadata":[]},
  {"name":"chill_duration","type":"float32","offset":6964,"metadata":[]},
  {"name":"m_vOtherPos","type":"VectorWS","offset":6968,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SpareCoil","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"bonus_explosion_radius","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SpareCoil","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"bonus_explosion_radius","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SpectralProwlers","size":7000,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
  {"name":"m_nTrailFXIndex","type":"ParticleIndex_t","offset":6968,"metadata":[]},
  {"name":"bonus_movement_speed_pct","type":"float32","offset":6972,"metadata":[]},
@@ -17662,73 +17663,73 @@
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SpectralProwlers_Phased","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"bonus_movement_speed_pct","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Spellslinger","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"duration","type":"float32","offset":6940,"metadata":[]},
- {"name":"mana_pct","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"duration","type":"float32","offset":6944,"metadata":[]},
+ {"name":"mana_pct","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Spellslinger_Restore","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"duration","type":"float32","offset":6936,"metadata":[]},
  {"name":"restore_tickrate","type":"float32","offset":6940,"metadata":[]},
  {"name":"m_nManaPerTick","type":"int32","offset":6944,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SpitebloodGland","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"health_loss_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"health_loss_window","type":"float32","offset":6944,"metadata":[]},
- {"name":"max_retarget_attempts","type":"int32","offset":6948,"metadata":[]},
- {"name":"plague_damage_pct","type":"float32","offset":6952,"metadata":[]},
- {"name":"damage_reduction_pct","type":"float32","offset":6956,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SpitebloodGland","size":6992,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"health_loss_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"health_loss_window","type":"float32","offset":6948,"metadata":[]},
+ {"name":"max_retarget_attempts","type":"int32","offset":6952,"metadata":[]},
+ {"name":"plague_damage_pct","type":"float32","offset":6956,"metadata":[]},
+ {"name":"damage_reduction_pct","type":"float32","offset":6960,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SplinteredBolt","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"bonus_damage","type":"float32","offset":6940,"metadata":[]},
- {"name":"additional_targets","type":"int32","offset":6944,"metadata":[]},
- {"name":"bolt_interval","type":"float32","offset":6948,"metadata":[]},
- {"name":"start_radius","type":"float32","offset":6952,"metadata":[]},
- {"name":"end_radius","type":"float32","offset":6956,"metadata":[]},
- {"name":"end_distance","type":"int32","offset":6960,"metadata":[]}]},
+ {"name":"bonus_damage","type":"float32","offset":6944,"metadata":[]},
+ {"name":"additional_targets","type":"int32","offset":6948,"metadata":[]},
+ {"name":"bolt_interval","type":"float32","offset":6952,"metadata":[]},
+ {"name":"start_radius","type":"float32","offset":6956,"metadata":[]},
+ {"name":"end_radius","type":"float32","offset":6960,"metadata":[]},
+ {"name":"end_distance","type":"int32","offset":6964,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SplinteredBolt_Strike","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SpreadShooter","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"extra_targets","type":"int32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SpreadShooter","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"extra_targets","type":"int32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SpringstepBoots","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"fury_effectiveness_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"unleash_extend_duration","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"fury_effectiveness_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"unleash_extend_duration","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SpringstepBoots_Fury","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_flAttackSpeedPenalty","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"spell_amp_per_captain","type":"float32","offset":6940,"metadata":[]},
- {"name":"max_spell_amp_per_round","type":"float32","offset":6944,"metadata":[]},
- {"name":"m_nCaptainsRound","type":"int32","offset":6948,"metadata":[]},
- {"name":"m_nCaptainsThisRound","type":"int32","offset":6952,"metadata":[]}]},
+ {"name":"spell_amp_per_captain","type":"float32","offset":6944,"metadata":[]},
+ {"name":"max_spell_amp_per_round","type":"float32","offset":6948,"metadata":[]},
+ {"name":"m_nCaptainsRound","type":"int32","offset":6952,"metadata":[]},
+ {"name":"m_nCaptainsThisRound","type":"int32","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_StarcallersSight","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_StompingMetronome","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"search_radius","type":"float32","offset":6940,"metadata":[]},
- {"name":"frogstomp_damage_pct","type":"float32","offset":6944,"metadata":[]},
- {"name":"m_bLaunchingPulse","type":"bool","offset":6948,"metadata":[]},
- {"name":"m_flPulseDamage","type":"float32","offset":6952,"metadata":[]},
- {"name":"m_flPerformanceStartTime","type":"GameTime_t","offset":6956,"metadata":[]},
- {"name":"m_nStrumsHit","type":"int32","offset":6960,"metadata":[]}]},
+ {"name":"search_radius","type":"float32","offset":6944,"metadata":[]},
+ {"name":"frogstomp_damage_pct","type":"float32","offset":6948,"metadata":[]},
+ {"name":"m_bLaunchingPulse","type":"bool","offset":6952,"metadata":[]},
+ {"name":"m_flPulseDamage","type":"float32","offset":6956,"metadata":[]},
+ {"name":"m_flPerformanceStartTime","type":"GameTime_t","offset":6960,"metadata":[]},
+ {"name":"m_nStrumsHit","type":"int32","offset":6964,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_StonehallGauntlet","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"courage_chance_pct","type":"int32","offset":6940,"metadata":[]},
- {"name":"ally_chance_multiplier_pct","type":"int32","offset":6944,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_StormcraftersArmor","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"health_pct_threshold","type":"float32","offset":6940,"metadata":[]},
- {"name":"effect_radius","type":"float32","offset":6944,"metadata":[]},
- {"name":"knockback_duration","type":"float32","offset":6948,"metadata":[]},
- {"name":"damage_reset_interval","type":"float32","offset":6952,"metadata":[]},
- {"name":"bonus_knockback_distance","type":"float32","offset":6956,"metadata":[]},
- {"name":"damage_pct","type":"float32","offset":6960,"metadata":[]},
- {"name":"int_damage_pct","type":"float32","offset":6964,"metadata":[]},
- {"name":"invulnerability_duration","type":"float32","offset":6968,"metadata":[]},
- {"name":"m_flAccumulatedDamage","type":"float32","offset":6972,"metadata":[]}]},
+ {"name":"courage_chance_pct","type":"int32","offset":6944,"metadata":[]},
+ {"name":"ally_chance_multiplier_pct","type":"int32","offset":6948,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_StormcraftersArmor","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"health_pct_threshold","type":"float32","offset":6944,"metadata":[]},
+ {"name":"effect_radius","type":"float32","offset":6948,"metadata":[]},
+ {"name":"knockback_duration","type":"float32","offset":6952,"metadata":[]},
+ {"name":"damage_reset_interval","type":"float32","offset":6956,"metadata":[]},
+ {"name":"bonus_knockback_distance","type":"float32","offset":6960,"metadata":[]},
+ {"name":"damage_pct","type":"float32","offset":6964,"metadata":[]},
+ {"name":"int_damage_pct","type":"float32","offset":6968,"metadata":[]},
+ {"name":"invulnerability_duration","type":"float32","offset":6972,"metadata":[]},
+ {"name":"m_flAccumulatedDamage","type":"float32","offset":6976,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_StormcraftersArmor_Knockback","size":6992,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Modifier_Knockback","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_StrygwyrsTooth","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"max_health_on_kill","type":"float32","offset":6940,"metadata":[]},
- {"name":"blood_rite_delay","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"max_health_on_kill","type":"float32","offset":6944,"metadata":[]},
+ {"name":"blood_rite_delay","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_StrygwyrsTooth_BloodRite","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"blood_rite_radius","type":"float32","offset":6936,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"duration","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"duration","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps_Buff","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"bonus_movement_speed","type":"int32","offset":6936,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunBeam","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"think_interval","type":"float32","offset":6940,"metadata":[]},
- {"name":"m_bWasBeaming","type":"bool","offset":6944,"metadata":[]},
- {"name":"beam_duration","type":"float32","offset":6948,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunBeam","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"think_interval","type":"float32","offset":6944,"metadata":[]},
+ {"name":"m_bWasBeaming","type":"bool","offset":6948,"metadata":[]},
+ {"name":"beam_duration","type":"float32","offset":6952,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunBeam_Active","size":6992,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"min_tick_interval","type":"float32","offset":6936,"metadata":[]},
  {"name":"m_flTickAccumulator","type":"float32","offset":6940,"metadata":[]},
@@ -17744,13 +17745,13 @@
  {"name":"tick_interval","type":"float32","offset":6988,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunBeam_Cooldown","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunbreezeTwine","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunburstQuiver","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"quiver_bonus_pct","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunburstQuiver","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"quiver_bonus_pct","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunburstQuiver_Ally","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_flQuiverPct","type":"float32","offset":6936,"metadata":[]},
  {"name":"m_InFlightAttackRecords","type":"CUtlVector< AttackRecord_t >","offset":6944,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Supernova","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"egg_duration","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Supernova","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"egg_duration","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Supernova_Egg","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"egg_attacks","type":"int32","offset":6936,"metadata":[]},
  {"name":"radius","type":"float32","offset":6940,"metadata":[]},
@@ -17761,26 +17762,26 @@
  {"name":"m_bBroken","type":"bool","offset":6960,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Supernova_Hiding","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SwanSongScore","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"explosion_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"radius","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"explosion_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"radius","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"m_nFXIndex","type":"ParticleIndex_t","offset":6940,"metadata":[]},
- {"name":"m_hSigil","type":"CHandle< CBaseEntity >","offset":6944,"metadata":[]}]},
+ {"name":"m_nFXIndex","type":"ParticleIndex_t","offset":6944,"metadata":[]},
+ {"name":"m_hSigil","type":"CHandle< CBaseEntity >","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam_Debuff","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"movement_slow_pct","type":"int32","offset":6936,"metadata":[]},
  {"name":"attack_speed_slow","type":"int32","offset":6940,"metadata":[]},
  {"name":"physical_damage_amp_pct","type":"int32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam_Sigil","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"duration","type":"float32","offset":6940,"metadata":[]},
- {"name":"max_stacks","type":"int32","offset":6944,"metadata":[]}]},
+ {"name":"duration","type":"float32","offset":6944,"metadata":[]},
+ {"name":"max_stacks","type":"int32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind_Counter","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"evasion_per_stack","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind_Stack","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"movespeed_bonus","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TempestWraps","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"combo_speed_duration","type":"float32","offset":6940,"metadata":[]},
- {"name":"pulse_cooldown_reduction","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"combo_speed_duration","type":"float32","offset":6944,"metadata":[]},
+ {"name":"pulse_cooldown_reduction","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TempestWraps_Burst","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"combo_bonus_movement_speed","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TetherOrder","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
@@ -17799,22 +17800,22 @@
  {"name":"m_bFinishedFiring","type":"bool","offset":6976,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TotalRebuke","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TrainingScope","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"captain_agility_gain","type":"int32","offset":6940,"metadata":[]},
- {"name":"captain_damage_gain","type":"float32","offset":6944,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TrampleHooves","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"step_distance","type":"float32","offset":6940,"metadata":[]},
- {"name":"attack_reduction","type":"float32","offset":6944,"metadata":[]},
- {"name":"radius","type":"float32","offset":6948,"metadata":[]},
- {"name":"vLastPos","type":"VectorWS","offset":6952,"metadata":[]},
- {"name":"flCurrentDistance","type":"float32","offset":6964,"metadata":[]}]},
+ {"name":"captain_agility_gain","type":"int32","offset":6944,"metadata":[]},
+ {"name":"captain_damage_gain","type":"float32","offset":6948,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TrampleHooves","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"step_distance","type":"float32","offset":6944,"metadata":[]},
+ {"name":"attack_reduction","type":"float32","offset":6948,"metadata":[]},
+ {"name":"radius","type":"float32","offset":6952,"metadata":[]},
+ {"name":"vLastPos","type":"VectorWS","offset":6956,"metadata":[]},
+ {"name":"flCurrentDistance","type":"float32","offset":6968,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TrickHatchets","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"search_radius","type":"float32","offset":6940,"metadata":[]},
- {"name":"axe_count","type":"int32","offset":6944,"metadata":[]},
- {"name":"whirl_rotation_time","type":"float32","offset":6948,"metadata":[]},
- {"name":"whirl_height","type":"float32","offset":6952,"metadata":[]},
- {"name":"radius_bonus_pct","type":"float32","offset":6956,"metadata":[]},
- {"name":"m_bRangedAxePending","type":"bool","offset":6960,"metadata":[]},
- {"name":"m_bMeleeAxePending","type":"bool","offset":6961,"metadata":[]}]},
+ {"name":"search_radius","type":"float32","offset":6944,"metadata":[]},
+ {"name":"axe_count","type":"int32","offset":6948,"metadata":[]},
+ {"name":"whirl_rotation_time","type":"float32","offset":6952,"metadata":[]},
+ {"name":"whirl_height","type":"float32","offset":6956,"metadata":[]},
+ {"name":"radius_bonus_pct","type":"float32","offset":6960,"metadata":[]},
+ {"name":"m_bRangedAxePending","type":"bool","offset":6964,"metadata":[]},
+ {"name":"m_bMeleeAxePending","type":"bool","offset":6965,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TrickHatchets_Whirl","size":7008,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_flDamage","type":"float32","offset":6936,"metadata":[]},
  {"name":"m_flHitRadius","type":"float32","offset":6940,"metadata":[]},
@@ -17845,25 +17846,25 @@
  {"name":"m_nMaxSpeedFXIndex","type":"ParticleIndex_t","offset":6980,"metadata":[]},
  {"name":"m_hUnicycle","type":"CHandle< CBaseEntity >","offset":6984,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_VeilOfAvernus","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"health_to_barrier_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"explosion_radius","type":"float32","offset":6944,"metadata":[]},
- {"name":"explosion_damage_pct","type":"float32","offset":6948,"metadata":[]},
- {"name":"m_flBarrier","type":"float32","offset":6952,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_VeilwalkersShroud","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"bonus_movespeed_pct","type":"float32","offset":6940,"metadata":[]},
- {"name":"captain_kill_extension","type":"float32","offset":6944,"metadata":[]},
- {"name":"kill_extension","type":"float32","offset":6948,"metadata":[]}]},
+ {"name":"health_to_barrier_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"explosion_radius","type":"float32","offset":6948,"metadata":[]},
+ {"name":"explosion_damage_pct","type":"float32","offset":6952,"metadata":[]},
+ {"name":"m_flBarrier","type":"float32","offset":6956,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_VeilwalkersShroud","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"bonus_movespeed_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"captain_kill_extension","type":"float32","offset":6948,"metadata":[]},
+ {"name":"kill_extension","type":"float32","offset":6952,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WarpedSaw","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"think_interval","type":"float32","offset":6940,"metadata":[]},
- {"name":"m_bGrantedAbility","type":"bool","offset":6944,"metadata":[]},
- {"name":"m_bReservedSlot","type":"bool","offset":6945,"metadata":[]}]},
+ {"name":"think_interval","type":"float32","offset":6944,"metadata":[]},
+ {"name":"m_bGrantedAbility","type":"bool","offset":6948,"metadata":[]},
+ {"name":"m_bReservedSlot","type":"bool","offset":6949,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WheelOfFortune","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WhirlingDeath","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WhirlwindRig","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"whirling_death_pct","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WhirlwindRig","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"whirling_death_pct","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WildRaptors","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"hawk_spawn_interval","type":"float32","offset":6940,"metadata":[]},
- {"name":"hawk_count","type":"int32","offset":6944,"metadata":[]}]},
+ {"name":"hawk_spawn_interval","type":"float32","offset":6944,"metadata":[]},
+ {"name":"hawk_count","type":"int32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WildRaptors_SummonRaptor","size":6992,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_hOwner","type":"CHandle< CBaseEntity >","offset":6936,"metadata":[]},
  {"name":"m_hDiveTarget","type":"CHandle< CBaseEntity >","offset":6940,"metadata":[]},
@@ -17878,8 +17879,8 @@
  {"name":"m_iPreviousHawkCount","type":"int32","offset":6976,"metadata":[]},
  {"name":"m_flRotation","type":"float32","offset":6980,"metadata":[]},
  {"name":"m_bCanAttack","type":"bool","offset":6984,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WingmansBadge","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"wingman_count","type":"int32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WingmansBadge","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"wingman_count","type":"int32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WingmansBadge_Barrage","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"radius","type":"float32","offset":6936,"metadata":[]},
  {"name":"rockets_per_second","type":"float32","offset":6940,"metadata":[]},
@@ -17901,8 +17902,8 @@
  {"name":"captain_hit_radius","type":"float32","offset":7020,"metadata":[]},
  {"name":"orbit_radius","type":"float32","offset":7024,"metadata":[]},
  {"name":"pass_hit_cooldown","type":"float32","offset":7028,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"aura_radius","type":"float32","offset":6940,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+ {"name":"aura_radius","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_WizardsStaff_Aura","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"health_restoration_pct","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_UnwaveringCondition","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Item","offset":0}],"metadata":[],"fields":[
