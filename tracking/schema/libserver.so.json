@@ -8135,7 +8135,8 @@
  {"name":"m_bCreatedPressurePlateSpotlights","type":"bool","offset":2312,"metadata":[]},
  {"name":"m_bAcceptingHeroes","type":"bool","offset":2313,"metadata":[]},
  {"name":"m_bSentButtonTimerWarning","type":"bool","offset":2314,"metadata":[]},
- {"name":"m_bRoomExitBlockerActive","type":"bool","offset":2472,"metadata":[]}]},
+ {"name":"m_bRoomExitBlockerActive","type":"bool","offset":2472,"metadata":[]},
+ {"name":"m_nLootCount","type":"int32","offset":2476,"metadata":[]}]},
 {"name":"CDOTA_DarkCarnival_Logic_CombatArena","size":2360,"align":8,"flags":[353,0],"bases":[{"name":"CDOTA_DarkCarnival_FunhouseLogicEntity","offset":0}],"metadata":[],"fields":[
  {"name":"m_nDuration","type":"int32","offset":2032,"metadata":[]},
  {"name":"m_flTimeLeft","type":"float32","offset":2036,"metadata":[]},
