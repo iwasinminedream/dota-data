@@ -1,5 +1,5 @@
 {
- "version": "7010",
+ "version": "7011",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -16079,6 +16079,12 @@
      "handler": "GetModifierMoveSpeedBonus_Constant",
      "formula": "? ~= 0 ? (? <= 0 ? (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?), 0), 3.40282e+38 - math.max(?, ?)) * ? + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - 3.40282e+38) * ?) * ? + self:GetStackCount() : (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?), 0), math.max(math.max(?, ?), ?) - math.max(?, ?)) * ? + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - math.max(math.max(?, ?), ?)) * ?) * ? + self:GetStackCount()) : self:GetStackCount()",
      "status": "partial"
+    },
+    {
+     "function": "MODIFIER_PROPERTY_IGNORE_MOVESPEED_LIMIT",
+     "handler": "GetModifierIgnoreMovespeedLimit",
+     "formula": "1",
+     "status": "constant"
     }
    ],
    "states": [
@@ -16359,7 +16365,7 @@
     "field_1b24": [
      {
       "in": "OnCreated",
-      "value": "6499451808 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
+      "value": "6499455904 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
      }
     ]
    }
@@ -37827,6 +37833,12 @@
    ],
    "functions": [
     {
+     "function": "MODIFIER_PROPERTY_IGNORE_MOVESPEED_LIMIT",
+     "handler": "GetModifierIgnoreMovespeedLimit",
+     "formula": "1",
+     "status": "constant"
+    },
+    {
      "function": "MODIFIER_EVENT_ON_ATTACK",
      "handler": "OnAttack",
      "status": "event"
@@ -38984,6 +38996,12 @@
      "function": "MODIFIER_EVENT_ON_DEATH",
      "handler": "OnDeath",
      "status": "event"
+    },
+    {
+     "function": "MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL",
+     "handler": "GetModifierOverrideAbilitySpecial",
+     "formula": "params.ability ~= ability ? 0 : ? == 0 ? 1 : ? == 0 ? 1 : ? == 0 ? 1 : ? ~= 0 ? 0 : 1",
+     "status": "partial"
     },
     {
      "function": "MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL_VALUE",
@@ -47718,6 +47736,29 @@
      "status": "formula",
      "specials": [
       "aura_mana_regen"
+     ]
+    }
+   ]
+  },
+  "modifier_item_necronomicon_summon_scale": {
+   "class": "CDOTA_Modifier_Item_Necronomicon_Summon_Scale",
+   "bases": [],
+   "functions": [
+    {
+     "function": "MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL",
+     "handler": "GetModifierOverrideAbilitySpecial",
+     "formula": "params.ability:GetCaster() ~= parent ? 0 | ? ~= 0 : params[0xb0] == \"burn_amount\" ? 1 | ? ~= 0 : ? - ? == 0 ? 1 | ? ~= 0 : params[0xb0] == \"explosion\" ? 1 | ? ~= 0 : ? ~= ? ? (? - ? == 0 ? 1 | ? ~= 0 : params.ability:GetAbilityName() == \"necronomicon_archer_aoe\" ? (params[0xb0] == \"ms_bonus\" ? 1 | ? ~= 0 : ? - ? == 0 ? 1 | ? ~= 0 : 0 | ? ~= 0) : ? ~= ? ? (? - ? ~= 0 ? 0 | ? ~= 0 : params[0xb0] == \"ms_bonus\" ? 1 | ? ~= 0 : ? - ? == 0 ? 1 | ? ~= 0 : 0 | ? ~= 0) : ? ~= 0 ? (? ~= ? ? (? - ? ~= 0 ? 0 | ? ~= 0 : params[0xb0] == \"ms_bonus\" ? 1 | ? ~= 0 : ? - ? == 0 ? 1 | ? ~= 0 : 0 | ? ~= 0) : ? ~= 0 ? (? - ? ~= 0 ? 0 | ? ~= 0 : params[0xb0] == \"ms_bonus\" ? 1 | ? ~= 0 : ? - ? == 0 ? 1 | ? ~= 0 : 0 | ? ~= 0) : ? - ? ~= 0 ? 0 | ? ~= 0 : params[0xb0] == \"ms_bonus\" ? 1 | ? ~= 0 : ? - ? == 0 ? 1 | ? ~= 0 : 0 | ? ~= 0) : ? - ? ~= 0 ? 0 | ? ~= 0 : params[0xb0] == \"ms_bonus\" ? 1 | ? ~= 0 : ? - ? == 0 ? 1 | ? ~= 0 : 0 | ? ~= 0) : ? ~= ? ? (? - ? == 0 ? 1 | ? ~= 0 : params.ability:GetAbilityName() == \"necronomicon_archer_aoe\" ? 1 | ? ~= 0 : ? ~= ? ? (? - ? ~= 0 ? 0 | ? ~= 0 : 1 | ? ~= 0) : ? ~= 0 ? (? ~= ? ? (? - ? ~= 0 ? 0 | ? ~= 0 : 1 | ? ~= 0) : ? ~= 0 ? (? - ? ~= 0 ? 0 | ? ~= 0 : 1 | ? ~= 0) : ? - ? ~= 0 ? 0 | ? ~= 0 : 1 | ? ~= 0) : ? - ? ~= 0 ? 0 | ? ~= 0 : 1 | ? ~= 0) : ? - ? == 0 ? 1 | ? ~= 0 : params.ability:GetAbilityName() == \"necronomicon_archer_aoe\" ? 1 | ? ~= 0 : ? ~= ? ? (? - ? ~= 0 ? 0 | ? ~= 0 : 1 | ? ~= 0) : ? ~= ? ? (? - ? ~= 0 ? 0 | ? ~= 0 : 1 | ? ~= 0) : ? - ? ~= 0 ? 0 | ? ~= 0 : 1 | ? ~= 0",
+     "status": "partial"
+    },
+    {
+     "function": "MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL_VALUE",
+     "handler": "GetModifierOverrideAbilitySpecialValue",
+     "formula": "params.ability:GetCaster() ~= parent ? 0 | ? | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : params[0xb0] == \"burn_amount\" ? (0 < %warrior_mana_break_tooltip% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %warrior_mana_break_tooltip% / %warrior_mana_break_tooltip% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?) : ? - ? == 0 ? (0 < %warrior_mana_break_tooltip% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %warrior_mana_break_tooltip% / %warrior_mana_break_tooltip% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?) : params[0xb0] == \"explosion\" ? (0 < %explosion% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %explosion% / %explosion% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?) : ? - ? == 0 ? (0 < %explosion% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %explosion% / %explosion% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?) : params.ability:GetAbilityName() == \"necronomicon_archer_aoe\" ? (params[0xb0] == \"ms_bonus\" ? (0 < %archer_move_speed% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %archer_move_speed% / %archer_move_speed% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?) : ? - ? == 0 ? (0 < %archer_move_speed% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %archer_move_speed% / %archer_move_speed% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?) : 0 | ? | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ?) : ? ~= ? ? (? - ? ~= 0 ? 0 | ? | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : params[0xb0] == \"ms_bonus\" ? (0 < %archer_move_speed% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %archer_move_speed% / %archer_move_speed% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?) : ? - ? == 0 ? (0 < %archer_move_speed% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %archer_move_speed% / %archer_move_speed% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?) : 0 | ? | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ?) : ? ~= ? ? (? - ? ~= 0 ? 0 | ? | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : params[0xb0] == \"ms_bonus\" ? (0 < %archer_move_speed% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %archer_move_speed% / %archer_move_speed% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?) : ? - ? == 0 ? (0 < %archer_move_speed% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %archer_move_speed% / %archer_move_speed% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?) : 0 | ? | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ?) : ? ~= ? ? (? - ? ~= 0 ? 0 | ? | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : params[0xb0] == \"ms_bonus\" ? (0 < %archer_move_speed% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %archer_move_speed% / %archer_move_speed% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?) : ? - ? == 0 ? (0 < %archer_move_speed% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %archer_move_speed% / %archer_move_speed% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?) : 0 | ? | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ?) : ? - ? ~= 0 ? 0 | ? | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 < %archer_move_speed% ? (? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? | %archer_move_speed% / %archer_move_speed% * ? : 0 | ?) : ? ~= ? ? 0 | ? | ability:GetSpecialValueFor(?) / ability:GetSpecialValueFor(?) * ? : 0 | ?",
+     "status": "partial",
+     "specials": [
+      "archer_move_speed",
+      "explosion",
+      "warrior_mana_break_tooltip"
      ]
     }
    ]
@@ -73058,10 +73099,9 @@
     {
      "function": "MODIFIER_PROPERTY_PREATTACK_CRITICALSTRIKE",
      "handler": "GetModifierPreAttack_CriticalStrike",
-     "formula": "params[0x10] == 0 ? (not parent:IsIllusion() ? (state(parent, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : parent:GetTeamNumber() == params.target:GetTeamNumber() ? 0 : self.field_1b2c ~= 65535 ? 0 : %crit_bonus%) : %attacks_to_proc% > 0 ? 0 : state(parent, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : parent:GetTeamNumber() == params.target:GetTeamNumber() ? 0 : self.field_1b2c ~= 65535 ? 0 : %crit_bonus%) : %crit_chance%",
+     "formula": "params[0x10] == 0 ? (? == 0 ? (state(parent, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : parent:GetTeamNumber() == params.target:GetTeamNumber() ? 0 : self.field_1b2c ~= 65535 ? 0 : %crit_bonus%) : 0) : %crit_chance%",
      "status": "partial",
      "specials": [
-      "attacks_to_proc",
       "crit_bonus",
       "crit_chance"
      ]

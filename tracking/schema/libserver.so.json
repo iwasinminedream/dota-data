@@ -17333,10 +17333,11 @@
  {"name":"radius","type":"float32","offset":6936,"metadata":[]},
  {"name":"jump_count","type":"int32","offset":6940,"metadata":[]},
  {"name":"jump_delay","type":"float32","offset":6944,"metadata":[]},
- {"name":"int_damage_multiplier","type":"float32","offset":6948,"metadata":[]},
- {"name":"m_flArcDamage","type":"float32","offset":6952,"metadata":[]},
- {"name":"m_iCurJumpCount","type":"int32","offset":6956,"metadata":[]},
- {"name":"m_vCurTargetLoc","type":"VectorWS","offset":6960,"metadata":[]},
+ {"name":"base_damage","type":"float32","offset":6948,"metadata":[]},
+ {"name":"int_damage_pct","type":"float32","offset":6952,"metadata":[]},
+ {"name":"m_flArcDamage","type":"float32","offset":6956,"metadata":[]},
+ {"name":"m_iCurJumpCount","type":"int32","offset":6960,"metadata":[]},
+ {"name":"m_vCurTargetLoc","type":"VectorWS","offset":6964,"metadata":[]},
  {"name":"m_hHitEntities","type":"CUtlVector< CHandle< CBaseEntity > >","offset":6976,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Mark","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"vuln_duration","type":"float32","offset":6936,"metadata":[]},
@@ -17774,8 +17775,7 @@
  {"name":"physical_damage_amp_pct","type":"int32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_TagTeam_Sigil","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"duration","type":"float32","offset":6944,"metadata":[]},
- {"name":"max_stacks","type":"int32","offset":6948,"metadata":[]}]},
+ {"name":"duration","type":"float32","offset":6944,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind_Counter","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"evasion_per_stack","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Tailwind_Stack","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
@@ -18710,6 +18710,7 @@
  {"name":"aura_mana_regen","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_Necronomicon_Mana_Aura_3","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"aura_mana_regen","type":"float32","offset":6936,"metadata":[]}]},
+{"name":"CDOTA_Modifier_Item_Necronomicon_Summon_Scale","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_Nemesis_Curse_Debuff","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"debuff_enemy","type":"int32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_NetherRaiment","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Item","offset":0}],"metadata":[],"fields":[
