@@ -1305,6 +1305,14 @@ message CMsgSteamLearnAbilitySkill {
 	optional bool is_using_dota_plus = 4;
 }
 
+message CMsgSteamLearnTalentSkill {
+	optional int32 talent_id = 1 [default = -1, (20) = "AbilityID_t", (21) = "-1"];
+	repeated int32 skilled_talents = 2 [(20) = "AbilityID_t", (61006) = 10];
+	repeated int32 skilled_abilities = 3 [(20) = "AbilityID_t", (61006) = 30];
+	optional float game_time = 4;
+	optional bool is_using_dota_plus = 5;
+}
+
 message CMsgSteamLearnWardPlacement {
 	message Location {
 		optional float x = 1;
