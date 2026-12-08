@@ -1,13 +1,13 @@
-ClientVersion=7014
-ServerVersion=7014
+ClientVersion=7015
+ServerVersion=7015
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11316987
-VersionDate=Dec 07 2026
-VersionTime=17:44:46
+SourceRevision=11319909
+VersionDate=Dec 08 2026
+VersionTime=12:00:26
 $> script_reload
 Initializing script VM...
 ...done
@@ -853,6 +853,7 @@ Initializing script VM...
       }],
     "description":"Play named sound only on the client for the passed in player",
     "kind":"function",
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "name":"EmitSoundOnClient",
     "returns":"void"
   },{
@@ -879,7 +880,6 @@ Initializing script VM...
     "kind":"function",
     "name":"EmitSoundOnLocationForAllies",
     "returns":"void"
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "args":[{
         "type":"string"
@@ -53914,7 +53914,7 @@ modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.384968
+Time: 0.377715
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list

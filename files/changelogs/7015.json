@@ -1,0 +1,262 @@
+{
+  "version": "7015",
+  "date": "Dec 08 2026",
+  "time": "12:00:26",
+  "changes": {
+    "Lua Table Keys": {
+      "added": [],
+      "removed": [
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "allow_copy",
+          "signature": "allow_copy: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "aura",
+          "signature": "aura: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "aura_apply_modifier",
+          "signature": "aura_apply_modifier: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "aura_is_heal",
+          "signature": "aura_is_heal: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "aura_search_flags",
+          "signature": "aura_search_flags: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "aura_search_team",
+          "signature": "aura_search_team: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "aura_search_type",
+          "signature": "aura_search_type: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "auraOwner",
+          "signature": "auraOwner: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "BaseClass",
+          "signature": "BaseClass: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "creationtime",
+          "signature": "creationtime: read/write",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "duplication_source",
+          "signature": "duplication_source: read/write",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "duration",
+          "signature": "duration: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "existing_duration",
+          "signature": "existing_duration: write",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "force_duration",
+          "signature": "force_duration: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "isCurrentlyInAuraRange",
+          "signature": "isCurrentlyInAuraRange: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "isProvidedByAura",
+          "signature": "isProvidedByAura: read",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "CDOTA_BaseNPC.AddNewModifier",
+          "name": "stack_count",
+          "signature": "stack_count: read/write",
+          "description": "Script_AddNewModifier"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "allow_copy",
+          "signature": "allow_copy: read",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "aura",
+          "signature": "aura: read",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "aura_apply_modifier",
+          "signature": "aura_apply_modifier: read",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "aura_is_heal",
+          "signature": "aura_is_heal: read",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "aura_search_flags",
+          "signature": "aura_search_flags: read",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "aura_search_team",
+          "signature": "aura_search_team: read",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "aura_search_type",
+          "signature": "aura_search_type: read",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "auraOwner",
+          "signature": "auraOwner: read",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "BaseClass",
+          "signature": "BaseClass: read",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "creationtime",
+          "signature": "creationtime: read/write",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "duplication_source",
+          "signature": "duplication_source: read/write",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "duration",
+          "signature": "duration: read",
+          "description": "generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "existing_duration",
+          "signature": "existing_duration: write",
+          "description": "generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "force_duration",
+          "signature": "force_duration: read",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "isCurrentlyInAuraRange",
+          "signature": "isCurrentlyInAuraRange: read",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "isProvidedByAura",
+          "signature": "isProvidedByAura: read",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        },
+        {
+          "type": "type_field",
+          "class": "_G.CreateIllusions",
+          "name": "stack_count",
+          "signature": "stack_count: read/write",
+          "description": "not documented in CreateIllusionsModifierKeys; generic modifier creation"
+        }
+      ],
+      "changed": []
+    },
+    "Localization": {
+      "added": [
+        {
+          "type": "localization",
+          "name": "DOTA_Item_Automaton_Axes_Head",
+          "value": "Automaton Axe's Head"
+        }
+      ],
+      "removed": [],
+      "changed": []
+    }
+  }
+}

@@ -1,3 +1,67 @@
+		"5216"
+		{
+			"name"		"Shoulders of the North"
+			"prefab"		"wearable"
+			"creation_date"		"2013-07-19"
+			"image_inventory"		"econ/items/crystal_maiden/shoulders_of_the_north/shoulders_of_the_north"
+			"item_description"		"#DOTA_Item_Desc_Shoulders_of_the_North"
+			"item_name"		"#DOTA_Item_Shoulders_of_the_North"
+			"item_slot"		"shoulder"
+			"item_type_name"		"#DOTA_WearableType_Shoulder_Wrap"
+			"model_player"		"models/items/crystal_maiden/shoulders_of_the_north/shoulders_of_the_north.vmdl"
+			"portraits"
+			{
+				"icon"
+				{
+					"PortraitLightPosition"		"47.802570 6.465761 144.567352"
+					"PortraitLightAngles"		"42.912598 186.091919 0.000000"
+					"PortraitLightFOV"		"46.000000"
+					"PortraitLightDistance"		"65.000000"
+					"PortraitLightColor"		"254 254 254"
+					"PortraitShadowColor"		"97 97 97"
+					"PortraitShadowScale"		"5.000000"
+					"PortraitGroundShadowScale"		"1.500000"
+					"PortraitAmbientColor"		"148 148 148"
+					"PortraitAmbientScale"		"4.750000"
+					"PortraitSpecularColor"		"251 74 84"
+					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+					"PortraitSpecularPower"		"16.000000"
+					"PortraitBackgroundColor1"		"0.000000 0.000000 0.000000"
+					"PortraitBackgroundColor2"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor3"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundColor4"		"1.000000 1.000000 1.000000"
+					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
+					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+					"PortraitAnimationCycle"		"0.620000"
+					"PortraitAnimationRate"		"0.000000"
+					"PortraitHideHero"		"0"
+					"PortraitLightScale"		"1.750000"
+					"PortraitAmbientDirection"		"18.200 -36.780 -11.370"
+					"cameras"
+					{
+						"default"
+						{
+							"PortraitPosition"		"121.334457 -1.405855 125.964775"
+							"PortraitAngles"		"8.146362 179.522095 0.000000"
+							"PortraitFOV"		"32.000000"
+							"PortraitFar"		"987.000000"
+						}
+					}
+				}
+			}
+			"price_info"
+			{
+				"bucket"		"Normal"
+				"class"		"NoPrice"
+				"category_tags"		"Equipment"
+				"date"		"1/13/2014"
+				"price"		"0"
+			}
+			"used_by_heroes"
+			{
+				"npc_dota_hero_crystal_maiden"		"1"
+			}
+		}
 		"5217"
 		{
 			"name"		"Claddish Voyager's Second Chance"
@@ -124491,61 +124555,5 @@
 			"used_by_heroes"
 			{
 				"npc_dota_hero_obsidian_destroyer"		"1"
-			}
-		}
-		"7073"
-		{
-			"name"		"Infernal Wings Jaw"
-			"prefab"		"wearable"
-			"creation_date"		"2014-09-26"
-			"image_inventory"		"econ/items/lion/hells_bat_head/hells_bat_head"
-			"item_name"		"#DOTA_Item_Infernal_Wings_Jaw"
-			"item_rarity"		"uncommon"
-			"item_slot"		"head"
-			"item_type_name"		"#DOTA_WearableType_Jawbone"
-			"model_player"		"models/items/lion/hells_bat_head/hells_bat_head.vmdl"
-			"portraits"
-			{
-				"icon"
-				{
-					"PortraitLightPosition"		"116.608223 -39.271309 198.093063"
-					"PortraitLightAngles"		"24.169922 163.333740 0.000000"
-					"PortraitLightFOV"		"53.000000"
-					"PortraitLightDistance"		"190.000000"
-					"PortraitLightColor"		"254 254 254"
-					"PortraitShadowColor"		"97 97 97"
-					"PortraitShadowScale"		"2.100000"
-					"PortraitGroundShadowScale"		"1.500000"
-					"PortraitAmbientColor"		"148 148 148"
-					"PortraitAmbientScale"		"2.725000"
-					"PortraitSpecularColor"		"251 74 84"
-					"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
-					"PortraitSpecularPower"		"16.000000"
-					"PortraitBackgroundColor1"		"1.000000 0.300000 0.000000"
-					"PortraitBackgroundColor2"		"1.000000 1.000000 0.200000"
-					"PortraitBackgroundColor3"		"1.000000 0.300000 0.300000"
-					"PortraitBackgroundColor4"		"1.000000 0.200000 0.100000"
-					"PortraitBackgroundTexture"		"materials/vgui/econ/item_icon_bg.vmat"
-					"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
-					"PortraitAnimationCycle"		"0.000000"
-					"PortraitAnimationRate"		"0.000000"
-					"PortraitHideHero"		"0"
-					"PortraitLightScale"		"1.750000"
-					"PortraitAmbientDirection"		"-9.030 40.530 42.700"
-					"cameras"
-					{
-						"default"
-						{
-							"PortraitPosition"		"157.803619 -90.853455 226.784302"
-							"PortraitAngles"		"23.109741 150.507202 0.000000"
-							"PortraitFOV"		"49.000000"
-							"PortraitFar"		"294.000000"
-						}
-					}
-				}
-			}
-			"used_by_heroes"
-			{
-				"npc_dota_hero_lion"		"1"
 			}
 		}

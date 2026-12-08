@@ -1,5 +1,5 @@
 {
- "version": "7014",
+ "version": "7015",
  "functions": {
   "CDOTABaseGameMode.AddRealTimeCombatAnalyzerQuery": {
    "keys": {
@@ -901,149 +901,6 @@
     }
    }
   },
-  "CDOTA_BaseNPC.AddNewModifier": {
-   "keys": {
-    "allow_copy": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "aura": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "aura_apply_modifier": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "aura_is_heal": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "aura_search_flags": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "aura_search_team": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "aura_search_type": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "auraOwner": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "BaseClass": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "creationtime": {
-     "access": [
-      "kv_get",
-      "kv_set"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "duplication_source": {
-     "access": [
-      "kv_get",
-      "kv_set"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "duration": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "existing_duration": {
-     "access": [
-      "kv_set"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "force_duration": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "isCurrentlyInAuraRange": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "isProvidedByAura": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    },
-    "stack_count": {
-     "access": [
-      "kv_get",
-      "kv_set"
-     ],
-     "sources": [
-      "Script_AddNewModifier"
-     ]
-    }
-   }
-  },
   "CDOTA_BaseNPC_Creature.AddItemDrop": {
    "keys": {
     "bMustBeChampion": {
@@ -1546,78 +1403,6 @@
   },
   "_G.CreateIllusions": {
    "keys": {
-    "allow_copy": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
-    "aura": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
-    "aura_apply_modifier": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
-    "aura_is_heal": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
-    "aura_search_flags": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
-    "aura_search_team": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
-    "aura_search_type": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
-    "auraOwner": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
-    "BaseClass": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
     "bounty_base": {
      "access": [
       "kv_get"
@@ -1636,40 +1421,6 @@
       "CDOTA_Modifier_Illusion::OnRefresh"
      ]
     },
-    "creationtime": {
-     "access": [
-      "kv_get",
-      "kv_set"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
-    "duplication_source": {
-     "access": [
-      "kv_get",
-      "kv_set"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
-    "duration": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
-    "existing_duration": {
-     "access": [
-      "kv_set"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
     "fixed_day_vision": {
      "access": [
       "kv_get"
@@ -1684,14 +1435,6 @@
      ],
      "sources": [
       "CDOTA_Modifier_Illusion::OnCreated"
-     ]
-    },
-    "force_duration": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
      ]
     },
     "illusion_effect_override": {
@@ -1753,22 +1496,6 @@
       "CDOTA_Modifier_Illusion::OnCreated"
      ]
     },
-    "isCurrentlyInAuraRange": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
-    "isProvidedByAura": {
-     "access": [
-      "kv_get"
-     ],
-     "sources": [
-      "generic modifier creation"
-     ]
-    },
     "no_effect_on_original": {
      "access": [
       "kv_get"
@@ -1818,15 +1545,6 @@
      ],
      "sources": [
       "Script_CreateIllusions"
-     ]
-    },
-    "stack_count": {
-     "access": [
-      "kv_get",
-      "kv_set"
-     ],
-     "sources": [
-      "generic modifier creation"
      ]
     },
     "teamonlyparticles": {
