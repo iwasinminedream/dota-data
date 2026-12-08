@@ -1,5 +1,5 @@
 {
-  "version": "7013",
+  "version": "7014",
   "functions": [
     {
       "function": "CDOTABaseGameMode.AddRealTimeCombatAnalyzerQuery",
@@ -1116,6 +1116,168 @@
       ]
     },
     {
+      "function": "CDOTA_BaseNPC.AddNewModifier",
+      "types": [],
+      "keys": [
+        {
+          "name": "allow_copy",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "aura",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "aura_apply_modifier",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "aura_is_heal",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "aura_search_flags",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "aura_search_team",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "aura_search_type",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "auraOwner",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "BaseClass",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "creationtime",
+          "access": [
+            "read",
+            "write"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "duplication_source",
+          "access": [
+            "read",
+            "write"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "duration",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "existing_duration",
+          "access": [
+            "write"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "force_duration",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "isCurrentlyInAuraRange",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "isProvidedByAura",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        },
+        {
+          "name": "stack_count",
+          "access": [
+            "read",
+            "write"
+          ],
+          "sources": [
+            "Script_AddNewModifier"
+          ]
+        }
+      ]
+    },
+    {
       "function": "CDOTA_BaseNPC_Creature.AddItemDrop",
       "types": [
         "AddItemDropOptions"
@@ -1755,6 +1917,96 @@
       ],
       "keys": [
         {
+          "name": "allow_copy",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
+          "name": "aura",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
+          "name": "aura_apply_modifier",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
+          "name": "aura_is_heal",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
+          "name": "aura_search_flags",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
+          "name": "aura_search_team",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
+          "name": "aura_search_type",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
+          "name": "auraOwner",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
+          "name": "BaseClass",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
           "name": "bounty_base",
           "access": [
             "read"
@@ -1777,6 +2029,47 @@
           "documented": true
         },
         {
+          "name": "creationtime",
+          "access": [
+            "read",
+            "write"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
+          "name": "duplication_source",
+          "access": [
+            "read",
+            "write"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
+          "name": "duration",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": true
+        },
+        {
+          "name": "existing_duration",
+          "access": [
+            "write"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ]
+        },
+        {
           "name": "fixed_day_vision",
           "access": [
             "read"
@@ -1795,6 +2088,16 @@
             "CDOTA_Modifier_Illusion::OnCreated"
           ],
           "documented": true
+        },
+        {
+          "name": "force_duration",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
         },
         {
           "name": "illusion_effect_override",
@@ -1870,6 +2173,26 @@
           "documented": true
         },
         {
+          "name": "isCurrentlyInAuraRange",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
+          "name": "isProvidedByAura",
+          "access": [
+            "read"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
           "name": "no_effect_on_original",
           "access": [
             "read"
@@ -1933,6 +2256,17 @@
           "documented": true
         },
         {
+          "name": "stack_count",
+          "access": [
+            "read",
+            "write"
+          ],
+          "sources": [
+            "generic modifier creation"
+          ],
+          "documented": false
+        },
+        {
           "name": "teamonlyparticles",
           "access": [
             "read"
@@ -1944,7 +2278,6 @@
         }
       ],
       "documentedNotSeen": [
-        "duration",
         "fullhp"
       ]
     },
