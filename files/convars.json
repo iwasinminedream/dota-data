@@ -8963,6 +8963,24 @@
     ],
     "description": ""
   },
+  "dota_custom_game_difficulty_extra_mask_high": {
+    "default": "0",
+    "flags": [
+      "cl",
+      "a",
+      "per_user"
+    ],
+    "description": "Difficulties 65-128 of the event game to matchmake for, one bit per difficulty."
+  },
+  "dota_custom_game_difficulty_extra_mask_low": {
+    "default": "0",
+    "flags": [
+      "cl",
+      "a",
+      "per_user"
+    ],
+    "description": "Difficulties 1-64 of the event game to matchmake for, one bit per difficulty."
+  },
   "dota_custom_game_difficulty_mask": {
     "default": "0",
     "flags": [
@@ -9113,6 +9131,13 @@
     ],
     "description": "2D distance at which a hero ordered to an event NPC starts the interaction."
   },
+  "dota_dark_carnival_event_npc_pointer_y_offset": {
+    "default": "44",
+    "flags": [
+      "cl"
+    ],
+    "description": ""
+  },
   "dota_dark_carnival_fortune_teller_time_between_welcome_backs": {
     "default": "10",
     "flags": [
@@ -9255,6 +9280,13 @@
       "cheat"
     ],
     "description": "Exponent of the Dark Carnival pickup flight curve. 1 is linear, higher values start slow and snap into the hero."
+  },
+  "dota_dark_carnival_remove_illusions_on_death": {
+    "default": "true",
+    "flags": [
+      "sv"
+    ],
+    "description": ""
   },
   "dota_dark_carnival_show_blessing_tutorials": {
     "default": "true",
@@ -11324,6 +11356,96 @@
       "cl"
     ],
     "description": "[adjective] [value] Dumps out which heroes have which adjectives"
+  },
+  "dota_hero_bex_gib_color_default": {
+    "default": "255 255 255",
+    "flags": [
+      "sv",
+      "cl",
+      "rep",
+      "cheat"
+    ],
+    "description": "Pudge arcana: color of gibs by default."
+  },
+  "dota_hero_bex_gib_color_howling_mass": {
+    "default": "188 255 57",
+    "flags": [
+      "sv",
+      "cl",
+      "rep",
+      "cheat"
+    ],
+    "description": "Pudge arcana: color of gibs during ultimate."
+  },
+  "dota_hero_blob_ball_radius": {
+    "default": "130",
+    "flags": [
+      "sv",
+      "cl",
+      "rep",
+      "cheat"
+    ],
+    "description": "Size of ball ultimate. Use for rolling math. Should match the approximate radius in the source art."
+  },
+  "dota_hero_blob_ball_vertical_offset": {
+    "default": "-20",
+    "flags": [
+      "sv",
+      "cl",
+      "rep",
+      "cheat"
+    ],
+    "description": "Vertical offset for ball ultimate. Used to tweak the ball's vertical position. Some interpenetration is desired."
+  },
+  "dota_hero_blob_madness_audio_warning_threshold": {
+    "default": "80",
+    "flags": [
+      "sv",
+      "cl",
+      "rep",
+      "cheat"
+    ],
+    "description": "Play an audio warning when this madness threshold is crossed."
+  },
+  "dota_hero_blob_madness_on_attack_override": {
+    "default": "-1",
+    "flags": [
+      "sv",
+      "cl",
+      "rep",
+      "cheat"
+    ],
+    "description": "Override how much madness should be applied with right clicks. Useful for setting up Madness scenarios in testing."
+  },
+  "dota_hero_blob_radial_shriek_debug": {
+    "default": "false",
+    "flags": [
+      "sv",
+      "cl",
+      "rep",
+      "cheat"
+    ],
+    "description": "Debug visualization for radial shrieking during ultimate."
+  },
+  "dota_hero_blob_tentacle_attach_point_debug": {
+    "default": "false",
+    "flags": [
+      "sv",
+      "cl",
+      "rep",
+      "cheat"
+    ],
+    "description": "Debug visualization for tentacle attach points on client."
+  },
+  "dota_hero_blob_tentacle_debug": {
+    "default": "false",
+    "flags": [
+      "sv",
+      "cl",
+      "rep",
+      "cheat"
+    ],
+    "description": "Debug visualization for tentacles."
   },
   "dota_hero_demo_allow_connections": {
     "default": "false",

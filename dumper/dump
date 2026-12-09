@@ -1,13 +1,13 @@
-ClientVersion=7016
-ServerVersion=7016
+ClientVersion=7020
+ServerVersion=7020
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11322021
-VersionDate=Dec 08 2026
-VersionTime=16:17:23
+SourceRevision=11326391
+VersionDate=Dec 09 2026
+VersionTime=13:49:34
 $> script_reload
 Initializing script VM...
 ...done
@@ -973,6 +973,7 @@ Initializing script VM...
       },{
         "type":"handle"
       },{
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
         "type":"float"
       },{
         "type":"int"
@@ -1012,7 +1013,6 @@ Initializing script VM...
   },{
     "args":[{
         "type":"ehandle"
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
       },{
         "type":"string"
       }],
@@ -32076,10 +32076,6 @@ Initializing script VM...
     "value":1796
   },{
     "kind":"constant",
-    "name":"ACT_DOTA_CAST5_STATUE",
-    "value":1809
-  },{
-    "kind":"constant",
     "name":"ACT_DOTA_CAST_ABILITY_1",
     "value":1510
   },{
@@ -32193,7 +32189,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FENCE",
-    "value":1812
+    "value":1811
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FORGE_SPIRIT",
@@ -32837,7 +32833,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_IN",
-    "value":1810
+    "value":1809
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_LOOP",
@@ -32849,7 +32845,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_OUT",
-    "value":1811
+    "value":1810
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_START",
@@ -32954,6 +32950,10 @@ Initializing script VM...
     "kind":"constant",
     "name":"ACT_DOTA_SPIRIT_BREAKER_CHARGE_POSE",
     "value":1593
+  },{
+    "kind":"constant",
+    "name":"ACT_DOTA_SPWN",
+    "value":1812
   },{
     "kind":"constant",
     "name":"ACT_DOTA_STARTLE",
@@ -49544,6 +49544,30 @@ modifier_dark_carnival_elite_shell
 modifier_dark_carnival_elite_shell_counterspell
 modifier_dark_carnival_elite_swarm
 modifier_dark_carnival_elite_swarm_copy
+modifier_dark_carnival_elite_disable
+modifier_dark_carnival_elite_disable_wave
+modifier_dark_carnival_elite_disable_debuff
+modifier_dark_carnival_elite_frenzy
+modifier_dark_carnival_elite_frenzy_aura
+modifier_dark_carnival_elite_revival
+modifier_dark_carnival_elite_revival_reviving
+modifier_dark_carnival_elite_revival_skeleton
+modifier_dark_carnival_elite_decay
+modifier_dark_carnival_elite_decay_aura
+modifier_dark_carnival_elite_decay_recovery
+modifier_dark_carnival_elite_glimmer
+modifier_dark_carnival_elite_glimmer_invisible
+modifier_dark_carnival_elite_clumsy
+modifier_dark_carnival_elite_clumsy_net_incoming
+modifier_dark_carnival_elite_clumsy_net
+modifier_dark_carnival_elite_explosive
+modifier_dark_carnival_elite_explosive_thinker
+modifier_dark_carnival_elite_stone
+modifier_dark_carnival_elite_stone_gaze
+modifier_dark_carnival_elite_stone_facing
+modifier_dark_carnival_elite_stone_stone
+modifier_dark_carnival_elite_unstable
+modifier_dark_carnival_elite_unstable_fuse
 modifier_dark_carnival_health_lost
 modifier_dark_carnival_roshan_moving
 modifier_dark_carnival_boss_intro
@@ -49579,6 +49603,8 @@ modifier_dark_carnival_glass_cannon
 modifier_dark_carnival_splashy_attributes
 modifier_dark_carnival_zappy_spell_amp
 modifier_dark_carnival_zappy_magic_resistance
+modifier_dark_carnival_rubick_portal_travel
+modifier_item_dc_aghanim_scepter
 modifier_dark_carnival_shop_discount
 modifier_dark_carnival_pressure_plate_standing
 modifier_dark_carnival_cosmic_roshan_roar_thinker
@@ -49612,6 +49638,13 @@ modifier_item_dark_carnival_relic_red_mist_war_drum
 modifier_item_dark_carnival_relic_red_mist_war_drum_call
 modifier_item_dark_carnival_relic_executioners_whetstone
 modifier_item_dark_carnival_relic_bloody_stew
+modifier_bex_unstoppable_madness_dc
+modifier_item_dark_carnival_relic_bloated_bilesac
+modifier_item_dark_carnival_relic_bloated_bilesac_slow
+modifier_item_dark_carnival_relic_fertile_wraps
+modifier_item_dark_carnival_relic_curse_whistle
+modifier_item_dark_carnival_relic_curse_whistle_lifesteal
+modifier_item_dark_carnival_relic_engorgers_orb
 modifier_dark_carnival_hero_cannonball_in_cannon
 modifier_dark_carnival_hero_cannonball_in_air
 modifier_dark_carnival_hero_cannonball_reloading
@@ -49639,6 +49672,13 @@ modifier_item_dark_carnival_relic_ishkafels_kaleidoscope_shell
 modifier_item_dark_carnival_relic_ishkafels_kaleidoscope_zone
 modifier_item_dark_carnival_relic_ishkafels_kaleidoscope_slow
 modifier_item_dark_carnival_relic_pocket_mirror
+modifier_dawnbreaker_break_of_dawn_dc
+modifier_item_dark_carnival_relic_gleaming_hammer
+modifier_item_dark_carnival_relic_sunward_armor
+modifier_item_dark_carnival_relic_pulsar_explosion
+modifier_item_dark_carnival_relic_pulsar_explosion_hammer
+modifier_item_dark_carnival_relic_solar_battery
+modifier_item_dark_carnival_relic_solar_battery_active
 modifier_dazzle_nothl_projection_body_invisible_dc
 modifier_item_dark_carnival_relic_dezun_charm
 modifier_item_dark_carnival_relic_dezun_charm_barrier
@@ -49679,6 +49719,7 @@ modifier_item_dark_carnival_relic_solar_mirror_swap
 modifier_item_dark_carnival_relic_solar_mirror_chill
 modifier_item_dark_carnival_relic_solar_mirror_burn_zone
 modifier_item_dark_carnival_relic_resounding_gong
+modifier_item_dark_carnival_relic_resounding_gong_madness
 modifier_item_dark_carnival_relic_emberfall_gauntlets_attack
 modifier_item_dark_carnival_relic_emberfall_gauntlets
 modifier_item_dark_carnival_relic_emberfall_gauntlets_burn
@@ -49686,11 +49727,13 @@ modifier_item_dark_carnival_relic_meteoric_lodestone
 modifier_keeper_of_the_light_radiant_bind_dc_tracker
 modifier_keeper_of_the_light_bright_speed_dc
 modifier_item_dark_carnival_relic_celestial_saddle
+modifier_item_dark_carnival_relic_celestial_saddle_haste
 modifier_item_dark_carnival_relic_sanctified_shroud
-modifier_item_dark_carnival_relic_sanctified_shroud_evasion
+modifier_item_dark_carnival_relic_sanctified_shroud_barrier
 modifier_item_dark_carnival_relic_prayer_beads
 modifier_item_dark_carnival_relic_wizards_staff
-modifier_item_dark_carnival_relic_wizards_staff_aura
+modifier_item_dark_carnival_relic_wizards_staff_empower
+modifier_item_dark_carnival_relic_wizards_staff_burn
 modifier_item_dark_carnival_relic_adepts_talon
 modifier_item_dark_carnival_relic_kraws_old_faithful
 modifier_item_dark_carnival_relic_kraws_old_faithful_image
@@ -49738,6 +49781,7 @@ modifier_item_dark_carnival_relic_commanders_warhorn
 modifier_item_dark_carnival_relic_commanders_warhorn_trooper
 modifier_lina_dragon_slave_dc_dancing_dragon
 modifier_item_dark_carnival_relic_dancing_dragon
+modifier_item_dark_carnival_relic_dancing_dragon_strike
 modifier_item_dark_carnival_relic_brightest_core
 modifier_item_dark_carnival_relic_brightest_core_thinker
 modifier_item_dark_carnival_relic_smoldering_soul
@@ -49836,7 +49880,6 @@ modifier_item_dark_carnival_relic_pyromancers_flint
 modifier_item_dark_carnival_relic_false_prophets_manuscripts
 modifier_item_dark_carnival_relic_false_prophets_manuscripts_buff
 modifier_shredder_whirling_death_dc_attribute
-modifier_item_dark_carnival_relic_whirling_death
 modifier_shredder_timber_chain_dc_ally_launch
 modifier_shredder_timber_chain_dc_ally
 modifier_shredder_reactive_armor_dc
@@ -49938,7 +49981,6 @@ modifier_windrunner_tailwind_intrinsic_dc
 modifier_windrunner_tailwind_dc
 modifier_windrunner_tailwind_counter_dc
 modifier_windrunner_shackle_shot_dc
-modifier_windrunner_shackleshot_damage_amp_dc
 modifier_windrunner_shackleshot_self_damage_buff_dc
 modifier_windrunner_powershot_slow_dc
 modifier_windrunner_windrun_charge_counter_dc
@@ -49972,6 +50014,8 @@ modifier_dark_carnival_aghanim_staff_beams_thinker
 modifier_dark_carnival_aghanim_portal_spawn_effect
 modifier_dark_carnival_aghanim_summon_portals_thinker
 modifier_dark_carnival_aghanim_spell_swap_crystal
+modifier_dark_carnival_aghanim_revive_crystal_prisoner
+modifier_dark_carnival_aghanim_revive_crystal
 modifier_dark_carnival_aghanim_spell_swap
 modifier_dark_carnival_aghanim_passive
 modifier_dark_carnival_aghanim_defeat_unkillable
@@ -50004,21 +50048,29 @@ modifier_dark_carnival_cogliacci_stolen_items
 modifier_dark_carnival_cogliacci_box_slide
 modifier_dark_carnival_cogliacci_box_chase
 modifier_dark_carnival_cogliacci_bounce_ball
+modifier_dark_carnival_cogliacci_bounce_burn_thinker
+modifier_dark_carnival_cogliacci_bounce_burn_tick
+modifier_dark_carnival_cogliacci_transformation
 modifier_dark_carnival_cogliacci_transformation_heal
 modifier_dark_carnival_cogliacci_borrowed_time_fx
+modifier_dark_carnival_cogliacci_howling_mass
 modifier_dark_carnival_cogliacci_passive
 modifier_dark_carnival_cogliacci_ending_unkillable
 modifier_dark_carnival_cogliacci_respawn_box
 modifier_dark_carnival_cogliacci_unicycle_escalation
 modifier_dark_carnival_cogliacci_clown_victory_pose
+modifier_dark_carnival_cogliacci_defeat
+modifier_dark_carnival_cogliacci_eldritch_death
 modifier_giga_clown_jump_smash_no_turning
 modifier_giant_clown_melee_smash_thinker
 modifier_dark_carnival_melee_smash_bonus_damage
+modifier_dark_carnival_ability_attack_damage
 modifier_pie_target_thinker
 modifier_pie_catapult_pie_launch_debuff
 modifier_snail_trebuchet_rock_volley
 modifier_jack_in_the_box_dummy_thinker
 modifier_dark_carnival_mecha_donkey_explosion
+modifier_dark_carnival_swarm_beetle_explosion
 modifier_dark_carnival_bonus_chicken
 modifier_dark_carnival_bonus_chicken_expire
 modifier_dark_carnival_bonus_chicken_portal_exit
@@ -50094,6 +50146,17 @@ modifier_dark_carnival_tendril_of_beyond_passive
 modifier_dark_carnival_bashy_bash
 modifier_dark_carnival_smashy_passive
 modifier_dark_carnival_bashy_passive
+modifier_slime_launcher_area_ignite_burn
+modifier_slime_launcher_area_ignite_thinker
+modifier_dark_carnival_naga_siren_ensnare_root
+modifier_dark_carnival_naga_siren_ensnare_thinker
+modifier_sandstinger_burrowstrike_emerge
+modifier_sandstinger_burrowstrike_telegraph
+modifier_sandstinger_burrowstrike
+modifier_sandstinger_burrowed
+modifier_sandstinger_unburrowing
+modifier_sandstinger_tail_slam
+modifier_sandstinger_caustic_slow
 modifier_dark_carnival_lich_dead_mans_drift
 modifier_dark_carnival_lich_chain_frost_bounce_delay
 modifier_dark_carnival_lich_spire_movement
@@ -50174,6 +50237,19 @@ modifier_dark_carnival_morphling_automaton_ursa_overpower
 modifier_dark_carnival_morphling_automaton_earthshock_leap
 modifier_dark_carnival_morphling_automaton_earthshock_slow
 modifier_dark_carnival_morphling_automaton_earthshock_thinker
+modifier_dark_carnival_morphling_automaton_mars_soldier
+modifier_dark_carnival_morphling_automaton_mars_spear_volley
+modifier_dark_carnival_morphling_automaton_focus_fire_shot
+modifier_dark_carnival_morphling_automaton_focus_fire
+modifier_dark_carnival_morphling_automaton_fortunes_end_root
+modifier_dark_carnival_morphling_automaton_starbreaker
+modifier_dark_carnival_morphling_automaton_madness_tracker
+modifier_dark_carnival_morphling_automaton_madness_timeout
+modifier_dark_carnival_morphling_automaton_madness_debuff
+modifier_dark_carnival_morphling_automaton_madness_projectile_override
+modifier_dark_carnival_morphling_automaton_madness_attack_logic
+modifier_dark_carnival_morphling_automaton_bex_shriek
+modifier_dark_carnival_morphling_automaton_tidal_wave_push
 modifier_dark_carnival_pugna_automaton_nether_ward_tracking
 modifier_dark_carnival_pugna_automaton_decrepify_wave
 modifier_dark_carnival_pugna_automaton_life_drain_channel
@@ -50279,6 +50355,7 @@ modifier_item_dark_carnival_relic_trample_hooves
 modifier_item_dark_carnival_relic_gatling_core
 modifier_item_dark_carnival_relic_chaotic_sacrifice
 modifier_item_dark_carnival_relic_goblins_greed
+modifier_item_dark_carnival_relic_goblins_greed_gold
 modifier_item_dark_carnival_relic_enchantress_wisps
 modifier_item_dark_carnival_relic_enchantress_wisp
 modifier_item_dark_carnival_relic_wild_raptors
@@ -50318,6 +50395,8 @@ modifier_item_dark_carnival_relic_dark_rift_scythe
 modifier_item_dark_carnival_relic_jaw_of_the_vile
 modifier_item_dark_carnival_relic_tag_team
 modifier_item_dark_carnival_relic_tag_team_sigil
+modifier_item_dark_carnival_relic_tag_team_launch
+modifier_item_dark_carnival_relic_tag_team_punch_visual
 modifier_item_dark_carnival_relic_tag_team_debuff
 modifier_item_dark_carnival_relic_purification
 modifier_item_dark_carnival_relic_purification_glow
@@ -50376,11 +50455,18 @@ modifier_item_dark_carnival_relic_death_ward_ward
 modifier_item_dark_carnival_relic_froglings
 modifier_item_dark_carnival_relic_fire_remnant
 modifier_item_dark_carnival_relic_fire_remnant_remnant
+modifier_item_dark_carnival_relic_fire_remnant_immolation
 modifier_item_dark_carnival_relic_fire_remnant_travel
+modifier_item_dark_carnival_relic_whirling_death
+modifier_item_dark_carnival_relic_whirling_death_armor
 modifier_item_dark_carnival_relic_shukuchi
 modifier_item_dark_carnival_relic_shukuchi_cooldown
 modifier_item_dark_carnival_unwavering_condition
+modifier_item_dc_apex
+modifier_item_dc_arcanists_armor_barrier
+modifier_item_dc_arcanists_armor
 modifier_item_dc_ballista
+modifier_item_dc_devils_will_mark
 modifier_item_dc_devils_will
 modifier_item_dc_elven_tunic
 modifier_item_dc_enchanted_quiver
@@ -50415,6 +50501,11 @@ modifier_item_dc_trickster_cloak
 modifier_dc_trickster_cloak_fade
 modifier_item_dc_trident
 modifier_item_dc_vambrace
+modifier_item_dc_vermillion_robe_flames
+modifier_item_dc_vermillion_robe_armor_aura
+modifier_item_dc_vermillion_robe
+modifier_item_dc_vindicators_axe_berserk
+modifier_item_dc_vindicators_axe
 modifier_item_glimmerdark_shield_prism
 modifier_item_glimmerdark_shield
 modifier_item_gravel_foot
@@ -52322,6 +52413,8 @@ modifier_ogre_magi_ignite_multicast
 modifier_ogre_magi_bloodlust_autocast
 modifier_ogre_magi_bloodlust
 modifier_ogre_magi_item_multicast
+modifier_ogre_magi_multicast_ability_draft
+modifier_ogre_magi_multicast_ability_draft_casts
 modifier_ogre_magi_smash_buff
 modifier_ogre_magi_dumb_luck
 modifier_ogre_magi_school
@@ -52713,6 +52806,28 @@ modifier_wisp_relocate_thinker
 modifier_wisp_relocate_return
 modifier_wisp_essence_conduction
 modifier_wisp_equilibrium
+modifier_bex_madness_tracker
+modifier_bex_madness_intrinsic
+modifier_bex_cosmic_horror_behavior
+modifier_bex_cosmic_horrors_rooted
+modifier_bex_shriek
+modifier_bex_shriek_radial
+modifier_bex_eldritch_grasp_latch
+modifier_bex_eldritch_grasp
+modifier_bex_eldritch_grasp_pull
+modifier_bex_howling_mass_transform
+modifier_bex_howling_mass_horror_retaliate_tracker
+modifier_bex_howling_mass
+modifier_bex_howling_mass_force_ult_death_anim
+modifier_bex_engorge_victim
+modifier_bex_howling_mass_ejection_knockback
+modifier_bex_madness_debuff
+modifier_bex_madness_debuff_projectile_override
+modifier_bex_madness_debuff_attack_logic
+modifier_bex_engorge
+modifier_bex_tendril_behavior
+modifier_bex_tendril_death
+modifier_bex_tendril_slow
 modifier_item_abyssal_blade
 modifier_item_aegis
 modifier_aegis_regen
@@ -53914,7 +54029,7 @@ modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.456877
+Time: 0.354083
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list
@@ -55100,6 +55215,8 @@ dota_crownfall_intro_state_act_2                                                
 dota_crownfall_intro_state_act_3                                                 : 0                : cl, a                            : 
 dota_crownfall_intro_state_act_4                                                 : 0                : cl, a                            : 
 dota_crownfall_most_recent_active_season_id                                      : 0                : cl, a                            : 
+dota_custom_game_difficulty_extra_mask_high                                      : 0                : cl, a, per_user                  : Difficulties 65-128 of the event game to matchmake for, one bit per difficulty.
+dota_custom_game_difficulty_extra_mask_low                                       : 0                : cl, a, per_user                  : Difficulties 1-64 of the event game to matchmake for, one bit per difficulty.
 dota_custom_game_difficulty_mask                                                 : 0                : cl, a, per_user                  : Difficulties of the event game to matchmake for.
 dota_custom_game_library_filter                                                  : 0                : cl, a                            : Custom game library filter type
 dota_custom_game_library_sort                                                    : 0                : cl, a                            : Custom game library sort type
@@ -55119,6 +55236,7 @@ dota_dark_carnival_blessing_tutorials_dismissed                                 
 dota_dark_carnival_cogliacci_death_delay                                         : 3                : sv, cheat                        : Seconds Cogliacci lingers at 1 HP delivering his defeat line before he explodes and dies.
 dota_dark_carnival_cogliacci_next_phase                                          : cmd              : sv, cheat                        : Deals Cogliacci his max health in damage, pushing him into his next phase.
 dota_dark_carnival_event_npc_interact_range                                      : 350              : sv, cheat                        : 2D distance at which a hero ordered to an event NPC starts the interaction.
+dota_dark_carnival_event_npc_pointer_y_offset                                    : 44               : cl                               : 
 dota_dark_carnival_fortune_teller_time_between_welcome_backs                     : 10               : cl                               : 
 dota_dark_carnival_game_mode_arcana_cards_enable                                 : false            : sv, cl, rep, cheat               : 
 dota_dark_carnival_game_mode_show_tutorial                                       : true             : cl, a, per_user                  : Show tutorial tooltips in the Dark Carnival game mode.
@@ -55137,6 +55255,7 @@ dota_dark_carnival_pickup_launch_scatter                                        
 dota_dark_carnival_pickup_seek_duration                                          : 0.3              : sv, cheat                        : Seconds a Dark Carnival pickup takes to reach the hero once attracted.
 dota_dark_carnival_pickup_seek_lift                                              : 60               : sv, cheat                        : How far above the hero's head a Dark Carnival pickup peaks while flying in.
 dota_dark_carnival_pickup_seek_snap                                              : 4                : sv, cheat                        : Exponent of the Dark Carnival pickup flight curve. 1 is linear, higher values start slow and snap into the hero.
+dota_dark_carnival_remove_illusions_on_death                                     : true             : sv                               : 
 dota_dark_carnival_show_blessing_tutorials                                       : true             : cl, a, per_user                  : Show tutorial tooltips on the Dark Carnival Blessings page.
 dota_dark_carnival_show_how_to_play                                              : cmd              : cl                               : Show the Dark Carnival how to play popup.
 dota_dark_carnival_spawn_capture_point                                           : cmd              : sv, cheat                        : 
@@ -55407,6 +55526,15 @@ dota_help_tips_enabled                                                          
 dota_help_tips_reset                                                             : cmd              : cl                               : Removes records of any already dismissed help tips.
 dota_help_tips_reset_intro                                                       : cmd              : cl                               : Removes records of intro tips.
 dota_hero_adjectives_dump                                                        : cmd              : cl                               : [adjective] [value] Dumps out which heroes have which adjectives
+dota_hero_bex_gib_color_default                                                  : 255 255 255      : sv, cl, rep, cheat               : Pudge arcana: color of gibs by default.
+dota_hero_bex_gib_color_howling_mass                                             : 188 255 57       : sv, cl, rep, cheat               : Pudge arcana: color of gibs during ultimate.
+dota_hero_blob_ball_radius                                                       : 130              : sv, cl, rep, cheat               : Size of ball ultimate. Use for rolling math. Should match the approximate radius in the source art.
+dota_hero_blob_ball_vertical_offset                                              : -20              : sv, cl, rep, cheat               : Vertical offset for ball ultimate. Used to tweak the ball's vertical position. Some interpenetration is desired.
+dota_hero_blob_madness_audio_warning_threshold                                   : 80               : sv, cl, rep, cheat               : Play an audio warning when this madness threshold is crossed.
+dota_hero_blob_madness_on_attack_override                                        : -1               : sv, cl, rep, cheat               : Override how much madness should be applied with right clicks. Useful for setting up Madness scenarios in testing.
+dota_hero_blob_radial_shriek_debug                                               : false            : sv, cl, rep, cheat               : Debug visualization for radial shrieking during ultimate.
+dota_hero_blob_tentacle_attach_point_debug                                       : false            : sv, cl, rep, cheat               : Debug visualization for tentacle attach points on client.
+dota_hero_blob_tentacle_debug                                                    : false            : sv, cl, rep, cheat               : Debug visualization for tentacles.
 dota_hero_demo_allow_connections                                                 : false            : cl, a, per_user                  : 
 dota_hero_demo_default_enemy                                                     : npc_dota_hero_axe : cl, a                            : 
 dota_hero_demo_default_enemy_variant                                             : 0                : cl, a                            : 
@@ -59280,7 +59408,7 @@ writeip                                                                         
 writekeybindings                                                                 : cmd              : release                          : Saves current key bindings to disk.
 zoom_sensitivity_ratio                                                           : 1                : cl, a, per_user                  : Additional mouse sensitivity scale factor applied when FOV is zoomed in.
 --------------
-5360 total convars/concommands
+5373 total convars/concommands
 $> cl_panorama_typescript_declarations
 interface CPanoramaScript_GameEvents
 {
@@ -66894,6 +67022,15 @@ $> panorama_panels
     "name": "DOTADarkCarnivalRewardsPopup",
     "base": "Popup",
     "attributes": []
+  },
+  {
+    "name": "DOTADarkCarnivalRuneText",
+    "base": "Panel",
+    "attributes": [
+      {
+        "name": "runecount"
+      }
+    ]
   },
   {
     "name": "DOTADarkCarnivalScoreboard",

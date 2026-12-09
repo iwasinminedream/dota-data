@@ -48204,6 +48204,31 @@
 				"skip_model_combine"		"1"
 			}
 		}
+		"928"
+		{
+			"name"		"Bex's Ambient Effects"
+			"prefab"		"default_item"
+			"creation_date"		"2026-11-30"
+			"image_inventory"		"econ/testitem_slot_empty"
+			"item_name"		"#DOTA_Item_Bexs_Ambient_Effects"
+			"item_quality"		"unique"
+			"item_slot"		"ambient_effects"
+			"item_type_name"		"#DOTA_WearableType_New_Item"
+			"used_by_heroes"
+			{
+				"npc_dota_hero_bex"		"1"
+			}
+			"visuals"
+			{
+				"asset_modifier0"
+				{
+					"type"		"particle_create"
+					"modifier"		"particles/units/heroes/hero_bex/bex_ambient.vpcf"
+					"spawn_in_loadout_only"		"1"
+				}
+				"skip_model_combine"		"0"
+			}
+		}
 		"4000"
 		{
 			"name"		"Horn Mask"

@@ -90713,6 +90713,11 @@
 					"PortraitAllowAnimatedPortrait"		"1"
 				}
 			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
 			"used_by_heroes"
 			{
 				"npc_dota_hero_ringmaster"		"1"
@@ -90788,6 +90793,11 @@
 					"PortraitVignetteItem"		"0"
 					"PortraitAllowAnimatedPortrait"		"1"
 				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
 			}
 			"used_by_heroes"
 			{
@@ -90865,6 +90875,11 @@
 					"PortraitAllowAnimatedPortrait"		"1"
 				}
 			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
 			"used_by_heroes"
 			{
 				"npc_dota_hero_ringmaster"		"1"
@@ -90940,6 +90955,11 @@
 					"PortraitVignetteItem"		"0"
 					"PortraitAllowAnimatedPortrait"		"1"
 				}
+			}
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
 			}
 			"used_by_heroes"
 			{
@@ -116663,6 +116683,11 @@
 			"item_name"		"#DOTA_Item_Announcer_Ringmaster"
 			"item_rarity"		"mythical"
 			"item_slot"		"announcer"
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
 			"visuals"
 			{
 				"asset_modifier0"
@@ -116720,6 +116745,11 @@
 			"item_name"		"#DOTA_Item_MegaKills_Ringmaster"
 			"item_rarity"		"mythical"
 			"item_slot"		"mega_kills"
+			"static_attributes"
+			{
+				"cannot trade"		"1"
+				"not marketable"		"1"
+			}
 			"visuals"
 			{
 				"asset_modifier0"
@@ -146129,38 +146159,5 @@
 					"attribute_class"		"is commodity"
 					"value"		"1"
 				}
-			}
-		}
-		"35434"
-		{
-			"name"		"Sheever Standard Talent Sticker Bundle - TI 2025"
-			"prefab"		"tool"
-			"capabilities"
-			{
-				"usable_gc"		"1"
-				"usable_out_of_game"		"1"
-				"can_gift_wrap"		"1"
-			}
-			"creation_date"		"2025-08-18"
-			"event_id"		"EVENT_ID_INTERNATIONAL_2025"
-			"item_name"		"#DOTA_Talent_12_37147003_Bundle_Tier1"
-			"item_description"		"#DOTA_Talent_12_37147003_Bundle_Tier1_Desc"
-			"item_type_name"		"#DOTA_WearableType_Talent_Sticker_Bundle"
-			"image_inventory"		"talentcontent/season_12/photos/37147003_photo"
-			"item_class"		"bundle"
-			"item_rarity"		"mythical"
-			"tool"
-			{
-				"type"		"claim_event_action"
-				"use_string"		"#ConsumeItem"
-				"usage"
-				{
-					"event_id"		"39"
-					"action_id"		"62435"
-				}
-			}
-			"static_attributes"
-			{
-				"not marketable"		"1"
 			}
 		}

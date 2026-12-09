@@ -3732,6 +3732,41 @@
 			"gives_normal_credit_in_turbo_mode"		"1"
 			"in_game_display_interval"		"25"
 		}
+		"879"
+		{
+			"type_name"		"#KillEaterEvent_Bex_KillsDuringHowlingMass"
+			"image"		"spellicons/bex_howling_mass.png"
+			"required_hero"		"bex"
+			"in_game_display_interval"		"25"
+		}
+		"880"
+		{
+			"type_name"		"#KillEaterEvent_Bex_FriendlyFireDamage"
+			"image"		"spellicons/bex_madness.png"
+			"required_hero"		"bex"
+			"in_game_display_interval"		"25000"
+		}
+		"881"
+		{
+			"type_name"		"#KillEaterEvent_Bex_MultiHeroEngorge"
+			"image"		"spellicons/bex_engorge.png"
+			"required_hero"		"bex"
+			"in_game_display_interval"		"25"
+		}
+		"882"
+		{
+			"type_name"		"#KillEaterEvent_Bex_MultiHeroCosmicHorrors"
+			"image"		"spellicons/bex_cosmic_horrors.png"
+			"required_hero"		"bex"
+			"in_game_display_interval"		"25"
+		}
+		"883"
+		{
+			"type_name"		"#KillEaterEvent_Bex_MadnessKills"
+			"image"		"spellicons/bex_madness.png"
+			"required_hero"		"bex"
+			"in_game_display_interval"		"10"
+		}
 		"5000"
 		{
 			"type_name"		"#KillEaterEvent_Axe_Blink_Call"
@@ -5785,5 +5820,29 @@
 			"challenge_instance"		"plus_tinker_deploy_turrets_damage"
 			"in_game_display_interval"		"100000"
 			"image"		"spellicons/tinker_deploy_turrets.png"
+		}
+		"5801"
+		{
+			"type_name"		"#KillEaterEvent_Bex_HeroesDrivenMad"
+			"challenge_instance"		"relic_bex_heroes_driven_mad"
+			"image"		"spellicons/bex_madness.png"
+			"required_hero"		"bex"
+			"in_game_display_interval"		"50"
+		}
+		"5802"
+		{
+			"type_name"		"#KillEaterEvent_Bex_ShriekDamage"
+			"challenge_instance"		"relic_bex_shriek_damage"
+			"image"		"spellicons/bex_shriek.png"
+			"required_hero"		"bex"
+			"in_game_display_interval"		"50000"
+		}
+		"5803"
+		{
+			"type_name"		"#KillEaterEvent_Bex_EldritchGraspKills"
+			"challenge_instance"		"relic_bex_eldritch_grasp_kills"
+			"image"		"spellicons/bex_eldritch_grasp.png"
+			"required_hero"		"bex"
+			"in_game_display_interval"		"50"
 		}
 	}

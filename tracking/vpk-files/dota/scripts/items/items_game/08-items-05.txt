@@ -88558,6 +88558,20 @@
 				}
 				"asset_modifier"
 				{
+					"type"		"particle"
+					"asset"		"particles/units/heroes/hero_bex/bex_howling_mass_tendril.vpcf"
+					"modifier"		"particles/units/heroes/hero_bex/bex_howling_mass_tendril_rubick.vpcf"
+					"criteria"		"isbetween( style, 9, 100 )"
+				}
+				"asset_modifier"
+				{
+					"type"		"hero_model_change"
+					"asset"		"models/heroes/bex/bex_ultimate.vmdl"
+					"modifier"		"models/heroes/bex/blob_rubick_monster_cube.vmdl"
+					"criteria"		"isbetween( style, 9, 100 )"
+				}
+				"asset_modifier"
+				{
 					"type"		"mvp_map_override"
 					"modifier"		"maps/scenes/mvp/mvp_rubick_arcana.vmap"
 				}

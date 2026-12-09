@@ -1859,3 +1859,11 @@ message CDotaMsgStructuredTooltipProperties {
 	optional string preview_video_url = 13;
 	repeated .CDotaMsgStructuredTooltipProperties.TooltipContentChunk chunks = 20;
 }
+
+message CMsgDarkCarnivalRewards {
+	message Player {
+		optional uint32 player_slot = 1 [(20) = "GCPlayerSlot_t"];
+		optional uint32 cogs_granted = 2;
+	}
+	repeated .CMsgDarkCarnivalRewards.Player players = 1;
+}
