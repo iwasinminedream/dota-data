@@ -1,13 +1,13 @@
-ClientVersion=7021
-ServerVersion=7021
+ClientVersion=7022
+ServerVersion=7022
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11326811
+SourceRevision=11327836
 VersionDate=Dec 09 2026
-VersionTime=14:44:09
+VersionTime=16:53:43
 $> script_reload
 Initializing script VM...
 ...done
@@ -743,6 +743,7 @@ Initializing script VM...
     "description":"#UniqueString:Generate a string guaranteed to be unique across the life of the script VM, with an optional root string. Useful for adding data to tables when not sure what keys are already in use in that table.",
     "kind":"function",
     "name":"DoUniqueString",
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "returns":"string"
   },{
     "args":[{
@@ -914,7 +915,6 @@ Initializing script VM...
   },{
     "args":[{
         "type":"handle"
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
       }],
     "description":"Issue an order from a script table",
     "kind":"function",
@@ -32069,11 +32069,11 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST3_STATUE",
-    "value":1794
+    "value":1793
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST4_STATUE",
-    "value":1797
+    "value":1796
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST5_STATUE",
@@ -32313,7 +32313,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CHANNEL_STATUE",
-    "value":1796
+    "value":1795
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CHILLING_TOUCH",
@@ -32373,7 +32373,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DEFEAT_STATUE",
-    "value":1795
+    "value":1794
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DIE",
@@ -32389,7 +32389,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DISABLED_END",
-    "value":1792
+    "value":1797
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DP_SPIRIT_SIPHON",
@@ -42883,7 +42883,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"battlemaiden_debut_truncated",
-    "value":1793
+    "value":1792
   },{
     "enum":"DOTACustomCameraEventFlags_t",
     "kind":"constant",
@@ -54029,7 +54029,7 @@ modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.391744
+Time: 0.395837
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list

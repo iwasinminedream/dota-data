@@ -18283,7 +18283,7 @@
  {"name":"hero_duration","type":"float32","offset":6936,"metadata":[]},
  {"name":"creep_duration","type":"float32","offset":6940,"metadata":[]},
  {"name":"hero_movespeed_percent","type":"int32","offset":6944,"metadata":[]},
- {"name":"creep_movespeed_percent","type":"int32","offset":6948,"metadata":[]}]},
+ {"name":"creep_movespeed_percent","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_SpiritBreaker_Bulldoze","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"movement_speed","type":"int32","offset":6936,"metadata":[]},
  {"name":"status_resistance","type":"int32","offset":6940,"metadata":[]},

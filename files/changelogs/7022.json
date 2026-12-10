@@ -1,0 +1,55 @@
+{
+  "version": "7022",
+  "date": "Dec 09 2026",
+  "time": "16:53:43",
+  "changes": {
+    "Localization": {
+      "added": [
+        {
+          "type": "localization",
+          "name": "DarkCarnival_PostGame_TicketsEarned:f",
+          "value": "<b>x{d:tickets_earned}</b> {tickets_earned, plural, one{Cog} other{Cogs}} Earned"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_DarkCarnival_StoryComplete_General",
+          "value": "Story Complete!"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Dashboard_PreviewAnimationControls",
+          "value": "Animation {d:anim_index}/{d:anim_count} : {s:anim_name}"
+        }
+      ],
+      "removed": [
+        {
+          "type": "localization",
+          "name": "DarkCarnival_PostGame_TicketsEarned",
+          "value": "<b>x{d:tickets_earned}</b> Cogs Earned"
+        }
+      ],
+      "changed": [
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_viper_poison_attack_Description",
+          "changes": {
+            "value": {
+              "old": "Intensifies Viper's venom, adding an effect to his normal attack that applies a stacking movement speed slow and magic resistance deduction while dealing damage over time. Stacks up to %max_stacks% times.",
+              "new": "Intensifies Viper's venom, adding an effect to his normal attack that applies a stacking movement speed slow and magic resistance reduction while dealing damage over time. Stacks up to %max_stacks% times."
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_jakiro_liquid_ice_Description",
+          "changes": {
+            "value": {
+              "old": "Jakiro chill his enemies with ice added to his attack, slowing movement for %duration% seconds and increasing damage taken from Jakiro's attacks and abilities. This effect does not apply to buildings. Shares a cooldown with Liquid Fire.",
+              "new": "Jakiro chills his enemies with ice added to his attack, slowing movement for %duration% seconds and increasing damage taken from Jakiro's attacks and abilities. This effect does not apply to buildings. Shares a cooldown with Liquid Fire."
+            }
+          }
+        }
+      ]
+    }
+  }
+}
