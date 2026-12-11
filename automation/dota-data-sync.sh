@@ -19,7 +19,8 @@
 #      not be pushed are pushed by the next run. Reports missing for recent versions (e.g. the claude login had expired)
 #      are written later from those versions' commits (API part only once their .so snapshots are gone);
 #   7. new reports go to Telegram (telegram-notify.py, queued until the bot is configured), and so do
-#      failures (a dump, a report, an expired claude login), once each.
+#      failures (a dump, a report, an expired claude login, a run blocked by local changes or a
+#      diverged branch), once each.
 # Started by dota-data-sync.path when steam.inf changes (any Dota update: the panel button or a manual
 # steamcmd) and by dota-data-sync.timer as a fallback; see automation/README.md.
 #
@@ -87,10 +88,33 @@ inf() { grep -m1 "^$1=" "$2" | cut -d= -f2- | tr -d '\r'; }
 INSTALLED=$(inf ClientVersion "$DOTA2_DIR/game/dota/steam.inf")
 [[ -n $INSTALLED ]] || { say "cannot read the installed version"; exit 1; }
 
+# A run that cannot touch the repo (local changes, a diverged branch) stops here every hour while Dota
+# updates go by with no dump and no report (2026-12-10: needrestart killed a run mid-dump, its
+# generated files stayed in the worktree and four versions were missed without a word). Tell the
+# admin chats: again after a day or as soon as another Dota version is installed; forgotten once the
+# repo is usable again.
+BLOCKED_ALERT=$STATE/blocked-alert
+blocked() {
+    local repo_ver what
+    repo_ver=$(inf ClientVersion dumper/dump 2>/dev/null || true)
+    if [[ $repo_ver != "$INSTALLED" ]]; then
+        what="Установлена Dota $INSTALLED, в репо ${repo_ver:-ничего}: дамп и отчёт не делаются."
+    else
+        what="Dota $INSTALLED уже задамплена, но следующее обновление не задампится."
+    fi
+    if [[ ! -e $BLOCKED_ALERT || $(cat "$BLOCKED_ALERT") != "$INSTALLED" ]] ||
+        (( $(date +%s) - $(stat -c %Y "$BLOCKED_ALERT") >= 86400 )); then
+        notify "синк стоит: $1. $what$2"
+        echo "$INSTALLED" >"$BLOCKED_ALERT"
+    fi
+    exit 1
+}
+
 if [[ -n $(git status --porcelain) ]]; then
     say "worktree has local changes, not touching it:"
     git status --short | head -20
-    exit 1
+    blocked "в $REPO незакоммиченные изменения" $'\n'"$(git status --short | head -10)"$'\n'"Если это \
+остатки прерванного запуска (dumper/, files/): cd $REPO && git stash — ничего не теряется."
 fi
 
 # Bring in what was pushed from elsewhere (fast-forward only).
@@ -99,11 +123,12 @@ if git fetch -q origin "$BRANCH"; then
         git merge -q --ff-only "origin/$BRANCH"
     elif ! git merge-base --is-ancestor "origin/$BRANCH" HEAD; then
         say "local $BRANCH and origin/$BRANCH have diverged — resolve by hand"
-        exit 1
+        blocked "локальная $BRANCH и origin/$BRANCH разошлись" " Разобраться руками в $REPO."
     fi
 else
     say "git fetch failed, continuing with the local branch"
 fi
+rm -f "$BLOCKED_ALERT"
 
 python3 automation/so-report.py snapshot || say "snapshot of the .so files failed"
 

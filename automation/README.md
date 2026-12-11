@@ -152,7 +152,10 @@ changes while a sync runs, the run discards what it dumped and starts over for t
 `dota-data-sync.sh` waits until the update has settled (no live `/run/dota-update.active` marker, no
 `steamcmd` process, `StateFlags 4` in `appmanifest_570.acf`). A version whose dump failed is retried
 after 6 hours (`/var/lib/dota-data/failed-<version>`), or at once with `--force`. A dirty worktree or a
-branch that diverged from `origin/master` stops it without touching anything.
+branch that diverged from `origin/master` stops it without touching anything; the admin chats get a
+Telegram alert (again after a day, or at once when another Dota version is installed; the mark is
+`/var/lib/dota-data/blocked-alert`). A run killed mid-dump leaves its generated files behind
+(`dumper/dump`, `dumper/*.json`): `git stash` them.
 
 ## Server setup
 
