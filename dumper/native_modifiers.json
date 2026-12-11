@@ -1,5 +1,5 @@
 {
- "version": "7022",
+ "version": "7026",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -10195,7 +10195,7 @@
     {
      "function": "MODIFIER_PROPERTY_IS_SCEPTER",
      "handler": "GetModifierScepter",
-     "formula": "? == 0 ? 0 : 1",
+     "formula": "? ~= 0 ? 1 : ? == 65535 ? 0 : ? == ? + (? + ? * 2) * 8 ? 0 : ? > 0 ? 1 : 0",
      "status": "partial"
     },
     {
@@ -11292,7 +11292,7 @@
     {
      "function": "MODIFIER_PROPERTY_TRANSLATE_ACTIVITY_MODIFIERS",
      "handler": "GetActivityTranslationModifiers",
-     "formula": "? == 0 ? (not parent:FindModifierByName(\"modifier_item_forcestaff_active\") ? ? : ?) : ?",
+     "formula": "? ~= 0 ? ? : ? == 65535 ? (not parent:FindModifierByName(\"modifier_item_forcestaff_active\") ? ? : ?) : ? == ? + (? + ? * 2) * 8 ? (not parent:FindModifierByName(\"modifier_item_forcestaff_active\") ? ? : ?) : ? > 0 ? ? : not parent:FindModifierByName(\"modifier_item_forcestaff_active\") ? ? : ?",
      "status": "partial"
     }
    ]
@@ -12953,7 +12953,7 @@
      },
      {
       "in": "OnIntervalThink",
-      "value": "? >> 7 ~= 0 ? 0 : ? == ? + ? * 4 ? (? ~= 0 ? (1 == self.field_1b2c ? 0 : 0 | 1.4013e-45) : 0) : ? * (%single_spotlight_radius_scale% * %radius%) >= math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) ? (0 == self.field_1b2c ? 1.4013e-45 : 0 | 1.4013e-45) : ? * (%single_spotlight_radius_scale% * %radius%) >= math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) ? (0 == self.field_1b2c ? 1.4013e-45 : 0 | 1.4013e-45) : ? + 8 ~= ? + ? * 4 ? (? * (%single_spotlight_radius_scale% * %radius%) >= math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) ? (0 == self.field_1b2c ? 1.4013e-45 : 0 | 1.4013e-45) : ? ~= 0 ? (1 == self.field_1b2c ? 0 : 0 | 1.4013e-45) : 0) : ? ~= 0 ? (1 == self.field_1b2c ? 0 : 0 | 1.4013e-45) : 0"
+      "value": "? >> 7 ~= 0 ? 0 : ? == ? + ? * 4 ? (? ~= 0 ? (1 == self.field_1b2c ? 0 : 0 | 1.4013e-45) : 0) : ? * (%single_spotlight_radius_scale% * %radius%) >= math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) ? (0 == self.field_1b2c ? 1.4013e-45 : 0 | 1.4013e-45) : ? * (%single_spotlight_radius_scale% * %radius%) >= math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) ? (0 == self.field_1b2c ? 1.4013e-45 : 0 | 1.4013e-45) : ? * (%single_spotlight_radius_scale% * %radius%) >= math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) ? (0 == self.field_1b2c ? 1.4013e-45 : 0 | 1.4013e-45) : ? ~= 0 ? (1 == self.field_1b2c ? 0 : 0 | 1.4013e-45) : 0"
      }
     ]
    }
@@ -17415,7 +17415,13 @@
   "modifier_dark_carnival_revive_relocation": {
    "class": "CDOTA_Modifier_DarkCarnival_ReviveRelocation",
    "bases": [],
-   "functions": []
+   "functions": [
+    {
+     "function": "MODIFIER_EVENT_ON_ABILITY_SWAPPED",
+     "handler": "OnAbilitySwapped",
+     "status": "event"
+    }
+   ]
   },
   "modifier_dark_carnival_revive_relocation_thinker": {
    "class": "CDOTA_Modifier_DarkCarnival_ReviveRelocationThinker",
@@ -17990,7 +17996,7 @@
     "field_1b24": [
      {
       "in": "OnCreated",
-      "value": "6500148122 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
+      "value": "6500160410 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
      }
     ]
    }
@@ -18141,6 +18147,10 @@
     },
     {
      "state": "MODIFIER_STATE_UNSELECTABLE",
+     "value": true
+    },
+    {
+     "state": "MODIFIER_STATE_NO_UNIT_COLLISION",
      "value": true
     },
     {
@@ -20548,6 +20558,11 @@
      ]
     },
     {
+     "function": "MODIFIER_EVENT_ON_ABILITY_EXECUTED",
+     "handler": "OnAbilityExecuted",
+     "status": "event"
+    },
+    {
      "function": "MODIFIER_EVENT_ON_TAKEDAMAGE",
      "handler": "OnTakeDamage",
      "status": "event"
@@ -20749,6 +20764,11 @@
      "when": "? ~= 65535 and ? ~= ? + (? + ? * 2) * 8 and ? > 0 and ? & 4 == 0"
     }
    ]
+  },
+  "modifier_dawnbreaker_fire_wreath_ignore_celestial_hammer": {
+   "class": "CDOTA_Modifier_Dawnbreaker_FireWreath_IgnoreCelestialHammer",
+   "bases": [],
+   "functions": []
   },
   "modifier_dawnbreaker_fire_wreath_magic_immunity_tooltip": {
    "class": "CDOTA_Modifier_Dawnbreaker_Fire_Wreath_Magic_Immunity_Tooltip",
@@ -20968,6 +20988,18 @@
     {
      "state": "MODIFIER_STATE_OUT_OF_GAME",
      "value": true
+    }
+   ]
+  },
+  "modifier_dawnbreaker_solar_guardian_debuff_immune_dc": {
+   "class": "CDOTA_Modifier_Dawnbreaker_SolarGuardian_DebuffImmune_DC",
+   "bases": [],
+   "functions": [],
+   "states": [
+    {
+     "state": "MODIFIER_STATE_DEBUFF_IMMUNE",
+     "value": true,
+     "when": "? & 4 == 0"
     }
    ]
   },
@@ -89672,7 +89704,7 @@
     "field_1b18": [
      {
       "in": "GetModifierIncomingDamageConstant",
-      "value": "params.damage + self.field_1b18 <= %shield_per_instance% ? (math.max(params.damage, 0) + self.field_1b18 >= %shield_per_instance% ? %shield_per_instance% : math.max(params.damage, 0) + self.field_1b18) : (self:GetStackCount() - 1 >= 0 ? self:GetStackCount() - 1 : 0) == self:GetStackCount() ? (self:GetStackCount() <= 0 ? (math.max(params.damage - (params.damage + self.field_1b18 - %shield_per_instance%), 0) + self.field_1b18 >= %shield_per_instance% ? %shield_per_instance% : math.max(params.damage - (params.damage + self.field_1b18 - %shield_per_instance%), 0) + self.field_1b18) : 0) : (self:GetStackCount() - 1 >= 0 ? self:GetStackCount() - 1 : 0) <= 0 ? (math.max(params.damage - (params.damage + self.field_1b18 - %shield_per_instance%), 0) + self.field_1b18 >= %shield_per_instance% ? %shield_per_instance% : math.max(params.damage - (params.damage + self.field_1b18 - %shield_per_instance%), 0) + self.field_1b18) : 0"
+      "value": "params.damage + self.field_1b18 <= %shield_per_instance% ? (math.max(params.damage, 0) + self.field_1b18 >= %shield_per_instance% ? %shield_per_instance% : math.max(params.damage, 0) + self.field_1b18) : self:GetStackCount() <= 0 ? (math.max(params.damage - (params.damage + self.field_1b18 - %shield_per_instance%), 0) + self.field_1b18 >= %shield_per_instance% ? %shield_per_instance% : math.max(params.damage - (params.damage + self.field_1b18 - %shield_per_instance%), 0) + self.field_1b18) : 0"
      }
     ]
    }
@@ -95436,7 +95468,7 @@
     {
      "function": "MODIFIER_PROPERTY_TOTAL_CONSTANT_BLOCK",
      "handler": "GetModifierTotal_ConstantBlock",
-     "formula": "params.target ~= parent ? 0 : params.attacker == parent ? 0 : parent:IsHero() ? (%minimum_damage% > params.damage ? 0 : math.min(self:GetStackCount() * %damage_reduction%, %max_damage_reduction%) * params.damage / 100) : not parent:FindModifierByName(\"modifier_visage_gravekeepers_cloak_secondary\") ? 0 : %minimum_damage_familiars% > params.damage ? 0 : math.min(self:GetStackCount() * %damage_reduction%, %max_damage_reduction%) * params.damage / 100",
+     "formula": "params.target ~= parent ? 0 : params.attacker == parent ? 0 : params.attacker:IsControllableByAnyPlayer() ? (parent:IsHero() ? (not parent:IsIllusion() ? (%minimum_damage% > params.damage ? 0 : math.min(self:GetStackCount() * %damage_reduction%, %max_damage_reduction%) * params.damage / 100) : not parent:FindModifierByName(\"modifier_visage_gravekeepers_cloak_secondary\") ? 0 : %minimum_damage_familiars% > params.damage ? 0 : math.min(self:GetStackCount() * %damage_reduction%, %max_damage_reduction%) * params.damage / 100) : not parent:FindModifierByName(\"modifier_visage_gravekeepers_cloak_secondary\") ? 0 : %minimum_damage_familiars% > params.damage ? 0 : math.min(self:GetStackCount() * %damage_reduction%, %max_damage_reduction%) * params.damage / 100) : params.attacker:IsHero() ? (parent:IsHero() ? (not parent:IsIllusion() ? (%minimum_damage% > params.damage ? 0 : math.min(self:GetStackCount() * %damage_reduction%, %max_damage_reduction%) * params.damage / 100) : not parent:FindModifierByName(\"modifier_visage_gravekeepers_cloak_secondary\") ? 0 : %minimum_damage_familiars% > params.damage ? 0 : math.min(self:GetStackCount() * %damage_reduction%, %max_damage_reduction%) * params.damage / 100) : not parent:FindModifierByName(\"modifier_visage_gravekeepers_cloak_secondary\") ? 0 : %minimum_damage_familiars% > params.damage ? 0 : math.min(self:GetStackCount() * %damage_reduction%, %max_damage_reduction%) * params.damage / 100) : 0",
      "status": "partial",
      "specials": [
       "damage_reduction",

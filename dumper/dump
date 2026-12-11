@@ -1,13 +1,13 @@
-ClientVersion=7022
-ServerVersion=7022
+ClientVersion=7026
+ServerVersion=7026
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11327836
-VersionDate=Dec 09 2026
-VersionTime=16:53:43
+SourceRevision=11333096
+VersionDate=Dec 10 2026
+VersionTime=17:29:28
 $> script_reload
 Initializing script VM...
 ...done
@@ -743,7 +743,6 @@ Initializing script VM...
     "description":"#UniqueString:Generate a string guaranteed to be unique across the life of the script VM, with an optional root string. Useful for adding data to tables when not sure what keys are already in use in that table.",
     "kind":"function",
     "name":"DoUniqueString",
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "returns":"string"
   },{
     "args":[{
@@ -988,6 +987,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "returns":"table"
   },{
     "args":[{
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
         "type":"int"
       },{
         "type":"<unknown>"
@@ -32076,10 +32076,6 @@ Initializing script VM...
     "value":1796
   },{
     "kind":"constant",
-    "name":"ACT_DOTA_CAST5_STATUE",
-    "value":1798
-  },{
-    "kind":"constant",
     "name":"ACT_DOTA_CAST_ABILITY_1",
     "value":1510
   },{
@@ -32193,7 +32189,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FENCE",
-    "value":1801
+    "value":1811
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FORGE_SPIRIT",
@@ -32353,7 +32349,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CYCLONE",
-    "value":1811
+    "value":1798
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DAGON",
@@ -32529,7 +32525,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_IMPALE",
-    "value":1812
+    "value":1799
   },{
     "kind":"constant",
     "name":"ACT_DOTA_INTRO",
@@ -32653,7 +32649,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_LOADOUT_STATUE",
-    "value":1808
+    "value":1806
   },{
     "kind":"constant",
     "name":"ACT_DOTA_LOOK_AROUND",
@@ -32797,7 +32793,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RADIANT_CREEP_HAMMER",
-    "value":1803
+    "value":1808
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RATTLETRAP_BATTERYASSAULT",
@@ -32837,7 +32833,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_IN",
-    "value":1799
+    "value":1809
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_LOOP",
@@ -32849,7 +32845,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_OUT",
-    "value":1800
+    "value":1810
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_START",
@@ -32869,7 +32865,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RUN_ALT",
-    "value":1809
+    "value":1805
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RUN_RARE",
@@ -32957,7 +32953,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_SPWN",
-    "value":1804
+    "value":1812
   },{
     "kind":"constant",
     "name":"ACT_DOTA_STARTLE",
@@ -33060,6 +33056,10 @@ Initializing script VM...
     "value":1557
   },{
     "kind":"constant",
+    "name":"ACT_DOTA_TORRENT",
+    "value":1800
+  },{
+    "kind":"constant",
     "name":"ACT_DOTA_TRANSITION",
     "value":1731
   },{
@@ -33121,7 +33121,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_VOODOO_REST",
-    "value":1810
+    "value":1801
   },{
     "kind":"constant",
     "name":"ACT_DOTA_WAIT_IDLE",
@@ -42952,19 +42952,19 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_a",
-    "value":1805
+    "value":1802
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_b",
-    "value":1806
+    "value":1803
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_c",
-    "value":1807
+    "value":1804
   },{
     "kind":"constant",
     "name":"radiant_melee_mars_shieldbash",
-    "value":1802
+    "value":1807
   },{
     "extend":"C_BaseModelEntity",
     "kind":"class",
@@ -49673,7 +49673,9 @@ modifier_item_dark_carnival_relic_ishkafels_kaleidoscope_zone
 modifier_item_dark_carnival_relic_ishkafels_kaleidoscope_slow
 modifier_item_dark_carnival_relic_pocket_mirror
 modifier_dawnbreaker_break_of_dawn_dc
+modifier_dawnbreaker_solar_guardian_debuff_immune_dc
 modifier_item_dark_carnival_relic_gleaming_hammer
+modifier_dawnbreaker_fire_wreath_ignore_celestial_hammer
 modifier_item_dark_carnival_relic_sunward_armor
 modifier_item_dark_carnival_relic_pulsar_explosion
 modifier_item_dark_carnival_relic_pulsar_explosion_hammer
@@ -54029,7 +54031,7 @@ modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.395837
+Time: 0.391357
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list
@@ -55530,7 +55532,6 @@ dota_hero_bex_gib_color_default                                                 
 dota_hero_bex_gib_color_howling_mass                                             : 188 255 57       : sv, cl, rep, cheat               : Pudge arcana: color of gibs during ultimate.
 dota_hero_blob_ball_radius                                                       : 130              : sv, cl, rep, cheat               : Size of ball ultimate. Use for rolling math. Should match the approximate radius in the source art.
 dota_hero_blob_ball_vertical_offset                                              : -20              : sv, cl, rep, cheat               : Vertical offset for ball ultimate. Used to tweak the ball's vertical position. Some interpenetration is desired.
-dota_hero_blob_madness_audio_warning_threshold                                   : 80               : sv, cl, rep, cheat               : Play an audio warning when this madness threshold is crossed.
 dota_hero_blob_madness_on_attack_override                                        : -1               : sv, cl, rep, cheat               : Override how much madness should be applied with right clicks. Useful for setting up Madness scenarios in testing.
 dota_hero_blob_radial_shriek_debug                                               : false            : sv, cl, rep, cheat               : Debug visualization for radial shrieking during ultimate.
 dota_hero_blob_tentacle_attach_point_debug                                       : false            : sv, cl, rep, cheat               : Debug visualization for tentacle attach points on client.
@@ -59408,7 +59409,7 @@ writeip                                                                         
 writekeybindings                                                                 : cmd              : release                          : Saves current key bindings to disk.
 zoom_sensitivity_ratio                                                           : 1                : cl, a, per_user                  : Additional mouse sensitivity scale factor applied when FOV is zoomed in.
 --------------
-5373 total convars/concommands
+5372 total convars/concommands
 $> cl_panorama_typescript_declarations
 interface CPanoramaScript_GameEvents
 {
