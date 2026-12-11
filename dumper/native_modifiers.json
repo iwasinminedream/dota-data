@@ -1,5 +1,5 @@
 {
- "version": "7026",
+ "version": "7028",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -17996,7 +17996,7 @@
     "field_1b24": [
      {
       "in": "OnCreated",
-      "value": "6500160410 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
+      "value": "6500176794 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
      }
     ]
    }
@@ -40336,11 +40336,8 @@
     {
      "function": "MODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT",
      "handler": "GetModifierIncomingDamageConstant",
-     "formula": "params.report_max == 0 ? (params[0x10] ~= 0 ? ? : params.do_not_consume ~= 0 ? ? : 0 >= params.damage ? 0 : 0 >= math.min(params.damage, self.field_1b2c) ? 0 : -math.min(params.damage, self.field_1b2c)) : %health_to_barrier_pct% >= 100 ? 0 : ?",
-     "status": "partial",
-     "specials": [
-      "health_to_barrier_pct"
-     ]
+     "formula": "params.report_max == 0 ? (params[0x10] ~= 0 ? ? : params.do_not_consume ~= 0 ? ? : 0 >= params.damage ? 0 : 0 >= math.min(params.damage, self.field_1b2c) ? 0 : -math.min(params.damage, self.field_1b2c)) : self.field_1b30",
+     "status": "partial"
     },
     {
      "function": "MODIFIER_EVENT_ON_CUSTOM1",
@@ -40355,15 +40352,29 @@
      },
      {
       "in": "MODIFIER_EVENT_ON_CUSTOM1",
-      "value": "%health_to_barrier_pct% >= 100 ? 0 : ?"
+      "value": "parent:IsHero() ? (? == 65535 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : ? == ? + (? + ? * 2) * 8 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30"
      },
      {
       "in": "OnIntervalThink",
-      "value": "%health_to_barrier_pct% >= 100 ? 0 : ?"
+      "value": "parent:IsHero() ? (? == 65535 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : ? == ? + (? + ? * 2) * 8 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : ? >= 0 ? ? : 0) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30"
      },
      {
       "in": "vfunc_86",
-      "value": "%health_to_barrier_pct% >= 100 ? 0 : ?"
+      "value": "parent:IsHero() ? (? == 65535 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : ? == ? + (? + ? * 2) * 8 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30"
+     }
+    ],
+    "field_1b30": [
+     {
+      "in": "MODIFIER_EVENT_ON_CUSTOM1",
+      "value": "parent:IsHero() ? (? == 65535 ? (? >= 0 ? ? : 0) : ? == ? + (? + ? * 2) * 8 ? (? >= 0 ? ? : 0) : ? >= 0 ? ? : 0) : ? >= 0 ? ? : 0"
+     },
+     {
+      "in": "OnIntervalThink",
+      "value": "parent:IsHero() ? (? == 65535 ? (? >= 0 ? ? : 0) : ? == ? + (? + ? * 2) * 8 ? (? >= 0 ? ? : 0) : ? >= 0 ? ? : 0) : ? >= 0 ? ? : 0"
+     },
+     {
+      "in": "vfunc_86",
+      "value": "parent:IsHero() ? (? == 65535 ? (? >= 0 ? ? : 0) : ? == ? + (? + ? * 2) * 8 ? (? >= 0 ? ? : 0) : ? >= 0 ? ? : 0) : ? >= 0 ? ? : 0"
      }
     ]
    }

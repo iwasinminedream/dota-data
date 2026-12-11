@@ -1,0 +1,147 @@
+{
+  "version": "7028",
+  "date": "Dec 11 2026",
+  "time": "13:11:15",
+  "changes": {
+    "Native Modifier Functions": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_veil_of_avernus.MODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT",
+          "changes": {
+            "value": {
+              "old": "params.report_max == 0 ? (params[0x10] ~= 0 ? ? : params.do_not_consume ~= 0 ? ? : 0 >= params.damage ? 0 : 0 >= math.min(params.damage, self.field_1b2c) ? 0 : -math.min(params.damage, self.field_1b2c)) : %health_to_barrier_pct% >= 100 ? 0 : ?",
+              "new": "params.report_max == 0 ? (params[0x10] ~= 0 ? ? : params.do_not_consume ~= 0 ? ? : 0 >= params.damage ? 0 : 0 >= math.min(params.damage, self.field_1b2c) ? 0 : -math.min(params.damage, self.field_1b2c)) : self.field_1b30"
+            }
+          }
+        },
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_item_dark_carnival_relic_veil_of_avernus.MODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT",
+          "changes": {
+            "value": {
+              "old": "params.report_max == 0 ? (params[0x10] ~= 0 ? ? : params.do_not_consume ~= 0 ? ? : 0) : %health_to_barrier_pct% >= 100 ? 0 : ?",
+              "new": "params.report_max == 0 ? (params[0x10] ~= 0 ? ? : params.do_not_consume ~= 0 ? ? : 0) : ?"
+            }
+          }
+        },
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_item_invisibility_edge_windwalk.MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE_POST_CRIT",
+          "changes": {
+            "value": {
+              "old": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549332088 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
+              "new": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549336136 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%"
+            }
+          }
+        },
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_sniper_keen_scope.MODIFIER_PROPERTY_PROCATTACK_BONUS_DAMAGE_PHYSICAL",
+          "changes": {
+            "value": {
+              "old": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549332088 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
+              "new": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549336136 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0"
+            }
+          }
+        }
+      ]
+    },
+    "Console Variables": {
+      "added": [
+        {
+          "type": "convar",
+          "name": "dota_suggest_learn_spew_talents"
+        }
+      ],
+      "removed": [],
+      "changed": []
+    },
+    "Engine Enums": {
+      "added": [
+        {
+          "type": "enum_member",
+          "enum": "Activity",
+          "name": "ACT_VR_PISTOL_CLIP_IN_SLIDE_BACK"
+        }
+      ],
+      "removed": [
+        {
+          "type": "enum_member",
+          "enum": "Activity",
+          "name": "ACT_MP_GESTURE_VC_NODYES_ITEM2"
+        }
+      ],
+      "changed": []
+    },
+    "Localization": {
+      "added": [
+        {
+          "type": "localization",
+          "name": "DOTA_RP_PLAYING_DARK_CARNIVAL_MATCH_INSANITY",
+          "value": "Midway of Madness: Insanity %s1"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_RP_PLAYING_DARK_CARNIVAL_MATCH_INSANITY_STAGE",
+          "value": "Midway of Madness: Insanity %s1 - %s2"
+        },
+        {
+          "type": "localization",
+          "name": "#DOTA_RP_PLAYING_DARK_CARNIVAL_MATCH_INSANITY",
+          "value": "Midway of Madness: Insanity %param0%"
+        },
+        {
+          "type": "localization",
+          "name": "#DOTA_RP_PLAYING_DARK_CARNIVAL_MATCH_INSANITY_STAGE",
+          "value": "Midway of Madness: Insanity %param0% - {%param1%}"
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_funhouse_event_npc_tubby_grow_Description",
+          "changes": {
+            "value": {
+              "old": "Gain 25% Max HP but lose 25 Movement Speed",
+              "new": "Gain 25% Max HP but lose 15 Movement Speed"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_funhouse_event_npc_tubby_shrink_Description",
+          "changes": {
+            "value": {
+              "old": "Gain 65 Movement Speed but lose 15% Max HP",
+              "new": "Gain 65 Movement Speed but lose 10% Max HP"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_funhouse_event_npc_tonko_cooldown_reduction_Description",
+          "changes": {
+            "value": {
+              "old": "Gain 9% Cooldown Reduction but lose 45 Area of Effect",
+              "new": "Gain 9% Cooldown Reduction but lose 30 Area of Effect"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "npc_dota_dark_carnival_funhouse_event_npc_tonko_aoe_bonus_Description",
+          "changes": {
+            "value": {
+              "old": "Gain 60 Area of Effect but lose 11% Cooldown Reduction",
+              "new": "Gain 65 Area of Effect but lose 8% Cooldown Reduction"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

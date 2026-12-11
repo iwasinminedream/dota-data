@@ -1,13 +1,13 @@
-ClientVersion=7026
-ServerVersion=7026
+ClientVersion=7028
+ServerVersion=7028
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11333096
-VersionDate=Dec 10 2026
-VersionTime=17:29:28
+SourceRevision=11335367
+VersionDate=Dec 11 2026
+VersionTime=13:11:15
 $> script_reload
 Initializing script VM...
 ...done
@@ -780,6 +780,7 @@ Initializing script VM...
         "type":"int"
       },{
         "type":"bool"
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
       },{
         "type":"Vector"
       }],
@@ -987,7 +988,6 @@ Initializing script VM...
     "returns":"table"
   },{
     "args":[{
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
         "type":"int"
       },{
         "type":"<unknown>"
@@ -54031,7 +54031,7 @@ modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.391357
+Time: 0.415688
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list
@@ -56436,6 +56436,7 @@ dota_suggest_learn_spew_items                                                   
 dota_suggest_learn_spew_lanes                                                    : false            : sv                               : 
 dota_suggest_learn_spew_pregame_items                                            : false            : sv                               : 
 dota_suggest_learn_spew_rank_prediction                                          : false            : sv                               : 
+dota_suggest_learn_spew_talents                                                  : false            : sv                               : 
 dota_suggest_learn_spew_win_probability                                          : false            : sv                               : 
 dota_suggest_learn_toobusy_backoff_s                                             : 10               : sv                               : 
 dota_suggest_learn_win_probability_interval                                      : 15               : sv                               : 
@@ -59409,7 +59410,7 @@ writeip                                                                         
 writekeybindings                                                                 : cmd              : release                          : Saves current key bindings to disk.
 zoom_sensitivity_ratio                                                           : 1                : cl, a, per_user                  : Additional mouse sensitivity scale factor applied when FOV is zoomed in.
 --------------
-5372 total convars/concommands
+5373 total convars/concommands
 $> cl_panorama_typescript_declarations
 interface CPanoramaScript_GameEvents
 {

@@ -1,5 +1,5 @@
 {
- "version": "7026",
+ "version": "7028",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -19842,7 +19842,7 @@
     "field_1b24": [
      {
       "in": "OnCreated",
-      "value": "6500160410 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
+      "value": "6500176794 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
      }
     ]
    }
@@ -44073,17 +44073,11 @@
     {
      "function": "MODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT",
      "handler": "GetModifierIncomingDamageConstant",
-     "formula": "params.report_max == 0 ? (params[0x10] ~= 0 ? ? : params.do_not_consume ~= 0 ? ? : 0 >= params.damage ? 0 : 0 >= math.min(params.damage, self.field_1b2c) ? 0 : -math.min(params.damage, self.field_1b2c)) : %health_to_barrier_pct% >= 100 ? 0 : ?",
+     "formula": "params.report_max == 0 ? (params[0x10] ~= 0 ? ? : params.do_not_consume ~= 0 ? ? : 0 >= params.damage ? 0 : 0 >= math.min(params.damage, self.field_1b2c) ? 0 : -math.min(params.damage, self.field_1b2c)) : self.field_1b30",
      "status": "partial",
-     "specials": [
-      "health_to_barrier_pct"
-     ],
      "client": {
-      "formula": "params.report_max == 0 ? (params[0x10] ~= 0 ? ? : params.do_not_consume ~= 0 ? ? : 0) : %health_to_barrier_pct% >= 100 ? 0 : ?",
-      "status": "partial",
-      "specials": [
-       "health_to_barrier_pct"
-      ]
+      "formula": "params.report_max == 0 ? (params[0x10] ~= 0 ? ? : params.do_not_consume ~= 0 ? ? : 0) : ?",
+      "status": "partial"
      }
     },
     {
@@ -44099,15 +44093,29 @@
      },
      {
       "in": "MODIFIER_EVENT_ON_CUSTOM1",
-      "value": "%health_to_barrier_pct% >= 100 ? 0 : ?"
+      "value": "parent:IsHero() ? (? == 65535 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : ? == ? + (? + ? * 2) * 8 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30"
      },
      {
       "in": "OnIntervalThink",
-      "value": "%health_to_barrier_pct% >= 100 ? 0 : ?"
+      "value": "parent:IsHero() ? (? == 65535 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : ? == ? + (? + ? * 2) * 8 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : ? >= 0 ? ? : 0) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30"
      },
      {
       "in": "vfunc_86",
-      "value": "%health_to_barrier_pct% >= 100 ? 0 : ?"
+      "value": "parent:IsHero() ? (? == 65535 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : ? == ? + (? + ? * 2) * 8 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30"
+     }
+    ],
+    "field_1b30": [
+     {
+      "in": "MODIFIER_EVENT_ON_CUSTOM1",
+      "value": "parent:IsHero() ? (? == 65535 ? (? >= 0 ? ? : 0) : ? == ? + (? + ? * 2) * 8 ? (? >= 0 ? ? : 0) : ? >= 0 ? ? : 0) : ? >= 0 ? ? : 0"
+     },
+     {
+      "in": "OnIntervalThink",
+      "value": "parent:IsHero() ? (? == 65535 ? (? >= 0 ? ? : 0) : ? == ? + (? + ? * 2) * 8 ? (? >= 0 ? ? : 0) : ? >= 0 ? ? : 0) : ? >= 0 ? ? : 0"
+     },
+     {
+      "in": "vfunc_86",
+      "value": "parent:IsHero() ? (? == 65535 ? (? >= 0 ? ? : 0) : ? == ? + (? + ? * 2) * 8 ? (? >= 0 ? ? : 0) : ? >= 0 ? ? : 0) : ? >= 0 ? ? : 0"
      }
     ]
    }
@@ -52800,7 +52808,7 @@
       "windwalk_bonus_damage"
      ],
      "client": {
-      "formula": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549332088 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
+      "formula": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549336136 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
       "status": "partial",
       "specials": [
        "windwalk_bonus_damage"
@@ -93830,7 +93838,7 @@
       "bonus_damage_for_range"
      ],
      "client": {
-      "formula": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549332088 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
+      "formula": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549336136 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
       "status": "partial",
       "specials": [
        "bonus_damage_distance",
