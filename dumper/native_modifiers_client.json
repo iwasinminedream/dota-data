@@ -1,5 +1,5 @@
 {
- "version": "7028",
+ "version": "7029",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -12849,10 +12849,24 @@
     }
    ]
   },
-  "modifier_dark_carnival_elite_clumsy_net_incoming": {
-   "class": "CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Incoming",
+  "modifier_dark_carnival_elite_clumsy_net_thinker": {
+   "class": "CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Thinker",
    "bases": [],
-   "functions": []
+   "functions": [],
+   "states": [
+    {
+     "state": "MODIFIER_STATE_INVULNERABLE",
+     "value": true
+    },
+    {
+     "state": "MODIFIER_STATE_UNSELECTABLE",
+     "value": true
+    },
+    {
+     "state": "MODIFIER_STATE_NO_HEALTH_BAR",
+     "value": true
+    }
+   ]
   },
   "modifier_dark_carnival_elite_decay": {
    "class": "CDOTA_Modifier_DarkCarnival_Elite_Decay",
@@ -12868,6 +12882,12 @@
      "handler": "GetModifierBonusStats_Strength",
      "formula": "-self:GetStackCount()",
      "status": "formula"
+    },
+    {
+     "function": "MODIFIER_PROPERTY_MODEL_SCALE",
+     "handler": "GetModifierModelScale",
+     "formula": "self.field_1b2c",
+     "status": "formula"
     }
    ]
   },
@@ -12879,6 +12899,12 @@
      "function": "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS",
      "handler": "GetModifierBonusStats_Strength",
      "formula": "-self:GetStackCount()",
+     "status": "formula"
+    },
+    {
+     "function": "MODIFIER_PROPERTY_MODEL_SCALE",
+     "handler": "GetModifierModelScale",
+     "formula": "self.field_1b28",
      "status": "formula"
     }
    ]
@@ -46220,7 +46246,7 @@
     {
      "function": "MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE_POST_CRIT",
      "handler": "GetModifierPreAttack_BonusDamagePostCrit",
-     "formula": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549336136 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
+     "formula": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549336392 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
      "status": "partial",
      "specials": [
       "windwalk_bonus_damage"
@@ -81636,7 +81662,7 @@
     {
      "function": "MODIFIER_PROPERTY_PROCATTACK_BONUS_DAMAGE_PHYSICAL",
      "handler": "GetModifierProcAttack_BonusDamage_Physical",
-     "formula": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549336136 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
+     "formula": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549336392 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
      "status": "partial",
      "specials": [
       "bonus_damage_distance",

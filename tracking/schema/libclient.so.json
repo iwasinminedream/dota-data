@@ -6221,29 +6221,37 @@
 {"name":"CDOTA_Modifier_DarkCarnival_Elite_Clumsy","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"interval","type":"float32","offset":6936,"metadata":[]},
  {"name":"radius","type":"float32","offset":6940,"metadata":[]},
- {"name":"net_speed","type":"float32","offset":6944,"metadata":[]},
- {"name":"root_duration","type":"float32","offset":6948,"metadata":[]},
- {"name":"damage_pct","type":"float32","offset":6952,"metadata":[]},
- {"name":"m_hLastTarget","type":"CHandle< C_BaseEntity >","offset":6956,"metadata":[]},
- {"name":"m_flNextNetTime","type":"GameTime_t","offset":6960,"metadata":[]}]},
+ {"name":"net_delay","type":"float32","offset":6944,"metadata":[]},
+ {"name":"net_radius","type":"float32","offset":6948,"metadata":[]},
+ {"name":"root_duration","type":"float32","offset":6952,"metadata":[]},
+ {"name":"damage_pct","type":"float32","offset":6956,"metadata":[]},
+ {"name":"m_hLastTarget","type":"CHandle< C_BaseEntity >","offset":6960,"metadata":[]},
+ {"name":"m_flNextNetTime","type":"GameTime_t","offset":6964,"metadata":[]}]},
 {"name":"CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Incoming","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
- {"name":"root_duration","type":"float32","offset":6936,"metadata":[]},
- {"name":"damage","type":"float32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_DarkCarnival_Elite_Decay","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
+{"name":"CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Thinker","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
+ {"name":"net_radius","type":"float32","offset":6936,"metadata":[]},
+ {"name":"root_duration","type":"float32","offset":6940,"metadata":[]},
+ {"name":"damage","type":"float32","offset":6944,"metadata":[]}]},
+{"name":"CDOTA_Modifier_DarkCarnival_Elite_Decay","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"aura_radius","type":"float32","offset":6936,"metadata":[]},
  {"name":"strength_drain_per_second","type":"float32","offset":6940,"metadata":[]},
  {"name":"min_strength_pct","type":"float32","offset":6944,"metadata":[]},
- {"name":"strength_recovery_per_second","type":"float32","offset":6948,"metadata":[]}]},
-{"name":"CDOTA_Modifier_DarkCarnival_Elite_Decay_Aura","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
+ {"name":"strength_recovery_per_second","type":"float32","offset":6948,"metadata":[]},
+ {"name":"min_model_scale_pct","type":"float32","offset":6952,"metadata":[]}]},
+{"name":"CDOTA_Modifier_DarkCarnival_Elite_Decay_Aura","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"strength_drain_per_second","type":"float32","offset":6936,"metadata":[]},
  {"name":"min_strength_pct","type":"float32","offset":6940,"metadata":[]},
  {"name":"strength_recovery_per_second","type":"float32","offset":6944,"metadata":[]},
- {"name":"m_flInitialDrain","type":"float32","offset":6948,"metadata":[]}]},
-{"name":"CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
+ {"name":"min_model_scale_pct","type":"float32","offset":6948,"metadata":[]},
+ {"name":"m_flInitialDrain","type":"float32","offset":6952,"metadata":[]},
+ {"name":"m_flModelScalePct","type":"float32","offset":6956,"metadata":[]}]},
+{"name":"CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"strength_recovery_per_second","type":"float32","offset":6936,"metadata":[]},
- {"name":"m_flDrain","type":"float32","offset":6940,"metadata":[]},
- {"name":"m_flLastThink","type":"GameTime_t","offset":6944,"metadata":[]}]},
+ {"name":"min_strength_pct","type":"float32","offset":6940,"metadata":[]},
+ {"name":"min_model_scale_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"m_flDrain","type":"float32","offset":6948,"metadata":[]},
+ {"name":"m_flModelScalePct","type":"float32","offset":6952,"metadata":[]},
+ {"name":"m_flLastThink","type":"GameTime_t","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_DarkCarnival_Elite_Disable","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"interval","type":"float32","offset":6936,"metadata":[]},
  {"name":"search_radius","type":"float32","offset":6940,"metadata":[]},

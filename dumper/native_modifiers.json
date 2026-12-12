@@ -1,5 +1,5 @@
 {
- "version": "7028",
+ "version": "7029",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -13620,10 +13620,24 @@
     }
    ]
   },
-  "modifier_dark_carnival_elite_clumsy_net_incoming": {
-   "class": "CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Incoming",
+  "modifier_dark_carnival_elite_clumsy_net_thinker": {
+   "class": "CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Thinker",
    "bases": [],
-   "functions": []
+   "functions": [],
+   "states": [
+    {
+     "state": "MODIFIER_STATE_INVULNERABLE",
+     "value": true
+    },
+    {
+     "state": "MODIFIER_STATE_UNSELECTABLE",
+     "value": true
+    },
+    {
+     "state": "MODIFIER_STATE_NO_HEALTH_BAR",
+     "value": true
+    }
+   ]
   },
   "modifier_dark_carnival_elite_decay": {
    "class": "CDOTA_Modifier_DarkCarnival_Elite_Decay",
@@ -13639,8 +13653,22 @@
      "handler": "GetModifierBonusStats_Strength",
      "formula": "-self:GetStackCount()",
      "status": "formula"
+    },
+    {
+     "function": "MODIFIER_PROPERTY_MODEL_SCALE",
+     "handler": "GetModifierModelScale",
+     "formula": "self.field_1b2c",
+     "status": "formula"
     }
-   ]
+   ],
+   "fields": {
+    "field_1b2c": [
+     {
+      "in": "OnIntervalThink",
+      "value": "0 >= (1 - ? / 100) * (parent:GetStrength() + self:GetStackCount()) ? 0 : 0 >= ? ? 0 : math.min(? / ((1 - ? / 100) * (parent:GetStrength() + self:GetStackCount())), 1) * -(100 - caster:FindModifierByName(\"modifier_dark_carnival_elite_decay\"):GetNumAttackers())"
+     }
+    ]
+   }
   },
   "modifier_dark_carnival_elite_decay_recovery": {
    "class": "CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery",
@@ -13651,8 +13679,26 @@
      "handler": "GetModifierBonusStats_Strength",
      "formula": "-self:GetStackCount()",
      "status": "formula"
+    },
+    {
+     "function": "MODIFIER_PROPERTY_MODEL_SCALE",
+     "handler": "GetModifierModelScale",
+     "formula": "self.field_1b28",
+     "status": "formula"
     }
-   ]
+   ],
+   "fields": {
+    "field_1b28": [
+     {
+      "in": "OnCreated",
+      "value": "kv.model_scale_pct"
+     },
+     {
+      "in": "OnIntervalThink",
+      "value": "parent:IsHero() ? (0 >= (1 - (kv.min_strength_pct or 40) / 100) * (parent:GetStrength() + ?) ? 0 : 0 >= ? ? 0 : math.min(? / ((1 - (kv.min_strength_pct or 40) / 100) * (parent:GetStrength() + ?)), 1) * -(100 - (kv.min_model_scale_pct or 50))) : 0 >= (1 - (kv.min_strength_pct or 40) / 100) * (parent:GetStrength() + ?) ? 0 : 0 >= ? ? 0 : math.min(? / ((1 - (kv.min_strength_pct or 40) / 100) * (parent:GetStrength() + ?)), 1) * -(100 - (kv.min_model_scale_pct or 50))"
+     }
+    ]
+   }
   },
   "modifier_dark_carnival_elite_disable": {
    "class": "CDOTA_Modifier_DarkCarnival_Elite_Disable",
@@ -17996,7 +18042,7 @@
     "field_1b24": [
      {
       "in": "OnCreated",
-      "value": "6500176794 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
+      "value": "6500180890 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
      }
     ]
    }

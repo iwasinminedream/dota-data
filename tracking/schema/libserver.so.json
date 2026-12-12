@@ -8139,10 +8139,10 @@
  {"name":"m_nPendingOptionalObjectiveVIPIndex","type":"int32","offset":6872,"metadata":[]},
  {"name":"m_nNextEventNPCGoldReward","type":"int32","offset":6876,"metadata":[]},
  {"name":"m_nSouvenirDealerVisits","type":"int32","offset":6880,"metadata":[]},
- {"name":"m_bBossIntroActive","type":"bool","offset":6916,"metadata":[]},
- {"name":"m_bBossCinematicIsIntro","type":"bool","offset":6917,"metadata":[]},
- {"name":"m_bRoomEntranceDoorOpenForCinematic","type":"bool","offset":6918,"metadata":[]},
- {"name":"m_flBossIntroEndTime","type":"GameTime_t","offset":6920,"metadata":[]},
+ {"name":"m_bBossIntroActive","type":"bool","offset":6920,"metadata":[]},
+ {"name":"m_bBossCinematicIsIntro","type":"bool","offset":6921,"metadata":[]},
+ {"name":"m_bRoomEntranceDoorOpenForCinematic","type":"bool","offset":6922,"metadata":[]},
+ {"name":"m_flBossIntroEndTime","type":"GameTime_t","offset":6924,"metadata":[]},
  {"name":"m_flPreviousAirlockZapTimer","type":"float32","offset":6976,"metadata":[]},
  {"name":"m_bPreviousAirlockSealed","type":"bool","offset":6980,"metadata":[]},
  {"name":"m_nEliteBudgetAct","type":"int32","offset":6984,"metadata":[]},
@@ -12595,29 +12595,37 @@
 {"name":"CDOTA_Modifier_DarkCarnival_Elite_Clumsy","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"interval","type":"float32","offset":6936,"metadata":[]},
  {"name":"radius","type":"float32","offset":6940,"metadata":[]},
- {"name":"net_speed","type":"float32","offset":6944,"metadata":[]},
- {"name":"root_duration","type":"float32","offset":6948,"metadata":[]},
- {"name":"damage_pct","type":"float32","offset":6952,"metadata":[]},
- {"name":"m_hLastTarget","type":"CHandle< CBaseEntity >","offset":6956,"metadata":[]},
- {"name":"m_flNextNetTime","type":"GameTime_t","offset":6960,"metadata":[]}]},
+ {"name":"net_delay","type":"float32","offset":6944,"metadata":[]},
+ {"name":"net_radius","type":"float32","offset":6948,"metadata":[]},
+ {"name":"root_duration","type":"float32","offset":6952,"metadata":[]},
+ {"name":"damage_pct","type":"float32","offset":6956,"metadata":[]},
+ {"name":"m_hLastTarget","type":"CHandle< CBaseEntity >","offset":6960,"metadata":[]},
+ {"name":"m_flNextNetTime","type":"GameTime_t","offset":6964,"metadata":[]}]},
 {"name":"CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Incoming","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
- {"name":"root_duration","type":"float32","offset":6936,"metadata":[]},
- {"name":"damage","type":"float32","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_DarkCarnival_Elite_Decay","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
+{"name":"CDOTA_Modifier_DarkCarnival_Elite_Clumsy_Net_Thinker","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
+ {"name":"net_radius","type":"float32","offset":6936,"metadata":[]},
+ {"name":"root_duration","type":"float32","offset":6940,"metadata":[]},
+ {"name":"damage","type":"float32","offset":6944,"metadata":[]}]},
+{"name":"CDOTA_Modifier_DarkCarnival_Elite_Decay","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"aura_radius","type":"float32","offset":6936,"metadata":[]},
  {"name":"strength_drain_per_second","type":"float32","offset":6940,"metadata":[]},
  {"name":"min_strength_pct","type":"float32","offset":6944,"metadata":[]},
- {"name":"strength_recovery_per_second","type":"float32","offset":6948,"metadata":[]}]},
-{"name":"CDOTA_Modifier_DarkCarnival_Elite_Decay_Aura","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
+ {"name":"strength_recovery_per_second","type":"float32","offset":6948,"metadata":[]},
+ {"name":"min_model_scale_pct","type":"float32","offset":6952,"metadata":[]}]},
+{"name":"CDOTA_Modifier_DarkCarnival_Elite_Decay_Aura","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"strength_drain_per_second","type":"float32","offset":6936,"metadata":[]},
  {"name":"min_strength_pct","type":"float32","offset":6940,"metadata":[]},
  {"name":"strength_recovery_per_second","type":"float32","offset":6944,"metadata":[]},
- {"name":"m_flInitialDrain","type":"float32","offset":6948,"metadata":[]}]},
-{"name":"CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
+ {"name":"min_model_scale_pct","type":"float32","offset":6948,"metadata":[]},
+ {"name":"m_flInitialDrain","type":"float32","offset":6952,"metadata":[]},
+ {"name":"m_flModelScalePct","type":"float32","offset":6956,"metadata":[]}]},
+{"name":"CDOTA_Modifier_DarkCarnival_Elite_Decay_Recovery","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"strength_recovery_per_second","type":"float32","offset":6936,"metadata":[]},
- {"name":"m_flDrain","type":"float32","offset":6940,"metadata":[]},
- {"name":"m_flLastThink","type":"GameTime_t","offset":6944,"metadata":[]}]},
+ {"name":"min_strength_pct","type":"float32","offset":6940,"metadata":[]},
+ {"name":"min_model_scale_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"m_flDrain","type":"float32","offset":6948,"metadata":[]},
+ {"name":"m_flModelScalePct","type":"float32","offset":6952,"metadata":[]},
+ {"name":"m_flLastThink","type":"GameTime_t","offset":6956,"metadata":[]}]},
 {"name":"CDOTA_Modifier_DarkCarnival_Elite_Disable","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"interval","type":"float32","offset":6936,"metadata":[]},
  {"name":"search_radius","type":"float32","offset":6940,"metadata":[]},
@@ -17787,10 +17795,12 @@
  {"name":"bonus_movespeed_pct","type":"float32","offset":6936,"metadata":[]},
  {"name":"bonus_damage_amp_pct","type":"float32","offset":6940,"metadata":[]},
  {"name":"oracle_bonus_multiplier","type":"float32","offset":6944,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FatalBonds","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FatalBonds","size":7008,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
  {"name":"m_vecBondedUnits","type":"CUtlVector< CHandle< CBaseEntity > >","offset":6944,"metadata":[]},
- {"name":"bond_duration","type":"float32","offset":6968,"metadata":[]},
- {"name":"damage_share_pct","type":"float32","offset":6972,"metadata":[]}]},
+ {"name":"m_nDamageTick","type":"int32","offset":6992,"metadata":[]},
+ {"name":"m_nDamageAppliedThisTick","type":"int32","offset":6996,"metadata":[]},
+ {"name":"bond_duration","type":"float32","offset":7000,"metadata":[]},
+ {"name":"damage_share_pct","type":"float32","offset":7004,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FatalBonds_Bond","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FatespinnersThreads","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_FertileWraps","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
