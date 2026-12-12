@@ -1,0 +1,29 @@
+{
+  "version": "7030",
+  "date": "Dec 12 2026",
+  "time": "14:46:49",
+  "changes": {
+    "Native Modifier Functions": {
+      "added": [
+        {
+          "type": "modifier_state",
+          "name": "modifier_dark_carnival_cogliacci_respawn_box.MODIFIER_STATE_NO_UNIT_COLLISION",
+          "value": "true"
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dc_arcanists_armor_barrier.MODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT",
+          "changes": {
+            "value": {
+              "old": "params.report_max == 0 ? (params[0x10] ~= 0 ? self.field_1b18 : params.do_not_consume ~= 0 ? self.field_1b18 : params.damage_type ~= DAMAGE_TYPE_PURE ? 0 : self.field_1b18 <= 0 ? 0 : params.damage < self.field_1b18 ? -params.damage : -self.field_1b18) : parent:IsCreep() ? %barrier_block_creep% : %barrier_block%",
+              "new": "params.report_max == 0 ? (params[0x10] ~= 0 ? self.field_1b18 : params.do_not_consume ~= 0 ? self.field_1b18 : self.field_1b18 > 0 ? (params.damage < self.field_1b18 ? -params.damage : -self.field_1b18) : 0) : parent:IsCreep() ? %barrier_block_creep% : %barrier_block%"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

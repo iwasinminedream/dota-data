@@ -7922,7 +7922,8 @@
  {"name":"m_mapInteractionStartPos","type":"CUtlHashtable< PlayerID_t, VectorWS >","offset":7584,"metadata":[]},
  {"name":"m_mapPlayerGivenItem","type":"CUtlHashtable< PlayerID_t, CHandle< CBaseEntity > >","offset":7616,"metadata":[]}]},
 {"name":"CDOTA_DarkCarnival_FunhouseEventNPC_AugmentSmith","size":7688,"align":8,"flags":[353,0],"bases":[{"name":"CDOTA_DarkCarnival_FunhouseEventNPC","offset":0}],"metadata":[],"fields":[
- {"name":"m_bReturnVisit","type":"bool","offset":7680,"metadata":[]}]},
+ {"name":"m_bReturnVisit","type":"bool","offset":7680,"metadata":[]},
+ {"name":"m_bInstantReturn","type":"bool","offset":7681,"metadata":[]}]},
 {"name":"CDOTA_DarkCarnival_FunhouseEventNPC_AugmentTuner","size":7680,"align":8,"flags":[353,0],"bases":[{"name":"CDOTA_DarkCarnival_FunhouseEventNPC","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_DarkCarnival_FunhouseEventNPC_Bashy","size":7680,"align":8,"flags":[353,0],"bases":[{"name":"CDOTA_DarkCarnival_FunhouseEventNPC","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_DarkCarnival_FunhouseEventNPC_Ditto","size":7680,"align":8,"flags":[353,0],"bases":[{"name":"CDOTA_DarkCarnival_FunhouseEventNPC","offset":0}],"metadata":[],"fields":[]},
