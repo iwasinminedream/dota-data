@@ -1,0 +1,64 @@
+{
+  "version": "7031",
+  "date": "Dec 13 2026",
+  "time": "16:50:14",
+  "changes": {
+    "Lua Enums": {
+      "added": [
+        {
+          "type": "enum_member",
+          "enum": "GameActivity_t",
+          "name": "ACT_DOTA_CAST5_STATUE",
+          "value": 1804
+        }
+      ],
+      "removed": [],
+      "changed": []
+    },
+    "Panorama API": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "type": "method",
+          "name": "startTime",
+          "class": "Countdown",
+          "changes": {
+            "signature": {
+              "old": "startTime(_arg_1: number)",
+              "new": "startTime(_arg_1: unknown)"
+            }
+          }
+        },
+        {
+          "type": "method",
+          "name": "endTime",
+          "class": "Countdown",
+          "changes": {
+            "signature": {
+              "old": "endTime(_arg_1: number)",
+              "new": "endTime(_arg_1: unknown)"
+            }
+          }
+        }
+      ]
+    },
+    "Engine Enums": {
+      "added": [
+        {
+          "type": "enum_member",
+          "enum": "Activity",
+          "name": "ACT_MP_GESTURE_VC_NODYES_ITEM2"
+        }
+      ],
+      "removed": [
+        {
+          "type": "enum_member",
+          "enum": "Team",
+          "name": "DOTA_TEAM_CUSTOM"
+        }
+      ],
+      "changed": []
+    }
+  }
+}

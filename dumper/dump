@@ -1,13 +1,13 @@
-ClientVersion=7030
-ServerVersion=7030
+ClientVersion=7031
+ServerVersion=7031
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11337872
-VersionDate=Dec 12 2026
-VersionTime=14:46:49
+SourceRevision=11338568
+VersionDate=Dec 13 2026
+VersionTime=16:50:14
 $> script_reload
 Initializing script VM...
 ...done
@@ -844,7 +844,6 @@ Initializing script VM...
     "description":"Play named sound on Entity",
     "kind":"function",
     "name":"EmitSoundOn",
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "returns":"void"
   },{
     "args":[{
@@ -30122,6 +30121,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
 $> cl_script_reload
 Initializing script VM...
 ...done
+LUA Memory usage warning: The VM has hit a new high usage of 17,784,832 bytes.
 [{
     "args":[{
         "type":"float"
@@ -32069,11 +32069,15 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST3_STATUE",
-    "value":1793
+    "value":1794
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST4_STATUE",
-    "value":1796
+    "value":1797
+  },{
+    "kind":"constant",
+    "name":"ACT_DOTA_CAST5_STATUE",
+    "value":1804
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_ABILITY_1",
@@ -32189,7 +32193,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FENCE",
-    "value":1811
+    "value":1802
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FORGE_SPIRIT",
@@ -32309,7 +32313,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CHANNEL_STATUE",
-    "value":1795
+    "value":1796
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CHILLING_TOUCH",
@@ -32349,7 +32353,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CYCLONE",
-    "value":1798
+    "value":1805
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DAGON",
@@ -32369,7 +32373,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DEFEAT_STATUE",
-    "value":1794
+    "value":1795
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DIE",
@@ -32385,7 +32389,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DISABLED_END",
-    "value":1797
+    "value":1792
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DP_SPIRIT_SIPHON",
@@ -32525,7 +32529,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_IMPALE",
-    "value":1799
+    "value":1806
   },{
     "kind":"constant",
     "name":"ACT_DOTA_INTRO",
@@ -32649,7 +32653,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_LOADOUT_STATUE",
-    "value":1806
+    "value":1812
   },{
     "kind":"constant",
     "name":"ACT_DOTA_LOOK_AROUND",
@@ -32793,7 +32797,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RADIANT_CREEP_HAMMER",
-    "value":1808
+    "value":1799
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RATTLETRAP_BATTERYASSAULT",
@@ -32833,7 +32837,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_IN",
-    "value":1809
+    "value":1800
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_LOOP",
@@ -32845,7 +32849,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_OUT",
-    "value":1810
+    "value":1801
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_START",
@@ -32862,10 +32866,6 @@ Initializing script VM...
     "kind":"constant",
     "name":"ACT_DOTA_RUN",
     "value":1502
-  },{
-    "kind":"constant",
-    "name":"ACT_DOTA_RUN_ALT",
-    "value":1805
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RUN_RARE",
@@ -32953,7 +32953,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_SPWN",
-    "value":1812
+    "value":1803
   },{
     "kind":"constant",
     "name":"ACT_DOTA_STARTLE",
@@ -33057,7 +33057,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_TORRENT",
-    "value":1800
+    "value":1807
   },{
     "kind":"constant",
     "name":"ACT_DOTA_TRANSITION",
@@ -33121,7 +33121,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_VOODOO_REST",
-    "value":1801
+    "value":1811
   },{
     "kind":"constant",
     "name":"ACT_DOTA_WAIT_IDLE",
@@ -42883,7 +42883,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"battlemaiden_debut_truncated",
-    "value":1792
+    "value":1793
   },{
     "enum":"DOTACustomCameraEventFlags_t",
     "kind":"constant",
@@ -42952,19 +42952,19 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_a",
-    "value":1802
+    "value":1808
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_b",
-    "value":1803
+    "value":1809
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_c",
-    "value":1804
+    "value":1810
   },{
     "kind":"constant",
     "name":"radiant_melee_mars_shieldbash",
-    "value":1807
+    "value":1798
   },{
     "extend":"C_BaseModelEntity",
     "kind":"class",
@@ -46837,7 +46837,7 @@ $> dump_panorama_events
 | Yes
 | Show a tooltip describing what will happen when an ability levels. Current level information comes from the entity specified by the entityIndex.
 |-
-| <code>DOTAShowAbilityShopItemTooltip(string abilityName, string guideName, int32 entityIndex, class AbilityID_t nParentId)</code>
+| <code>DOTAShowAbilityShopItemTooltip(string abilityName, string guideName, int32 entityIndex, 11AbilityID_t nParentId)</code>
 | Yes
 | Show tooltip for an item in the entityIndex NPC's shop.
 |-
@@ -46853,15 +46853,15 @@ $> dump_panorama_events
 | Yes
 | Show an ability tooltip. Level information comes from the entity specified by the entityIndex.
 |-
-| <code>DOTAShowAbilityTooltipForFacet(string abilityName, class CUtlStringToken facetName, bool showVideo)</code>
+| <code>DOTAShowAbilityTooltipForFacet(string abilityName, 15CUtlStringToken facetName, bool showVideo)</code>
 | Yes
 | Show an ability tooltip for a specific facet.
 |-
-| <code>DOTAShowAbilityTooltipForGuide(string abilityName, string guideName, class HeroID_t, bool)</code>
+| <code>DOTAShowAbilityTooltipForGuide(string abilityName, string guideName, 8HeroID_t, bool)</code>
 | Yes
 | Show an ability tooltip annotated with a particular guide's info.
 |-
-| <code>DOTAShowAbilityTooltipForHero(string abilityName, class HeroID_t heroid, class HeroFacetID_t heroVariant, bool, bool)</code>
+| <code>DOTAShowAbilityTooltipForHero(string abilityName, 8HeroID_t heroid, 13HeroFacetID_t heroVariant, bool, bool)</code>
 | Yes
 | Show an ability tooltip for the specified hero.
 |-
@@ -46869,7 +46869,7 @@ $> dump_panorama_events
 | Yes
 | Show an ability tooltip for a specific level.
 |-
-| <code>DOTAShowAbilityTooltipWithAffix(string abilityName, class AbilityID_t, int32)</code>
+| <code>DOTAShowAbilityTooltipWithAffix(string abilityName, 11AbilityID_t, int32)</code>
 | Yes
 | Show an ability tooltip with an affix.
 |-
@@ -46881,27 +46881,27 @@ $> dump_panorama_events
 | Yes
 | Show a buff tooltip for the specified entityIndex + buff serial.
 |-
-| <code>DOTAShowDarkCarnivalAugmentTooltip(class AbilityID_t augmentAbilityID, int32 level, class AbilityID_t eldritchAffixAbilityID)</code>
+| <code>DOTAShowDarkCarnivalAugmentTooltip(11AbilityID_t augmentAbilityID, int32 level, 11AbilityID_t eldritchAffixAbilityID)</code>
 | Yes
 | Show a Dark Carnival augment tooltip. The eldritch affix is -1 unless the augment carries an eldritch debuff.
 |-
-| <code>DOTAShowDarkCarnivalSouvenirTooltip(class AbilityID_t souvenirAbilityID, int32 level, class PlayerID_t playerID)</code>
+| <code>DOTAShowDarkCarnivalSouvenirTooltip(11AbilityID_t souvenirAbilityID, int32 level, 10PlayerID_t playerID)</code>
 | Yes
 | Show a Dark Carnival souvenir tooltip for a player. A level of 0 uses that player's owned level, or the base level.
 |-
-| <code>DOTAShowDarkCarnivalStashAugmentTooltip(class AbilityID_t augmentAbilityID, int32 level, class AbilityID_t eldritchAffixAbilityID)</code>
+| <code>DOTAShowDarkCarnivalStashAugmentTooltip(11AbilityID_t augmentAbilityID, int32 level, 11AbilityID_t eldritchAffixAbilityID)</code>
 | Yes
 | Show a Dark Carnival augment tooltip for an augment in the stash, with a click to socket title.
 |-
-| <code>DOTAShowDroppedDarkCarnivalAugmentTooltip(int32 x, int32 y, class AbilityID_t augmentAbilityID, int32 level, class AbilityID_t eldritchAffixAbilityID)</code>
+| <code>DOTAShowDroppedDarkCarnivalAugmentTooltip(int32 x, int32 y, 11AbilityID_t augmentAbilityID, int32 level, 11AbilityID_t eldritchAffixAbilityID)</code>
 | Yes
 | Show a Dark Carnival augment tooltip at a screen position for an augment on the ground.
 |-
-| <code>DOTAShowEconItemTooltip(class item_definition_index_t itemDef, class style_index_t styleIndex, class HeroID_t heroID)</code>
+| <code>DOTAShowEconItemTooltip(23item_definition_index_t itemDef, 13style_index_t styleIndex, 8HeroID_t heroID)</code>
 | Yes
 | Show the econ item tooltip for a given item, style, and hero. Use 0 for the default style, and 0 for the default hero.
 |-
-| <code>DOTAShowFacetTooltip(class HeroFacetKey_t facetKey)</code>
+| <code>DOTAShowFacetTooltip(14HeroFacetKey_t facetKey)</code>
 | Yes
 | Shows a variant tooltip for the given hero facet key
 |-
@@ -46929,7 +46929,7 @@ $> dump_panorama_events
 | Yes
 | Show a tooltip with the given text. Also apply a CSS class named "style" to allow custom styling.
 |-
-| <code>DOTAShowTI10EventGameTooltip(struct TI10EventGameTooltipInfo_t const * __ptr64 X)</code>
+| <code>DOTAShowTI10EventGameTooltip(PK26TI10EventGameTooltipInfo_t X)</code>
 | Yes
 | Show a ti10 event game tooltip
 |-
@@ -49510,6 +49510,7 @@ declare enum DOTA_SHOP_TYPE
 }
 
 $> cl_dump_modifier_list
+modifier_item_bot_challenge_meteor_staff_land
 modifier_path_movespeed
 modifier_path_in_lane
 modifier_creature_ability_cast_warning
@@ -54028,10 +54029,9 @@ modifier_special_bonus_spell_lifesteal
 modifier_special_bonus_exp_boost
 modifier_stacking_gold_rate_boost
 modifier_stacking_exp_rate_boost
-modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.353608
+Time: 0.278779
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list
@@ -54299,7 +54299,7 @@ cl_clock_correction                                                             
 cl_clock_recvmargin_spew_interval                                                : 0                : release                          : 
 cl_clockdbg                                                                      : false            :                                  : 
 cl_connectionretrytime_p2p                                                       : 20               : release                          : Number of seconds over which to spread retry attempts for P2P.
-cl_cq_min_queue                                                                  : 2                : user                             : Used by the client to inform the server of their desired queue length.  Derived from cl_tickpacket_recvmargin_desired and cl_tickpacket_desired_queuelength
+cl_cq_min_queue                                                                  : 0                : user                             : Used by the client to inform the server of their desired queue length.  Derived from cl_tickpacket_recvmargin_desired and cl_tickpacket_desired_queuelength
 cl_cursor_scale                                                                  : 1                : a                                : Cursor size scaling factor.
 cl_debug_build_recvmargin_min                                                    : 2                :                                  : Min size of the recv margin queue when in tools/debug mode
 cl_debug_force_push_to_talk                                                      : false            : cl                               : 
@@ -54471,7 +54471,7 @@ cl_interp_ratio                                                                 
 cl_interp_simulationvars                                                         : true             : cl                               : Interpolate LATCH_SIMULATION_BIT vars if interpolation interval is greater than animation interval
 cl_interp_threadmodeticks                                                        : 0                : cl                               : Additional interpolation ticks to use when interpolating with threaded engine mode set.
 cl_interpolate_report                                                            : false            : cl, a                            : Enable to show interpolation profile timing 
-cl_jitter_bad_threshold_up                                                       : 76.6667          : user                             : When upstream packet jitter in a frame exceeds this threshold (ms), the frame is considered to have 'irregular delivery'.  This is a derived value and should not be modified manually
+cl_jitter_bad_threshold_up                                                       : 10               : user                             : When upstream packet jitter in a frame exceeds this threshold (ms), the frame is considered to have 'irregular delivery'.  This is a derived value and should not be modified manually
 cl_joystick_enabled                                                              : true             : a                                : Enable joystick input
 cl_lagcompensation                                                               : true             : cl, user                         : Perform server side lag compensation of weapon firing events.
 cl_language                                                                      : russian          :                                  : Language
@@ -54791,7 +54791,7 @@ dev_send_gc_message                                                             
 dev_send_gc_message_server                                                       : cmd              : sv                               : <msgid> Send a blank body message with a given ID to gc for routing tests
 dev_show_event_dungeon_leaderboards                                              : cmd              : cl                               : Show the Dungeon event leaderboards
 dev_simulate_gcdown                                                              : cmd              : cl                               : <state> Turn on/off simulated GC communications failure (GC is down in a way that we know it is down)
-developer                                                                        : 1                : release                          : Set developer message level.
+developer                                                                        : 0                : release                          : Set developer message level.
 diffcheck                                                                        : true             :                                  : Activate diffcheck system.
 diffcheck_playerslot                                                             : 0                :                                  : 
 diffcheck_spew                                                                   : true             :                                  : Actually show diffcheck results.
@@ -54889,7 +54889,7 @@ dota_armory_stickers_quality_filter_option                                      
 dota_armory_stickers_quality_type_option                                         : 0                : cl                               : 
 dota_assisted_camera_operator_pure_interp_multiplier                             : 16               : cl                               : 
 dota_attack_timer_buffer_ticks                                                   : 3                : sv, cheat                        : 
-dota_audio_language_storage                                                      : 8                : cl, a, user                      : 
+dota_audio_language_storage                                                      : 0                : cl, a, user                      : 
 dota_auto_connect                                                                : 0                : cl                               : Automatically connect to the specified server forever
 dota_auto_courier_auto_burst                                                     : false            : cl, a, user, per_user, release   : Whether courier automatically uses Speed Burst when auto-mode is on.
 dota_auto_courier_deliver_visible_only                                           : false            : cl, a, user, per_user, release   : Whether courier delivers only while you're visible when auto-mode is on.
@@ -56568,7 +56568,7 @@ dota_ui_give_item_indicator_receiver_animation_duration                         
 dota_ui_give_item_indicator_receiver_animation_offset                            : 30               : cl                               : 
 dota_ui_give_item_indicator_x_offset                                             : 64               : cl                               : 
 dota_ui_give_item_indicator_y_offset                                             : 135              : cl                               : 
-dota_ui_language_storage                                                         : 8                : cl, a, user                      : 
+dota_ui_language_storage                                                         : 0                : cl, a, user                      : 
 dota_ui_popup_collectors_cache_available_voted_items                             : 0                : cl, a                            : 
 dota_ui_popup_collectors_cache_available_voted_items_timestamp                   : 0                : cl, a                            : 
 dota_ui_show_give_item_indicator                                                 : true             : cl                               : 
@@ -56769,7 +56769,7 @@ engine_rendersystem_used                                                        
 engine_show_frame_pacing                                                         : false            : release                          : 
 engine_show_frame_ticks                                                          : false            :                                  : 
 engine_sse42                                                                     : true             :                                  : turn on sse4.2 optimizations in the engine
-english                                                                          : false            : cl, user                         : If set to 1, running the english language set of assets.
+english                                                                          : true             : cl, user                         : If set to 1, running the english language set of assets.
 ent_absbox                                                                       : cmd              : sv, cheat                        : Displays the total bounding box for the given entity(s) in green.  Some entites will also display entity specific overlays.  Arguments:    {entity_name} / {class_name} / {entity_index} / {no argument = pick what player is looking at}
 ent_actornames                                                                   : cmd              : sv, cheat                        : Displays the entity name for all entities that have ShouldDisplayInActorNames true in code
 ent_actornames_font                                                              : Consolas         : sv, cl, rep, cheat               : ent_actornames font name
@@ -59147,7 +59147,7 @@ Test_StartScript                                                                
 test_voice_container_nesting                                                     : cmd              : linked                           : Test nesting voice containers.
 test_voice_containers                                                            : cmd              : linked                           : Quick example for how we'd derive traits from voice containers.
 testscript_debug                                                                 : false            :                                  : Debug test scripts.
-think_limit                                                                      : 10               : sv, cl, rep, release             : Maximum think time in milliseconds, warning is printed if this is exceeded.
+think_limit                                                                      : 0                : sv, cl, rep, release             : Maximum think time in milliseconds, warning is printed if this is exceeded.
 thirdperson                                                                      : cmd              : cl, cheat, execute_per_tick      : Switch to thirdperson camera.
 thirdperson_mayamode                                                             : cmd              : cl, cheat                        : Switch to thirdperson Maya-like camera controls.
 thirdpersonshoulder                                                              : cmd              : cl                               : Switch to thirdperson-shoulder camera.
@@ -75755,8 +75755,8 @@ interface Countdown
     SetCompositionLayerTextureName( _arg_1: string ): void;
     WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
     WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
-    startTime( _arg_1: number ): number;
-    endTime( _arg_1: number ): number;
+    startTime( _arg_1 );
+    endTime( _arg_1 );
     updateInterval( _arg_1: number ): number;
     timeDialogVariable( _arg_1: string ): string;
     SetPanelEvent( _arg_1 ): void;
