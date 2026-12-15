@@ -1,0 +1,317 @@
+{
+  "version": "7033",
+  "date": "Dec 14 2026",
+  "time": "14:47:35",
+  "changes": {
+    "Lua Enums": {
+      "added": [
+        {
+          "type": "enum_member",
+          "enum": "CLICK_BEHAVIORS",
+          "name": "DOTA_CLICK_BEHAVIOR_UNUSED2",
+          "value": 4
+        }
+      ],
+      "removed": [
+        {
+          "type": "enum_member",
+          "enum": "CLICK_BEHAVIORS",
+          "name": "DOTA_CLICK_BEHAVIOR_DROP_ITEM",
+          "value": 4
+        },
+        {
+          "type": "enum_member",
+          "enum": "GameActivity_t",
+          "name": "ACT_DOTA_CAST5_STATUE",
+          "value": 1804
+        }
+      ],
+      "changed": []
+    },
+    "Modifiers": {
+      "added": [
+        {
+          "type": "modifier",
+          "category": "other",
+          "name": "modifier_dark_carnival_boss_truesight"
+        },
+        {
+          "type": "modifier",
+          "category": "other",
+          "name": "modifier_illusion_damage"
+        }
+      ],
+      "removed": [],
+      "changed": []
+    },
+    "Game Events": {
+      "added": [],
+      "removed": [
+        {
+          "type": "event",
+          "name": "dota_item_drag_begin",
+          "fieldsDetail": ""
+        },
+        {
+          "type": "event",
+          "name": "dota_item_drag_end",
+          "fieldsDetail": ""
+        }
+      ],
+      "changed": []
+    },
+    "Panorama API": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "type": "method",
+          "name": "startTime",
+          "class": "Countdown",
+          "changes": {
+            "signature": {
+              "old": "startTime(_arg_1: unknown)",
+              "new": "startTime(_arg_1: number)"
+            }
+          }
+        },
+        {
+          "type": "method",
+          "name": "endTime",
+          "class": "Countdown",
+          "changes": {
+            "signature": {
+              "old": "endTime(_arg_1: unknown)",
+              "new": "endTime(_arg_1: number)"
+            }
+          }
+        }
+      ]
+    },
+    "Panorama Enums": {
+      "added": [
+        {
+          "type": "enum_member",
+          "enum": "CLICK_BEHAVIORS",
+          "name": "DOTA_CLICK_BEHAVIOR_UNUSED2",
+          "value": 4
+        }
+      ],
+      "removed": [
+        {
+          "type": "enum_member",
+          "enum": "CLICK_BEHAVIORS",
+          "name": "DOTA_CLICK_BEHAVIOR_DROP_ITEM",
+          "value": 4
+        }
+      ],
+      "changed": []
+    },
+    "Native Modifier Functions": {
+      "added": [
+        {
+          "type": "modifier_state",
+          "name": "modifier_dark_carnival_aghanim_spell_swap_crystal.MODIFIER_STATE_CANNOT_BE_MOTION_CONTROLLED",
+          "value": "true"
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_illusion_damage.MODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE_ILLUSION",
+          "value": "? == 0 ? (params.target:IsBuilding() ? self.field_1b1c : self.field_1b18) : self.field_1b20"
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_illusion_damage.MODIFIER_PROPERTY_ATTACK_POTENCY",
+          "value": "(? == 0 ? 20 : kv.illusion_effectiveness or 20) - 100"
+        },
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_illusion_damage.MODIFIER_PROPERTY_ATTACK_POTENCY",
+          "value": "-80"
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_aether_echoes.MODIFIER_EVENT_ON_MODIFIER_REMOVED",
+          "value": "event"
+        },
+        {
+          "type": "modifier_state",
+          "name": "modifier_item_dark_carnival_relic_fire_remnant_remnant.MODIFIER_STATE_OUT_OF_GAME",
+          "value": "true"
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_planeshifting_gauntlets_attack.MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT",
+          "value": "%bonus_move_speed%"
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_planeshifting_gauntlets_attack.MODIFIER_PROPERTY_PSEUDORANDOM_BONUS",
+          "value": "%bonus_proc_chance_pct%"
+        },
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_item_polliwog_charm_buff.MODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT",
+          "value": "self.field_1b24 * %regen_boost%"
+        }
+      ],
+      "removed": [
+        {
+          "type": "modifier_function",
+          "name": "modifier_illusion.MODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE_ILLUSION",
+          "value": "? == 0 ? (params.target:IsBuilding() ? self.field_1b1c : self.field_1b18) : self.field_1b20"
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_illusion.MODIFIER_PROPERTY_ATTACK_POTENCY",
+          "value": "self.field_1b28 - 100"
+        },
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_illusion.MODIFIER_PROPERTY_ATTACK_POTENCY",
+          "value": "-80"
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_aether_echoes.MODIFIER_EVENT_ON_ABILITY_FULLY_CAST",
+          "value": "event"
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_aether_echoes.MODIFIER_EVENT_ON_TELEPORTED",
+          "value": "event"
+        },
+        {
+          "type": "modifier_state",
+          "name": "modifier_item_dark_carnival_relic_fire_remnant_remnant.MODIFIER_STATE_INVULNERABLE",
+          "value": "true"
+        }
+      ],
+      "changed": [
+        {
+          "type": "modifier_function",
+          "name": "modifier_dark_carnival_roshan_moving.MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT",
+          "changes": {
+            "value": {
+              "old": "? ~= 0 ? (? <= 0 ? (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?:GetItemState(), 0), math.max(?:GetItemState(), ?) - ?:GetItemState()) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?:GetItemState()) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?:GetItemState(), ?), 0), 3.40282e+38 - math.max(?:GetItemState(), ?)) * ? + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - 3.40282e+38) * ?:GetShareability()) * ? + self:GetStackCount() : (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?:GetItemState(), 0), math.max(?:GetItemState(), ?) - ?:GetItemState()) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?:GetItemState()) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?:GetItemState(), ?), 0), math.max(math.max(?:GetItemState(), ?), ?) - math.max(?:GetItemState(), ?)) * ? + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - math.max(math.max(?:GetItemState(), ?), ?)) * ?:GetShareability()) * ? + self:GetStackCount()) : self:GetStackCount()",
+              "new": "? ~= 0 ? (? <= 0 ? (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?), 0), 3.40282e+38 - math.max(?, ?)) * ?:GetShareability() + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - 3.40282e+38) * ?) * ? + self:GetStackCount() : (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?), 0), math.max(math.max(?, ?), ?) - math.max(?, ?)) * ?:GetShareability() + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - math.max(math.max(?, ?), ?)) * ?) * ? + self:GetStackCount()) : self:GetStackCount()"
+            }
+          }
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_illusion.MODIFIER_PROPERTY_FIXED_DAY_VISION",
+          "changes": {
+            "value": {
+              "old": "self.field_1b34",
+              "new": "kv.fixed_day_vision or 800"
+            }
+          }
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_illusion.MODIFIER_PROPERTY_INCOMING_DAMAGE_ILLUSION",
+          "changes": {
+            "value": {
+              "old": "0",
+              "new": "kv.incoming_damage"
+            }
+          }
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_veil_of_avernus.MODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE",
+          "changes": {
+            "value": {
+              "old": "-%health_to_barrier_pct%",
+              "new": "-math.min(%health_to_barrier_pct%, 100)"
+            }
+          }
+        },
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_item_invisibility_edge_windwalk.MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE_POST_CRIT",
+          "changes": {
+            "value": {
+              "old": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549336392 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
+              "new": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549349096 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%"
+            }
+          }
+        },
+        {
+          "type": "modifier_function",
+          "name": "modifier_sniper_headshot_dc.MODIFIER_PROPERTY_PROCATTACK_BONUS_DAMAGE_PHYSICAL",
+          "changes": {
+            "value": {
+              "old": "parent ~= params.attacker ? 0 : state(parent, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : state(params.target, MODIFIER_STATE_ATTACK_IMMUNE) ? 0 : ? ~= 0 ? 0 : params.record ~= self.field_1b2c ? 0 : self.field_1b2e == 0 ? 0 : %damage%",
+              "new": "parent ~= params.attacker ? 0 : state(parent, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : state(params.target, MODIFIER_STATE_ATTACK_IMMUNE) ? 0 : ? ~= 0 ? 0 : params.record ~= self.field_1b2c ? 0 : self.field_1b2e == 0 ? 0 : params.record == 65535 ? %damage% : ? == 0 ? %damage% : ? ~= ability ? %damage% : not parent:FindModifierByName(\"modifier_item_dark_carnival_relic_sawed_off_barrel\") ? %damage% : parent:FindModifierByName(\"modifier_item_dark_carnival_relic_sawed_off_barrel\"):GetAbility():GetSpecialValueFor(\"headshot_damage_multiplier\") * %damage%"
+            }
+          }
+        },
+        {
+          "type": "modifier_function_client",
+          "name": "modifier_sniper_keen_scope.MODIFIER_PROPERTY_PROCATTACK_BONUS_DAMAGE_PHYSICAL",
+          "changes": {
+            "value": {
+              "old": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549336392 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
+              "new": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549349096 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0"
+            }
+          }
+        }
+      ]
+    },
+    "Engine Enums": {
+      "added": [
+        {
+          "type": "enum_member",
+          "enum": "Team",
+          "name": "DOTA_TEAM_CUSTOM"
+        }
+      ],
+      "removed": [],
+      "changed": []
+    },
+    "Localization": {
+      "added": [
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_ability_bex_madness_Note4",
+          "value": "Madness begins fading after %madness_recovery_delay%s at a rate of %madness_recovery_rate% Madness per second."
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_modifier_bex_eldritch_grasp_pull",
+          "value": "Eldritch Grasp Pull"
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_modifier_bex_eldritch_grasp_pull_Description",
+          "value": "Being quickly pulled to the enemy. Will take damage and Madness when the pull is completed."
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_Ability_bex_madness_attack_speed",
+          "changes": {
+            "value": {
+              "old": "ATTACK SPEED:",
+              "new": "BONUS ATTACK SPEED:"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DOTA_Tooltip_Ability_bex_eldritch_grasp_slow_pct",
+          "changes": {
+            "value": {
+              "old": "%SLOW:",
+              "new": "%MOVEMENT SLOW:"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

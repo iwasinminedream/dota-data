@@ -1,5 +1,5 @@
 {
- "version": "7030",
+ "version": "7033",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -13174,6 +13174,10 @@
     {
      "state": "MODIFIER_STATE_FLYING",
      "value": true
+    },
+    {
+     "state": "MODIFIER_STATE_CANNOT_BE_MOTION_CONTROLLED",
+     "value": true
     }
    ]
   },
@@ -13705,6 +13709,11 @@
      "value": true
     }
    ]
+  },
+  "modifier_dark_carnival_boss_truesight": {
+   "class": "CDOTA_Modifier_DarkCarnival_BossTrueSight",
+   "bases": [],
+   "functions": []
   },
   "modifier_dark_carnival_broodmother_egg": {
    "class": "CDOTA_Modifier_DarkCarnival_Broodmother_Egg",
@@ -14924,7 +14933,7 @@
     "field_1b18": [
      {
       "in": "OnCreated",
-      "value": "? & 2147483647 ~= 0 ? (1 == ? ? (? >> 32 ~= (-1) ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 >= ? ? (1 <= ? ? (? >> 32 ~= (-1) ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : ? >> 32 == (-1) ? (? >> 32 ~= (-1) ? (1 == ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 >= ? ? (1 <= ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 == ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 >= ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : ? >> 32 ~= (-1) ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : ? >> 32 ~= (-1) ? (1 == ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 >= ? ? (1 <= ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 == ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 >= ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : ? >> 32 ~= (-1) ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : ? >> 32 == (-1) ? (? >> 32 ~= (-1) ? (1 == ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 >= ? ? (1 <= ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : ? >> 32 ~= (-1) ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 == ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 <= ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : ? >> 32 ~= (-1) ? (1 == ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 >= ? ? (1 <= ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : ? >> 32 ~= (-1) ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 == ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : 1 <= ? ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * ?:GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : ? ~= (-1) ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * (? << 5):GetPrivateScriptScope():GetCurrentAbilityCharges() + ? | (? <= 0 ? 0 : ?) * (? >> 32 << 5):GetPrivateScriptScope():GetCurrentAbilityCharges() + ? : math.max((? <= 0 ? 0 : ?) * (? << 5):GetPrivateScriptScope():GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth()) | math.max((? <= 0 ? 0 : ?) * (? >> 32 << 5):GetPrivateScriptScope():GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())) : (? <= 0 ? 0 : ?) * (? >> 32 << 5):GetPrivateScriptScope():GetCurrentAbilityCharges() + ? | math.max((? <= 0 ? 0 : ?) * (? >> 32 << 5):GetPrivateScriptScope():GetCurrentAbilityCharges() + ?, kv.health_floor - parent:GetBaseMaxHealth())"
+      "value": "? > ? ? (? & 2147483647 ~= 0 ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ? + ? : math.max((? <= 0 ? 0 : ?) * ? + ?, kv.health_floor - parent:GetBaseMaxHealth())) : kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ? + ? : math.max((? <= 0 ? 0 : ?) * ? + ?, kv.health_floor - parent:GetBaseMaxHealth())) : ? & 2147483647 ~= 0 ? (kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ? + ? : math.max((? <= 0 ? 0 : ?) * ? + ?, kv.health_floor - parent:GetBaseMaxHealth())) : kv.health_floor <= 0 ? (? <= 0 ? 0 : ?) * ? + ? : math.max((? <= 0 ? 0 : ?) * ? + ?, kv.health_floor - parent:GetBaseMaxHealth())"
      }
     ]
    }
@@ -15102,7 +15111,7 @@
     "field_1b2c": [
      {
       "in": "OnIntervalThink",
-      "value": "0 >= (1 - ? / 100) * (parent:GetStrength() + self:GetStackCount()) ? 0 : 0 >= ? ? 0 : math.min(? / ((1 - ? / 100) * (parent:GetStrength() + self:GetStackCount())), 1) * -(100 - caster:FindModifierByName(\"modifier_dark_carnival_elite_decay\"):GetNumAttackers())"
+      "value": "0 >= (1 - ? / 100) * (parent:GetStrength() + self:GetStackCount()) ? 0 : 0 >= ? ? 0 : math.min(? / ((1 - ? / 100) * (parent:GetStrength() + self:GetStackCount())), 1) * -(100 - ?)"
      }
     ]
    }
@@ -19518,7 +19527,7 @@
     {
      "function": "MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT",
      "handler": "GetModifierMoveSpeedBonus_Constant",
-     "formula": "? ~= 0 ? (? <= 0 ? (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?:GetItemState(), 0), math.max(?:GetItemState(), ?) - ?:GetItemState()) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?:GetItemState()) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?:GetItemState(), ?), 0), 3.40282e+38 - math.max(?:GetItemState(), ?)) * ? + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - 3.40282e+38) * ?:GetShareability()) * ? + self:GetStackCount() : (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?:GetItemState(), 0), math.max(?:GetItemState(), ?) - ?:GetItemState()) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?:GetItemState()) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?:GetItemState(), ?), 0), math.max(math.max(?:GetItemState(), ?), ?) - math.max(?:GetItemState(), ?)) * ? + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - math.max(math.max(?:GetItemState(), ?), ?)) * ?:GetShareability()) * ? + self:GetStackCount()) : self:GetStackCount()",
+     "formula": "? ~= 0 ? (? <= 0 ? (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?), 0), 3.40282e+38 - math.max(?, ?)) * ?:GetShareability() + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - 3.40282e+38) * ?) * ? + self:GetStackCount() : (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?), 0), math.max(math.max(?, ?), ?) - math.max(?, ?)) * ?:GetShareability() + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - math.max(math.max(?, ?), ?)) * ?) * ? + self:GetStackCount()) : self:GetStackCount()",
      "status": "partial",
      "client": {
       "formula": "? ~= 0 ? (? <= 0 ? (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?), 0), 3.40282e+38 - math.max(?, ?)) * ? + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - 3.40282e+38) * ?) * ? + self:GetStackCount() : (math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - ?, 0), math.max(?, ?) - ?) * ? + math.min(self:GetDuration() - (self:GetDieTime() - ?), ?) + math.min(math.max(self:GetDuration() - (self:GetDieTime() - ?) - math.max(?, ?), 0), math.max(math.max(?, ?), ?) - math.max(?, ?)) * ? + math.max(0, self:GetDuration() - (self:GetDieTime() - ?) - math.max(math.max(?, ?), ?)) * ?) * ? + self:GetStackCount()) : self:GetStackCount()",
@@ -19892,7 +19901,7 @@
     "field_1b24": [
      {
       "in": "OnCreated",
-      "value": "6500184986 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
+      "value": "6500189082 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
      }
     ]
    }
@@ -32994,16 +33003,13 @@
    "bases": [],
    "functions": [
     {
-     "function": "MODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE_ILLUSION",
-     "handler": "GetModifierDamageOutgoing_Percentage_Illusion",
-     "formula": "? == 0 ? (params.target:IsBuilding() ? self.field_1b1c : self.field_1b18) : self.field_1b20",
-     "status": "partial"
-    },
-    {
      "function": "MODIFIER_PROPERTY_FIXED_DAY_VISION",
      "handler": "GetFixedDayVision",
-     "formula": "self.field_1b34",
+     "formula": "kv.fixed_day_vision or 800",
      "status": "formula",
+     "kv": [
+      "fixed_day_vision"
+     ],
      "client": {
       "formula": "?",
       "status": "partial"
@@ -33052,14 +33058,32 @@
     {
      "function": "MODIFIER_PROPERTY_INCOMING_DAMAGE_ILLUSION",
      "handler": "GetModifierIncomingDamageIllusion",
-     "formula": "0",
-     "status": "constant"
+     "formula": "kv.incoming_damage",
+     "status": "formula",
+     "kv": [
+      "incoming_damage"
+     ]
+    }
+   ]
+  },
+  "modifier_illusion_damage": {
+   "class": "CDOTA_Modifier_Illusion_Damage",
+   "bases": [],
+   "functions": [
+    {
+     "function": "MODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE_ILLUSION",
+     "handler": "GetModifierDamageOutgoing_Percentage_Illusion",
+     "formula": "? == 0 ? (params.target:IsBuilding() ? self.field_1b1c : self.field_1b18) : self.field_1b20",
+     "status": "partial"
     },
     {
      "function": "MODIFIER_PROPERTY_ATTACK_POTENCY",
      "handler": "GetModifierPropertyAttackPotency",
-     "formula": "self.field_1b28 - 100",
-     "status": "formula",
+     "formula": "(? == 0 ? 20 : kv.illusion_effectiveness or 20) - 100",
+     "status": "partial",
+     "kv": [
+      "illusion_effectiveness"
+     ],
      "client": {
       "formula": "-80",
       "status": "constant"
@@ -33069,48 +33093,20 @@
    "fields": {
     "field_1b18": [
      {
-      "in": "OnCreated",
-      "value": "0"
-     },
-     {
-      "in": "OnRefresh",
-      "value": "kv.bounty_growth ~= nil ? (kv.illusion_effectiveness ~= nil ? (kv.illusion_type ~= nil ? 0 : ? == 65535 ? 0 : ? == ? + (? + ? * 2) * 8 ? 0 : ?) : ? == 65535 ? 0 : ? == ? + (? + ? * 2) * 8 ? 0 : ?) : ? == 65535 ? 0 : ? == ? + (? + ? * 2) * 8 ? 0 : ?"
+      "in": "vfunc_86",
+      "value": "? == 0 ? (? == 65535 ? 0 : ? == ? + (? + ? * 2) * 8 ? 0 : ?) : kv.outgoing_damage ~= nil ? (? == 65535 ? kv.outgoing_damage : ? == ? + (? + ? * 2) * 8 ? kv.outgoing_damage : kv.outgoing_damage + ?) : ? == 65535 ? 0 : ? == ? + (? + ? * 2) * 8 ? 0 : ?"
      }
     ],
     "field_1b1c": [
      {
-      "in": "OnCreated",
-      "value": "? == 65535 ? (? == 0 ? kv.outgoing_damage_structure : nan) : kv.outgoing_damage_structure"
-     },
-     {
-      "in": "OnRefresh",
-      "value": "kv.bounty_growth ~= nil ? (kv.illusion_effectiveness ~= nil ? (kv.illusion_type ~= nil ? (? == 65535 ? (? == 0 ? kv.outgoing_damage_structure : nan) : ? == 0 ? kv.outgoing_damage_structure : nan) : ? == 65535 ? (? == 0 ? kv.outgoing_damage_structure : nan) : ? == ? + (? + ? * 2) * 8 ? (? == 0 ? kv.outgoing_damage_structure : nan) : ? == 0 ? kv.outgoing_damage_structure : (? + 100) * 0.4 - 100) : ? == 65535 ? (? == 0 ? kv.outgoing_damage_structure : nan) : ? == ? + (? + ? * 2) * 8 ? (? == 0 ? kv.outgoing_damage_structure : nan) : ? == 0 ? kv.outgoing_damage_structure : (? + 100) * 0.4 - 100) : ? == 65535 ? (? == 0 ? kv.outgoing_damage_structure : nan) : ? == ? + (? + ? * 2) * 8 ? (? == 0 ? kv.outgoing_damage_structure : nan) : ? == 0 ? kv.outgoing_damage_structure : (? + 100) * 0.4 - 100"
+      "in": "vfunc_86",
+      "value": "? == 0 ? (? == 65535 ? (? == 0 ? kv.outgoing_damage_structure : nan) : ? == ? + (? + ? * 2) * 8 ? (? == 0 ? kv.outgoing_damage_structure : nan) : ? == 0 ? kv.outgoing_damage_structure : (? + 100) * 0.4 - 100) : kv.outgoing_damage ~= nil ? (? == 65535 ? (? == 0 ? kv.outgoing_damage_structure : (kv.outgoing_damage + 100) * 0.4 - 100) : ? == ? + (? + ? * 2) * 8 ? (? == 0 ? kv.outgoing_damage_structure : (kv.outgoing_damage + 100) * 0.4 - 100) : ? == 0 ? kv.outgoing_damage_structure : (kv.outgoing_damage + ? + 100) * 0.4 - 100) : ? == 65535 ? (? == 0 ? kv.outgoing_damage_structure : nan) : ? == ? + (? + ? * 2) * 8 ? (? == 0 ? kv.outgoing_damage_structure : nan) : ? == 0 ? kv.outgoing_damage_structure : (? + 100) * 0.4 - 100"
      }
     ],
     "field_1b20": [
      {
-      "in": "OnCreated",
-      "value": "? == 0 ? kv.outgoing_damage_roshan : nan"
-     },
-     {
-      "in": "OnRefresh",
-      "value": "kv.bounty_growth ~= nil ? (kv.illusion_effectiveness ~= nil ? (kv.illusion_type ~= nil ? (? == 0 ? kv.outgoing_damage_roshan : nan) : ? == 65535 ? (? == 0 ? kv.outgoing_damage_roshan : nan) : ? == ? + (? + ? * 2) * 8 ? (? == 0 ? kv.outgoing_damage_roshan : nan) : ? == 0 ? kv.outgoing_damage_roshan : (? + 100) / 5 - 100) : ? == 65535 ? (? == 0 ? kv.outgoing_damage_roshan : nan) : ? == ? + (? + ? * 2) * 8 ? (? == 0 ? kv.outgoing_damage_roshan : nan) : ? == 0 ? kv.outgoing_damage_roshan : (? + 100) / 5 - 100) : ? == 65535 ? (? == 0 ? kv.outgoing_damage_roshan : nan) : ? == ? + (? + ? * 2) * 8 ? (? == 0 ? kv.outgoing_damage_roshan : nan) : ? == 0 ? kv.outgoing_damage_roshan : (? + 100) / 5 - 100"
-     }
-    ],
-    "field_1b28": [
-     {
-      "in": "OnCreated",
-      "value": "20"
-     },
-     {
-      "in": "OnRefresh",
-      "value": "kv.illusion_effectiveness or 20"
-     }
-    ],
-    "field_1b34": [
-     {
-      "in": "OnCreated",
-      "value": "? == 65535 ? kv.fixed_day_vision or 1.12104e-42 : ? == 0 ? kv.fixed_day_vision or 1.12104e-42 : 1.12104e-42"
+      "in": "vfunc_86",
+      "value": "? == 0 ? (? == 65535 ? (? == 0 ? kv.outgoing_damage_roshan : nan) : ? == ? + (? + ? * 2) * 8 ? (? == 0 ? kv.outgoing_damage_roshan : nan) : ? == 0 ? kv.outgoing_damage_roshan : (? + 100) / 5 - 100) : kv.outgoing_damage ~= nil ? (? == 65535 ? (? == 0 ? kv.outgoing_damage_roshan : (kv.outgoing_damage + 100) / 5 - 100) : ? == ? + (? + ? * 2) * 8 ? (? == 0 ? kv.outgoing_damage_roshan : (kv.outgoing_damage + 100) / 5 - 100) : ? == 0 ? kv.outgoing_damage_roshan : (kv.outgoing_damage + ? + 100) / 5 - 100) : ? == 65535 ? (? == 0 ? kv.outgoing_damage_roshan : nan) : ? == ? + (? + ? * 2) * 8 ? (? == 0 ? kv.outgoing_damage_roshan : nan) : ? == 0 ? kv.outgoing_damage_roshan : (? + 100) / 5 - 100"
      }
     ]
    }
@@ -38217,18 +38213,13 @@
    ],
    "functions": [
     {
-     "function": "MODIFIER_EVENT_ON_ABILITY_FULLY_CAST",
-     "handler": "OnAbilityFullyCast",
-     "status": "event"
-    },
-    {
-     "function": "MODIFIER_EVENT_ON_TELEPORTED",
-     "handler": "OnTeleported",
-     "status": "event"
-    },
-    {
      "function": "MODIFIER_EVENT_ON_MODIFIER_ADDED",
      "handler": "OnModifierAdded",
+     "status": "event"
+    },
+    {
+     "function": "MODIFIER_EVENT_ON_MODIFIER_REMOVED",
+     "handler": "OnModifierRemoved",
      "status": "event"
     },
     {
@@ -40055,15 +40046,15 @@
    "functions": [],
    "states": [
     {
-     "state": "MODIFIER_STATE_INVULNERABLE",
-     "value": true
-    },
-    {
      "state": "MODIFIER_STATE_NO_HEALTH_BAR",
      "value": true
     },
     {
      "state": "MODIFIER_STATE_NO_UNIT_COLLISION",
+     "value": true
+    },
+    {
+     "state": "MODIFIER_STATE_OUT_OF_GAME",
      "value": true
     }
    ]
@@ -41702,6 +41693,15 @@
    "bases": [],
    "functions": [
     {
+     "function": "MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT",
+     "handler": "GetModifierMoveSpeedBonus_Constant",
+     "formula": "%bonus_move_speed%",
+     "status": "formula",
+     "specials": [
+      "bonus_move_speed"
+     ]
+    },
+    {
      "function": "MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT",
      "handler": "GetModifierAttackSpeedBonus_Constant",
      "formula": "%bonus_attack_speed%",
@@ -41715,17 +41715,16 @@
      "handler": "GetAllowEtherealAttack",
      "formula": "1",
      "status": "constant"
+    },
+    {
+     "function": "MODIFIER_PROPERTY_PSEUDORANDOM_BONUS",
+     "handler": "GetModifierPropertyPseudoRandomBonus",
+     "formula": "%bonus_proc_chance_pct%",
+     "status": "formula",
+     "specials": [
+      "bonus_proc_chance_pct"
+     ]
     }
-   ],
-   "abilities": [
-    "axe_berserkers_call",
-    "bane_nightmare",
-    "beastmaster_inner_beast",
-    "centaur_khan_endurance_aura",
-    "chen_penitence",
-    "enchantress_little_friends",
-    "faceless_void_chronosphere",
-    "faceless_void_time_zone"
    ]
   },
   "modifier_item_dark_carnival_relic_pocket_mirror": {
@@ -44114,7 +44113,7 @@
     {
      "function": "MODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE",
      "handler": "GetModifierExtraHealthPercentage",
-     "formula": "-%health_to_barrier_pct%",
+     "formula": "-math.min(%health_to_barrier_pct%, 100)",
      "status": "formula",
      "specials": [
       "health_to_barrier_pct"
@@ -44143,29 +44142,29 @@
      },
      {
       "in": "MODIFIER_EVENT_ON_CUSTOM1",
-      "value": "parent:IsHero() ? (? == 65535 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : ? == ? + (? + ? * 2) * 8 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30"
+      "value": "parent:IsHero() ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30"
      },
      {
       "in": "OnIntervalThink",
-      "value": "parent:IsHero() ? (? == 65535 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : ? == ? + (? + ? * 2) * 8 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : ? >= 0 ? ? : 0) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30"
+      "value": "parent:IsHero() ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30"
      },
      {
       "in": "vfunc_86",
-      "value": "parent:IsHero() ? (? == 65535 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : ? == ? + (? + ? * 2) * 8 ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30"
+      "value": "parent:IsHero() ? ((? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30) : (? >= 0 ? ? : 0) ~= self.field_1b30 ? (? >= 0 ? ? : 0) : self.field_1b30"
      }
     ],
     "field_1b30": [
      {
       "in": "MODIFIER_EVENT_ON_CUSTOM1",
-      "value": "parent:IsHero() ? (? == 65535 ? (? >= 0 ? ? : 0) : ? == ? + (? + ? * 2) * 8 ? (? >= 0 ? ? : 0) : ? >= 0 ? ? : 0) : ? >= 0 ? ? : 0"
+      "value": "parent:IsHero() ? (? >= 0 ? ? : 0) : ? >= 0 ? ? : 0"
      },
      {
       "in": "OnIntervalThink",
-      "value": "parent:IsHero() ? (? == 65535 ? (? >= 0 ? ? : 0) : ? == ? + (? + ? * 2) * 8 ? (? >= 0 ? ? : 0) : ? >= 0 ? ? : 0) : ? >= 0 ? ? : 0"
+      "value": "parent:IsHero() ? (? >= 0 ? ? : 0) : ? >= 0 ? ? : 0"
      },
      {
       "in": "vfunc_86",
-      "value": "parent:IsHero() ? (? == 65535 ? (? >= 0 ? ? : 0) : ? == ? + (? + ? * 2) * 8 ? (? >= 0 ? ? : 0) : ? >= 0 ? ? : 0) : ? >= 0 ? ? : 0"
+      "value": "parent:IsHero() ? (? >= 0 ? ? : 0) : ? >= 0 ? ? : 0"
      }
     ]
    }
@@ -52858,7 +52857,7 @@
       "windwalk_bonus_damage"
      ],
      "client": {
-      "formula": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549336392 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
+      "formula": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549349096 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
       "status": "partial",
       "specials": [
        "windwalk_bonus_damage"
@@ -57130,7 +57129,14 @@
      "status": "partial",
      "specials": [
       "regen_boost"
-     ]
+     ],
+     "client": {
+      "formula": "self.field_1b24 * %regen_boost%",
+      "status": "formula",
+      "specials": [
+       "regen_boost"
+      ]
+     }
     }
    ],
    "fields": {
@@ -73472,7 +73478,7 @@
     "field_1b30": [
      {
       "in": "OnIntervalThink",
-      "value": "?"
+      "value": "?:FindModifierByName(\"modifier_meepo_geomancy\"):GetNumAttackers()"
      }
     ]
    }
@@ -87628,7 +87634,7 @@
     "field_1b20": [
      {
       "in": "OnCreated",
-      "value": "? == 65535 ? ? | parent:GetBaseDayTimeVisionRange() : ? == ? + (? + ? * 2) * 8 ? ? | parent:GetBaseDayTimeVisionRange() : ? <= 0 ? ? | parent:GetBaseDayTimeVisionRange() : ? | (parent:GetBaseDayTimeVisionRange() > ? ? ? : parent:GetBaseDayTimeVisionRange())"
+      "value": "? | parent:GetBaseDayTimeVisionRange()"
      }
     ]
    },
@@ -93809,10 +93815,11 @@
     {
      "function": "MODIFIER_PROPERTY_PROCATTACK_BONUS_DAMAGE_PHYSICAL",
      "handler": "GetModifierProcAttack_BonusDamage_Physical",
-     "formula": "parent ~= params.attacker ? 0 : state(parent, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : state(params.target, MODIFIER_STATE_ATTACK_IMMUNE) ? 0 : ? ~= 0 ? 0 : params.record ~= self.field_1b2c ? 0 : self.field_1b2e == 0 ? 0 : %damage%",
+     "formula": "parent ~= params.attacker ? 0 : state(parent, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : state(params.target, MODIFIER_STATE_ATTACK_IMMUNE) ? 0 : ? ~= 0 ? 0 : params.record ~= self.field_1b2c ? 0 : self.field_1b2e == 0 ? 0 : params.record == 65535 ? %damage% : ? == 0 ? %damage% : ? ~= ability ? %damage% : not parent:FindModifierByName(\"modifier_item_dark_carnival_relic_sawed_off_barrel\") ? %damage% : parent:FindModifierByName(\"modifier_item_dark_carnival_relic_sawed_off_barrel\"):GetAbility():GetSpecialValueFor(\"headshot_damage_multiplier\") * %damage%",
      "status": "partial",
      "specials": [
-      "damage"
+      "damage",
+      "headshot_damage_multiplier"
      ],
      "client": {
       "formula": "0",
@@ -93832,8 +93839,7 @@
       "status": "constant"
      }
     }
-   ],
-   "ability": "sniper_headshot"
+   ]
   },
   "modifier_sniper_headshot_knockback": {
    "class": "CDOTA_Modifier_Sniper_Headshot_Knockback",
@@ -93888,7 +93894,7 @@
       "bonus_damage_for_range"
      ],
      "client": {
-      "formula": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549336392 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
+      "formula": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549349096 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
       "status": "partial",
       "specials": [
        "bonus_damage_distance",

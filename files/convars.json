@@ -2113,7 +2113,7 @@
     "description": "Number of seconds over which to spread retry attempts for P2P."
   },
   "cl_cq_min_queue": {
-    "default": "0",
+    "default": "2",
     "flags": [
       "user"
     ],
@@ -3409,7 +3409,7 @@
     "description": "Enable to show interpolation profile timing"
   },
   "cl_jitter_bad_threshold_up": {
-    "default": "10",
+    "default": "76.6667",
     "flags": [
       "user"
     ],
@@ -5719,7 +5719,7 @@
     "description": "<state> Turn on/off simulated GC communications failure (GC is down in a way that we know it is down)"
   },
   "developer": {
-    "default": "0",
+    "default": "1",
     "flags": [
       "release"
     ],
@@ -6479,7 +6479,7 @@
     "description": ""
   },
   "dota_audio_language_storage": {
-    "default": "0",
+    "default": "8",
     "flags": [
       "cl",
       "a",
@@ -19332,7 +19332,7 @@
     "description": ""
   },
   "dota_ui_language_storage": {
-    "default": "0",
+    "default": "8",
     "flags": [
       "cl",
       "a",
@@ -20778,7 +20778,7 @@
     "description": "turn on sse4.2 optimizations in the engine"
   },
   "english": {
-    "default": "true",
+    "default": "false",
     "flags": [
       "cl",
       "user"
@@ -37406,7 +37406,7 @@
     "description": "Debug test scripts."
   },
   "think_limit": {
-    "default": "0",
+    "default": "10",
     "flags": [
       "sv",
       "cl",
