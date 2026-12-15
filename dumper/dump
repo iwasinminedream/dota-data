@@ -1,13 +1,13 @@
-ClientVersion=7033
-ServerVersion=7033
+ClientVersion=7034
+ServerVersion=7034
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11340912
+SourceRevision=11341737
 VersionDate=Dec 14 2026
-VersionTime=14:47:35
+VersionTime=16:49:09
 $> script_reload
 Initializing script VM...
 ...done
@@ -839,6 +839,7 @@ Initializing script VM...
     "args":[{
         "type":"string"
       },{
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
         "type":"handle"
       }],
     "description":"Play named sound on Entity",
@@ -945,7 +946,6 @@ Initializing script VM...
     "returns":"bool"
   },{
     "args":[{
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
         "type":"handle"
       },{
         "type":"<unknown>"
@@ -30726,8 +30726,6 @@ Initializing script VM...
         "type":"float"
       }],
     "description":"(vector,vector,float) lerp between two vectors by a float factor returning new vector",
-SteamNetworkingSockets lock held for 5.4ms.  (Performance warning.)  ServiceThread,SteamDatagramClientThinker::Think,EnsureDataCenterRoutesValid,ThinkPingProbes
-This is usually a symptom of a general performance problem such as thread starvation.
     "kind":"function",
     "name":"LerpVectors",
     "returns":"Vector"
@@ -54035,7 +54033,7 @@ modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.394861
+Time: 0.401107
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list
@@ -60331,8 +60329,6 @@ interface DOTAHeroModelOverlay
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetPanelEvent( _arg_1 ): void;
     RunScriptInPanelContext( _arg_1 ): void;
     rememberchildfocus( _arg_1: boolean ): boolean;
@@ -60451,8 +60447,6 @@ interface DOTAPlay
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     GetActiveFeaturedGamemode( _arg_1 ): void;
     GetFeaturedGamemodeProgress(): number;
     GetFeaturedGamemodeMax(): number;
@@ -60576,8 +60570,6 @@ interface Panel
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetPanelEvent( _arg_1 ): void;
     RunScriptInPanelContext( _arg_1 ): void;
     rememberchildfocus( _arg_1: boolean ): boolean;
@@ -60696,8 +60688,6 @@ interface Label
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     text( _arg_1: string ): string;
     html( _arg_1: boolean ): boolean;
     SetLocString( _arg_1: string ): void;
@@ -60820,8 +60810,6 @@ interface ToggleButton
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetSelected( _arg_1: boolean ): void;
     text( _arg_1: string ): string;
     SetPanelEvent( _arg_1 ): void;
@@ -60942,8 +60930,6 @@ interface TabButton
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetPanelEvent( _arg_1 ): void;
     RunScriptInPanelContext( _arg_1 ): void;
     rememberchildfocus( _arg_1: boolean ): boolean;
@@ -61066,8 +61052,6 @@ interface Movie
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetMovie( _arg_1: string ): void;
     SetCaptions( _arg_1: string ): void;
     SetControls( _arg_1: string ): void;
@@ -61197,8 +61181,6 @@ interface DOTAAvatarImage
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     steamid( _arg_1: string ): string;
     accountid( _arg_1: string ): string;
     SetAccountID( _arg_1: number ): void;
@@ -61320,8 +61302,6 @@ interface CustomUIElement
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetPanelEvent( _arg_1 ): void;
     RunScriptInPanelContext( _arg_1 ): void;
     rememberchildfocus( _arg_1: boolean ): boolean;
@@ -75261,8 +75241,6 @@ interface AnimatedImageStrip
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetImage( _arg_1: string ): void;
     SetImageFromPanel( _arg_1, _arg_2: boolean ): void;
     SetScaling( _arg_1: string ): void;
@@ -75389,8 +75367,6 @@ interface Carousel
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetSelectedChild( _arg_1 ): void;
     GetFocusChild();
     GetFocusIndex(): number;
@@ -75513,8 +75489,6 @@ interface CircularProgressBar
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     value( _arg_1: number ): number;
     min( _arg_1: number ): number;
     max( _arg_1: number ): number;
@@ -75636,8 +75610,6 @@ interface ContextMenuScript
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     GetContentsPanel();
     SetPanelEvent( _arg_1 ): void;
     RunScriptInPanelContext( _arg_1 ): void;
@@ -75757,8 +75729,6 @@ interface Countdown
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     startTime( _arg_1: number ): number;
     endTime( _arg_1: number ): number;
     updateInterval( _arg_1: number ): number;
@@ -75881,8 +75851,6 @@ interface DOTAAbilityImage
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetImage( _arg_1: string ): void;
     SetImageFromPanel( _arg_1, _arg_2: boolean ): void;
     SetScaling( _arg_1: string ): void;
@@ -76009,8 +75977,6 @@ interface DOTAAvatarImage
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     steamid( _arg_1: string ): string;
     accountid( _arg_1: string ): string;
     SetAccountID( _arg_1: number ): void;
@@ -76132,8 +76098,6 @@ interface DOTAEconItem
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetItemByDefinition( _arg_1: number ): void;
     SetItemByDefinitionAndStyle( _arg_1: number, _arg_2: number ): void;
     SetPanelEvent( _arg_1 ): void;
@@ -76254,8 +76218,6 @@ interface DOTAHUDOverlayMap
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     ClearJS( _arg_1: string ): boolean;
     DrawSoftLinePointsJS( _arg_1: number, _arg_2, _arg_3: number, _arg_4: number, _arg_5: string ): boolean;
     mapscale( _arg_1: number ): number;
@@ -76385,8 +76347,6 @@ interface DOTAHeroImage
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetImage( _arg_1: string ): void;
     SetImageFromPanel( _arg_1, _arg_2: boolean ): void;
     SetScaling( _arg_1: string ): void;
@@ -76513,8 +76473,6 @@ interface DOTAHeroMovie
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     heroid( _arg_1 );
     heroname( _arg_1: string ): string;
     persona( _arg_1 );
@@ -76636,8 +76594,6 @@ interface DOTAItemImage
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetImage( _arg_1: string ): void;
     SetImageFromPanel( _arg_1, _arg_2: boolean ): void;
     SetScaling( _arg_1: string ): void;
@@ -76762,8 +76718,6 @@ interface DOTALeagueImage
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetImage( _arg_1: string ): void;
     SetImageFromPanel( _arg_1, _arg_2: boolean ): void;
     SetScaling( _arg_1: string ): void;
@@ -76887,8 +76841,6 @@ interface DOTAParticleScenePanel
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     FireEntityInput( _arg_1 ): void;
     PlayEntitySoundEvent( _arg_1: string, _arg_2: string ): void;
     SetUnit( _arg_1: string, _arg_2: string, _arg_3: boolean ): void;
@@ -77030,8 +76982,6 @@ interface DOTAPlay
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     GetActiveFeaturedGamemode( _arg_1 ): void;
     GetFeaturedGamemodeProgress(): number;
     GetFeaturedGamemodeMax(): number;
@@ -77155,8 +77105,6 @@ interface DOTAScenePanel
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     FireEntityInput( _arg_1 ): void;
     PlayEntitySoundEvent( _arg_1: string, _arg_2: string ): void;
     SetUnit( _arg_1: string, _arg_2: string, _arg_3: boolean ): void;
@@ -77293,8 +77241,6 @@ interface DOTAUserName
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     steamid( _arg_1: string ): string;
     accountid( _arg_1: string ): string;
     SetPanelEvent( _arg_1 ): void;
@@ -77415,8 +77361,6 @@ interface DOTAUserRichPresence
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     steamid( _arg_1: string ): string;
     accountid( _arg_1: string ): string;
     SetPanelEvent( _arg_1 ): void;
@@ -77537,8 +77481,6 @@ interface DropDown
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     AddOption( _arg_1 ): void;
     HasOption( _arg_1: string ): boolean;
     RemoveOption( _arg_1: string ): void;
@@ -77666,8 +77608,6 @@ interface HTML
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetURL( _arg_1: string ): void;
     SetIgnoreCursor( _arg_1: boolean ): void;
     SetPanelEvent( _arg_1 ): void;
@@ -77788,8 +77728,6 @@ interface Image
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetImage( _arg_1: string ): void;
     SetImageFromPanel( _arg_1, _arg_2: boolean ): void;
     SetScaling( _arg_1: string ): void;
@@ -77912,8 +77850,6 @@ interface Label
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     text( _arg_1: string ): string;
     html( _arg_1: boolean ): boolean;
     SetLocString( _arg_1: string ): void;
@@ -78036,8 +77972,6 @@ interface Movie
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetMovie( _arg_1: string ): void;
     SetCaptions( _arg_1: string ): void;
     SetControls( _arg_1: string ): void;
@@ -78167,8 +78101,6 @@ interface NumberEntry
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     value( _arg_1: number ): number;
     min( _arg_1: number ): number;
     max( _arg_1: number ): number;
@@ -78291,8 +78223,6 @@ interface Panel
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetPanelEvent( _arg_1 ): void;
     RunScriptInPanelContext( _arg_1 ): void;
     rememberchildfocus( _arg_1: boolean ): boolean;
@@ -78411,8 +78341,6 @@ interface ProgressBar
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     value( _arg_1: number ): number;
     min( _arg_1: number ): number;
     max( _arg_1: number ): number;
@@ -78536,8 +78464,6 @@ interface ProgressBarWithMiddle
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     lowervalue( _arg_1: number ): number;
     uppervalue( _arg_1: number ): number;
     min( _arg_1: number ): number;
@@ -78660,8 +78586,6 @@ interface RadioButton
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     GetSelectedButton();
     group( _arg_1: string ): string;
     SetPanelEvent( _arg_1 ): void;
@@ -78782,8 +78706,6 @@ interface RangeSlider
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     low(): number;
     high(): number;
     min( _arg_1: number ): number;
@@ -78910,8 +78832,6 @@ interface Slider
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     value( _arg_1: number ): number;
     min( _arg_1: number ): number;
     max( _arg_1: number ): number;
@@ -79040,8 +78960,6 @@ interface TextButton
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     text( _arg_1: string ): string;
     SetPanelEvent( _arg_1 ): void;
     RunScriptInPanelContext( _arg_1 ): void;
@@ -79161,8 +79079,6 @@ interface TextEntry
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     text( _arg_1: string ): string;
     SetMaxChars( _arg_1: number ): void;
     GetMaxCharCount(): number;
@@ -79289,8 +79205,6 @@ interface ToggleButton
     debug.description( _arg_1 ): void;
     SetSendScrollPositionChangedEvents( _arg_1: boolean ): void;
     SetCompositionLayerTextureName( _arg_1: string ): void;
-    WriteCompositionLayerPNG( _arg_1: string, _arg_2: string ): void;
-    WriteCompositionLayerJPEG( _arg_1: string, _arg_2: string, _arg_3: number, _arg_4: number ): void;
     SetSelected( _arg_1: boolean ): void;
     text( _arg_1: string ): string;
     SetPanelEvent( _arg_1 ): void;
