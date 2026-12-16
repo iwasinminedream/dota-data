@@ -1,13 +1,13 @@
-ClientVersion=7035
-ServerVersion=7035
+ClientVersion=7037
+ServerVersion=7037
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11345861
-VersionDate=Dec 15 2026
-VersionTime=16:26:50
+SourceRevision=11349266
+VersionDate=Dec 16 2026
+VersionTime=14:56:15
 $> script_reload
 Initializing script VM...
 ...done
@@ -867,7 +867,6 @@ Initializing script VM...
     "kind":"function",
     "name":"EmitSoundOnEntityForPlayer",
     "returns":"void"
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "args":[{
         "type":"<unknown>"
@@ -939,6 +938,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
         "type":"handle"
       },{
         "type":"int"
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
       }],
     "description":"Finds a clear random position around a given target unit, using the target unit's padded collision radius.",
     "kind":"function",
@@ -54033,7 +54033,7 @@ modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.389398
+Time: 0.430730
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list
