@@ -1,13 +1,13 @@
-ClientVersion=7034
-ServerVersion=7034
+ClientVersion=7035
+ServerVersion=7035
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11341737
-VersionDate=Dec 14 2026
-VersionTime=16:49:09
+SourceRevision=11345861
+VersionDate=Dec 15 2026
+VersionTime=16:26:50
 $> script_reload
 Initializing script VM...
 ...done
@@ -839,7 +839,6 @@ Initializing script VM...
     "args":[{
         "type":"string"
       },{
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
         "type":"handle"
       }],
     "description":"Play named sound on Entity",
@@ -868,6 +867,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"function",
     "name":"EmitSoundOnEntityForPlayer",
     "returns":"void"
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
   },{
     "args":[{
         "type":"<unknown>"
@@ -54033,7 +54033,7 @@ modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.401107
+Time: 0.389398
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list

@@ -21700,7 +21700,7 @@
 {"name":"CDOTA_Modifier_Marci_Fetch","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_hCourier","type":"CHandle< CBaseEntity >","offset":6936,"metadata":[]},
  {"name":"m_vDestination","type":"VectorWS","offset":6940,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Marci_Fetch_Courier","size":7048,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
+{"name":"CDOTA_Modifier_Marci_Fetch_Courier","size":7064,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"radius","type":"float32","offset":6936,"metadata":[]},
  {"name":"courier_speed","type":"float32","offset":6940,"metadata":[]},
  {"name":"follow_distance","type":"float32","offset":6944,"metadata":[]},
@@ -21713,7 +21713,9 @@
  {"name":"m_flRotation","type":"float32","offset":6980,"metadata":[]},
  {"name":"m_bMoving","type":"bool","offset":6984,"metadata":[]},
  {"name":"m_bReturning","type":"bool","offset":6985,"metadata":[]},
- {"name":"m_vDestination","type":"VectorWS","offset":6988,"metadata":[]}]},
+ {"name":"m_vDestination","type":"VectorWS","offset":6988,"metadata":[]},
+ {"name":"m_vLastStart","type":"VectorWS","offset":7000,"metadata":[]},
+ {"name":"m_flStuckTime","type":"float32","offset":7012,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Marci_Fetch_Courier_Hit","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Marci_Grapple_DC_Held","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_vOffset","type":"Vector2D","offset":6936,"metadata":[]},
