@@ -1,5 +1,5 @@
 {
- "version": "7037",
+ "version": "7038",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -16428,10 +16428,6 @@
    ],
    "states": [
     {
-     "state": "MODIFIER_STATE_INVULNERABLE",
-     "value": true
-    },
-    {
      "state": "MODIFIER_STATE_COMMAND_RESTRICTED",
      "value": true
     },
@@ -16442,20 +16438,26 @@
     {
      "state": "MODIFIER_STATE_NO_UNIT_COLLISION",
      "value": true
+    },
+    {
+     "state": "MODIFIER_STATE_OUT_OF_GAME",
+     "value": true
     }
    ]
   },
   "modifier_dark_carnival_retrieval_vip": {
    "class": "CDOTA_Modifier_DarkCarnival_Retrieval_VIP",
    "bases": [],
-   "functions": [],
+   "functions": [
+    {
+     "function": "MODIFIER_EVENT_ON_ORDER",
+     "handler": "OnOrder",
+     "status": "event"
+    }
+   ],
    "states": [
     {
      "state": "MODIFIER_STATE_ROOTED",
-     "value": true
-    },
-    {
-     "state": "MODIFIER_STATE_INVULNERABLE",
      "value": true
     },
     {
@@ -16464,6 +16466,10 @@
     },
     {
      "state": "MODIFIER_STATE_NO_UNIT_COLLISION",
+     "value": true
+    },
+    {
+     "state": "MODIFIER_STATE_OUT_OF_GAME",
      "value": true
     }
    ]
@@ -17006,7 +17012,7 @@
     "field_1b24": [
      {
       "in": "OnCreated",
-      "value": "6511796984 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
+      "value": "6511801080 == ? ? (kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? ~= ? ? (? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? ~= 0 ? (? - ? == 0 ? 0 : 1.4013e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? ~= ? ? (? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : ? ~= 0 ? (? - ? == 0 ? 1.4013e-45 : 2.8026e-45) : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0) : kv.SplashyAttributeLoss ~= nil ? (kv.SplashyAttributeLoss == ? ? 0 : kv.SplashyAttributeLoss == 0 ? (kv.SplashyAttributeLoss == ? ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : nan) : ? - ? == 0 ? 0 : kv.SplashyAttributeLoss == ? ? 1.4013e-45 : ? - ? == 0 ? 1.4013e-45 : kv.SplashyAttributeLoss == ? ? 2.8026e-45 : ? - ? == 0 ? 2.8026e-45 : nan) : 0"
      }
     ]
    }
@@ -33387,6 +33393,12 @@
    ],
    "functions": [
     {
+     "function": "MODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE",
+     "handler": "GetModifierDamageOutgoing_Percentage",
+     "formula": "0",
+     "status": "constant"
+    },
+    {
      "function": "MODIFIER_EVENT_ON_TAKEDAMAGE",
      "handler": "OnTakeDamage",
      "status": "event"
@@ -37609,6 +37621,15 @@
      ]
     },
     {
+     "function": "MODIFIER_PROPERTY_MANACOST_PERCENTAGE_STACKING",
+     "handler": "GetModifierPercentageManacostStacking",
+     "formula": "params.ability:GetAbilityName() == \"hoodwink_sharpshooter\" ? -%manacost_reduction_pct% : ? ~= 0 ? 0 : -%manacost_reduction_pct%",
+     "status": "partial",
+     "specials": [
+      "manacost_reduction_pct"
+     ]
+    },
+    {
      "function": "MODIFIER_EVENT_ON_DEATH",
      "handler": "OnDeath",
      "status": "event"
@@ -37724,16 +37745,17 @@
     {
      "function": "MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL",
      "handler": "GetModifierOverrideAbilitySpecial",
-     "formula": "params.ability:GetCaster() ~= parent ? 0 : params.ability:GetAbilityName() == \"snapfire_firesnap_cookie\" ? (params[0xb0] == \"target_heal\" ? 1 : ? ~= 0 ? 0 : 1) : ? ~= 0 ? 0 : params[0xb0] == \"target_heal\" ? 1 : ? ~= 0 ? 0 : 1",
+     "formula": "params.ability:GetCaster() ~= parent ? 0 | 1 : params.ability:GetAbilityName() == \"snapfire_firesnap_cookie\" ? (params[0xb0] == \"target_heal\" ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= ? ? 0 | 1 : ? - ? ~= 0 ? (params[0xb0] == \"impact_damage\" ? 0 | 1 : ? ~= ? ? 0 | 1 : ? ~= 0 ? (? ~= ? ? 0 | 1 : ? ~= 0 ? (? ~= ? ? 0 | 1 : ? == 0 ? 0 | 1 : 1) : ? == 0 ? 0 | 1 : 1) : ? == 0 ? 0 | 1 : 1) : 0 | 1) : ? == 0 ? 0 | 1 : 1",
      "status": "partial"
     },
     {
      "function": "MODIFIER_PROPERTY_OVERRIDE_ABILITY_SPECIAL_VALUE",
      "handler": "GetModifierOverrideAbilitySpecialValue",
-     "formula": "params.ability:GetCaster() ~= parent ? 0 : params.ability:GetAbilityName() == \"snapfire_firesnap_cookie\" ? (params[0xb0] == \"target_heal\" ? params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : ? ~= 0 ? 0 : params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level)) : ? ~= 0 ? 0 : params[0xb0] == \"target_heal\" ? params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : ? ~= 0 ? 0 : params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level)",
+     "formula": "params.ability:GetCaster() ~= parent ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : params.ability:GetAbilityName() == \"snapfire_firesnap_cookie\" ? (params[0xb0] == \"impact_damage\" ? (parent:IsHero() ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : ? == 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : ? ~= ? ? (? - ? ~= 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : parent:IsHero() ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : ? == 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : ? ~= 0 ? (? ~= ? ? (? - ? ~= 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : parent:IsHero() ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : ? == 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : ? ~= 0 ? (? - ? ~= 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : parent:IsHero() ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : ? == 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : ? - ? ~= 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : parent:IsHero() ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : ? == 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : ? - ? ~= 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : parent:IsHero() ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : ? == 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : ? ~= 0 ? (? ~= 0 ? params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : params[0xb0] == \"impact_damage\" ? (parent:IsHero() ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : ? == 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : ? ~= ? ? (? - ? ~= 0 ? (? ~= 0 ? params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : parent:IsHero() ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : ? == 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : ? ~= ? ? (? - ? ~= 0 ? (? ~= 0 ? params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : parent:IsHero() ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : ? == 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : ? ~= 0 ? (? - ? ~= 0 ? (? ~= 0 ? params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : parent:IsHero() ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : ? == 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : ? - ? ~= 0 ? (? ~= 0 ? params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100) : parent:IsHero() ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100 : ? == 0 ? 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) : 0 | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + params.ability:GetLevelSpecialValueFor(\"target_heal\", params.ability_special_level) | params.ability:GetLevelSpecialValueFor(\"impact_damage\", params.ability_special_level) + parent:GetStrength() * %strength_pct% / 100",
      "status": "partial",
      "specials": [
       "impact_damage",
+      "strength_pct",
       "target_heal"
      ]
     }
@@ -46269,7 +46291,7 @@
     {
      "function": "MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE_POST_CRIT",
      "handler": "GetModifierPreAttack_BonusDamagePostCrit",
-     "formula": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549345000 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
+     "formula": "params.target:IsBuilding() ? 0 : params.target:IsOther() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549349256 == 0 ? 0 : ? & 2 == 0 ? 0 : %windwalk_bonus_damage%",
      "status": "partial",
      "specials": [
       "windwalk_bonus_damage"
@@ -81693,7 +81715,7 @@
     {
      "function": "MODIFIER_PROPERTY_PROCATTACK_BONUS_DAMAGE_PHYSICAL",
      "handler": "GetModifierProcAttack_BonusDamage_Physical",
-     "formula": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549345000 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
+     "formula": "params.attacker ~= parent ? 0 : state(caster, MODIFIER_STATE_PASSIVES_DISABLED) ? 0 : params.target:GetTeamNumber() ~= params.attacker:GetTeamNumber() ? (params.target:IsBuilding() ? 0 : ? == 0 ? 0 : params.record ~ ? & 64512 ~= 0 ? 0 : ((params.record & 1023) + (params.record & 1023) * 8 << 5) + 6549349256 ~= 0 ? %bonus_damage_for_range% * (math.sqrt((? - ?) * (? - ?) + (? - ?) * (? - ?)) / %bonus_damage_distance%) / 100 * ? : 0) : 0",
      "status": "partial",
      "specials": [
       "bonus_damage_distance",

@@ -1521,7 +1521,7 @@
  {"name":"m_bShowInPostGame","type":"bool","offset":120,"metadata":[{"name":"MPropertyDescription","value":"List this encounter in the post game round summary"}]},
  {"name":"m_strPostGameIcon","type":"CPanoramaImageName","offset":128,"metadata":[{"name":"MPropertyDescription","value":"Icon for this encounter in the post game round summary"}]},
  {"name":"m_bSpawnAudience","type":"bool","offset":144,"metadata":[{"name":"MPropertyDescription","value":"Spawn audience for the final battle (first phase only)"}]}]},
-{"name":"CDOTADarkCarnivalGameModeDefinition","size":1896,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MVDataRoot"}],"fields":[
+{"name":"CDOTADarkCarnivalGameModeDefinition","size":1904,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MVDataRoot"}],"fields":[
  {"name":"m_unGameModeID","type":"DarkCarnivalGameModeID_t","offset":0,"metadata":[]},
  {"name":"m_nPlayerCount","type":"int32","offset":16,"metadata":[]},
  {"name":"m_nPlayerStartingRespawns","type":"int32","offset":20,"metadata":[]},
@@ -1705,7 +1705,9 @@
  {"name":"m_nRerollQuadraticCost","type":"int32","offset":1860,"metadata":[{"name":"MPropertyDescription","value":"Multiplied by the square of the paid re-rolls made this game and added to the re-roll cost"}]},
  {"name":"m_nShardPrice","type":"int32","offset":1864,"metadata":[{"name":"MPropertyDescription","value":"Cost for purchasing an Aghanim's Shard"}]},
  {"name":"m_nScepterPrice","type":"int32","offset":1868,"metadata":[{"name":"MPropertyDescription","value":"Cost for purchasing an Aghanim's Scepter"}]},
- {"name":"m_vecRounds","type":"CUtlVector< CDOTADarkCarnivalRoundDefinition >","offset":1872,"metadata":[]}]},
+ {"name":"m_nHiddenRoundMinAscension","type":"int32","offset":1872,"metadata":[{"name":"MPropertyDescription","value":"Minimum ascension for hidden round to be generated"}]},
+ {"name":"m_flHiddenRoundChance","type":"float32","offset":1876,"metadata":[{"name":"MPropertyDescription","value":"Odds of the bonus hidden round being generated"}]},
+ {"name":"m_vecRounds","type":"CUtlVector< CDOTADarkCarnivalRoundDefinition >","offset":1880,"metadata":[]}]},
 {"name":"CDOTADarkCarnivalHeroItemPoolDefinition","size":120,"align":8,"flags":[288,0],"bases":[],"metadata":[{"name":"MGetKV3ClassDefaults"},{"name":"MVDataRoot"}],"fields":[
  {"name":"m_sHeroName","type":"CUtlString","offset":8,"metadata":[{"name":"MPropertyDescription","value":"Hero these pools belong to"},{"name":"MPropertyLeafChoiceProviderFn"}]},
  {"name":"m_Items","type":"DarkCarnivalItemPool_t","offset":16,"metadata":[{"name":"MPropertyDescription","value":"Items this hero can be offered in the shop"}]},
@@ -3258,8 +3260,9 @@
 {"name":"CDOTA_Ability_CrystalMaiden_FreezingFieldStop_DC","size":2144,"align":8,"flags":[353,0],"bases":[{"name":"CDOTABaseAbility","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Ability_CrystalMaiden_FreezingField_DC","size":2144,"align":8,"flags":[353,0],"bases":[{"name":"CDOTABaseAbility","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Ability_CrystalMaiden_Frostbite","size":2144,"align":8,"flags":[353,0],"bases":[{"name":"CDOTABaseAbility","offset":0}],"metadata":[],"fields":[]},
-{"name":"CDOTA_Ability_CrystalMaiden_Frostbite_DC","size":2144,"align":8,"flags":[353,0],"bases":[{"name":"CDOTABaseAbility","offset":0}],"metadata":[],"fields":[
- {"name":"m_hProjectileTarget","type":"CHandle< CBaseEntity >","offset":2140,"metadata":[]}]},
+{"name":"CDOTA_Ability_CrystalMaiden_Frostbite_DC","size":2152,"align":8,"flags":[353,0],"bases":[{"name":"CDOTABaseAbility","offset":0}],"metadata":[],"fields":[
+ {"name":"m_hProjectileTarget","type":"CHandle< CBaseEntity >","offset":2140,"metadata":[]},
+ {"name":"m_bProjectileTargetIsEnemy","type":"bool","offset":2144,"metadata":[]}]},
 {"name":"CDOTA_Ability_CrystalMaiden_IceRink","size":2144,"align":8,"flags":[353,0],"bases":[{"name":"CDOTABaseAbility","offset":0}],"metadata":[],"fields":[
  {"name":"m_nFXIndex","type":"ParticleIndex_t","offset":2140,"metadata":[]}]},
 {"name":"CDOTA_Ability_CrystalMaiden_Let_It_Go","size":2144,"align":8,"flags":[353,0],"bases":[{"name":"CDOTABaseAbility","offset":0}],"metadata":[],"fields":[]},
@@ -13839,7 +13842,8 @@
  {"name":"m_vecBoxedUnits","type":"CUtlVector< CHandle< CBaseEntity > >","offset":6944,"metadata":[]},
  {"name":"m_nTempViewer","type":"int32","offset":6968,"metadata":[]},
  {"name":"m_nModelScale","type":"int32","offset":6972,"metadata":[]},
- {"name":"m_bRespawnCage","type":"bool","offset":6976,"metadata":[]}]},
+ {"name":"m_bRespawnCage","type":"bool","offset":6976,"metadata":[]},
+ {"name":"m_bContainsElite","type":"bool","offset":6977,"metadata":[]}]},
 {"name":"CDOTA_Modifier_DarkCarnival_SummoningBox_Hide","size":6936,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_DarkCarnival_SvenAutomaton_GodsStrength","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"speed_percent","type":"float32","offset":6936,"metadata":[]}]},
@@ -14008,14 +14012,15 @@
  {"name":"courier_flight_height","type":"float32","offset":6940,"metadata":[]},
  {"name":"m_vDrop","type":"VectorWS","offset":6944,"metadata":[]},
  {"name":"m_vExit","type":"VectorWS","offset":6956,"metadata":[]}]},
-{"name":"CDOTA_Modifier_DarkCarnival_UnicycleRace_Drop","size":6976,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
+{"name":"CDOTA_Modifier_DarkCarnival_UnicycleRace_Drop","size":6984,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_hRace","type":"CHandle< CBaseEntity >","offset":6936,"metadata":[]},
  {"name":"m_flRadius","type":"float32","offset":6940,"metadata":[]},
  {"name":"m_flModelScale","type":"float32","offset":6944,"metadata":[]},
  {"name":"m_nDropFX","type":"ParticleIndex_t","offset":6948,"metadata":[]},
  {"name":"m_vSinkStart","type":"VectorWS","offset":6952,"metadata":[]},
  {"name":"m_SinkStartTime","type":"GameTime_t","offset":6964,"metadata":[]},
- {"name":"m_flSinkDuration","type":"float32","offset":6968,"metadata":[]}]},
+ {"name":"m_flSinkDuration","type":"float32","offset":6968,"metadata":[]},
+ {"name":"m_bCollected","type":"bool","offset":6972,"metadata":[]}]},
 {"name":"CDOTA_Modifier_DarkCarnival_UnicycleRace_Intro","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_vCameraPosition","type":"VectorWS","offset":6936,"metadata":[]},
  {"name":"m_bReturning","type":"bool","offset":6948,"metadata":[]}]},
@@ -17495,7 +17500,8 @@
  {"name":"burn_damage_per_stack","type":"float32","offset":6936,"metadata":[]},
  {"name":"m_flTimeSinceBurn","type":"float32","offset":6968,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BerserkersKit","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"rage_effect_pct","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"rage_effect_pct","type":"float32","offset":6944,"metadata":[]},
+ {"name":"m_bCreatingKitAttack","type":"bool","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_BladeDance","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
  {"name":"crit_chance","type":"int32","offset":6944,"metadata":[]},
  {"name":"agility_crit_multiplier","type":"float32","offset":6948,"metadata":[]},
@@ -18422,11 +18428,12 @@
  {"name":"unleash_extend_duration","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SpringstepBoots_Fury","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"m_flAttackSpeedPenalty","type":"float32","offset":6936,"metadata":[]}]},
-{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
+{"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SquirrelScope","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
  {"name":"spell_amp_per_captain","type":"float32","offset":6944,"metadata":[]},
- {"name":"max_spell_amp_per_round","type":"float32","offset":6948,"metadata":[]},
- {"name":"m_nCaptainsRound","type":"int32","offset":6952,"metadata":[]},
- {"name":"m_nCaptainsThisRound","type":"int32","offset":6956,"metadata":[]}]},
+ {"name":"max_captains_per_round","type":"int32","offset":6948,"metadata":[]},
+ {"name":"manacost_reduction_pct","type":"float32","offset":6952,"metadata":[]},
+ {"name":"m_nCaptainsRound","type":"int32","offset":6956,"metadata":[]},
+ {"name":"m_nCaptainsThisRound","type":"int32","offset":6960,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_StarcallersSight","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_StompingMetronome","size":6968,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
  {"name":"search_radius","type":"float32","offset":6944,"metadata":[]},
@@ -18455,7 +18462,8 @@
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_StrygwyrsTooth_BloodRite","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"blood_rite_radius","type":"float32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps","size":6952,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
- {"name":"duration","type":"float32","offset":6944,"metadata":[]}]},
+ {"name":"duration","type":"float32","offset":6944,"metadata":[]},
+ {"name":"strength_pct","type":"float32","offset":6948,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_Sugarsnaps_Buff","size":6944,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff","offset":0}],"metadata":[],"fields":[
  {"name":"bonus_movement_speed","type":"int32","offset":6936,"metadata":[]}]},
 {"name":"CDOTA_Modifier_Item_DarkCarnival_Relic_SunBeam","size":6960,"align":255,"flags":[97,0],"bases":[{"name":"CDOTA_Buff_Souvenir","offset":0}],"metadata":[],"fields":[
