@@ -1,0 +1,1953 @@
+{
+  "version": "7041",
+  "date": "Dec 17 2026",
+  "time": "18:19:53",
+  "changes": {
+    "Lua Enums": {
+      "added": [
+        {
+          "type": "enum_member",
+          "enum": "GameActivity_t",
+          "name": "ACT_DOTA_CAST5_STATUE",
+          "value": 1807
+        }
+      ],
+      "removed": [
+        {
+          "type": "enum_member",
+          "enum": "GameActivity_t",
+          "name": "ACT_DOTA_LOADOUT_STATUE",
+          "value": 1806
+        }
+      ],
+      "changed": []
+    },
+    "Localization": {
+      "added": [],
+      "removed": [
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_272",
+          "value": "Windranger: Shackleshot Damage Augment increased from 80/120/160/200 to 100/150/200/250"
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_273",
+          "value": "Windranger: Shackleshot Stun Duration Augment increased from 0.8/1.2/1.6/2.0 to 1/1.5/2/2.5"
+        }
+      ],
+      "changed": [
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_81",
+          "changes": {
+            "value": {
+              "old": "Nesting Urn (Venomancer): Greater Plague Ward health increased from 85% to 110% of combined max health",
+              "new": "Rift Aid Kit (Void Spirit): Heal increased from 50% to 65% of Dissimilate's damage"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_82",
+          "changes": {
+            "value": {
+              "old": "Nesting Urn (Venomancer): Greater Plague Ward damage increased from 85% to 110% of combined damage",
+              "new": "Aiushtha's Pendant: Speed Augment: Bonus movement speed increased from 20/25 to 25/35"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_83",
+          "changes": {
+            "value": {
+              "old": "Rift Aid Kit (Void Spirit): Heal increased from 50% to 65% of Dissimilate's damage",
+              "new": "Aiushtha's Pendant: Speed Augment: Ally duration increased from 3/4s to 4/5s"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_84",
+          "changes": {
+            "value": {
+              "old": "Aiushtha's Pendant: Speed Augment: Bonus movement speed increased from 20/25 to 25/35",
+              "new": "Aiushtha's Pendant: Health Augment: Bonus health increased from 20/25% to 25/35%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_85",
+          "changes": {
+            "value": {
+              "old": "Aiushtha's Pendant: Speed Augment: Ally duration increased from 3/4s to 4/5s",
+              "new": "Loomkeeper's Chausses: Damage Augment: Damage increased from 100/150 to 150/300"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_86",
+          "changes": {
+            "value": {
+              "old": "Aiushtha's Pendant: Health Augment: Bonus health increased from 20/25% to 25/35%",
+              "new": "Phoenix Ash: Burn Augment: Burn damage per second increased from 20/40 to 25/50"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_87",
+          "changes": {
+            "value": {
+              "old": "Loomkeeper's Chausses: Damage Augment: Damage increased from 100/150 to 150/300",
+              "new": "Strygwyr's Tooth: Heal Augment: Max health healed on kill increased from 0.75/1% to 1/1.25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_88",
+          "changes": {
+            "value": {
+              "old": "Phoenix Ash: Burn Augment: Burn damage per second increased from 20/40 to 25/50",
+              "new": "Strygwyr's Tooth: Blood Rite Augment: Blood Rite damage increased from 70/100 to 90/125"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_89",
+          "changes": {
+            "value": {
+              "old": "Strygwyr's Tooth: Heal Augment: Max health healed on kill increased from 0.75/1% to 1/1.25%",
+              "new": "Strygwyr's Tooth: Blood Rite Augment: Cooldown reduction increased from 14/20% to 18/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_90",
+          "changes": {
+            "value": {
+              "old": "Strygwyr's Tooth: Blood Rite Augment: Blood Rite damage increased from 70/100 to 90/125",
+              "new": "Axe: Berserker's Call Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_91",
+          "changes": {
+            "value": {
+              "old": "Strygwyr's Tooth: Blood Rite Augment: Cooldown reduction increased from 14/20% to 18/25%",
+              "new": "Axe: Berserker's Call Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_92",
+          "changes": {
+            "value": {
+              "old": "Axe: Berserker's Call Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Axe: Berserker's Call Bonus Armor Augment increased from 6/9/12/15 to 8/12/16/20"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_93",
+          "changes": {
+            "value": {
+              "old": "Axe: Berserker's Call Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Axe: Berserker's Call Self Attack Speed Augment increased from 15/30/45/60 to 20/40/60/80"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_94",
+          "changes": {
+            "value": {
+              "old": "Axe: Berserker's Call Bonus Armor Augment increased from 6/9/12/15 to 8/12/16/20",
+              "new": "Axe: Berserker's Call Radius Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_95",
+          "changes": {
+            "value": {
+              "old": "Axe: Berserker's Call Self Attack Speed Augment increased from 15/30/45/60 to 20/40/60/80",
+              "new": "Axe: Berserker's Call Duration Augment increased from 0.5/0.75/1.0/1.25 to 0.7/1/1.3/1.6"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_96",
+          "changes": {
+            "value": {
+              "old": "Axe: Berserker's Call Radius Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Axe: Culling Blade Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_97",
+          "changes": {
+            "value": {
+              "old": "Axe: Berserker's Call Duration Augment increased from 0.5/0.75/1.0/1.25 to 0.7/1/1.3/1.6",
+              "new": "Axe: Culling Blade Leap Distance and Cast Range Augment increased from 100/175/250/325 to 125/220/315/410"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_98",
+          "changes": {
+            "value": {
+              "old": "Axe: Culling Blade Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Axe: Culling Blade Speed Bonus Augment increased from 9/12/15/18 to 12/16/20/24"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_99",
+          "changes": {
+            "value": {
+              "old": "Axe: Culling Blade Leap Distance and Cast Range Augment increased from 100/175/250/325 to 125/220/315/410",
+              "new": "Axe: Culling Blade Speed Duration Augment increased from 1/2/3/4 to 2/3/4/5"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_100",
+          "changes": {
+            "value": {
+              "old": "Axe: Culling Blade Speed Bonus Augment increased from 9/12/15/18 to 12/16/20/24",
+              "new": "Bex: Eldritch Grasp Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_101",
+          "changes": {
+            "value": {
+              "old": "Axe: Culling Blade Speed Duration Augment increased from 1/2/3/4 to 2/3/4/5",
+              "new": "Bex: Eldritch Grasp Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_102",
+          "changes": {
+            "value": {
+              "old": "Bex: Eldritch Grasp Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Bex: Eldritch Grasp Tentacle Range and Latch Range Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_103",
+          "changes": {
+            "value": {
+              "old": "Bex: Eldritch Grasp Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Bex: Eldritch Grasp Slow Augment increased from 8/12/16/20 to 10/15/20/25"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_104",
+          "changes": {
+            "value": {
+              "old": "Bex: Eldritch Grasp Tentacle Range and Latch Range Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Bex: Eldritch Grasp Pull Break Distance Augment increased from 50/175/100/125 to 65/220/125/160"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_105",
+          "changes": {
+            "value": {
+              "old": "Bex: Eldritch Grasp Slow Augment increased from 8/12/16/20 to 10/15/20/25",
+              "new": "Bex: Eldritch Grasp Damage Per Second Augment increased from 10/15/20/25 to 13/20/27/34"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_106",
+          "changes": {
+            "value": {
+              "old": "Bex: Eldritch Grasp Pull Break Distance Augment increased from 50/175/100/125 to 65/220/125/160",
+              "new": "Bex: Eldritch Grasp Pull Damage Augment increased from 80/120/160/200 to 100/150/200/250"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_107",
+          "changes": {
+            "value": {
+              "old": "Bex: Eldritch Grasp Damage Per Second Augment increased from 10/15/20/25 to 13/20/27/34",
+              "new": "Dawnbreaker: Celestial Hammer Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_108",
+          "changes": {
+            "value": {
+              "old": "Bex: Eldritch Grasp Pull Damage Augment increased from 80/120/160/200 to 100/150/200/250",
+              "new": "Dawnbreaker: Celestial Hammer Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_109",
+          "changes": {
+            "value": {
+              "old": "Dawnbreaker: Celestial Hammer Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Dawnbreaker: Celestial Hammer Hammer Damage Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_110",
+          "changes": {
+            "value": {
+              "old": "Dawnbreaker: Celestial Hammer Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Dawnbreaker: Celestial Hammer Burn Damage Augment increased from 16/24/32/40 to 20/30/40/50"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_111",
+          "changes": {
+            "value": {
+              "old": "Dawnbreaker: Celestial Hammer Hammer Damage Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Dawnbreaker: Celestial Hammer Flare Debuff Duration Augment increased from 0.5/0.75/1/1.25 to 0.7/1/1.3/1.6"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_112",
+          "changes": {
+            "value": {
+              "old": "Dawnbreaker: Celestial Hammer Burn Damage Augment increased from 16/24/32/40 to 20/30/40/50",
+              "new": "Dawnbreaker: Celestial Hammer Range Augment increased from 150/225/300/375 to 190/285/380/475"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_113",
+          "changes": {
+            "value": {
+              "old": "Dawnbreaker: Celestial Hammer Flare Debuff Duration Augment increased from 0.5/0.75/1/1.25 to 0.7/1/1.3/1.6",
+              "new": "Dawnbreaker: Celestial Hammer Flare Radius Augment increased from 40/60/80/100 to 50/75/100/125"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_114",
+          "changes": {
+            "value": {
+              "old": "Dawnbreaker: Celestial Hammer Range Augment increased from 150/225/300/375 to 190/285/380/475",
+              "new": "Aviator's Radio (Gyrocopter): Augment increased from 0/0/20/30% to 0/0/30/40%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_115",
+          "changes": {
+            "value": {
+              "old": "Dawnbreaker: Celestial Hammer Flare Radius Augment increased from 40/60/80/100 to 50/75/100/125",
+              "new": "Hoodwink: Bushwhack Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_116",
+          "changes": {
+            "value": {
+              "old": "Aviator's Radio (Gyrocopter): Augment increased from 0/0/20/30% to 0/0/30/40%",
+              "new": "Hoodwink: Bushwhack Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_117",
+          "changes": {
+            "value": {
+              "old": "Hoodwink: Bushwhack Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Hoodwink: Bushwhack Total Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_118",
+          "changes": {
+            "value": {
+              "old": "Hoodwink: Bushwhack Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Hoodwink: Bushwhack Trap Radius Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_119",
+          "changes": {
+            "value": {
+              "old": "Hoodwink: Bushwhack Total Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Hoodwink: Decoy Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_120",
+          "changes": {
+            "value": {
+              "old": "Hoodwink: Bushwhack Trap Radius Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Hoodwink: Decoy Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_121",
+          "changes": {
+            "value": {
+              "old": "Hoodwink: Decoy Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Hoodwink: Decoy Sharpshooter Damage % Augment increased from 20/25/30/35 to 26/32/38/44"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_122",
+          "changes": {
+            "value": {
+              "old": "Hoodwink: Decoy Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Hoodwink: Decoy Detonate Radius Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_123",
+          "changes": {
+            "value": {
+              "old": "Hoodwink: Decoy Sharpshooter Damage % Augment increased from 20/25/30/35 to 26/32/38/44",
+              "new": "Hoodwink: Sharpshooter Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_124",
+          "changes": {
+            "value": {
+              "old": "Hoodwink: Decoy Detonate Radius Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Hoodwink: Sharpshooter Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_125",
+          "changes": {
+            "value": {
+              "old": "Hoodwink: Sharpshooter Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Hoodwink: Sharpshooter Max Damage Augment increased from 350/525/700/875 to 440/660/880/1100"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_126",
+          "changes": {
+            "value": {
+              "old": "Hoodwink: Sharpshooter Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Invoker: Cold Snap Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_127",
+          "changes": {
+            "value": {
+              "old": "Hoodwink: Sharpshooter Max Damage Augment increased from 350/525/700/875 to 440/660/880/1100",
+              "new": "Invoker: Cold Snap Freeze Damage Augment increased from 8/16/24/32 to 10/20/30/40"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_128",
+          "changes": {
+            "value": {
+              "old": "Invoker: Cold Snap Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Invoker: Cold Snap Duration Augment increased from 0.35/0.7/1.05/1.4 to 0.5/1/1.5/2"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_129",
+          "changes": {
+            "value": {
+              "old": "Invoker: Cold Snap Freeze Damage Augment increased from 8/16/24/32 to 10/20/30/40",
+              "new": "Invoker: Ghost Walk Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_130",
+          "changes": {
+            "value": {
+              "old": "Invoker: Cold Snap Duration Augment increased from 0.35/0.7/1.05/1.4 to 0.5/1/1.5/2",
+              "new": "Invoker: Ghost Walk Self Slow Augment increased from 4/8/12/16 to 5/10/15/20"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_131",
+          "changes": {
+            "value": {
+              "old": "Invoker: Ghost Walk Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Invoker: Ghost Walk Health Regen Augment increased from 4/6/8/10 to 5/8/11/14"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_132",
+          "changes": {
+            "value": {
+              "old": "Invoker: Ghost Walk Self Slow Augment increased from 4/8/12/16 to 5/10/15/20",
+              "new": "Invoker: Ice Wall Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_133",
+          "changes": {
+            "value": {
+              "old": "Invoker: Ghost Walk Health Regen Augment increased from 4/6/8/10 to 5/8/11/14",
+              "new": "Invoker: Ice Wall Damage Per Second Augment increased from 16/24/32/40 to 20/30/40/50"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_134",
+          "changes": {
+            "value": {
+              "old": "Invoker: Ice Wall Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Invoker: Ice Wall Duration Augment increased from 2.5/3.0/3.5/4 to 3.5/4/4.5/5"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_135",
+          "changes": {
+            "value": {
+              "old": "Invoker: Ice Wall Damage Per Second Augment increased from 16/24/32/40 to 20/30/40/50",
+              "new": "Invoker: Tornado Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_136",
+          "changes": {
+            "value": {
+              "old": "Invoker: Ice Wall Duration Augment increased from 2.5/3.0/3.5/4 to 3.5/4/4.5/5",
+              "new": "Invoker: Tornado Base Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_137",
+          "changes": {
+            "value": {
+              "old": "Invoker: Tornado Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Invoker: Tornado Travel Distance Augment increased from 135/255/375/495 to 170/320/470/620"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_138",
+          "changes": {
+            "value": {
+              "old": "Invoker: Tornado Base Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Kez: Grappling Claw / Talon Toss Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_139",
+          "changes": {
+            "value": {
+              "old": "Invoker: Tornado Travel Distance Augment increased from 135/255/375/495 to 170/320/470/620",
+              "new": "Kez: Grappling Claw / Talon Toss Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_140",
+          "changes": {
+            "value": {
+              "old": "Kez: Grappling Claw / Talon Toss Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Kez: Added a Raptor Dance Damage Augment (60/80/100/120)"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_141",
+          "changes": {
+            "value": {
+              "old": "Kez: Grappling Claw / Talon Toss Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Kez: Echo Slash +1/2 Katana Strikes moved from the shop augment to the Resonant Uchigatana augment, which also reduces Echo Slash strike interval by 0/0/10/20%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_142",
+          "changes": {
+            "value": {
+              "old": "Kez: Added a Raptor Dance Damage Augment (60/80/100/120)",
+              "new": "Kunkka: X Marks the Spot Ally Move Speed Augment increased from 6/9/12/15 to 8/12/16/20"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_143",
+          "changes": {
+            "value": {
+              "old": "Kez: Echo Slash +1/2 Katana Strikes moved from the shop augment to the Resonant Uchigatana augment, which also reduces Echo Slash strike interval by 0/0/10/20%",
+              "new": "Kunkka: X Marks the Spot Ally Armor Augment increased from 3/4/5/6 to 5/6/7/8"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_144",
+          "changes": {
+            "value": {
+              "old": "Kunkka: X Marks the Spot Ally Move Speed Augment increased from 6/9/12/15 to 8/12/16/20",
+              "new": "Kunkka: X Marks the Spot Return Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_145",
+          "changes": {
+            "value": {
+              "old": "Kunkka: X Marks the Spot Ally Armor Augment increased from 3/4/5/6 to 5/6/7/8",
+              "new": "Kunkka: Admiral's Rum Damage Absorb Augment decreased from 6/9/12/15% to 3/5/7/9%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_146",
+          "changes": {
+            "value": {
+              "old": "Kunkka: X Marks the Spot Return Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Claddish Cutlass (Kunkka): Augment now adds 0/0/1/2 Tidebringer charges"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_147",
+          "changes": {
+            "value": {
+              "old": "Kunkka: Admiral's Rum Damage Absorb Augment decreased from 6/9/12/15% to 3/5/7/9%",
+              "new": "Largo: Catchy Lick Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_148",
+          "changes": {
+            "value": {
+              "old": "Claddish Cutlass (Kunkka): Augment now adds 0/0/1/2 Tidebringer charges",
+              "new": "Largo: Catchy Lick Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_149",
+          "changes": {
+            "value": {
+              "old": "Largo: Catchy Lick Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Largo: Catchy Lick Dispel HP Regen Augment increased from 3/4/5/6 to 5/6/7/8"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_150",
+          "changes": {
+            "value": {
+              "old": "Largo: Catchy Lick Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Largo: Catchy Lick Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_151",
+          "changes": {
+            "value": {
+              "old": "Largo: Catchy Lick Dispel HP Regen Augment increased from 3/4/5/6 to 5/6/7/8",
+              "new": "Largo: Catchy Lick Cast Range Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_152",
+          "changes": {
+            "value": {
+              "old": "Largo: Catchy Lick Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Largo: Catchy Lick Pull Distance and Ally Pull Distance Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_153",
+          "changes": {
+            "value": {
+              "old": "Largo: Catchy Lick Cast Range Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Lina: Dragon Slave Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_154",
+          "changes": {
+            "value": {
+              "old": "Largo: Catchy Lick Pull Distance and Ally Pull Distance Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Lina: Dragon Slave Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_155",
+          "changes": {
+            "value": {
+              "old": "Lina: Dragon Slave Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Lina: Dragon Slave Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_156",
+          "changes": {
+            "value": {
+              "old": "Lina: Dragon Slave Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Lina: Dragon Slave Start Width and End Width Augment increased from 30/60/90/120 to 40/80/120/160"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_157",
+          "changes": {
+            "value": {
+              "old": "Lina: Dragon Slave Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Dragon Wings (Lina): Light Strike Array factor augment decreased from 0/0/25/50% to 0/0/10/20%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_158",
+          "changes": {
+            "value": {
+              "old": "Lina: Dragon Slave Start Width and End Width Augment increased from 30/60/90/120 to 40/80/120/160",
+              "new": "Marci: Dispose Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_159",
+          "changes": {
+            "value": {
+              "old": "Dragon Wings (Lina): Light Strike Array factor augment decreased from 0/0/25/50% to 0/0/10/20%",
+              "new": "Marci: Dispose Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_160",
+          "changes": {
+            "value": {
+              "old": "Marci: Dispose Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Marci: Dispose Impact Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_161",
+          "changes": {
+            "value": {
+              "old": "Marci: Dispose Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Marci: Dispose Debuff Duration Augment increased from 0.5/0.75/1.0/1.25 to 0.7/1/1.3/1.6"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_162",
+          "changes": {
+            "value": {
+              "old": "Marci: Dispose Impact Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Marci: Dispose Movement Slow Augment increased from 15/20/25/30 to 20/26/32/38"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_163",
+          "changes": {
+            "value": {
+              "old": "Marci: Dispose Debuff Duration Augment increased from 0.5/0.75/1.0/1.25 to 0.7/1/1.3/1.6",
+              "new": "Marci: Dispose Landing Radius Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_164",
+          "changes": {
+            "value": {
+              "old": "Marci: Dispose Movement Slow Augment increased from 15/20/25/30 to 20/26/32/38",
+              "new": "Marci: Rebound Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_165",
+          "changes": {
+            "value": {
+              "old": "Marci: Dispose Landing Radius Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Marci: Rebound Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_166",
+          "changes": {
+            "value": {
+              "old": "Marci: Rebound Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Marci: Rebound Cast Range and Max Jump Distance Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_167",
+          "changes": {
+            "value": {
+              "old": "Marci: Rebound Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Marci: Rebound Impact Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_168",
+          "changes": {
+            "value": {
+              "old": "Marci: Rebound Cast Range and Max Jump Distance Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Marci: Rebound Debuff Duration Augment increased from 0.5/0.75/1.0/1.25 to 0.7/1/1.3/1.6"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_169",
+          "changes": {
+            "value": {
+              "old": "Marci: Rebound Impact Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Mars: Bulwark Redirect Speed Penalty Augment increased from -3/-6/-9/-12 to -4/-8/-12/-16"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_170",
+          "changes": {
+            "value": {
+              "old": "Marci: Rebound Debuff Duration Augment increased from 0.5/0.75/1.0/1.25 to 0.7/1/1.3/1.6",
+              "new": "Mars: Bulwark Bonus Armor Augment increased from 2/3/4/5 to 3/5/7/9"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_171",
+          "changes": {
+            "value": {
+              "old": "Mars: Bulwark Redirect Speed Penalty Augment increased from -3/-6/-9/-12 to -4/-8/-12/-16",
+              "new": "Mars: God's Rebuke Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_172",
+          "changes": {
+            "value": {
+              "old": "Mars: Bulwark Bonus Armor Augment increased from 2/3/4/5 to 3/5/7/9",
+              "new": "Mars: God's Rebuke Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_173",
+          "changes": {
+            "value": {
+              "old": "Mars: God's Rebuke Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Mars: God's Rebuke Crit Multiplier Augment increased from 40/60/80/100 to 50/75/100/125"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_174",
+          "changes": {
+            "value": {
+              "old": "Mars: God's Rebuke Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Mars: God's Rebuke Bonus Damage vs Heroes Augment increased from 25/50/75/100 to 35/65/95/125"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_175",
+          "changes": {
+            "value": {
+              "old": "Mars: God's Rebuke Crit Multiplier Augment increased from 40/60/80/100 to 50/75/100/125",
+              "new": "Total Rebuke (Mars): Bonus Distance Augment: Bonus distance increased from 75/100 to 95/125"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_176",
+          "changes": {
+            "value": {
+              "old": "Mars: God's Rebuke Bonus Damage vs Heroes Augment increased from 25/50/75/100 to 35/65/95/125",
+              "new": "Mirana: Sacred Arrow Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_177",
+          "changes": {
+            "value": {
+              "old": "Total Rebuke (Mars): Bonus Distance Augment: Bonus distance increased from 75/100 to 95/125",
+              "new": "Mirana: Sacred Arrow Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_178",
+          "changes": {
+            "value": {
+              "old": "Mirana: Sacred Arrow Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Mirana: Sacred Arrow Bonus Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_179",
+          "changes": {
+            "value": {
+              "old": "Mirana: Sacred Arrow Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Mirana: Starstorm Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_180",
+          "changes": {
+            "value": {
+              "old": "Mirana: Sacred Arrow Bonus Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Mirana: Starstorm Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_181",
+          "changes": {
+            "value": {
+              "old": "Mirana: Starstorm Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Mirana: Starstorm Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_182",
+          "changes": {
+            "value": {
+              "old": "Mirana: Starstorm Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Mirana: Starstorm Radius and Secondary Radius Augment increased from 75/100/125/150 to 100/130/160/190"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_183",
+          "changes": {
+            "value": {
+              "old": "Mirana: Starstorm Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Oracle: Fortune's End Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_184",
+          "changes": {
+            "value": {
+              "old": "Mirana: Starstorm Radius and Secondary Radius Augment increased from 75/100/125/150 to 100/130/160/190",
+              "new": "Oracle: Fortune's End Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_185",
+          "changes": {
+            "value": {
+              "old": "Oracle: Fortune's End Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Oracle: Fortune's End Damage Augment increased from 50/100/150/200 to 65/130/195/260"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_186",
+          "changes": {
+            "value": {
+              "old": "Oracle: Fortune's End Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Oracle: Fortune's End Min Purge Duration and Max Purge Duration Augment increased from 0.25/0.5/0.75/1.0 to 0.35/0.65/0.95/1.25"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_187",
+          "changes": {
+            "value": {
+              "old": "Oracle: Fortune's End Damage Augment increased from 50/100/150/200 to 65/130/195/260",
+              "new": "Oracle: Fortune's End Radius Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_188",
+          "changes": {
+            "value": {
+              "old": "Oracle: Fortune's End Min Purge Duration and Max Purge Duration Augment increased from 0.25/0.5/0.75/1.0 to 0.35/0.65/0.95/1.25",
+              "new": "Oracle: Purifying Flames Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_189",
+          "changes": {
+            "value": {
+              "old": "Oracle: Fortune's End Radius Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Oracle: Purifying Flames Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_190",
+          "changes": {
+            "value": {
+              "old": "Oracle: Purifying Flames Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Oracle: Purifying Flames Heal Per Second Augment increased from 12/16/20/24 to 15/20/25/30"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_191",
+          "changes": {
+            "value": {
+              "old": "Oracle: Purifying Flames Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Oracle: Purifying Flames Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_192",
+          "changes": {
+            "value": {
+              "old": "Oracle: Purifying Flames Heal Per Second Augment increased from 12/16/20/24 to 15/20/25/30",
+              "new": "Snapfire: Firesnap Cookie Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_193",
+          "changes": {
+            "value": {
+              "old": "Oracle: Purifying Flames Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Snapfire: Firesnap Cookie Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_194",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Firesnap Cookie Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Snapfire: Firesnap Cookie Impact Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_195",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Firesnap Cookie Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Snapfire: Firesnap Cookie Impact Radius Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_196",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Firesnap Cookie Impact Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Snapfire: Mortimer Kisses Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_197",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Firesnap Cookie Impact Radius Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Snapfire: Mortimer Kisses Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_198",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Mortimer Kisses Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Snapfire: Mortimer Kisses Damage Per Impact Augment increased from 80/120/160/200 to 100/150/200/250"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_199",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Mortimer Kisses Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Snapfire: Mortimer Kisses Burn Damage Augment increased from 35/50/65/80 to 45/65/85/105"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_200",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Mortimer Kisses Damage Per Impact Augment increased from 80/120/160/200 to 100/150/200/250",
+              "new": "Snapfire: Mortimer Kisses Projectile Count Augment increased from 1/2/3/4 to 2/3/4/5"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_201",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Mortimer Kisses Burn Damage Augment increased from 35/50/65/80 to 45/65/85/105",
+              "new": "Snapfire: Mortimer Kisses Burn Ground Duration Augment increased from 1.25/1.5/1.75/2.0 to 1.75/2/2.25/2.5"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_202",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Mortimer Kisses Projectile Count Augment increased from 1/2/3/4 to 2/3/4/5",
+              "new": "Snapfire: Mortimer Kisses Impact Radius Augment increased from 30/60/90/120 to 40/80/120/160"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_203",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Mortimer Kisses Burn Ground Duration Augment increased from 1.25/1.5/1.75/2.0 to 1.75/2/2.25/2.5",
+              "new": "Snapfire: Scatterblast Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_204",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Mortimer Kisses Impact Radius Augment increased from 30/60/90/120 to 40/80/120/160",
+              "new": "Snapfire: Scatterblast Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_205",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Scatterblast Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Snapfire: Scatterblast Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_206",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Scatterblast Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Snapfire: Scatterblast Cast Range Augment increased from 100/125/150/175 to 130/160/190/220"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_207",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Scatterblast Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Snapfire: Scatterblast Point Blank Range and End Width Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_208",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Scatterblast Cast Range Augment increased from 100/125/150/175 to 130/160/190/220",
+              "new": "Autocannon (Snapfire): Interval Augment: Interval reduction increased from 20/30% to 25/40%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_209",
+          "changes": {
+            "value": {
+              "old": "Snapfire: Scatterblast Point Blank Range and End Width Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Dragon Shells (Snapfire): Charges Augment: Charges increased from 1/2 to 2/3"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_210",
+          "changes": {
+            "value": {
+              "old": "Autocannon (Snapfire): Interval Augment: Interval reduction increased from 20/30% to 25/40%",
+              "new": "Sniper: Shrapnel Charge Restore Time Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_211",
+          "changes": {
+            "value": {
+              "old": "Dragon Shells (Snapfire): Charges Augment: Charges increased from 1/2 to 2/3",
+              "new": "Sniper: Shrapnel Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_212",
+          "changes": {
+            "value": {
+              "old": "Sniper: Shrapnel Charge Restore Time Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Sniper: Shrapnel Damage Augment increased from 20/35/50/65 to 25/45/65/85"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_213",
+          "changes": {
+            "value": {
+              "old": "Sniper: Shrapnel Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Sniper: Shrapnel Radius Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_214",
+          "changes": {
+            "value": {
+              "old": "Sniper: Shrapnel Damage Augment increased from 20/35/50/65 to 25/45/65/85",
+              "new": "Sawed-off Barrel (Sniper): Multiplier / Distance Augment now adds 0.35/0.65 to the Headshot damage multiplier"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_215",
+          "changes": {
+            "value": {
+              "old": "Sniper: Shrapnel Radius Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Sawed-off Barrel (Sniper): Multiplier / Distance Augment: Slow Multiplier increased from 4/6 to 5/8"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_216",
+          "changes": {
+            "value": {
+              "old": "Sawed-off Barrel (Sniper): Multiplier / Distance Augment now adds 0.35/0.65 to the Headshot damage multiplier",
+              "new": "Sawed-off Barrel (Sniper): Multiplier / Distance Augment: Range increased from 150/225 to 190/285"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_217",
+          "changes": {
+            "value": {
+              "old": "Sawed-off Barrel (Sniper): Multiplier / Distance Augment: Slow Multiplier increased from 4/6 to 5/8",
+              "new": "Flak Bombs (Sniper): Damage / Stun Augment: Shrapnel damage dealt increased from 35/50% to 45/65%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_218",
+          "changes": {
+            "value": {
+              "old": "Sawed-off Barrel (Sniper): Multiplier / Distance Augment: Range increased from 150/225 to 190/285",
+              "new": "Flak Bombs (Sniper): Damage / Stun Augment: Stun duration increased from 0.75/1s to 1/1.25s"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_219",
+          "changes": {
+            "value": {
+              "old": "Flak Bombs (Sniper): Damage / Stun Augment: Shrapnel damage dealt increased from 35/50% to 45/65%",
+              "new": "Planeshifting Gauntlets (Spirit Breaker): Augment changed from 0/0/30/40 attack speed to 0/0/50/75 attack and movement speed, plus 0/0/0.5/1s ethereal duration"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_220",
+          "changes": {
+            "value": {
+              "old": "Flak Bombs (Sniper): Damage / Stun Augment: Stun duration increased from 0.75/1s to 1/1.25s",
+              "new": "Heavy Dice (Spirit Breaker): Augment now adds 0/0/10/20% bash lifesteal"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_221",
+          "changes": {
+            "value": {
+              "old": "Planeshifting Gauntlets (Spirit Breaker): Augment changed from 0/0/30/40 attack speed to 0/0/50/75 attack and movement speed, plus 0/0/0.5/1s ethereal duration",
+              "new": "Techies: Blast Off! Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_222",
+          "changes": {
+            "value": {
+              "old": "Heavy Dice (Spirit Breaker): Augment now adds 0/0/10/20% bash lifesteal",
+              "new": "Techies: Blast Off! Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_223",
+          "changes": {
+            "value": {
+              "old": "Techies: Blast Off! Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Techies: Blast Off! Damage Augment increased from 175/250/325/400 to 220/315/410/505"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_224",
+          "changes": {
+            "value": {
+              "old": "Techies: Blast Off! Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Techies: Blast Off! Radius Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_225",
+          "changes": {
+            "value": {
+              "old": "Techies: Blast Off! Damage Augment increased from 175/250/325/400 to 220/315/410/505",
+              "new": "Timbersaw: Reactive Armor Stack Limit Augment increased from 4/6/8/10 to 5/8/11/14"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_226",
+          "changes": {
+            "value": {
+              "old": "Techies: Blast Off! Radius Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Timbersaw: Reactive Armor Bonus Armor and HP Regen Augment increased from 0.1/0.15/0.2/0.25 to 0.15/0.25/0.35/0.45"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_227",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Reactive Armor Stack Limit Augment increased from 4/6/8/10 to 5/8/11/14",
+              "new": "Timbersaw: Reactive Armor Stack Duration Augment increased from 1.25/1.5/1.75/2 to 1.75/2/2.25/2.5"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_228",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Reactive Armor Bonus Armor and HP Regen Augment increased from 0.1/0.15/0.2/0.25 to 0.15/0.25/0.35/0.45",
+              "new": "Timbersaw: Timber Chain Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_229",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Reactive Armor Stack Duration Augment increased from 1.25/1.5/1.75/2 to 1.75/2/2.25/2.5",
+              "new": "Timbersaw: Timber Chain Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_230",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Timber Chain Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Timbersaw: Timber Chain Cast Range Augment increased from 150/225/300/375 to 190/285/380/475"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_231",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Timber Chain Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Timbersaw: Timber Chain Speed Augment increased from 300/450/600/750 to 375/565/755/945"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_232",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Timber Chain Cast Range Augment increased from 150/225/300/375 to 190/285/380/475",
+              "new": "Timbersaw: Timber Chain Radius Augment increased from 40/60/80/100 to 50/75/100/125"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_233",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Timber Chain Speed Augment increased from 300/450/600/750 to 375/565/755/945",
+              "new": "Timbersaw: Timber Chain Damage Augment increased from 80/120/160/200 to 100/150/200/250"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_234",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Timber Chain Radius Augment increased from 40/60/80/100 to 50/75/100/125",
+              "new": "Timbersaw: Whirling Death Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_235",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Timber Chain Damage Augment increased from 80/120/160/200 to 100/150/200/250",
+              "new": "Timbersaw: Whirling Death Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_236",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Whirling Death Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Timbersaw: Whirling Death Damage Augment increased from 80/120/160/200 to 100/150/200/250"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_237",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Whirling Death Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Timbersaw: Whirling Death Tree Damage Scale Augment increased from 6/8/10/12 to 8/11/14/17"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_238",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Whirling Death Damage Augment increased from 80/120/160/200 to 100/150/200/250",
+              "new": "Timbersaw: Whirling Death Radius Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_239",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Whirling Death Tree Damage Scale Augment increased from 6/8/10/12 to 8/11/14/17",
+              "new": "Timbersaw: Whirling Death Attribute Per Unit Augment increased from 0.25/0.5/0.75/1 to 0.35/0.65/0.95/1.25"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_240",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Whirling Death Radius Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Ursa: Earthshock Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_241",
+          "changes": {
+            "value": {
+              "old": "Timbersaw: Whirling Death Attribute Per Unit Augment increased from 0.25/0.5/0.75/1 to 0.35/0.65/0.95/1.25",
+              "new": "Ursa: Earthshock Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_242",
+          "changes": {
+            "value": {
+              "old": "Ursa: Earthshock Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Ursa: Earthshock Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_243",
+          "changes": {
+            "value": {
+              "old": "Ursa: Earthshock Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Ursa: Earthshock Shock Radius and Hop Distance Augment increased from 50/75/100/125 to 65/100/135/170"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_244",
+          "changes": {
+            "value": {
+              "old": "Ursa: Earthshock Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Ursa: Earthshock Movement Slow Augment increased from -4/-6/-8/-10 to -5/-8/-11/-14"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_245",
+          "changes": {
+            "value": {
+              "old": "Ursa: Earthshock Shock Radius and Hop Distance Augment increased from 50/75/100/125 to 65/100/135/170",
+              "new": "Ursa: Overpower Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_246",
+          "changes": {
+            "value": {
+              "old": "Ursa: Earthshock Movement Slow Augment increased from -4/-6/-8/-10 to -5/-8/-11/-14",
+              "new": "Ursa: Overpower Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_247",
+          "changes": {
+            "value": {
+              "old": "Ursa: Overpower Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Ursa: Overpower Attack Speed Bonus Augment increased from 30/45/60/75 to 40/60/80/100"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_248",
+          "changes": {
+            "value": {
+              "old": "Ursa: Overpower Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Ursa: Fury Swipes Max Stacks Augment and Reset Time Augment have been combined into one augment"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_249",
+          "changes": {
+            "value": {
+              "old": "Ursa: Overpower Attack Speed Bonus Augment increased from 30/45/60/75 to 40/60/80/100",
+              "new": "Venomancer: Plague Ward Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_250",
+          "changes": {
+            "value": {
+              "old": "Ursa: Fury Swipes Max Stacks Augment and Reset Time Augment have been combined into one augment",
+              "new": "Venomancer: Plague Ward Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_251",
+          "changes": {
+            "value": {
+              "old": "Venomancer: Plague Ward Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Venomancer: Plague Ward Base Damage Augment increased from 20/30/40/50 to 25/40/55/70"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_252",
+          "changes": {
+            "value": {
+              "old": "Venomancer: Plague Ward Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Venomancer: Plague Ward Max Health Augment increased from 50/100/150/200 to 65/130/195/260"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_253",
+          "changes": {
+            "value": {
+              "old": "Venomancer: Plague Ward Base Damage Augment increased from 20/30/40/50 to 25/40/55/70",
+              "new": "Venomancer: Venomous Gale Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_254",
+          "changes": {
+            "value": {
+              "old": "Venomancer: Plague Ward Max Health Augment increased from 50/100/150/200 to 65/130/195/260",
+              "new": "Venomancer: Venomous Gale Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_255",
+          "changes": {
+            "value": {
+              "old": "Venomancer: Venomous Gale Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Venomancer: Venomous Gale Strike Damage Augment increased from 75/100/125/150 to 100/130/160/190"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_256",
+          "changes": {
+            "value": {
+              "old": "Venomancer: Venomous Gale Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Venomancer: Venomous Gale Tick Damage Augment increased from 30/45/60/75 to 40/60/80/100"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_257",
+          "changes": {
+            "value": {
+              "old": "Venomancer: Venomous Gale Strike Damage Augment increased from 75/100/125/150 to 100/130/160/190",
+              "new": "Venomancer: Venomous Gale Cast Range Augment increased from 250/300/350/400 to 315/380/445/510"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_258",
+          "changes": {
+            "value": {
+              "old": "Venomancer: Venomous Gale Tick Damage Augment increased from 30/45/60/75 to 40/60/80/100",
+              "new": "Venomancer: Venomous Gale Speed Augment increased from 325/450/525/600 to 410/565/660/750"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_259",
+          "changes": {
+            "value": {
+              "old": "Venomancer: Venomous Gale Cast Range Augment increased from 250/300/350/400 to 315/380/445/510",
+              "new": "Void Spirit: Dissimilate Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_260",
+          "changes": {
+            "value": {
+              "old": "Venomancer: Venomous Gale Speed Augment increased from 325/450/525/600 to 410/565/660/750",
+              "new": "Void Spirit: Dissimilate Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_261",
+          "changes": {
+            "value": {
+              "old": "Void Spirit: Dissimilate Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Void Spirit: Dissimilate Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_262",
+          "changes": {
+            "value": {
+              "old": "Void Spirit: Dissimilate Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Rift Aid Kit (Void Spirit): Heal % Augment: Heal from Dissimilate damage increased from 30/45% to 40/60%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_263",
+          "changes": {
+            "value": {
+              "old": "Void Spirit: Dissimilate Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Windranger: Powershot Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_264",
+          "changes": {
+            "value": {
+              "old": "Rift Aid Kit (Void Spirit): Heal % Augment: Heal from Dissimilate damage increased from 30/45% to 40/60%",
+              "new": "Windranger: Powershot Damage Augment increased from 100/150/200/250 to 125/190/255/320"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_265",
+          "changes": {
+            "value": {
+              "old": "Windranger: Powershot Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Windranger: Powershot Arrow Width Augment increased from 10/20/30/40 to 13/26/39/52"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_266",
+          "changes": {
+            "value": {
+              "old": "Windranger: Powershot Damage Augment increased from 100/150/200/250 to 125/190/255/320",
+              "new": "Windranger: Powershot Slow Augment increased from 10/15/20/25 to 13/20/27/34"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_267",
+          "changes": {
+            "value": {
+              "old": "Windranger: Powershot Arrow Width Augment increased from 10/20/30/40 to 13/26/39/52",
+              "new": "Windranger: Powershot Slow Duration Augment increased from 1/1.5/2/2.5 to 1.25/2/2.75/3.5"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_268",
+          "changes": {
+            "value": {
+              "old": "Windranger: Powershot Slow Augment increased from 10/15/20/25 to 13/20/27/34",
+              "new": "Windranger: Shackleshot Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_269",
+          "changes": {
+            "value": {
+              "old": "Windranger: Powershot Slow Duration Augment increased from 1/1.5/2/2.5 to 1.25/2/2.75/3.5",
+              "new": "Windranger: Shackleshot Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_270",
+          "changes": {
+            "value": {
+              "old": "Windranger: Shackleshot Cooldown Reduction Augment increased from 8/12/16/20% to 10/15/20/25%",
+              "new": "Windranger: Shackleshot Damage Augment increased from 80/120/160/200 to 100/150/200/250"
+            }
+          }
+        },
+        {
+          "type": "localization",
+          "name": "DarkCarnival_HeroSelect_RecentChanges_Notes_2_271",
+          "changes": {
+            "value": {
+              "old": "Windranger: Shackleshot Mana Cost Reduction Augment increased from 4/6/8/10% to 7/10/13/16%",
+              "new": "Windranger: Shackleshot Stun Duration Augment increased from 0.8/1.2/1.6/2.0 to 1/1.5/2/2.5"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
