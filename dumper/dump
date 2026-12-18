@@ -1,13 +1,13 @@
-ClientVersion=7041
-ServerVersion=7041
+ClientVersion=7042
+ServerVersion=7042
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11354427
-VersionDate=Dec 17 2026
-VersionTime=18:19:53
+SourceRevision=11355502
+VersionDate=Dec 18 2026
+VersionTime=09:30:21
 $> script_reload
 Initializing script VM...
 ...done
@@ -817,7 +817,6 @@ Initializing script VM...
     "returns":"void"
   },{
     "args":[{
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
         "type":"string"
       },{
         "type":"int"
@@ -953,6 +952,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
         "type":"bool"
       }],
     "description":"Place a unit somewhere not already occupied.",
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"function",
     "name":"FindClearSpaceForUnit",
     "returns":"bool"
@@ -32076,10 +32076,6 @@ Initializing script VM...
     "value":1796
   },{
     "kind":"constant",
-    "name":"ACT_DOTA_CAST5_STATUE",
-    "value":1807
-  },{
-    "kind":"constant",
     "name":"ACT_DOTA_CAST_ABILITY_1",
     "value":1510
   },{
@@ -32193,7 +32189,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FENCE",
-    "value":1805
+    "value":1811
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CAST_FORGE_SPIRIT",
@@ -32353,7 +32349,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_CYCLONE",
-    "value":1808
+    "value":1798
   },{
     "kind":"constant",
     "name":"ACT_DOTA_DAGON",
@@ -32529,7 +32525,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_IMPALE",
-    "value":1809
+    "value":1799
   },{
     "kind":"constant",
     "name":"ACT_DOTA_INTRO",
@@ -32650,6 +32646,10 @@ Initializing script VM...
     "kind":"constant",
     "name":"ACT_DOTA_LOADOUT_RARE",
     "value":1683
+  },{
+    "kind":"constant",
+    "name":"ACT_DOTA_LOADOUT_STATUE",
+    "value":1806
   },{
     "kind":"constant",
     "name":"ACT_DOTA_LOOK_AROUND",
@@ -32793,7 +32793,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RADIANT_CREEP_HAMMER",
-    "value":1802
+    "value":1808
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RATTLETRAP_BATTERYASSAULT",
@@ -32833,7 +32833,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_IN",
-    "value":1803
+    "value":1809
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_LOOP",
@@ -32845,7 +32845,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_OUT",
-    "value":1804
+    "value":1810
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RELAX_START",
@@ -32865,7 +32865,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RUN_ALT",
-    "value":1812
+    "value":1805
   },{
     "kind":"constant",
     "name":"ACT_DOTA_RUN_RARE",
@@ -32953,7 +32953,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_SPWN",
-    "value":1806
+    "value":1812
   },{
     "kind":"constant",
     "name":"ACT_DOTA_STARTLE",
@@ -33057,7 +33057,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_TORRENT",
-    "value":1810
+    "value":1800
   },{
     "kind":"constant",
     "name":"ACT_DOTA_TRANSITION",
@@ -33121,7 +33121,7 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"ACT_DOTA_VOODOO_REST",
-    "value":1811
+    "value":1801
   },{
     "kind":"constant",
     "name":"ACT_DOTA_WAIT_IDLE",
@@ -42952,19 +42952,19 @@ Initializing script VM...
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_a",
-    "value":1798
+    "value":1802
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_b",
-    "value":1799
+    "value":1803
   },{
     "kind":"constant",
     "name":"muerta_debut_satyr_c",
-    "value":1800
+    "value":1804
   },{
     "kind":"constant",
     "name":"radiant_melee_mars_shieldbash",
-    "value":1801
+    "value":1807
   },{
     "extend":"C_BaseModelEntity",
     "kind":"class",
@@ -54033,7 +54033,7 @@ modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.411082
+Time: 0.393060
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list

@@ -1,0 +1,26 @@
+{
+  "version": "7042",
+  "date": "Dec 18 2026",
+  "time": "09:30:21",
+  "changes": {
+    "Lua Enums": {
+      "added": [
+        {
+          "type": "enum_member",
+          "enum": "GameActivity_t",
+          "name": "ACT_DOTA_LOADOUT_STATUE",
+          "value": 1806
+        }
+      ],
+      "removed": [
+        {
+          "type": "enum_member",
+          "enum": "GameActivity_t",
+          "name": "ACT_DOTA_CAST5_STATUE",
+          "value": 1807
+        }
+      ],
+      "changed": []
+    }
+  }
+}
