@@ -1,13 +1,13 @@
-ClientVersion=7042
-ServerVersion=7042
+ClientVersion=7043
+ServerVersion=7043
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11355502
+SourceRevision=11355795
 VersionDate=Dec 18 2026
-VersionTime=09:30:21
+VersionTime=12:26:15
 $> script_reload
 Initializing script VM...
 ...done
@@ -811,6 +811,7 @@ Initializing script VM...
       },{
         "type":"int"
       }],
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "description":"Emit an announcer sound for a team.",
     "kind":"function",
     "name":"EmitAnnouncerSoundForTeam",
@@ -952,7 +953,6 @@ Initializing script VM...
         "type":"bool"
       }],
     "description":"Place a unit somewhere not already occupied.",
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "kind":"function",
     "name":"FindClearSpaceForUnit",
     "returns":"bool"
@@ -54033,7 +54033,7 @@ modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.393060
+Time: 0.391715
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list
