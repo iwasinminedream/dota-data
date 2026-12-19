@@ -1,0 +1,23 @@
+{
+  "version": "7045",
+  "date": "Dec 18 2026",
+  "time": "20:52:21",
+  "changes": {
+    "Native Modifier Functions": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "type": "modifier_function",
+          "name": "modifier_item_dark_carnival_relic_squirrel_scope.MODIFIER_PROPERTY_MANACOST_PERCENTAGE_STACKING",
+          "changes": {
+            "value": {
+              "old": "params.ability:GetAbilityName() == \"hoodwink_sharpshooter\" ? -%manacost_reduction_pct% : ? ~= 0 ? 0 : -%manacost_reduction_pct%",
+              "new": "params.ability:GetAbilityName() == \"hoodwink_sharpshooter\" ? %manacost_reduction_pct% : ? ~= 0 ? 0 : %manacost_reduction_pct%"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

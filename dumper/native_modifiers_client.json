@@ -1,5 +1,5 @@
 {
- "version": "7044",
+ "version": "7045",
  "modifiers": {
   "magnataur_shockwave_intrinsic": {
    "class": "CDOTA_Modifier_Mangataur_Shockwave_Intrinsic",
@@ -37623,7 +37623,7 @@
     {
      "function": "MODIFIER_PROPERTY_MANACOST_PERCENTAGE_STACKING",
      "handler": "GetModifierPercentageManacostStacking",
-     "formula": "params.ability:GetAbilityName() == \"hoodwink_sharpshooter\" ? -%manacost_reduction_pct% : ? ~= 0 ? 0 : -%manacost_reduction_pct%",
+     "formula": "params.ability:GetAbilityName() == \"hoodwink_sharpshooter\" ? %manacost_reduction_pct% : ? ~= 0 ? 0 : %manacost_reduction_pct%",
      "status": "partial",
      "specials": [
       "manacost_reduction_pct"
