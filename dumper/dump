@@ -1,13 +1,13 @@
-ClientVersion=7046
-ServerVersion=7046
+ClientVersion=7047
+ServerVersion=7047
 ProductName=dota2_workshop
 appID=570
 ServerAppID=373310
 CustomGameServerAppID=471280
 ToolsAppID=316570
-SourceRevision=11362556
-VersionDate=Dec 21 2026
-VersionTime=17:29:35
+SourceRevision=11363779
+VersionDate=Dec 22 2026
+VersionTime=12:18:21
 $> script_reload
 Initializing script VM...
 ...done
@@ -773,7 +773,6 @@ Initializing script VM...
     "args":[{
         "type":"string"
       },{
-LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
         "type":"<unknown>"
       },{
         "type":"handle"
@@ -792,6 +791,7 @@ LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "args":[{
         "type":"string"
       }],
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
     "description":"Emit an announcer sound for all players.",
     "kind":"function",
     "name":"EmitAnnouncerSound",
@@ -54033,7 +54033,7 @@ modifier_stacking_exp_rate_boost
 modifier_item_bot_challenge_meteor_staff_land
 modifier_test_properties
 $> panorama_generate_layout_xsd
-Time: 0.426299
+Time: 0.482284
 Layout XSD contents copied to clipboard.
 $> cvarlist
 cvar list
